@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-11-28T15:51:17.201848-03:00",
+  "fecha": "2026-11-29T16:10:10.203599-03:00",
   "pendientes": [
     {
       "id": "9be9d2e091c47261b34e4ce1e3420ff94d05df345af5aedc3a0dc89755f38f14",
@@ -19,8 +19,8 @@
       "id": "57ab9a2f3940f38dd52d38e3e7f737414ad7e3995bd1e0a455c27cdec53bd9c4",
       "organismo": "Poder Judicial de Entre Ríos",
       "numero_procedimiento": "18/2026",
-      "objeto": "De conformidad a lo dispuesto por el Excmo. Superior Tribunal de Justicia de Entre Ríos, llámese a Cotejo de precios Nº18/26 SEGUNDO LLAMADO: “Obra: Nuevos tanques de reserva, cambio colectores tanque, reparaciones zinguería sector tanque cubierta Edificio Tribunales Colón”.",
-      "url": "https://www.jusentrerios.gov.ar/compras/cotejo-de-precios-no18-26-segundo-llamado-obra-nuevos-tanques-de-reserva-cambio-colectores-tanque-reparaciones-zingueria-sector-tanque-cubierta-edificio-tribunales-colon/cotejo-de-precios-n-18-26-segundo-llamado/",
+      "objeto": "Cotejo de precios Nº18/26 SEGUNDO LLAMADO: \"Obra: Nuevos tanques de reserva, cambio colectores tanque, reparaciones zinguería sector tanque cubierta Edificio Tribunales Colón\"",
+      "url": "https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": [
         {
@@ -367,8 +367,8 @@
       "id": "3ecf6849e2127b640d5df16e97abd3cc5409c0c30302496e0c970ecde571f89b",
       "organismo": "Poder Judicial de Entre Ríos",
       "numero_procedimiento": "16/2026",
-      "objeto": "De conformidad a lo dispuesto por el Tribunal de Superintendencia de la Provincia de Entre Ríos, por Resolución Nº139/26, llámese a Licitación Pública Nº16/26 , por la Provisión y envío de elementos informáticos para destinar a la Dirección de Informática Jurídica del Superior Tribunal de Justicia de Entre Ríos.",
-      "url": "https://www.jusentrerios.gov.ar/compras/licitacion-publica-no16-26-provision-y-envio-de-elementos-informaticos-para-destinar-a-la-direccion-de-informatica-juridica-del-superior-tribunal-de-justicia-de-entre-rios/lic-publica-16-26/",
+      "objeto": "Provisión y envío de elementos informáticos para destinar a la Dirección de Informática Jurídica del Superior Tribunal de Justicia de Entre Ríos",
+      "url": "https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": [
         {
@@ -407,8 +407,8 @@
       "id": "346a59c2aaad23f25664a0544369e201fdc150dea47c0695281b22e1735e98e0",
       "organismo": "Poder Judicial de Entre Ríos",
       "numero_procedimiento": "12/2026",
-      "objeto": "De conformidad a lo dispuesto por el Tribunal de Superintendencia de la Provincia de Entre Ríos, por Resolución Nº131/26, llámese a Licitación Pública Nº12/26 , por la Renovación de licencias antivirus institucional para la cobertura del volumen total del parque informático del Poder Judicial de Entre Ríos .",
-      "url": "https://www.jusentrerios.gov.ar/compras/licitacion-publica-no12-26-renovacion-de-licencias-antivirus-institucional-para-la-cobertura-del-volumen-total-del-parque-informatico-del-poder-judicial-de-entre-rios/lic-publica-n-12-26/",
+      "objeto": "Renovación de licencias antivirus institucional para la cobertura del volumen total del parque informático del Poder Judicial de Entre Ríos",
+      "url": "https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": [
         {
@@ -452,8 +452,8 @@
       "id": "7375346e38b01717e259704bd82ab2073deade9a770dde2a118aced299e3e8db",
       "organismo": "Poder Judicial de Entre Ríos",
       "numero_procedimiento": "11/2026",
-      "objeto": "De conformidad a lo dispuesto por el Tribunal de Superintendencia de la Provincia de Entre Ríos, por Resolución Nº120/26, llámese a Licitación Pública Nº11/26 , por la Adquisición de 1 (un) vehículo 0 Km para flota del Área de Choferes del S.T.J.",
-      "url": "https://www.jusentrerios.gov.ar/compras/licitacion-publica-no11-26-adquisicion-de-1-un-vehiculo-0-km-para-flota-del-area-de-choferes-del-s-t-j/lic-publica-11-26/",
+      "objeto": "Adquisición de 1 (un) vehículo 0 Km para flota del Área de Choferes del S.T.J.",
+      "url": "https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": [
         {
@@ -1433,15 +1433,6 @@
       "documentos": []
     },
     {
-      "id": "3da025ee1176589586fc8535d26e21574adb120821b46f38d2f42f64520f82c2",
-      "organismo": "Poder Judicial de Entre Ríos",
-      "numero_procedimiento": "292/2026",
-      "objeto": "Contrataciones Solicitud de Cotización Nº 292/26: “Contratación de un servicio de lunch para setenta (70) personas a ofrecerse en el Brindis de Fin de Año a realizarse el día 18 de diciembre del corriente desde las 12:00 horas en el Salón de Actos del S.T.J. ubicado en el Edificio Tribunales de Paraná, sito en calle Laprida N°250” PODER JUDICIAL DE ENTRE RIOS SUPERIOR TRIBUNAL DE JUSTICIA SOLICITUD DE COTIZACIÓN Nº 292/26 De conformidad a lo dispuesto por el Excmo. Superior Tribunal de Justicia de Entre Ríos, llámese a Solicitud de Cotización Nº 292/26: “Contratación de un servicio de lunch para setenta (70) personas a ofrecerse en el Brindis de Fin de Año a realizarse el día 18 de diciembre del corriente desde las 12:00 horas en el Salón de Actos del S.T.J. ubicado en el Edificio Tribunales de Paraná, sito en calle Laprida N°250”. PROVISIÓN DE PLIEGOS : por consultas dirigirse a la Oficina de Compras y Asesoramiento del Poder Judicial sita en planta baja del Edificio Tribunales de Paraná calle Laprida Nº 251 en el horario de Lunes a Viernes de 7.00 hs a 13.00 hs. Tel: (0343) 4206100 int. 6306.- VALOR DEL PLIEGO : sin costo.- LUGAR DE PRESENTACIÓN DE LAS OFERTAS : en la Oficina de Compras y Asesoramiento del Poder Judicial – Planta baja – Edificio Tribunales – Paraná – Entre Ríos.- APERTURA DE LAS PROPUESTAS : 01 de diciembre de 2026 a las 10:30 horas en el Superior Tribunal de Justicia – Oficina de Compras y Asesoramiento – Planta Baja – Paraná – Entre Ríos. DESCARGAS : SC 292-26 Descargar Imprmir",
-      "url": "https://www.jusentrerios.gov.ar/compras/solicitud-de-cotizacion-no-292-26-contratacion-de-un-servicio-de-lunch-para-setenta-70-personas-a-ofrecerse-en-el-brindis-de-fin-de-ano-a-realizarse-el-dia-18-de-diciembre-del-corriente-de/",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
       "id": "341c84f0829354a076ddeb78f9ca747ceb078dbdd4a855dbda73817a06e00b72",
       "organismo": "Ministerio de Planeamiento e Infraestructura",
       "numero_procedimiento": "5/2026",
@@ -1456,6 +1447,15 @@
       "numero_procedimiento": "5/2026",
       "objeto": "Instituto Autárquico de Planeamiento y Vivienda Licitación Pública 05/2026 IAPV Complejo Habitacional San Agustín (P.P) - Paraná 24 Viviendas, 7 Locales Comerciales y 27 Espacios de Estacionamientos Apertura: martes, 01 de diciembre de 2026 - 10:30hs",
       "url": "https://www.entrerios.gov.ar/minplan/contrataciones/lpn_iapv_2026-05",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "3da025ee1176589586fc8535d26e21574adb120821b46f38d2f42f64520f82c2",
+      "organismo": "Poder Judicial de Entre Ríos",
+      "numero_procedimiento": "292/2026",
+      "objeto": "Contratación de un servicio de lunch para setenta (70) personas a ofrecerse en el Brindis de Fin de Año a realizarse el día 18 de diciembre del corriente desde las 12:00 horas en el Salón de Actos del S.T.J. ubicado en el Edificio Tribunales de Paraná, sito en calle Laprida N°250",
+      "url": "https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
@@ -1625,8 +1625,8 @@
       "id": "fdd93be4b9c058618252bd0db8e6bb613d66dee903c08cc0582eb22eab400852",
       "organismo": "Poder Judicial de Entre Ríos",
       "numero_procedimiento": "290/2026",
-      "objeto": "Contrataciones Solicitud de Cotización Nº290/26: “Provisión, envío y colocación de películas de control solar y cortinas en distintos Organismos Judiciales del Poder Judicial de Entre Ríos” PODER JUDICIAL DE ENTRE RIOS SUPERIOR TRIBUNAL DE JUSTICIA SOLICITUD DE COTIZACIÓN Nº 290/26 De conformidad a lo dispuesto por el Excmo. Superior Tribunal de Justicia de Entre Ríos, llámese a Solicitud de Cotización Nº290/26: “Provisión, envío y colocación de películas de control solar y cortinas en distintos Organismos Judiciales del Poder Judicial de Entre Ríos”. PROVISIÓN DE PLIEGOS : por consultas dirigirse a la Oficina de Compras y Asesoramiento del Poder Judicial sita en planta baja del Edificio Tribunales de Paraná calle Laprida Nº 251 en el horario de Lunes a Viernes de 7.00 hs a 13.00 hs. Tel: (0343) 4206100 int. 6306.- VALOR DEL PLIEGO : sin costo.- LUGAR DE PRESENTACIÓN DE LAS OFERTAS : en la Oficina de Compras y Asesoramiento del Poder Judicial – Planta baja – Edificio Tribunales – Paraná – Entre Ríos.- APERTURA DE LAS PROPUESTAS : 03 de Diciembre de 2026 a las 09:30hs en el Superior Tribunal de Justicia – Oficina de Compras y Asesoramiento – Planta Baja – Paraná – Entre Ríos. DESCARGAS : SC 290-26 y Especificaciones Tecnicas Descargar Imprmir",
-      "url": "https://www.jusentrerios.gov.ar/compras/solicitud-de-cotizacion-no290-26-provision-envio-y-colocacion-de-peliculas-de-control-solar-y-cortinas-en-distintos-organismos-judiciales-del-poder-judicial-de-entre-rios/",
+      "objeto": "Provisión, envío y colocación de películas de control solar y cortinas en distintos Organismos Judiciales del Poder Judicial de Entre Ríos",
+      "url": "https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
@@ -1757,8 +1757,8 @@
       "id": "d2972f27abb266cda843c237811156124160500b7aa43ca4fe0b6235e388c5b6",
       "organismo": "Poder Judicial de Entre Ríos",
       "numero_procedimiento": "296/2026",
-      "objeto": "Contrataciones Solicitud de Cotización Nº296/26: “Servicio de lunch para 100 (cien) personas a realizarse el día 11 de diciembre de 2026 en el Salón de Actos del S.T.J., Edificio Tribunales de Paraná, requerido por la Dirección de Ceremonial y Protocolo del S.T.J.” PODER JUDICIAL DE ENTRE RIOS SUPERIOR TRIBUNAL DE JUSTICIA SOLICITUD DE COTIZACIÓN Nº 296/26 De conformidad a lo dispuesto por el Excmo. Superior Tribunal de Justicia de Entre Ríos, llámese a Solicitud de Cotización Nº296/26: “Servicio de lunch para 100 (cien) personas a realizarse el día 11 de diciembre de 2026 en el Salón de Actos del S.T.J., Edificio Tribunales de Paraná, requerido por la Dirección de Ceremonial y Protocolo del S.T.J.” PROVISIÓN DE PLIEGOS : por consultas dirigirse a la Oficina de Compras y Asesoramiento del Poder Judicial sita en planta baja del Edificio Tribunales de Paraná calle Laprida Nº 251 en el horario de Lunes a Viernes de 7.00 hs a 13.00 hs. Tel: (0343) 4206100 int. 6306.- VALOR DEL PLIEGO : sin costo.- LUGAR DE PRESENTACIÓN DE LAS OFERTAS : en la Oficina de Compras y Asesoramiento del Poder Judicial – Planta baja – Edificio Tribunales – Paraná – Entre Ríos.- APERTURA DE LAS PROPUESTAS : 10 de Diciembre de 2026 a las 09:30 horas en el Superior Tribunal de Justicia – Oficina de Compras y Asesoramiento – Planta Baja – Paraná – Entre Ríos. DESCARGAS : SC 296-26 Descargar Imprmir",
-      "url": "https://www.jusentrerios.gov.ar/compras/solicitud-de-cotizacion-no296-26-servicio-de-lunch-para-100-cien-personas-a-realizarse-el-dia-11-de-diciembre-de-2026-en-el-salon-de-actos-del-s-t-j-edificio-tribunales-de-parana-requer/",
+      "objeto": "Servicio de lunch para 100 (cien) personas a realizarse el día 11 de diciembre de 2026 en el Salón de Actos del S.T.J., Edificio Tribunales de Paraná, requerido por la Dirección de Ceremonial y Protocolo del S.T.J.",
+      "url": "https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
@@ -1793,8 +1793,8 @@
       "id": "4c92965d186cd5c63b3719510b00e386f2604b55b126f4503192ef30c3807db5",
       "organismo": "Poder Judicial de Entre Ríos",
       "numero_procedimiento": "293/2026",
-      "objeto": "Contrataciones Solicitud de Cotización Nº293/26: “Sírvase cotizarnos la provisión y envío del material bibliográfico que se detalla a continuación, para ser destinado a la Dirección de Biblioteca del STJ” PODER JUDICIAL DE ENTRE RIOS SUPERIOR TRIBUNAL DE JUSTICIA SOLICITUD DE COTIZACIÓN Nº 293/26 De conformidad a lo dispuesto por el Excmo. Superior Tribunal de Justicia de Entre Ríos, llámese a Solicitud de Cotización Nº293/26: “Sírvase cotizarnos la provisión y envío del material bibliográfico que se detalla a continuación, para ser destinado a la Dirección de Biblioteca del STJ”. PROVISIÓN DE PLIEGOS : por consultas dirigirse a la Oficina de Compras y Asesoramiento del Poder Judicial sita en planta baja del Edificio Tribunales de Paraná calle Laprida Nº 251 en el horario de Lunes a Viernes de 7.00 hs a 13.00 hs. Tel: (0343) 4206100 int. 6306.- VALOR DEL PLIEGO : sin costo.- LUGAR DE PRESENTACIÓN DE LAS OFERTAS : en la Oficina de Compras y Asesoramiento del Poder Judicial – Planta baja – Edificio Tribunales – Paraná – Entre Ríos.- APERTURA DE LAS PROPUESTAS : 04 de diciembre de 2026 a las 09:30 horas en el Superior Tribunal de Justicia – Oficina de Compras y Asesoramiento – Planta Baja – Paraná – Entre Ríos. DESCARGAS : SC 293-26 Descargar Imprmir",
-      "url": "https://www.jusentrerios.gov.ar/compras/solicitud-de-cotizacion-no293-26-sirvase-cotizarnos-la-provision-y-envio-del-material-bibliografico-que-se-detalla-a-continuacion-para-ser-destinado-a-la-direccion-de-biblioteca-del-stj/",
+      "objeto": "Sírvase cotizarnos la provisión y envío del material bibliográfico que se detalla a continuación, para ser destinado a la Dirección de Biblioteca del STJ",
+      "url": "https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
@@ -1802,7 +1802,7 @@
       "id": "eab397143963fa5d8227f92fd35a4980b5a94f6fc017e4c6709f6e1f46008525",
       "organismo": "Ente Administrador Puerto Rosario (ENAPRO)",
       "numero_procedimiento": "3/2026",
-      "objeto": "Cierre de presentación de ofertas: 04 de diciembre de 2026 a las 10:00hs Apertura de ofertas: 04 de diciembre de 2026 a las 11 hs. en la Sala de Directorio de ENAPRO, Av. Belgrano 341 de Rosario. Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Circular sin consulta nro 2 - Licitación 03-2026 • 117 kB • 28 click 25 noviembre, 2026 LP N3-2026. circular aclaratoria nº1 • 468 kB • 70 click 12 noviembre, 2026 PBCGyP Bar Terminal Fluvial Puerto Rosario • 587 kB • 253 click 9 octubre, 2026 PET Bar Terminal Fluvial Puerto Rosario • 367 kB • 187 click 9 octubre, 2026 PET - Anexo I – Plano de uso de superficies general • 962 kB • 113 click 9 octubre, 2026 PET - Anexo II – Plano de uso de superficies particular • 789 kB • 115 click 9 octubre, 2026 PET - Anexo III - Anteproyecto de referencia • 4 MB • 121 click 9 octubre, 2026 PET - Anexo IV - Instalaciones existentes • 5 MB • 119 click 9 octubre, 2026",
+      "objeto": "Cierre de presentación de ofertas: 04 de diciembre de 2026 a las 10:00hs Apertura de ofertas: 04 de diciembre de 2026 a las 11 hs. en la Sala de Directorio de ENAPRO, Av. Belgrano 341 de Rosario. Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Circular sin consulta nro 2 - Licitación 03-2026 • 117 kB • 34 click 25 noviembre, 2026 LP N3-2026. circular aclaratoria nº1 • 468 kB • 73 click 12 noviembre, 2026 PBCGyP Bar Terminal Fluvial Puerto Rosario • 587 kB • 260 click 9 octubre, 2026 PET Bar Terminal Fluvial Puerto Rosario • 367 kB • 195 click 9 octubre, 2026 PET - Anexo I – Plano de uso de superficies general • 962 kB • 115 click 9 octubre, 2026 PET - Anexo II – Plano de uso de superficies particular • 789 kB • 118 click 9 octubre, 2026 PET - Anexo III - Anteproyecto de referencia • 4 MB • 123 click 9 octubre, 2026 PET - Anexo IV - Instalaciones existentes • 5 MB • 121 click 9 octubre, 2026",
       "url": "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3144",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": [
@@ -1816,8 +1816,8 @@
       "id": "be0aea750eadbe82662b8859ee0bb85c437b48d90838c6310337369225a32764",
       "organismo": "Poder Judicial de Entre Ríos",
       "numero_procedimiento": "36/2026",
-      "objeto": "De conformidad a lo dispuesto por el Ministerio Público de la Defensa de la provincia de Entre Ríos, por Resolución Nº 301/2026 D.G.-C, llámese a Licitación Privada Nº 36/26: “Contratación del servicio de limpieza de los inmuebles ocupados por la Defensoría Penal de Niños, Niñas y Adolescentes y el Dispositivo de Entrevista Testimonial Video grabada ubicado en calle Justo José de Urquiza N° 1252 y de la Defensoría Penal de Género sito en calle Laprida N° 465, ambos de esta ciudad de Paraná” .",
-      "url": "https://www.jusentrerios.gov.ar/compras/licitacion-privada-no-36-26-contratacion-del-servicio-de-limpieza-de-los-inmuebles-ocupados-por-la-defensoria-penal-de-ninos-ninas-y-adolescentes-y-el-dispositivo-de-entrevista-testimonial/",
+      "objeto": "Contratación del servicio de limpieza de los inmuebles ocupados por la Defensoría Penal de Niños, Niñas y Adolescentes y el Dispositivo de Entrevista Testimonial Video grabada ubicado en calle Justo José de Urquiza N° 1252 y de la Defensoría Penal de Género sito en calle Laprida N° 465, ambos de esta ciudad de Paraná",
+      "url": "https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": [
         {
@@ -2035,8 +2035,8 @@
       "id": "1f583e6010a666fb2e5bb8825445de90013f1a30f2b6cf59636bc1c22b0d808a",
       "organismo": "Poder Judicial de Entre Ríos",
       "numero_procedimiento": "251/2026",
-      "objeto": "Contrataciones Solicitud de Cotización Nº251/26 Tercer Llamado: “Servicio de reparación de dos (2) bombas sumergibles que se detallan a continuación, para ser destinados a: Intendencia del S.T.J.” PODER JUDICIAL DE ENTRE RIOS SUPERIOR TRIBUNAL DE JUSTICIA SOLICITUD DE COTIZACIÓN Nº 251/26 -TERCER LLAMADO- De conformidad a lo dispuesto por el Excmo. Superior Tribunal de Justicia de Entre Ríos, llámese a Solicitud de Cotización Nº251/26 Tercer Llamado: “Servicio de reparación de dos (2) bombas sumergibles que se detallan a continuación, para ser destinados a: Intendencia del S.T.J.”. PROVISIÓN DE PLIEGOS : por consultas dirigirse a la Oficina de Compras y Asesoramiento del Poder Judicial sita en planta baja del Edificio Tribunales de Paraná calle Laprida Nº 251 en el horario de Lunes a Viernes de 7.00 hs a 13.00 hs. Tel: (0343) 4206100 int. 6306.- VALOR DEL PLIEGO : sin costo.- LUGAR DE PRESENTACIÓN DE LAS OFERTAS : en la Oficina de Compras y Asesoramiento del Poder Judicial – Planta baja – Edificio Tribunales – Paraná – Entre Ríos.- APERTURA DE LAS PROPUESTAS : 10 de Diciembre de 2026 a las 09:30 horas en el Superior Tribunal de Justicia – Oficina de Compras y Asesoramiento – Planta Baja – Paraná – Entre Ríos. DESCARGAS : SC 251-26 TERCER LLAMADO Descargar Imprmir",
-      "url": "https://www.jusentrerios.gov.ar/compras/solicitud-de-cotizacion-no251-26-tercer-llamado-servicio-de-reparacion-de-dos-2-bombas-sumergibles-que-se-detallan-a-continuacion-para-ser-destinados-a-intendencia-del-s-t-j/",
+      "objeto": "Solicitud de Cotización Nº251/26 Tercer Llamado: \"Servicio de reparación de dos (2) bombas sumergibles que se detallan a continuación, para ser destinados a: Intendencia del S.T.J.\"",
+      "url": "https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
@@ -2071,8 +2071,8 @@
       "id": "b503492bd1556a1eed9efe672f94f7fd5c65f05b3a43aca46e9ff52726571b2f",
       "organismo": "Poder Judicial de Entre Ríos",
       "numero_procedimiento": "294/2026",
-      "objeto": "Contrataciones Solicitud de Cotización Nº294/26: “Contratación del servicio mensual de internet para ser destinados a Juzgados de Paz de Viale, Maria Grande, San Jaime de la Frontera y Hernández” PODER JUDICIAL DE ENTRE RIOS SUPERIOR TRIBUNAL DE JUSTICIA SOLICITUD DE COTIZACIÓN Nº 294/26 De conformidad a lo dispuesto por el Excmo. Superior Tribunal de Justicia de Entre Ríos, llámese a Solicitud de Cotización Nº294/26: “Contratación del servicio mensual de internet para ser destinados a Juzgados de Paz de Viale, Maria Grande, San Jaime de la Frontera y Hernández”. PROVISIÓN DE PLIEGOS : por consultas dirigirse a la Oficina de Compras y Asesoramiento del Poder Judicial sita en planta baja del Edificio Tribunales de Paraná calle Laprida Nº 251 en el horario de Lunes a Viernes de 7.00 hs a 13.00 hs. Tel: (0343) 4206100 int. 6306.- VALOR DEL PLIEGO : sin costo.- LUGAR DE PRESENTACIÓN DE LAS OFERTAS : en la Oficina de Compras y Asesoramiento del Poder Judicial – Planta baja – Edificio Tribunales – Paraná – Entre Ríos.- APERTURA DE LAS PROPUESTAS : 10 de diciembre de 2026 a las 10:30 horas en el Superior Tribunal de Justicia – Oficina de Compras y Asesoramiento – Planta Baja – Paraná – Entre Ríos. DESCARGAS : SC 294-26 Descargar Imprmir",
-      "url": "https://www.jusentrerios.gov.ar/compras/solicitud-de-cotizacion-no294-26-contratacion-del-servicio-mensual-de-internet-para-ser-destinados-a-juzgados-de-paz-de-viale-maria-grande-san-jaime-de-la-frontera-y-hernandez/",
+      "objeto": "Contratación del servicio mensual de internet para ser destinados a Juzgados de Paz de Viale, Maria Grande, San Jaime de la Frontera y Hernández",
+      "url": "https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
@@ -2103,7 +2103,7 @@
       "id": "94f8b8d93d5087e951a2fddf56ed40bf338c06e673f69d803260d294804bf887",
       "organismo": "Concejo Municipal de Rosario",
       "numero_procedimiento": "18/2026",
-      "objeto": "Compras y Contrataciones Compra Ágil 18/2026 Provisión e instalación de aire acondicionado tipo Piso/Techo e insumos eléctricos Para Apertura Número Compra Ágil 18/2026 Tipo de compra Compra Ágil Valor oficial $ 7.050.000,00 Fecha y hora de Apertura 11/12/2026 09:00:00 Fecha de publicación 25/11/2026 Última actualización 25/11/2026 10:23:08 Documentación Pliego Compra Ágil 18/2026 Otro",
+      "objeto": "Compras y Contrataciones Compra Ágil 18/2026 Provisión e instalación de aire acondicionado tipo Piso/Techo e insumos eléctricos Para Apertura Número Compra Ágil 18/2026 Tipo de compra Compra Ágil Valor oficial $ 7.050.000,00 Fecha y hora de Apertura 11/12/2026 07:00:00 Fecha de publicación 25/11/2026 Última actualización 25/11/2026 08:23:08 Documentación Pliego Compra Ágil 18/2026 Otro",
       "url": "https://compras.concejorosario.gov.ar/compras/3319/descargar/6",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
@@ -2112,8 +2112,8 @@
       "id": "402adcce8b654739bd6856f69e84a2d3231c3241d572c47e1a8998e7d09ca6ed",
       "organismo": "Poder Judicial de Entre Ríos",
       "numero_procedimiento": "297/2026",
-      "objeto": "Contrataciones Solicitud de Cotización Nº297/26: “Servicio de limpieza de las dependencias de la Unidad Fiscal de Colón y de Diamante” PODER JUDICIAL DE ENTRE RIOS SUPERIOR TRIBUNAL DE JUSTICIA SOLICITUD DE COTIZACIÓN Nº 297/26 De conformidad a lo dispuesto por el Excmo. Superior Tribunal de Justicia de Entre Ríos, llámese a Solicitud de Cotización Nº297/26: “Servicio de limpieza de las dependencias de la Unidad Fiscal de Colón y de Diamante” PROVISIÓN DE PLIEGOS : por consultas dirigirse a la Oficina de Compras y Asesoramiento del Poder Judicial sita en planta baja del Edificio Tribunales de Paraná calle Laprida Nº 251 en el horario de Lunes a Viernes de 7.00 hs a 13.00 hs. Tel: (0343) 4206100 int. 6306.- VALOR DEL PLIEGO : sin costo.- LUGAR DE PRESENTACIÓN DE LAS OFERTAS : en la Oficina de Compras y Asesoramiento del Poder Judicial – Planta baja – Edificio Tribunales – Paraná – Entre Ríos.- APERTURA DE LAS PROPUESTAS : 11 de diciembre de 2026 a las 09.30 horas en el Superior Tribunal de Justicia – Oficina de Compras y Asesoramiento – Planta Baja – Paraná – Entre Ríos. DESCARGAS : SC 297-26 Descargar Imprmir",
-      "url": "https://www.jusentrerios.gov.ar/compras/solicitud-de-cotizacion-no297-26-servicio-de-limpieza-de-las-dependencias-de-la-unidad-fiscal-de-colon-y-de-diamante/",
+      "objeto": "Servicio de limpieza de las dependencias de la Unidad Fiscal de Colón y de Diamante",
+      "url": "https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
