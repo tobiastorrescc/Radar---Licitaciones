@@ -1190,6 +1190,36 @@
       "primera_deteccion_auditoria": "2026-10-29T22:15:18.919539-03:00"
     },
     {
+      "id": "2149035a7e912e83cc9d5f0d67383512c8ff05797f7a5e9458a1f0ff7616e6db",
+      "organismo": "Municipalidad de Rosario",
+      "procedimiento": "11/2026",
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38648",
+      "objeto": "Compra Agil 11/2026 Publicada para Apertura Provisión de elementos de ferretería para la Secretaría de Ambiente y Espacio Público - Dirección Gral de Señalización Apertura: 02/11/2026 09:00",
+      "fecha_publicacion_anterior": null,
+      "resultado": "SOLO_EN_AUDITORIA_PREVIA; PAGINACION_INCOMPLETA_EN_DIARIO",
+      "fecha_publicacion_diaria": null,
+      "primera_deteccion_diaria": null,
+      "ultima_observacion_diaria": null,
+      "fecha_apertura_observada": "2026-11-02",
+      "hora_apertura_observada": "09:00",
+      "primera_deteccion_auditoria": "2026-10-29T22:15:18.919539-03:00"
+    },
+    {
+      "id": "307b6f867abcde1411e23f4c1412f280092c7eea94b4a7bac4e69db219edcc5e",
+      "organismo": "Municipalidad de Rosario",
+      "procedimiento": "50891/2026",
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38615",
+      "objeto": "Compra Agil 50891/2026 Publicada para Apertura CAG 05-089-3194-2026 DROGAS PURAS Y ALERGENOS -HRSP- Apertura: 02/11/2026 09:00",
+      "fecha_publicacion_anterior": null,
+      "resultado": "SOLO_EN_AUDITORIA_PREVIA; PAGINACION_INCOMPLETA_EN_DIARIO",
+      "fecha_publicacion_diaria": null,
+      "primera_deteccion_diaria": null,
+      "ultima_observacion_diaria": null,
+      "fecha_apertura_observada": "2026-11-02",
+      "hora_apertura_observada": "09:00",
+      "primera_deteccion_auditoria": "2026-10-29T22:15:18.919539-03:00"
+    },
+    {
       "id": "fbefbc1a643736a4f7b9d8522510d7383139fe254b7e9946b02c63c1b8ca9be6",
       "organismo": "Municipalidad de Rosario",
       "procedimiento": "11091/2026",
@@ -1245,6 +1275,21 @@
       "fecha_publicacion_diaria": null,
       "primera_deteccion_diaria": null,
       "ultima_observacion_diaria": null,
+      "fecha_apertura_observada": "2026-11-02",
+      "hora_apertura_observada": "10:00",
+      "primera_deteccion_auditoria": "2026-10-29T22:15:18.919539-03:00"
+    },
+    {
+      "id": "3275e8d71f9bd1152f0c29973a2dd0aa9c84d0b35a88efc93d3df2bc435404a3",
+      "organismo": "Municipalidad de Rosario",
+      "procedimiento": "71181/2026",
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38622",
+      "objeto": "Compra Agil 71181/2026 Publicada para Apertura MATERNIDAD MARTIN BIOMEDICO DE USO NORMATIZADOS Apertura: 02/11/2026 10:00",
+      "fecha_publicacion_anterior": null,
+      "resultado": "OBSERVADA_EN_CORRIDA_DIARIA",
+      "fecha_publicacion_diaria": null,
+      "primera_deteccion_diaria": "2026-10-30T08:33:56.099440-03:00",
+      "ultima_observacion_diaria": "2026-10-30T08:33:56.099440-03:00",
       "fecha_apertura_observada": "2026-11-02",
       "hora_apertura_observada": "10:00",
       "primera_deteccion_auditoria": "2026-10-29T22:15:18.919539-03:00"
@@ -1505,6 +1550,21 @@
       "primera_deteccion_auditoria": "2026-10-29T22:15:18.919539-03:00"
     },
     {
+      "id": "6e9a95e1e5131d9badae5ee67af2249db7d155d73efbf28200ae919fc5989f61",
+      "organismo": "Municipalidad de Rosario",
+      "procedimiento": "7/2026",
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38588",
+      "objeto": "Licitación Privada 7/2026 Publicada para Apertura Alquiler de equipos para el servicio de transmisión de televisión por circuito cerrado, filmación y difusión para las reuniones hípicas del Hipódromo Independencia - Sociedad del Estado Municipal Hipódromo Rosario Apertura: 03/11/2026 11:00",
+      "fecha_publicacion_anterior": null,
+      "resultado": "OBSERVADA_EN_CORRIDA_DIARIA",
+      "fecha_publicacion_diaria": null,
+      "primera_deteccion_diaria": "2026-10-30T08:33:56.099440-03:00",
+      "ultima_observacion_diaria": "2026-10-30T08:33:56.099440-03:00",
+      "fecha_apertura_observada": "2026-11-03",
+      "hora_apertura_observada": "11:00",
+      "primera_deteccion_auditoria": "2026-10-29T22:15:18.919539-03:00"
+    },
+    {
       "id": "01a1227d0a1d5e4f98aec6871e269f8bbe69d118837297efc4454cba9d6085ac",
       "organismo": "Municipalidad de Rosario",
       "procedimiento": "10/2026",
@@ -1640,6 +1700,21 @@
       "primera_deteccion_auditoria": "2026-10-29T22:15:18.919539-03:00"
     },
     {
+      "id": "0a4e1421a87659ffb95e636c2a4c7ca1ba11d93177cbd9b1c691ab64124ffc6d",
+      "organismo": "Municipalidad de Rosario",
+      "procedimiento": "20073/2026",
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38616",
+      "objeto": "Licitación Privada 20073/2026 Publicada para Apertura Trabajos necesarios para poner en condiciones las instalaciones relevadas en el Polideportivo Cristalería, sito en Alberdi 3200 de la ciudad de Rosario Apertura: 06/11/2026 09:00",
+      "fecha_publicacion_anterior": null,
+      "resultado": "OBSERVADA_EN_CORRIDA_DIARIA",
+      "fecha_publicacion_diaria": null,
+      "primera_deteccion_diaria": "2026-10-30T08:33:56.099440-03:00",
+      "ultima_observacion_diaria": "2026-10-30T08:33:56.099440-03:00",
+      "fecha_apertura_observada": "2026-11-06",
+      "hora_apertura_observada": "09:00",
+      "primera_deteccion_auditoria": "2026-10-29T22:15:18.919539-03:00"
+    },
+    {
       "id": "2d824702a45b54f6dcf1eee302d76b4de1ce23eb069757d4764786c838dbd6c2",
       "organismo": "Municipalidad de Rosario",
       "procedimiento": "19/2026",
@@ -1700,6 +1775,21 @@
       "primera_deteccion_auditoria": "2026-10-29T22:15:18.919539-03:00"
     },
     {
+      "id": "3a36b5ef93b7f88d23296831ba4a5c1b03db682adae47860f2d533c51f95882c",
+      "organismo": "Municipalidad de Rosario",
+      "procedimiento": "10/2026",
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38572",
+      "objeto": "Licitación Privada 10/2026 Publicada para Apertura Provisión de Luminarias para Espacios Públicos de la Ciudad de Rosario - Ente Autárquico SUMAR SELLADO: deberá ser abonado únicamente por medio de depósito o transferencia electrónica a la cuenta 020-0008147/8 de Banco Municipal de Rosario (CBU:0650020701000000814789) Apertura: 06/11/2026 11:00",
+      "fecha_publicacion_anterior": null,
+      "resultado": "OBSERVADA_EN_CORRIDA_DIARIA",
+      "fecha_publicacion_diaria": null,
+      "primera_deteccion_diaria": "2026-10-30T08:33:56.099440-03:00",
+      "ultima_observacion_diaria": "2026-10-30T08:33:56.099440-03:00",
+      "fecha_apertura_observada": "2026-11-06",
+      "hora_apertura_observada": "11:00",
+      "primera_deteccion_auditoria": "2026-10-29T22:15:18.919539-03:00"
+    },
+    {
       "id": "4104522517d03df13b45f5a0b942a352a0b277d5b2b3860e035ecaf6b6fd3285",
       "organismo": "Municipalidad de Rosario",
       "procedimiento": "40621/2026",
@@ -1715,6 +1805,21 @@
       "primera_deteccion_auditoria": "2026-10-29T22:15:18.919539-03:00"
     },
     {
+      "id": "17286849e0f3ab63b9d5ae2086b06d0f5f55a70c421f912493a52da7f96978e4",
+      "organismo": "Municipalidad de Rosario",
+      "procedimiento": "110480/2026",
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38657",
+      "objeto": "Licitación Privada 110480/2026 Publicada para Apertura QUÍMICA CLÍNICA AUTOANALIZADORES HECA DIRECCIÓN DE BIOQUÍMICA Apertura: 09/11/2026 10:00",
+      "fecha_publicacion_anterior": null,
+      "resultado": "OBSERVADA_EN_CORRIDA_DIARIA",
+      "fecha_publicacion_diaria": null,
+      "primera_deteccion_diaria": "2026-10-30T08:33:56.099440-03:00",
+      "ultima_observacion_diaria": "2026-10-30T08:33:56.099440-03:00",
+      "fecha_apertura_observada": "2026-11-09",
+      "hora_apertura_observada": "10:00",
+      "primera_deteccion_auditoria": "2026-10-29T22:15:18.919539-03:00"
+    },
+    {
       "id": "5a830109b95726c8d5a5ea8d94d5f63ca710e368913839c7a98c8b90ec5625a5",
       "organismo": "Municipalidad de Rosario",
       "procedimiento": "40631/2026",
@@ -1727,6 +1832,21 @@
       "ultima_observacion_diaria": null,
       "fecha_apertura_observada": "2026-11-09",
       "hora_apertura_observada": "11:00",
+      "primera_deteccion_auditoria": "2026-10-29T22:15:18.919539-03:00"
+    },
+    {
+      "id": "97ffc5a5411c7faebc48dfc27b0f597caddf906279851d82d825324b4bed962d",
+      "organismo": "Municipalidad de Rosario",
+      "procedimiento": "30120/2026",
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38675",
+      "objeto": "Licitación Privada 30120/2026 Publicada para Apertura UNIFORMES \"HOSPITAL DE NIÑOS VICTOR J. VILELA\" Apertura: 10/11/2026 10:00",
+      "fecha_publicacion_anterior": null,
+      "resultado": "OBSERVADA_EN_CORRIDA_DIARIA",
+      "fecha_publicacion_diaria": null,
+      "primera_deteccion_diaria": "2026-10-30T08:33:56.099440-03:00",
+      "ultima_observacion_diaria": "2026-10-30T08:33:56.099440-03:00",
+      "fecha_apertura_observada": "2026-11-10",
+      "hora_apertura_observada": "10:00",
       "primera_deteccion_auditoria": "2026-10-29T22:15:18.919539-03:00"
     },
     {
@@ -1757,6 +1877,21 @@
       "ultima_observacion_diaria": null,
       "fecha_apertura_observada": "2026-11-12",
       "hora_apertura_observada": "09:15",
+      "primera_deteccion_auditoria": "2026-10-29T22:15:18.919539-03:00"
+    },
+    {
+      "id": "3010b62557da2fe221c3d3d57c770c60fa82948d0679a01df3ba22354987e1fa",
+      "organismo": "Municipalidad de Rosario",
+      "procedimiento": "125/2026",
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38663",
+      "objeto": "Licitación Pública 125/2026 Publicada para Apertura Contratación del servicio de provisión de combustibles a través de dispositivos de identificación y sistema de administración informatizado y provisión de urea automotriz para los vehículos que forman parte del ente - Ente Autárquico SUMAR Apertura: 12/11/2026 11:00",
+      "fecha_publicacion_anterior": null,
+      "resultado": "OBSERVADA_EN_CORRIDA_DIARIA",
+      "fecha_publicacion_diaria": null,
+      "primera_deteccion_diaria": "2026-10-30T08:33:56.099440-03:00",
+      "ultima_observacion_diaria": "2026-10-30T08:33:56.099440-03:00",
+      "fecha_apertura_observada": "2026-11-12",
+      "hora_apertura_observada": "11:00",
       "primera_deteccion_auditoria": "2026-10-29T22:15:18.919539-03:00"
     },
     {
