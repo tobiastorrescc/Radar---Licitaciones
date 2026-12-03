@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-02T05:42:56.711983-03:00",
-  "total": 21,
+  "fecha": "2026-12-03T10:16:26.414581-03:00",
+  "total": 16,
   "oportunidades": [
     {
       "detalle_completo": true,
@@ -101,7 +101,7 @@
       ],
       "id": "9be9d2e091c47261b34e4ce1e3420ff94d05df345af5aedc3a0dc89755f38f14",
       "primera_deteccion": "2026-11-27T16:59:41.068239-03:00",
-      "ultima_deteccion": "2026-12-02T05:42:56.711983-03:00",
+      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "9be9d2e091c47261b34e4ce1e3420ff94d05df345af5aedc3a0dc89755f38f14"
@@ -129,193 +129,6 @@
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
       "limite_presentacion_comprobado": "2026-12-18T10:59:00-03:00"
-    },
-    {
-      "detalle_completo": true,
-      "documentos": [
-        {
-          "titulo": "Descargar PDF",
-          "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2548.pdf"
-        }
-      ],
-      "enlace_pliego": null,
-      "evento_publicado": null,
-      "evidencia_url": "https://viale.gob.ar/wp-content/uploads/2026/11/2548.pdf",
-      "evidencias_campos": {
-        "fecha_limite_presentacion": {
-          "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2548.pdf",
-          "texto": "02/12/2026 a las 11.00"
-        },
-        "fecha_publicacion": {
-          "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2548.pdf",
-          "texto": "2026-11-30"
-        },
-        "modalidad_presentacion": {
-          "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2548.pdf",
-          "texto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2548\n                               9 de Julio y Estrada\n                         C.P. : (3109) - Viale - E.Ríos\n                       Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     02/12/2026 A Las 11.00 HS.\n                     IVA : Exento - CUIT : 30-99903611-9\n                      eMail : municipalidad@viale.gob.ar                                       Objeto : ADQ. DE MATERIALES DE CONSTRUCCION\n                           WEB : www.viale.gob.ar\n\n\n\n                                                                                                                                           Viale 27 de noviembre de 2026\n                                 Señor/es : - - (0)\n                                Domicilio : -\n                                Localidad : (0000) - -\n\n                             Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : POR FAVOR, INCLUIR EN EL PRESUPUESTO EL COSTO DE ENVÍO DETALLADO O INTEGRADO EN EL\n    PRECIO FINAL\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad           Unidad          Descripción                                                                                                P.Unitario       Precio Total\n\n   0         30,00           BARRAS              HIERRO 10MM\n\n   1         20,00           BARRAS              HIERRO 8MM\n\n   2         20,00           BARRAS              HIERRO 6 MM\n\n   3         20,00               KG.             ALAMBRE DE ATAR\n\n   4        100,00           BOLSAS              CEMENTO POR BOLSA DE 25KG.\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                     OBSERVACIONES :\n\n                                         LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f"
-        },
-        "numero_procedimiento": {
-          "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2548.pdf",
-          "texto": "cotejo de precios 2548"
-        },
-        "tipo_procedimiento": {
-          "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2548.pdf",
-          "texto": "cotejo de precios 2548"
-        }
-      },
-      "fecha_apertura": null,
-      "fecha_apertura_texto": null,
-      "fecha_limite_presentacion": "2026-12-02",
-      "fecha_limite_presentacion_texto": "02/12/2026 a las 11.00",
-      "fecha_publicacion": "2026-11-30",
-      "fecha_publicacion_texto": "2026-11-30",
-      "fuente": "https://viale.gob.ar/pliegos/",
-      "fuentes_observadas": [
-        "https://viale.gob.ar/pliegos/"
-      ],
-      "hora_apertura": null,
-      "hora_limite_presentacion": "11:00",
-      "localidad": "Viale",
-      "modalidad_presentacion": [
-        "PRESENCIAL"
-      ],
-      "numero_oficial_sin_interpretar": "2548",
-      "numero_procedimiento": "2548",
-      "objeto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2548\n                               9 de Julio y Estrada\n                         C.P. : (3109) - Viale - E.Ríos\n                       Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     02/12/2026 A Las 11.00 HS.\n                     IVA : Exento - CUIT : 30-99903611-9\n                      eMail : municipalidad@viale.gob.ar                                       Objeto : ADQ. DE MATERIALES DE CONSTRUCCION\n                           WEB : www.viale.gob.ar\n\n\n\n                                                                                                                                           Viale 27 de noviembre de 2026\n                                 Señor/es : - - (0)\n                                Domicilio : -\n                                Localidad : (0000) - -\n\n                             Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : POR FAVOR, INCLUIR EN EL PRESUPUESTO EL COSTO DE ENVÍO DETALLADO O INTEGRADO EN EL\n    PRECIO FINAL\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad           Unidad          Descripción                                                                                                P.Unitario       Precio Total\n\n   0         30,00           BARRAS              HIERRO 10MM\n\n   1         20,00           BARRAS              HIERRO 8MM\n\n   2         20,00           BARRAS              HIERRO 6 MM\n\n   3         20,00               KG.             ALAMBRE DE ATAR\n\n   4        100,00           BOLSAS              CEMENTO POR BOLSA DE 25KG.\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                     OBSERVACIONES :\n\n                                         LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f",
-      "organismo": "Municipalidad de Viale",
-      "pago_evidencias": [
-        {
-          "acreditacion_inmediata_comprobada": false,
-          "anticipo_publicado": false,
-          "categoria": "CONTADO",
-          "cita": "CONDICIONES DE PAGO : - CONTADO : - FINANCIADO :",
-          "clausula": null,
-          "contado_mencionado": true,
-          "contra_entrega_mencionado": false,
-          "direccion": "NO_ESPECIFICADA",
-          "etiqueta": "Pago contado",
-          "facturacion_parcial": false,
-          "hitos_inicio": [],
-          "metodo_extraccion": "SECCION_DOCUMENTO",
-          "pagina": null,
-          "pagos_parciales": false,
-          "plazos_dias": [],
-          "prioritario": true,
-          "sha256": "5fd7b48f07ffe659edf24d032c771431c8f472d1829d997b832f0689ba4f6e8d",
-          "unidades_dias": [],
-          "url_documento": "https://viale.gob.ar/wp-content/uploads/2026/11/2548.pdf",
-          "version_analizador": 15
-        }
-      ],
-      "presupuesto": null,
-      "procedimiento": "cotejo de precios 2548",
-      "provincia": "Entre Ríos",
-      "rango_evidencia": 3,
-      "registro_estructurado": true,
-      "requiere_revalidacion": false,
-      "situacion_publicada": null,
-      "tipo_procedimiento": "cotejo de precios",
-      "titulo": "Horario de atención de Lunes a Viernes: 6.30 hs a 12.00 hs Noticias Publicaciones Gobierno Autoridades Secretarías y Direcciones Secretaría de Gobierno Secretaría de Ingresos Públicos, Estadísticas y Modernización Subsecretaría de cultura y educación Secretaría de Desarrollo Social y Humano Subsecretaría de la mujer Subsecretaría de Obras Sanitarias Subsecretaría de Desarrollo Local y Productivo Dirección de Deportes HCD Autoridades HCD Transparente Comunicados Libro de Visitas Trámites y Servicios Atención Ciudadana Boletín Oficial Bromatologia Centro de Salud Compras Cuentas Claras Cultura y Educación Defensa Al Consumidor Emprendedurismo Expedientes Licencias de Conducir Punto Digital Recaudaciones Obras Sanitarias Subsecretaría de Servicios Públicos Sistema de ahorro previo para obras de infraestructura Ciudad Turismo Parque Industrial Recaudaciones Cotejo de Precios N° 2548 – Adquisición de Materiales de Construccion 30 noviembre, 2026 | In Pliegos | By pliegos Descargar PDF Guía Telefónica y Servicios de la Ciudad Bomberos100 Policía101 Emergencias Médicas107 Mesa de Entrada PalacioInt. 101 Reclamos CentralInt. 111 Honorable Concejo Delib.Int. 113 Juzgado de FaltasInt. 142 Guardia UrbanaInt. 120 Centro de MonitoreoInt. 121 Centro Salud «R. Carrillo»Int. 119 Hogar «Madre Teresa»Int. 127 Sec. Desarrollo SocialInt. 129 Subsecretaría de la MujerInt. 130 ANAFInt. 131 Desarrollo Local y Prod.Int. 137 Defensa del ConsumidorInt. 136 Licencias de ConducirInt. 132 Cultura y EducaciónInt. 134 Dirección de DeportesInt. 135 Obras SanitariasInt. 141 Servicios PúblicosInt. 125 ComprasInt. 115 CatastroInt. 116 RecaudacionesInt. 117 Bromatología y AmbienteInt. 143 Obras Públicas (Tinglado)Int. 144 Guardias y Urgencias fuera de horario administrativo: Salud: 3434151615 Guardia Urbana/Monitoreo: 3434676828 Subsec. Mujer: 3434055981 ANAF: 3434524860 Licencias: 3434283457 Reclamos: 3434282868 Diseño y desarrollo por AV consultora + Minds",
-      "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2548.pdf",
-      "urls_publicacion": [
-        "https://viale.gob.ar/cotejo-de-precios-n-2548-adquisicion-de-materiales-de-construccion/",
-        "https://viale.gob.ar/pliegos/",
-        "https://viale.gob.ar/wp-content/uploads/2026/11/2548.pdf"
-      ],
-      "pago": {
-        "estado": "VERIFICADO",
-        "clasificacion": "CONTADO",
-        "etiqueta": "Pago contado",
-        "plazos_dias": [],
-        "hitos_inicio": [],
-        "unidades_dias": [],
-        "direccion": "NO_ESPECIFICADA",
-        "documento_respaldo": "https://viale.gob.ar/wp-content/uploads/2026/11/2548.pdf",
-        "documentos_respaldo": [
-          "https://viale.gob.ar/wp-content/uploads/2026/11/2548.pdf"
-        ],
-        "evidencias": [
-          {
-            "acreditacion_inmediata_comprobada": false,
-            "anticipo_publicado": false,
-            "categoria": "CONTADO",
-            "cita": "CONDICIONES DE PAGO : - CONTADO : - FINANCIADO :",
-            "clausula": null,
-            "contado_mencionado": true,
-            "contra_entrega_mencionado": false,
-            "direccion": "NO_ESPECIFICADA",
-            "etiqueta": "Pago contado",
-            "facturacion_parcial": false,
-            "hitos_inicio": [],
-            "metodo_extraccion": "SECCION_DOCUMENTO",
-            "pagina": null,
-            "pagos_parciales": false,
-            "plazos_dias": [],
-            "prioritario": true,
-            "sha256": "5fd7b48f07ffe659edf24d032c771431c8f472d1829d997b832f0689ba4f6e8d",
-            "unidades_dias": [],
-            "url_documento": "https://viale.gob.ar/wp-content/uploads/2026/11/2548.pdf",
-            "version_analizador": 15
-          }
-        ],
-        "prioritario": true,
-        "motivo": null
-      },
-      "condiciones_pago": "Pago contado",
-      "enlace_condiciones_pago": "https://viale.gob.ar/wp-content/uploads/2026/11/2548.pdf",
-      "pago_prioritario": true,
-      "desierta": false,
-      "fracasada": false,
-      "segundo_llamado": false,
-      "reapertura": false,
-      "llamado_especial": false,
-      "procedimiento_canonico": "cotejo de precios VIALE-2548",
-      "convocatoria": "1",
-      "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": null,
-      "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": "2026-12-02T11:00:00-03:00",
-      "fecha_referencia_vencimiento": "2026-12-02",
-      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
-      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
-      "antiguedad_publicacion": "HISTORICA",
-      "estimacion_comercial": null,
-      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
-      "campos_desconocidos": [
-        "presupuesto",
-        "fecha_apertura",
-        "enlace_pliego"
-      ],
-      "id": "3979b0b110b0ee17d3a318a7b1280a119ea56406ba5faceeca9eb8d4a36ea784",
-      "primera_deteccion": "2026-11-30T21:05:43.278370-03:00",
-      "ultima_deteccion": "2026-12-02T05:42:56.711983-03:00",
-      "observada_esta_corrida": true,
-      "ids_historial": [
-        "3979b0b110b0ee17d3a318a7b1280a119ea56406ba5faceeca9eb8d4a36ea784"
-      ],
-      "variantes_historial": [
-        {
-          "id": "3979b0b110b0ee17d3a318a7b1280a119ea56406ba5faceeca9eb8d4a36ea784",
-          "numero_procedimiento": "2548",
-          "objeto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2548\n                               9 de Julio y Estrada\n                         C.P. : (3109) - Viale - E.Ríos\n                       Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     02/12/2026 A Las 11.00 HS.\n                     IVA : Exento - CUIT : 30-99903611-9\n                      eMail : municipalidad@viale.gob.ar                                       Objeto : ADQ. DE MATERIALES DE CONSTRUCCION\n                           WEB : www.viale.gob.ar\n\n\n\n                                                                                                                                           Viale 27 de noviembre de 2026\n                                 Señor/es : - - (0)\n                                Domicilio : -\n                                Localidad : (0000) - -\n\n                             Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : POR FAVOR, INCLUIR EN EL PRESUPUESTO EL COSTO DE ENVÍO DETALLADO O INTEGRADO EN EL\n    PRECIO FINAL\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad           Unidad          Descripción                                                                                                P.Unitario       Precio Total\n\n   0         30,00           BARRAS              HIERRO 10MM\n\n   1         20,00           BARRAS              HIERRO 8MM\n\n   2         20,00           BARRAS              HIERRO 6 MM\n\n   3         20,00               KG.             ALAMBRE DE ATAR\n\n   4        100,00           BOLSAS              CEMENTO POR BOLSA DE 25KG.\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                     OBSERVACIONES :\n\n                                         LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f",
-          "fecha_apertura": null,
-          "fecha_limite_presentacion": "2026-12-02",
-          "evento_publicado": null,
-          "numero_convocatoria": null,
-          "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2548.pdf",
-          "documentos": [
-            {
-              "titulo": "Descargar PDF",
-              "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2548.pdf"
-            }
-          ]
-        }
-      ],
-      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "estado_comercial": "VIGENTE_VERIFICADA",
-      "presentacion_verificada": true,
-      "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-02T11:00:00-03:00"
     },
     {
       "detalle_completo": true,
@@ -535,7 +348,7 @@
       ],
       "id": "34d565f0222b37d67653f09c8db30b5945b36b2027ec19a665bd9d9bc76acfba",
       "primera_deteccion": "2026-11-24T18:10:31.411068-03:00",
-      "ultima_deteccion": "2026-12-02T05:42:56.711983-03:00",
+      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "34d565f0222b37d67653f09c8db30b5945b36b2027ec19a665bd9d9bc76acfba"
@@ -790,7 +603,7 @@
       ],
       "id": "e4906d645499e0b70adbbcb02fc4ccf657789be0c08f1690ac24c8d60fd93564",
       "primera_deteccion": "2026-11-19T09:01:25.836369-03:00",
-      "ultima_deteccion": "2026-12-02T05:42:56.711983-03:00",
+      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "e4906d645499e0b70adbbcb02fc4ccf657789be0c08f1690ac24c8d60fd93564"
@@ -822,135 +635,6 @@
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
       "limite_presentacion_comprobado": "2026-12-04"
-    },
-    {
-      "detalle_completo": true,
-      "documentos": [],
-      "enlace_pliego": null,
-      "evento_publicado": null,
-      "evidencia_url": "https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/",
-      "evidencias_campos": {
-        "fecha_apertura": {
-          "url": "https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/",
-          "texto": "15/01/2027 – 11hs. acto de "
-        },
-        "fecha_limite_presentacion": {
-          "url": "https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/",
-          "texto": "15/01/2027 11 hs. oficina 248 maipu 1065 rosario, santa fe. en el sobre debera figurar num"
-        },
-        "fecha_publicacion": {
-          "url": "https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/",
-          "texto": "2026-12-01"
-        },
-        "numero_procedimiento": {
-          "url": "https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/",
-          "texto": "licitacion publica 6/2026"
-        },
-        "presupuesto": {
-          "texto": "presupuesto oficial: $ 351.683.231,71",
-          "url": "https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/"
-        },
-        "tipo_procedimiento": {
-          "url": "https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/",
-          "texto": "licitacion publica 6/2026"
-        }
-      },
-      "fecha_apertura": "2027-01-15",
-      "fecha_apertura_texto": null,
-      "fecha_limite_presentacion": "2027-01-15",
-      "fecha_publicacion": "2026-12-01",
-      "fecha_publicacion_texto": "2026-12-01",
-      "fuente": "https://unr.edu.ar/obras-publicas/",
-      "fuentes_observadas": [
-        "https://unr.edu.ar/obras-publicas/"
-      ],
-      "hora_apertura": null,
-      "hora_limite_presentacion": null,
-      "identidad_ambito": "https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/",
-      "localidad": "Rosario",
-      "modalidad_presentacion": [],
-      "numero_procedimiento": "6/2026",
-      "objeto": "1 diciembre, 2026 Obra Pública Plaza de la Memoria – Facultad de Psicología – Área CUR. La Universidad Nacional de Rosario convoca a participar de la Licitación Pública N.º 6/2026, destinada a la ejecución de la obra “Plaza de la Memoria – Facultad de Psicología – Área CUR.”, en el marco de las acciones orientadas al fortalecimiento de la infraestructura universitaria y a la mejora de las condiciones de estudio y permanencia de la comunidad estudiantil. A continuación, se detallan las condiciones y especificaciones del llamado, así como los plazos, requisitos y procedimientos para la presentación de ofertas: PRESUPUESTO OFICIAL: $ 351.683.231,71 GARANTIA DE OFERTA: $ 3.516.832,32 PRINCIPALES REQUISITOS CALIFICATORIOS: Capacidad Requerida en el Registro de Constructores y Firmas Consultoras de Obras Consultoras: $ 527.524.847,57 PRESENTACIÓN DE OFERTAS: 15/01/2027 11 hs. Oficina 248 Maipú 1065 Rosario, Santa Fe. En el sobre deberá figurar número de expediente, tipo y numero de contratación, así como también fecha y horario de apertura. Las mismas serán recibidas hasta la hora fijada para la apertura. El oferente deberá remitir la póliza original de mantenimiento de oferta en formato digital, con firma certificada, dentro de las dos (2) horas contadas desde la presentación de ofertas, conforme lo dispuesto en el artículo 6°. FECHA APERTURA: 15/01/2027 – 11hs. ACTO DE APERTURA: Maipú 1065 – Rosario, Santa Fe. RETIRO DE PLIEGO: https://compras.unr.edu.ar/aplicacion.php?ah=st6b0ef58f21c040.56359701&ai=diaguita%7C%7C110000003&v=19322 Cualquier persona podrá tomar vista del la documentación en el Portal de Publicaciones de la UNR (https://compras.unr.edu.ar/). En oportunidad de descargar los pliegos en el mencionado portal, será obligación y responsabilidad pura del interesado, notificar a la Dirección de Contrataciones, vía mail obrapublica-dgc@unr.edu.ar, su nombre o razón social y dirección de correo electrónico en los que serán validas las comunicaciones que deban cursarse hasta el día de apertura de las ofertas. No será requisito para presentar ofertas, ni para la admisibilidad de las mismas, ni para contratar, haber recibido invitación directa a participar del procedimiento. No obstante, quienes los hubiesen retirado, descargado, comprado u obtenido de cualquier otro medio, no podrán alegar desconocimiento de las actuaciones que se hubieran producido hasta el día de la apertura de ofertas, quedando bajo su responsabilidad llevar adelante las gestiones necesarias para tomar conocimiento de aquellas. CONSULTAS SOBRE PLIEGO: obrapublica-dgc@unr.edu.ar / Teléfono: 4201200 interno 9248, en el horario de 9 a 15.00 horas de Lunes a Viernes. Solicitamos que cualquier consulta realizada sobre la presente en el asunto del mail se detalle número de expediente, tipo y número de contratación. La presentación de la oferta significará de parte del oferente el pleno conocimiento y aceptación de las normas y cláusulas que rijan el procedimiento de selección al que se presente, por lo que no será necesaria la presentación de pliegos firmados junto con la oferta económica. VISITA DE OBRA: Primera visita: 15/12/2026, a las 08:30 hs. Segunda visita: 22/12/2026, a las 08:30 hs. Lugar de encuentro: ingreso Facultad de Psicología. Riobamba 250 bis. Personal a cargo de la UNR: Arq. Maximiliano Sala. Pueden solicitar teléfono de contacto vía correo electrónico a la Dirección de Contrataciones. Los interesados deberán concurrir a, por lo menos, una de las visitas programadas, oportunidad en la cual se les extenderá el correspondiente Certificado de Visita de Obra, que deberá integrar la documentación de la oferta, conforme a lo establecido en el artículo 7° del presente pliego. Atento a la programación de las actividades de la Universidad Nacional de Rosario durante el período de receso de verano, las fechas y horarios establecidos para las visitas de obra tendrán carácter improrrogable, no previéndose la realización de visitas adicionales, salvo circunstancias excepcionales debidamente justificadas por la Universidad. Compartir Contenido Share this content Opens in a new window Opens in a new window Opens in a new window Opens in a new window",
-      "organismo": "Universidad Nacional de Rosario",
-      "pago_evidencias": [],
-      "presupuesto": {
-        "importe": "351683231.71",
-        "moneda": null
-      },
-      "procedimiento": "licitacion publica 6/2026",
-      "provincia": "Santa Fe",
-      "rango_evidencia": 3,
-      "registro_estructurado": false,
-      "requiere_revalidacion": false,
-      "situacion_publicada": null,
-      "tipo_procedimiento": "licitacion publica",
-      "titulo": "1 diciembre, 2026 Obra Pública Plaza de la Memoria – Facultad de Psicología – Área CUR. La Universidad Nacional de Rosario convoca a participar de la Licitación Pública N.º 6/2026, destinada a la ejecución de la obra “Plaza de la Memoria – Facultad de Psicología – Área CUR.”, en el marco de las acciones orientadas al fortalecimiento de la infraestructura universitaria y a la mejora de las condiciones de estudio y permanencia de la comunidad estudiantil. A continuación, se detallan las condiciones y especificaciones del llamado, así como los plazos, requisitos y procedimientos para la presentación de ofertas: PRESUPUESTO OFICIAL: $ 351.683.231,71 GARANTIA DE OFERTA: $ 3.516.832,32 PRINCIPALES REQUISITOS CALIFICATORIOS: Capacidad Requerida en el Registro de Constructores y Firmas Consultoras de Obras Consultoras: $ 527.524.847,57 PRESENTACIÓN DE OFERTAS: 15/01/2027 11 hs. Oficina 248 Maipú 1065 Rosario, Santa Fe. En el sobre deberá figurar número de expediente, tipo y numero de contratación, así como también fecha y horario de apertura. Las mismas serán recibidas hasta la hora fijada para la apertura. El oferente deberá remitir la póliza original de mantenimiento de oferta en formato digital, con firma certificada, dentro de las dos (2) horas contadas desde la presentación de ofertas, conforme lo dispuesto en el artículo 6°. FECHA APERTURA: 15/01/2027 – 11hs. ACTO DE APERTURA: Maipú 1065 – Rosario, Santa Fe. RETIRO DE PLIEGO: https://compras.unr.edu.ar/aplicacion.php?ah=st6b0ef58f21c040.56359701&ai=diaguita%7C%7C110000003&v=19322 Cualquier persona podrá tomar vista del la documentación en el Portal de Publicaciones de la UNR (https://compras.unr.edu.ar/). En oportunidad de descargar los pliegos en el mencionado portal, será obligación y responsabilidad pura del interesado, notificar a la Dirección de Contrataciones, vía mail obrapublica-dgc@unr.edu.ar, su nombre o razón social y dirección de correo electrónico en los que serán validas las comunicaciones que deban cursarse hasta el día de apertura de las ofertas. No será requisito para presentar ofertas, ni para la admisibilidad de las mismas, ni para contratar, haber recibido invitación directa a participar del procedimiento. No obstante, quienes los hubiesen retirado, descargado, comprado u obtenido de cualquier otro medio, no podrán alegar desconocimiento de las actuaciones que se hubieran producido hasta el día de la apertura de ofertas, quedando bajo su responsabilidad llevar adelante las gestiones necesarias para tomar conocimiento de aquellas. CONSULTAS SOBRE PLIEGO: obrapublica-dgc@unr.edu.ar / Teléfono: 4201200 interno 9248, en el horario de 9 a 15.00 horas de Lunes a Viernes. Solicitamos que cualquier consulta realizada sobre la presente en el asunto del mail se detalle número de expediente, tipo y número de contratación. La presentación de la oferta significará de parte del oferente el pleno conocimiento y aceptación de las normas y cláusulas que rijan el procedimiento de selección al que se presente, por lo que no será necesaria la presentación de pliegos firmados junto con la oferta económica. VISITA DE OBRA: Primera visita: 15/12/2026, a las 08:30 hs. Segunda visita: 22/12/2026, a las 08:30 hs. Lugar de encuentro: ingreso Facultad de Psicología. Riobamba 250 bis. Personal a cargo de la UNR: Arq. Maximiliano Sala. Pueden solicitar teléfono de contacto vía correo electrónico a la Dirección de Contrataciones. Los interesados deberán concurrir a, por lo menos, una de las visitas programadas, oportunidad en la cual se les extenderá el correspondiente Certificado de Visita de Obra, que deberá integrar la documentación de la oferta, conforme a lo establecido en el artículo 7° del presente pliego. Atento a la programación de las actividades de la Universidad Nacional de Rosario durante el período de receso de verano, las fechas y horarios establecidos para las visitas de obra tendrán carácter improrrogable, no previéndose la realización de visitas adicionales, salvo circunstancias excepcionales debidamente justificadas por la Universidad. Compartir Contenido Share this content Opens in a new window Opens in a new window Opens in a new window Opens in a new window",
-      "url": "https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/",
-      "urls_publicacion": [
-        "https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/",
-        "https://unr.edu.ar/obras-publicas/"
-      ],
-      "pago": {
-        "estado": "PENDIENTE",
-        "clasificacion": "NO_INFORMADO",
-        "etiqueta": "Pendiente de verificar",
-        "plazos_dias": [],
-        "hitos_inicio": [],
-        "documento_respaldo": null,
-        "documentos_respaldo": [],
-        "evidencias": [],
-        "prioritario": false,
-        "motivo": "SIN_CLAUSULA_COMPROBADA"
-      },
-      "condiciones_pago": "Pendiente de verificar",
-      "enlace_condiciones_pago": null,
-      "pago_prioritario": false,
-      "desierta": false,
-      "fracasada": false,
-      "segundo_llamado": false,
-      "reapertura": false,
-      "llamado_especial": false,
-      "procedimiento_canonico": "licitacion publica 6/2026",
-      "convocatoria": "1",
-      "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": null,
-      "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": null,
-      "fecha_referencia_vencimiento": "2027-01-15",
-      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
-      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
-      "antiguedad_publicacion": "HISTORICA",
-      "estimacion_comercial": null,
-      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
-      "campos_desconocidos": [
-        "enlace_pliego"
-      ],
-      "id": "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a",
-      "primera_deteccion": "2026-12-02T05:42:56.711983-03:00",
-      "ultima_deteccion": "2026-12-02T05:42:56.711983-03:00",
-      "observada_esta_corrida": true,
-      "ids_historial": [
-        "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a"
-      ],
-      "variantes_historial": [
-        {
-          "id": "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a",
-          "numero_procedimiento": "6/2026",
-          "objeto": "1 diciembre, 2026 Obra Pública Plaza de la Memoria – Facultad de Psicología – Área CUR. La Universidad Nacional de Rosario convoca a participar de la Licitación Pública N.º 6/2026, destinada a la ejecución de la obra “Plaza de la Memoria – Facultad de Psicología – Área CUR.”, en el marco de las acciones orientadas al fortalecimiento de la infraestructura universitaria y a la mejora de las condiciones de estudio y permanencia de la comunidad estudiantil. A continuación, se detallan las condiciones y especificaciones del llamado, así como los plazos, requisitos y procedimientos para la presentación de ofertas: PRESUPUESTO OFICIAL: $ 351.683.231,71 GARANTIA DE OFERTA: $ 3.516.832,32 PRINCIPALES REQUISITOS CALIFICATORIOS: Capacidad Requerida en el Registro de Constructores y Firmas Consultoras de Obras Consultoras: $ 527.524.847,57 PRESENTACIÓN DE OFERTAS: 15/01/2027 11 hs. Oficina 248 Maipú 1065 Rosario, Santa Fe. En el sobre deberá figurar número de expediente, tipo y numero de contratación, así como también fecha y horario de apertura. Las mismas serán recibidas hasta la hora fijada para la apertura. El oferente deberá remitir la póliza original de mantenimiento de oferta en formato digital, con firma certificada, dentro de las dos (2) horas contadas desde la presentación de ofertas, conforme lo dispuesto en el artículo 6°. FECHA APERTURA: 15/01/2027 – 11hs. ACTO DE APERTURA: Maipú 1065 – Rosario, Santa Fe. RETIRO DE PLIEGO: https://compras.unr.edu.ar/aplicacion.php?ah=st6b0ef58f21c040.56359701&ai=diaguita%7C%7C110000003&v=19322 Cualquier persona podrá tomar vista del la documentación en el Portal de Publicaciones de la UNR (https://compras.unr.edu.ar/). En oportunidad de descargar los pliegos en el mencionado portal, será obligación y responsabilidad pura del interesado, notificar a la Dirección de Contrataciones, vía mail obrapublica-dgc@unr.edu.ar, su nombre o razón social y dirección de correo electrónico en los que serán validas las comunicaciones que deban cursarse hasta el día de apertura de las ofertas. No será requisito para presentar ofertas, ni para la admisibilidad de las mismas, ni para contratar, haber recibido invitación directa a participar del procedimiento. No obstante, quienes los hubiesen retirado, descargado, comprado u obtenido de cualquier otro medio, no podrán alegar desconocimiento de las actuaciones que se hubieran producido hasta el día de la apertura de ofertas, quedando bajo su responsabilidad llevar adelante las gestiones necesarias para tomar conocimiento de aquellas. CONSULTAS SOBRE PLIEGO: obrapublica-dgc@unr.edu.ar / Teléfono: 4201200 interno 9248, en el horario de 9 a 15.00 horas de Lunes a Viernes. Solicitamos que cualquier consulta realizada sobre la presente en el asunto del mail se detalle número de expediente, tipo y número de contratación. La presentación de la oferta significará de parte del oferente el pleno conocimiento y aceptación de las normas y cláusulas que rijan el procedimiento de selección al que se presente, por lo que no será necesaria la presentación de pliegos firmados junto con la oferta económica. VISITA DE OBRA: Primera visita: 15/12/2026, a las 08:30 hs. Segunda visita: 22/12/2026, a las 08:30 hs. Lugar de encuentro: ingreso Facultad de Psicología. Riobamba 250 bis. Personal a cargo de la UNR: Arq. Maximiliano Sala. Pueden solicitar teléfono de contacto vía correo electrónico a la Dirección de Contrataciones. Los interesados deberán concurrir a, por lo menos, una de las visitas programadas, oportunidad en la cual se les extenderá el correspondiente Certificado de Visita de Obra, que deberá integrar la documentación de la oferta, conforme a lo establecido en el artículo 7° del presente pliego. Atento a la programación de las actividades de la Universidad Nacional de Rosario durante el período de receso de verano, las fechas y horarios establecidos para las visitas de obra tendrán carácter improrrogable, no previéndose la realización de visitas adicionales, salvo circunstancias excepcionales debidamente justificadas por la Universidad. Compartir Contenido Share this content Opens in a new window Opens in a new window Opens in a new window Opens in a new window",
-          "fecha_apertura": "2027-01-15",
-          "fecha_limite_presentacion": "2027-01-15",
-          "evento_publicado": null,
-          "numero_convocatoria": null,
-          "url": "https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/",
-          "documentos": []
-        }
-      ],
-      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "NUEVO_CONFIRMADO",
-      "estado_comercial": "VIGENTE_VERIFICADA",
-      "presentacion_verificada": true,
-      "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2027-01-15"
     },
     {
       "detalle_completo": true,
@@ -1070,7 +754,7 @@
       ],
       "id": "c17e2391c519e2c59fabf3773a29e1ef2728c9b23172fc8b219085d8a7990c78",
       "primera_deteccion": "2026-11-19T09:01:25.836369-03:00",
-      "ultima_deteccion": "2026-12-02T05:42:56.711983-03:00",
+      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "c17e2391c519e2c59fabf3773a29e1ef2728c9b23172fc8b219085d8a7990c78"
@@ -1221,7 +905,7 @@
       ],
       "id": "97b4e17a4ac179140d8f640ec62524b7070763a3a6f7a0cf62143502ef74c738",
       "primera_deteccion": "2026-11-25T17:33:59.808815-03:00",
-      "ultima_deteccion": "2026-12-02T05:42:56.711983-03:00",
+      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "97b4e17a4ac179140d8f640ec62524b7070763a3a6f7a0cf62143502ef74c738"
@@ -1272,6 +956,10 @@
         {
           "titulo": "Descargar",
           "url": "https://alvear.gob.ar/archivos/502_1795706693_CIRCULARNRO1.pdf"
+        },
+        {
+          "titulo": "Descargar",
+          "url": "https://alvear.gob.ar/archivos/502_1796215414_planilla_000034.pdf"
         }
       ],
       "enlace_pliego": "https://alvear.gob.ar/archivos/502_1795112430_PLIEGOBASESYCONDICIONESLIC7-2026.pdf",
@@ -1288,7 +976,7 @@
         },
         "modalidad_presentacion": {
           "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&id=502",
-          "texto": "Volver al listado LICITACIÓN PÚBLICA N° 07/2026 19/11/2026 LICITACIÓN PÚBLICA N° 07/2026 OBRA: “TRABAJOS DE ACONDICIONAMIENTO, PROTECCIÓN Y PINTURA DE LA BATERÍA DE SILOS DEL CEA” PRESUPUESTO OFICIAL: $110.000.000 Valor del pliego: $70.200 Garantía de la oferta: $ 1.100.000 Recepción de sobres: 9/12/2026 En sobre cerrado entregar personalmente en Mesa de Entrada en calle Pellegrini 2064 hasta las 8:30 hs. Del día 9 de Diciembre de 2026. Apertura de ofertas: Viernes 9 de Diciembre de 2026 a las 9:00 hs. En sede Municipal en calle Buenos Aires 1877 Alvear. Informes: Secretaría de Planificación Urbana Por Correo: planeamiento@alvear.gob.ar Por Teléfono: 341 - 3177621 - Sec. de Planificación Urbana 341 - 3 581298 - Área de Compras 341- 4922109 – Conmutador Archivos PLIEGO DE BASES Y CONDICIONES LIC 7-2026 PDF Ver Descargar PLIEGO ESPECIFICACIONES TECNICAS - LIC 7-2026 PDF Ver Descargar NOTA DE VISITA DE OBRA OBLIGATORIA PDF Ver Descargar CIRCULAR NRO 1 LIC 7-2026 PDF Ver Descargar"
+          "texto": "Volver al listado LICITACIÓN PÚBLICA N° 07/2026 19/11/2026 LICITACIÓN PÚBLICA N° 07/2026 OBRA: “TRABAJOS DE ACONDICIONAMIENTO, PROTECCIÓN Y PINTURA DE LA BATERÍA DE SILOS DEL CEA” PRESUPUESTO OFICIAL: $110.000.000 Valor del pliego: $70.200 Garantía de la oferta: $ 1.100.000 Recepción de sobres: 9/12/2026 En sobre cerrado entregar personalmente en Mesa de Entrada en calle Pellegrini 2064 hasta las 8:30 hs. Del día 9 de Diciembre de 2026. Apertura de ofertas: Viernes 9 de Diciembre de 2026 a las 9:00 hs. En sede Municipal en calle Buenos Aires 1877 Alvear. Informes: Secretaría de Planificación Urbana Por Correo: planeamiento@alvear.gob.ar Por Teléfono: 341 - 3177621 - Sec. de Planificación Urbana 341 - 3 581298 - Área de Compras 341- 4922109 – Conmutador Archivos PLIEGO DE BASES Y CONDICIONES LIC 7-2026 PDF Ver Descargar PLIEGO ESPECIFICACIONES TECNICAS - LIC 7-2026 PDF Ver Descargar NOTA DE VISITA DE OBRA OBLIGATORIA PDF Ver Descargar CIRCULAR NRO 1 LIC 7-2026 PDF Ver Descargar PLANILLA DE COMPUTO Y PRESUPUESTO PDF Ver Descargar"
         },
         "numero_procedimiento": {
           "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&id=502",
@@ -1319,7 +1007,7 @@
         "PRESENCIAL"
       ],
       "numero_procedimiento": "7/2026",
-      "objeto": "Volver al listado LICITACIÓN PÚBLICA N° 07/2026 19/11/2026 LICITACIÓN PÚBLICA N° 07/2026 OBRA: “TRABAJOS DE ACONDICIONAMIENTO, PROTECCIÓN Y PINTURA DE LA BATERÍA DE SILOS DEL CEA” PRESUPUESTO OFICIAL: $110.000.000 Valor del pliego: $70.200 Garantía de la oferta: $ 1.100.000 Recepción de sobres: 9/12/2026 En sobre cerrado entregar personalmente en Mesa de Entrada en calle Pellegrini 2064 hasta las 8:30 hs. Del día 9 de Diciembre de 2026. Apertura de ofertas: Viernes 9 de Diciembre de 2026 a las 9:00 hs. En sede Municipal en calle Buenos Aires 1877 Alvear. Informes: Secretaría de Planificación Urbana Por Correo: planeamiento@alvear.gob.ar Por Teléfono: 341 - 3177621 - Sec. de Planificación Urbana 341 - 3 581298 - Área de Compras 341- 4922109 – Conmutador Archivos PLIEGO DE BASES Y CONDICIONES LIC 7-2026 PDF Ver Descargar PLIEGO ESPECIFICACIONES TECNICAS - LIC 7-2026 PDF Ver Descargar NOTA DE VISITA DE OBRA OBLIGATORIA PDF Ver Descargar CIRCULAR NRO 1 LIC 7-2026 PDF Ver Descargar",
+      "objeto": "Volver al listado LICITACIÓN PÚBLICA N° 07/2026 19/11/2026 LICITACIÓN PÚBLICA N° 07/2026 OBRA: “TRABAJOS DE ACONDICIONAMIENTO, PROTECCIÓN Y PINTURA DE LA BATERÍA DE SILOS DEL CEA” PRESUPUESTO OFICIAL: $110.000.000 Valor del pliego: $70.200 Garantía de la oferta: $ 1.100.000 Recepción de sobres: 9/12/2026 En sobre cerrado entregar personalmente en Mesa de Entrada en calle Pellegrini 2064 hasta las 8:30 hs. Del día 9 de Diciembre de 2026. Apertura de ofertas: Viernes 9 de Diciembre de 2026 a las 9:00 hs. En sede Municipal en calle Buenos Aires 1877 Alvear. Informes: Secretaría de Planificación Urbana Por Correo: planeamiento@alvear.gob.ar Por Teléfono: 341 - 3177621 - Sec. de Planificación Urbana 341 - 3 581298 - Área de Compras 341- 4922109 – Conmutador Archivos PLIEGO DE BASES Y CONDICIONES LIC 7-2026 PDF Ver Descargar PLIEGO ESPECIFICACIONES TECNICAS - LIC 7-2026 PDF Ver Descargar NOTA DE VISITA DE OBRA OBLIGATORIA PDF Ver Descargar CIRCULAR NRO 1 LIC 7-2026 PDF Ver Descargar PLANILLA DE COMPUTO Y PRESUPUESTO PDF Ver Descargar",
       "organismo": "Municipalidad de Alvear",
       "pago_evidencias": [],
       "presupuesto": {
@@ -1333,7 +1021,7 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "Volver al listado LICITACIÓN PÚBLICA N° 07/2026 19/11/2026 LICITACIÓN PÚBLICA N° 07/2026 OBRA: “TRABAJOS DE ACONDICIONAMIENTO, PROTECCIÓN Y PINTURA DE LA BATERÍA DE SILOS DEL CEA” PRESUPUESTO OFICIAL: $110.000.000 Valor del pliego: $70.200 Garantía de la oferta: $ 1.100.000 Recepción de sobres: 9/12/2026 En sobre cerrado entregar personalmente en Mesa de Entrada en calle Pellegrini 2064 hasta las 8:30 hs. Del día 9 de Diciembre de 2026. Apertura de ofertas: Viernes 9 de Diciembre de 2026 a las 9:00 hs. En sede Municipal en calle Buenos Aires 1877 Alvear. Informes: Secretaría de Planificación Urbana Por Correo: planeamiento@alvear.gob.ar Por Teléfono: 341 - 3177621 - Sec. de Planificación Urbana 341 - 3 581298 - Área de Compras 341- 4922109 – Conmutador Archivos PLIEGO DE BASES Y CONDICIONES LIC 7-2026 PDF Ver Descargar PLIEGO ESPECIFICACIONES TECNICAS - LIC 7-2026 PDF Ver Descargar NOTA DE VISITA DE OBRA OBLIGATORIA PDF Ver Descargar CIRCULAR NRO 1 LIC 7-2026 PDF Ver Descargar",
+      "titulo": "Volver al listado LICITACIÓN PÚBLICA N° 07/2026 19/11/2026 LICITACIÓN PÚBLICA N° 07/2026 OBRA: “TRABAJOS DE ACONDICIONAMIENTO, PROTECCIÓN Y PINTURA DE LA BATERÍA DE SILOS DEL CEA” PRESUPUESTO OFICIAL: $110.000.000 Valor del pliego: $70.200 Garantía de la oferta: $ 1.100.000 Recepción de sobres: 9/12/2026 En sobre cerrado entregar personalmente en Mesa de Entrada en calle Pellegrini 2064 hasta las 8:30 hs. Del día 9 de Diciembre de 2026. Apertura de ofertas: Viernes 9 de Diciembre de 2026 a las 9:00 hs. En sede Municipal en calle Buenos Aires 1877 Alvear. Informes: Secretaría de Planificación Urbana Por Correo: planeamiento@alvear.gob.ar Por Teléfono: 341 - 3177621 - Sec. de Planificación Urbana 341 - 3 581298 - Área de Compras 341- 4922109 – Conmutador Archivos PLIEGO DE BASES Y CONDICIONES LIC 7-2026 PDF Ver Descargar PLIEGO ESPECIFICACIONES TECNICAS - LIC 7-2026 PDF Ver Descargar NOTA DE VISITA DE OBRA OBLIGATORIA PDF Ver Descargar CIRCULAR NRO 1 LIC 7-2026 PDF Ver Descargar PLANILLA DE COMPUTO Y PRESUPUESTO PDF Ver Descargar",
       "url": "https://alvear.gob.ar/archivos/502_1795112430_PLIEGOBASESYCONDICIONESLIC7-2026.pdf",
       "urls_publicacion": [
         "https://alvear.gob.ar/archivos/502_1795112430_PLIEGOBASESYCONDICIONESLIC7-2026.pdf",
@@ -1380,7 +1068,7 @@
       ],
       "id": "b50f9685cd9b602852c8ecad5f641fd53d4a33141a9379218e62d2a0a3c001e3",
       "primera_deteccion": "2026-11-20T08:59:50.283797-03:00",
-      "ultima_deteccion": "2026-12-02T05:42:56.711983-03:00",
+      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "b50f9685cd9b602852c8ecad5f641fd53d4a33141a9379218e62d2a0a3c001e3"
@@ -1389,7 +1077,7 @@
         {
           "id": "b50f9685cd9b602852c8ecad5f641fd53d4a33141a9379218e62d2a0a3c001e3",
           "numero_procedimiento": "7/2026",
-          "objeto": "Volver al listado LICITACIÓN PÚBLICA N° 07/2026 19/11/2026 LICITACIÓN PÚBLICA N° 07/2026 OBRA: “TRABAJOS DE ACONDICIONAMIENTO, PROTECCIÓN Y PINTURA DE LA BATERÍA DE SILOS DEL CEA” PRESUPUESTO OFICIAL: $110.000.000 Valor del pliego: $70.200 Garantía de la oferta: $ 1.100.000 Recepción de sobres: 9/12/2026 En sobre cerrado entregar personalmente en Mesa de Entrada en calle Pellegrini 2064 hasta las 8:30 hs. Del día 9 de Diciembre de 2026. Apertura de ofertas: Viernes 9 de Diciembre de 2026 a las 9:00 hs. En sede Municipal en calle Buenos Aires 1877 Alvear. Informes: Secretaría de Planificación Urbana Por Correo: planeamiento@alvear.gob.ar Por Teléfono: 341 - 3177621 - Sec. de Planificación Urbana 341 - 3 581298 - Área de Compras 341- 4922109 – Conmutador Archivos PLIEGO DE BASES Y CONDICIONES LIC 7-2026 PDF Ver Descargar PLIEGO ESPECIFICACIONES TECNICAS - LIC 7-2026 PDF Ver Descargar NOTA DE VISITA DE OBRA OBLIGATORIA PDF Ver Descargar CIRCULAR NRO 1 LIC 7-2026 PDF Ver Descargar",
+          "objeto": "Volver al listado LICITACIÓN PÚBLICA N° 07/2026 19/11/2026 LICITACIÓN PÚBLICA N° 07/2026 OBRA: “TRABAJOS DE ACONDICIONAMIENTO, PROTECCIÓN Y PINTURA DE LA BATERÍA DE SILOS DEL CEA” PRESUPUESTO OFICIAL: $110.000.000 Valor del pliego: $70.200 Garantía de la oferta: $ 1.100.000 Recepción de sobres: 9/12/2026 En sobre cerrado entregar personalmente en Mesa de Entrada en calle Pellegrini 2064 hasta las 8:30 hs. Del día 9 de Diciembre de 2026. Apertura de ofertas: Viernes 9 de Diciembre de 2026 a las 9:00 hs. En sede Municipal en calle Buenos Aires 1877 Alvear. Informes: Secretaría de Planificación Urbana Por Correo: planeamiento@alvear.gob.ar Por Teléfono: 341 - 3177621 - Sec. de Planificación Urbana 341 - 3 581298 - Área de Compras 341- 4922109 – Conmutador Archivos PLIEGO DE BASES Y CONDICIONES LIC 7-2026 PDF Ver Descargar PLIEGO ESPECIFICACIONES TECNICAS - LIC 7-2026 PDF Ver Descargar NOTA DE VISITA DE OBRA OBLIGATORIA PDF Ver Descargar CIRCULAR NRO 1 LIC 7-2026 PDF Ver Descargar PLANILLA DE COMPUTO Y PRESUPUESTO PDF Ver Descargar",
           "fecha_apertura": "2026-12-09",
           "fecha_limite_presentacion": "2026-12-09",
           "evento_publicado": null,
@@ -1411,11 +1099,16 @@
             {
               "titulo": "Descargar",
               "url": "https://alvear.gob.ar/archivos/502_1795706693_CIRCULARNRO1.pdf"
+            },
+            {
+              "titulo": "Descargar",
+              "url": "https://alvear.gob.ar/archivos/502_1796215414_planilla_000034.pdf"
             }
           ]
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -1527,7 +1220,7 @@
       ],
       "id": "7316f785a587d5076c5a0388f8df970d717f86d8804286f7d11878a8aec1d038",
       "primera_deteccion": "2026-11-26T17:09:15.119437-03:00",
-      "ultima_deteccion": "2026-12-02T05:42:56.711983-03:00",
+      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "7316f785a587d5076c5a0388f8df970d717f86d8804286f7d11878a8aec1d038"
@@ -1563,292 +1256,6 @@
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
       "limite_presentacion_comprobado": "2026-12-04T10:00:00-03:00"
-    },
-    {
-      "aviso_oficial_sin_numero": true,
-      "campos_oficiales": {
-        "consultas tecnicas": "zonallapazarquitectura.2024@gmail.com",
-        "documentos": "Ver proyecto y pliego (PDF, 4,7 MB) Ver requisitos para presentar cotizaciones (PDF, 69 KB) Ver declaración jurada (PDF, 243 KB)",
-        "lugar de presentacion": "Jefatura Zonal La Paz, Hipólito Yrigoyen 4035 (Ex cuarteles), ciudad de La Paz.",
-        "plazo de ejecucion": "60 días corridos",
-        "presupuesto oficial": "$ 38.646.081,40"
-      },
-      "detalle_completo": true,
-      "documentos": [
-        {
-          "titulo": "Ver proyecto y pliego (PDF, 4,7 MB)",
-          "url": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/pliego_emergencia_escuela_4_bernardi_san_gustavo.pdf"
-        },
-        {
-          "titulo": "Ver requisitos para presentar cotizaciones (PDF, 69 KB)",
-          "url": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/requisitos_presentacion_cotizaciones_dec_3627_17.pdf"
-        },
-        {
-          "titulo": "Ver declaración jurada (PDF, 243 KB)",
-          "url": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/declaracion_jurada_emergencia_escuela_4_bernardi_san_gustavo.pdf"
-        }
-      ],
-      "enlace_pliego": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/pliego_emergencia_escuela_4_bernardi_san_gustavo.pdf",
-      "evento_publicado": null,
-      "evidencia_url": "https://www.entrerios.gov.ar/minplan/contrataciones",
-      "evidencias_campos": {
-        "fecha_limite_presentacion": {
-          "url": "https://www.entrerios.gov.ar/minplan/contrataciones",
-          "texto": "2026-12-03t10:00:00-03:00"
-        },
-        "presupuesto": {
-          "texto": "presupuesto oficial $ 38.646.081,40",
-          "url": "https://www.entrerios.gov.ar/minplan/contrataciones"
-        },
-        "tipo_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/minplan/contrataciones",
-          "texto": null
-        }
-      },
-      "fecha_apertura": null,
-      "fecha_apertura_texto": null,
-      "fecha_limite_presentacion": "2026-12-03",
-      "fecha_limite_presentacion_texto": "2026-12-03T10:00:00-03:00",
-      "fecha_publicacion": null,
-      "fuente": "https://www.entrerios.gov.ar/minplan/licitaciones",
-      "hora_apertura": null,
-      "hora_limite_presentacion": "10:00",
-      "localidad": "San Gustavo",
-      "modalidad_presentacion": [],
-      "numero_procedimiento": null,
-      "objeto": "Reparación Cubierta de Techo. Escuela Secundaria Nº 4 “Conscripto Bernardi”",
-      "organismo": "Coordinación Ministerial del MPeI",
-      "presupuesto": {
-        "importe": "38646081.40",
-        "moneda": null
-      },
-      "procedimiento": null,
-      "provincia": "Entre Ríos",
-      "rango_evidencia": 1,
-      "registro_estructurado": true,
-      "requiere_revalidacion": false,
-      "situacion_publicada": null,
-      "tipo_procedimiento": "emergencia (decreto 3627/17)",
-      "titulo": "Emergencia (Decreto 3627/17) Reparación Cubierta de Techo. Escuela Secundaria Nº 4 “Conscripto Bernardi”",
-      "url": "https://www.entrerios.gov.ar/minplan/contrataciones",
-      "pago": {
-        "estado": "PENDIENTE",
-        "clasificacion": "NO_INFORMADO",
-        "etiqueta": "Pendiente de verificar",
-        "plazos_dias": [],
-        "hitos_inicio": [],
-        "documento_respaldo": null,
-        "documentos_respaldo": [],
-        "evidencias": [],
-        "prioritario": false,
-        "motivo": "SIN_CLAUSULA_COMPROBADA"
-      },
-      "condiciones_pago": "Pendiente de verificar",
-      "enlace_condiciones_pago": null,
-      "pago_prioritario": false,
-      "desierta": false,
-      "fracasada": false,
-      "segundo_llamado": false,
-      "reapertura": false,
-      "llamado_especial": false,
-      "procedimiento_canonico": null,
-      "convocatoria": "1",
-      "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": null,
-      "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": "2026-12-03T10:00:00-03:00",
-      "fecha_referencia_vencimiento": "2026-12-03",
-      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
-      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
-      "antiguedad_publicacion": "DESCONOCIDA",
-      "estimacion_comercial": null,
-      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
-      "campos_desconocidos": [
-        "numero_procedimiento",
-        "fecha_apertura",
-        "fecha_publicacion"
-      ],
-      "id": "6645e6d63cd1b1733e36d8bee01d2b43b34bc3267ca5c8b77c556499a8481b85",
-      "primera_deteccion": "2026-11-25T17:33:59.808815-03:00",
-      "ultima_deteccion": "2026-12-02T05:42:56.711983-03:00",
-      "observada_esta_corrida": true,
-      "ids_historial": [
-        "6645e6d63cd1b1733e36d8bee01d2b43b34bc3267ca5c8b77c556499a8481b85"
-      ],
-      "variantes_historial": [
-        {
-          "id": "6645e6d63cd1b1733e36d8bee01d2b43b34bc3267ca5c8b77c556499a8481b85",
-          "numero_procedimiento": null,
-          "objeto": "Reparación Cubierta de Techo. Escuela Secundaria Nº 4 “Conscripto Bernardi”",
-          "fecha_apertura": null,
-          "fecha_limite_presentacion": "2026-12-03",
-          "evento_publicado": null,
-          "numero_convocatoria": null,
-          "url": "https://www.entrerios.gov.ar/minplan/contrataciones",
-          "documentos": [
-            {
-              "titulo": "Ver proyecto y pliego (PDF, 4,7 MB)",
-              "url": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/pliego_emergencia_escuela_4_bernardi_san_gustavo.pdf"
-            },
-            {
-              "titulo": "Ver requisitos para presentar cotizaciones (PDF, 69 KB)",
-              "url": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/requisitos_presentacion_cotizaciones_dec_3627_17.pdf"
-            },
-            {
-              "titulo": "Ver declaración jurada (PDF, 243 KB)",
-              "url": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/declaracion_jurada_emergencia_escuela_4_bernardi_san_gustavo.pdf"
-            }
-          ]
-        }
-      ],
-      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "estado_comercial": "VIGENTE_VERIFICADA",
-      "presentacion_verificada": true,
-      "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-03T10:00:00-03:00"
-    },
-    {
-      "aviso_oficial_sin_numero": true,
-      "campos_oficiales": {
-        "consultas tecnicas": "jamorante@live.com.ar",
-        "documentos": "Ver proyecto y pliego (PDF, 17,6 MB) Ver requisitos para presentar cotizaciones (PDF, 69 KB) Ver declaración jurada (PDF, 244 KB)",
-        "lugar de presentacion": "Jefatura Zonal Feliciano, Hipólito Irigoyen 190, ciudad de San José de Feliciano.",
-        "plazo de ejecucion": "45 días corridos",
-        "presupuesto oficial": "$ 27.793.126,99"
-      },
-      "detalle_completo": true,
-      "documentos": [
-        {
-          "titulo": "Ver proyecto y pliego (PDF, 17,6 MB)",
-          "url": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/pliego_emergencia_escuelas_5_y_11_la_verbena_feliciano.pdf"
-        },
-        {
-          "titulo": "Ver requisitos para presentar cotizaciones (PDF, 69 KB)",
-          "url": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/requisitos_presentacion_cotizaciones_dec_3627_17.pdf"
-        },
-        {
-          "titulo": "Ver declaración jurada (PDF, 244 KB)",
-          "url": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/declaracion_jurada_emergencia_escuelas_5_y_11_la_verbena_feliciano.pdf"
-        }
-      ],
-      "enlace_pliego": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/pliego_emergencia_escuelas_5_y_11_la_verbena_feliciano.pdf",
-      "evento_publicado": null,
-      "evidencia_url": "https://www.entrerios.gov.ar/minplan/contrataciones",
-      "evidencias_campos": {
-        "fecha_limite_presentacion": {
-          "url": "https://www.entrerios.gov.ar/minplan/contrataciones",
-          "texto": "2026-12-03t10:00:00-03:00"
-        },
-        "presupuesto": {
-          "texto": "presupuesto oficial $ 27.793.126,99",
-          "url": "https://www.entrerios.gov.ar/minplan/contrataciones"
-        },
-        "tipo_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/minplan/contrataciones",
-          "texto": null
-        }
-      },
-      "fecha_apertura": null,
-      "fecha_apertura_texto": null,
-      "fecha_limite_presentacion": "2026-12-03",
-      "fecha_limite_presentacion_texto": "2026-12-03T10:00:00-03:00",
-      "fecha_publicacion": null,
-      "fuente": "https://www.entrerios.gov.ar/minplan/licitaciones",
-      "hora_apertura": null,
-      "hora_limite_presentacion": "10:00",
-      "localidad": "La Verbena",
-      "modalidad_presentacion": [],
-      "numero_procedimiento": null,
-      "objeto": "Construcción de Pozo de Extracción de Agua Nuevo Completo, Tanque de Reserva, Reparación de Instalación de Gas, Electricidad y Cielorrasos. Escuela Secundaria Nº 5 “Juana Azurduy” y Escuela Primaria Nº 11 “Miguel Soler”",
-      "organismo": "Coordinación Ministerial del MPeI",
-      "presupuesto": {
-        "importe": "27793126.99",
-        "moneda": null
-      },
-      "procedimiento": null,
-      "provincia": "Entre Ríos",
-      "rango_evidencia": 1,
-      "registro_estructurado": true,
-      "requiere_revalidacion": false,
-      "situacion_publicada": null,
-      "tipo_procedimiento": "emergencia (decreto 3627/17)",
-      "titulo": "Emergencia (Decreto 3627/17) Construcción de Pozo de Extracción de Agua Nuevo Completo, Tanque de Reserva, Reparación de Instalación de Gas, Electricidad y Cielorrasos. Escuela Secundaria Nº 5 “Juana Azurduy” y Escuela Primaria Nº 11 “Miguel Soler”",
-      "url": "https://www.entrerios.gov.ar/minplan/contrataciones",
-      "pago": {
-        "estado": "PENDIENTE",
-        "clasificacion": "NO_INFORMADO",
-        "etiqueta": "Pendiente de verificar",
-        "plazos_dias": [],
-        "hitos_inicio": [],
-        "documento_respaldo": null,
-        "documentos_respaldo": [],
-        "evidencias": [],
-        "prioritario": false,
-        "motivo": "SIN_CLAUSULA_COMPROBADA"
-      },
-      "condiciones_pago": "Pendiente de verificar",
-      "enlace_condiciones_pago": null,
-      "pago_prioritario": false,
-      "desierta": false,
-      "fracasada": false,
-      "segundo_llamado": false,
-      "reapertura": false,
-      "llamado_especial": false,
-      "procedimiento_canonico": null,
-      "convocatoria": "1",
-      "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": null,
-      "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": "2026-12-03T10:00:00-03:00",
-      "fecha_referencia_vencimiento": "2026-12-03",
-      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
-      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
-      "antiguedad_publicacion": "DESCONOCIDA",
-      "estimacion_comercial": null,
-      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
-      "campos_desconocidos": [
-        "numero_procedimiento",
-        "fecha_apertura",
-        "fecha_publicacion"
-      ],
-      "id": "b879f74d0544ca55bc611301f2b93c9f2726ac1445c89992dad7c38d62b4612f",
-      "primera_deteccion": "2026-11-26T17:09:15.119437-03:00",
-      "ultima_deteccion": "2026-12-02T05:42:56.711983-03:00",
-      "observada_esta_corrida": true,
-      "ids_historial": [
-        "b879f74d0544ca55bc611301f2b93c9f2726ac1445c89992dad7c38d62b4612f"
-      ],
-      "variantes_historial": [
-        {
-          "id": "b879f74d0544ca55bc611301f2b93c9f2726ac1445c89992dad7c38d62b4612f",
-          "numero_procedimiento": null,
-          "objeto": "Construcción de Pozo de Extracción de Agua Nuevo Completo, Tanque de Reserva, Reparación de Instalación de Gas, Electricidad y Cielorrasos. Escuela Secundaria Nº 5 “Juana Azurduy” y Escuela Primaria Nº 11 “Miguel Soler”",
-          "fecha_apertura": null,
-          "fecha_limite_presentacion": "2026-12-03",
-          "evento_publicado": null,
-          "numero_convocatoria": null,
-          "url": "https://www.entrerios.gov.ar/minplan/contrataciones",
-          "documentos": [
-            {
-              "titulo": "Ver proyecto y pliego (PDF, 17,6 MB)",
-              "url": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/pliego_emergencia_escuelas_5_y_11_la_verbena_feliciano.pdf"
-            },
-            {
-              "titulo": "Ver requisitos para presentar cotizaciones (PDF, 69 KB)",
-              "url": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/requisitos_presentacion_cotizaciones_dec_3627_17.pdf"
-            },
-            {
-              "titulo": "Ver declaración jurada (PDF, 244 KB)",
-              "url": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/declaracion_jurada_emergencia_escuelas_5_y_11_la_verbena_feliciano.pdf"
-            }
-          ]
-        }
-      ],
-      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "estado_comercial": "VIGENTE_VERIFICADA",
-      "presentacion_verificada": true,
-      "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-03T10:00:00-03:00"
     },
     {
       "detalle_completo": true,
@@ -1970,7 +1377,7 @@
       ],
       "id": "b29aab0135e86eaa750337167cac966f3c1f3935936d2961d9a98ecb17395d59",
       "primera_deteccion": "2026-11-06T08:52:44.049074-03:00",
-      "ultima_deteccion": "2026-12-02T05:42:56.711983-03:00",
+      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "b29aab0135e86eaa750337167cac966f3c1f3935936d2961d9a98ecb17395d59"
@@ -2012,406 +1419,15 @@
       "limite_presentacion_comprobado": "2026-12-18T10:59:00-03:00"
     },
     {
-      "campos_oficiales": {
-        "actas": [],
-        "aperturasSobre": [
-          {
-            "contactoEntrega": null,
-            "fechaApertura": "2026-12-03T13:00:00Z",
-            "noEsSede": false,
-            "numeroSobre": 1,
-            "oficina": {
-              "direccion": null,
-              "nombreOficina": "Dpto. Licitaciones y Compras Centralizadas - Ituzaingo 1501- SANTA FE.",
-              "uuid": "4c6af17c086d4ffdb84e9ac0e38cb4e0"
-            },
-            "uuid": "1b0d0218ded94215b4123dafdb5a61fb"
-          }
-        ],
-        "categoria": {
-          "nombreCategoria": "Obras",
-          "uuid": "d3e6ccb9656c4c6cbaad2a0ad32ca380"
-        },
-        "circulares": [
-          {
-            "adjuntos": [
-              {
-                "nombre": "Circular Nº 1 Lic Privada Nº 1279.pdf",
-                "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/f970f62d-b216-4ac2-81d4-0232308795d8.pdf"
-              }
-            ],
-            "descripcion": "VISITA DE OBRA ",
-            "documentoAdjuntoUrl": null,
-            "estado": "ESTADO_APROBADA",
-            "fechaCircular": "2026-11-19T00:00:00Z",
-            "uuid": "d46edefa47cb422b877a7a63065cb6a0"
-          },
-          {
-            "adjuntos": [
-              {
-                "nombre": "Circular Nº 2 Lic Privada Nº 1279.pdf",
-                "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/d9c96517-ac63-4663-8567-ad8f780eb9d0.pdf"
-              }
-            ],
-            "descripcion": "PRÓRROGA APERTURA SOBRES",
-            "documentoAdjuntoUrl": null,
-            "estado": "ESTADO_APROBADA",
-            "fechaCircular": "2026-11-25T00:00:00Z",
-            "uuid": "7a64177313a94e408d277334063d21c9"
-          },
-          {
-            "adjuntos": [
-              {
-                "nombre": "Circular Nº 3 Lic Privada Nº 1279.pdf",
-                "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/974c1a17-62af-4b55-819d-6a16d93ec329.pdf"
-              }
-            ],
-            "descripcion": "VISITA DE OBRA",
-            "documentoAdjuntoUrl": null,
-            "estado": "ESTADO_APROBADA",
-            "fechaCircular": "2026-11-26T00:00:00Z",
-            "uuid": "f08fb5d753f2418eab451e7caeb96d4a"
-          }
-        ],
-        "consideracionesGenerales": null,
-        "contactosAdministrativos": [
-          {
-            "apellido": "ECHEVARRIA",
-            "email": "facundo.echevarria@aguassantafesinas.com.ar",
-            "nombre": "FACUNDO",
-            "sector": "",
-            "telefono": "",
-            "uuid": "c31718bb5a294b6481e90a0bebffe9e5"
-          },
-          {
-            "apellido": "MULLER",
-            "email": "maria.muller@aguassantafesinas.com.ar",
-            "nombre": "MARIA FERNANDA",
-            "sector": "Departamento Licitaciones y Compras Centralizadas",
-            "telefono": "0342-4504509",
-            "uuid": "1b45a0e97533464fb7d010b53f343b07"
-          }
-        ],
-        "contactosEntrega": [],
-        "contactosTecnicos": [
-          {
-            "apellido": "GIAGANTE",
-            "email": "luciano.giagante@aguassantafesinas.com.ar",
-            "nombre": "LUCIANO LEONEL",
-            "sector": null,
-            "sede": "Rosario - Salta 1451          ",
-            "telefono": "3414203266",
-            "uuid": "11bbc2101fcb439ebc58bcc27f82652f"
-          }
-        ],
-        "documentosAdjuntos": [
-          {
-            "generico": false,
-            "mostrarPublico": false,
-            "nombreDocumento": "ANEXOS.",
-            "tipoDocumento": "",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/4b111097-4a17-476a-8171-95f2088a86ec.pdf",
-            "uuid": "0c4d391c694d47a3818aa90db624a79d"
-          },
-          {
-            "generico": false,
-            "mostrarPublico": false,
-            "nombreDocumento": "EETT  Lic. Privada Nº 1279",
-            "tipoDocumento": "",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/0c6bd52f-e85e-4e32-aa89-2842abe631b3.pdf",
-            "uuid": "1741d7973c014408a230b5ed93dd952c"
-          },
-          {
-            "generico": false,
-            "mostrarPublico": false,
-            "nombreDocumento": "Pliego  de Bases y Condiciones Complementarias",
-            "tipoDocumento": "",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/5ce4d170-d64e-4419-9106-0b9f1922e8fc.pdf",
-            "uuid": "bfb9cdcba3dd4ff89bfc5babcd2765e9"
-          },
-          {
-            "generico": false,
-            "mostrarPublico": false,
-            "nombreDocumento": "Punto 3 - ANEXO PROYECTOS E.P.E",
-            "tipoDocumento": "",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/38577cfc-1b04-41e3-9d6d-5f6bc009eb6f.pdf",
-            "uuid": "262df4e6d5cd46e4bd26678beb6ef48c"
-          }
-        ],
-        "documentosGenericos": [
-          {
-            "generico": true,
-            "mostrarPublico": true,
-            "nombreDocumento": "Condiciones Generales de Compra",
-            "tipoDocumento": "Legal",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/82520124-e264-447b-a5cc-3d3a01249b4d.pdf",
-            "uuid": "c482d8baa472432697c452a35513da7f"
-          },
-          {
-            "generico": true,
-            "mostrarPublico": true,
-            "nombreDocumento": "LEY COMPRE SANTAFESINO",
-            "tipoDocumento": "Legal",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/2339de25-7826-4855-a013-79d1f9bdfd22.pdf",
-            "uuid": "8e4adb5e52f4425fac32828607b38485"
-          },
-          {
-            "generico": true,
-            "mostrarPublico": true,
-            "nombreDocumento": "Normas HyS",
-            "tipoDocumento": "Técnico",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/621cadee-2b9d-4cf6-841f-3213aefbe34d.pdf",
-            "uuid": "829c64ee0b7f4222b4f36c681957bf04"
-          },
-          {
-            "generico": true,
-            "mostrarPublico": true,
-            "nombreDocumento": "PLIEGOS GENERALES PARA LA CONTRATACIÓN Y EJECUCIÓN DE OBRAS",
-            "tipoDocumento": "Pliego General de Obras",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/33247a03-5b20-4322-a9ef-a4add30576af.pdf",
-            "uuid": "131f8933aa8041d2aed72cdd5229f2a7"
-          }
-        ],
-        "estado": "ESTADO_APROBADO",
-        "fecha": "2026-11-12T03:00:00Z",
-        "fechaLimiteEntregaOfertasDesde": "2026-11-12T19:00:00Z",
-        "fechaLimiteEntregaOfertasHasta": "2026-12-03T13:00:00Z",
-        "fechaLimiteOferta": "2026-12-03T13:00:00Z",
-        "fechaSugeridaPublicacion": "2026-11-13T03:00:00Z",
-        "informacionGarantia": "960000",
-        "informacionPresupuestaria": "79206002.89",
-        "localidades": [
-          {
-            "descripcion": "Rosario",
-            "uuid": "a4ade3c5e3b9449e8a286f280584ca73"
-          }
-        ],
-        "mediosComunicacion": [
-          {
-            "descripcion": "La Capital (Rosario)",
-            "uuid": "8bd7047b-ac87-46a7-8946-3ad6784966f6"
-          }
-        ],
-        "numeroPliego": "1279",
-        "numeroSolicitud": "10028746",
-        "objetoLicitacion": "<p>OBRA E.P.E : TENDIDO SUBTERRÁNEO EN BAJA TENSIÓN E.E.C PALOS VERDES </p>",
-        "otrasPresentaciones": null,
-        "rubros": [
-          {
-            "nombre": "Obras",
-            "uuid": "b4527091ef154b3b9fe893596c33c390"
-          }
-        ],
-        "soloPaginaWeb": true,
-        "subrubros": [
-          {
-            "nombreSubrubro": "Otras obras",
-            "uuid": "252191eb9fd04279b8601828d7239cfa"
-          }
-        ],
-        "tipoPliego": {
-          "nombreTipo": "Licitación privada",
-          "uuid": "0fcd338f25134c03b027dae67ba71a44"
-        },
-        "titulo": "OBRA E.P.E : TENDIDO SUBTERRÁNEO EN BAJA TENSIÓN E.E.C PALOS VERDES ",
-        "usuarioModificador": null,
-        "uuid": "4aafba95bd43415a8d1a84cbd39dcefa"
-      },
-      "detalle_completo": true,
-      "documentos": [
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/4b111097-4a17-476a-8171-95f2088a86ec.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/0c6bd52f-e85e-4e32-aa89-2842abe631b3.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/5ce4d170-d64e-4419-9106-0b9f1922e8fc.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/38577cfc-1b04-41e3-9d6d-5f6bc009eb6f.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/82520124-e264-447b-a5cc-3d3a01249b4d.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/2339de25-7826-4855-a013-79d1f9bdfd22.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/621cadee-2b9d-4cf6-841f-3213aefbe34d.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/33247a03-5b20-4322-a9ef-a4add30576af.pdf"
-        }
-      ],
-      "enlace_pliego": null,
-      "evento_publicado": null,
-      "evidencia_url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/4aafba95bd43415a8d1a84cbd39dcefa",
-      "evidencias_campos": {
-        "fecha_apertura": {
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/4aafba95bd43415a8d1a84cbd39dcefa",
-          "texto": "2026-12-03 10:00"
-        },
-        "fecha_limite_presentacion": {
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/4aafba95bd43415a8d1a84cbd39dcefa",
-          "texto": "2026-12-03 10:00"
-        },
-        "localidad": {
-          "texto": "API: localidades=[]; localidad del procedimiento desconocida",
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/4aafba95bd43415a8d1a84cbd39dcefa"
-        },
-        "numero_procedimiento": {
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/4aafba95bd43415a8d1a84cbd39dcefa",
-          "texto": "licitacion privada no 1279"
-        },
-        "tipo_procedimiento": {
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/4aafba95bd43415a8d1a84cbd39dcefa",
-          "texto": "licitacion privada no 1279"
-        }
-      },
-      "fecha_apertura": "2026-12-03",
-      "fecha_apertura_texto": "2026-12-03 10:00",
-      "fecha_limite_presentacion": "2026-12-03",
-      "fecha_limite_presentacion_texto": "2026-12-03 10:00",
-      "fecha_publicacion": null,
-      "fuente": "https://www.aguassantafesinas.com.ar/portal/licitaciones",
-      "fuentes_observadas": [
-        "https://www.aguassantafesinas.com.ar/portal/licitaciones"
-      ],
-      "hora_apertura": "10:00",
-      "hora_limite_presentacion": "10:00",
-      "id_origen": "4aafba95bd43415a8d1a84cbd39dcefa",
-      "identidad_ambito": "4aafba95bd43415a8d1a84cbd39dcefa",
-      "localidad": "Rosario",
-      "modalidad_presentacion": [],
-      "numero_oficial_sin_interpretar": "1279",
-      "numero_procedimiento": "1279",
-      "objeto": "OBRA E.P.E : TENDIDO SUBTERRÁNEO EN BAJA TENSIÓN E.E.C PALOS VERDES",
-      "organismo": "ASSA",
-      "pago_evidencias": [],
-      "presupuesto": null,
-      "procedimiento": "licitacion privada no 1279",
-      "provincia": "Santa Fe",
-      "rango_evidencia": 3,
-      "registro_estructurado": true,
-      "requiere_revalidacion": false,
-      "situacion_publicada": null,
-      "tipo_procedimiento": "licitacion privada",
-      "titulo": "Licitación privada Nº 1279 — OBRA E.P.E : TENDIDO SUBTERRÁNEO EN BAJA TENSIÓN E.E.C PALOS VERDES ",
-      "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/4aafba95bd43415a8d1a84cbd39dcefa",
-      "urls_publicacion": [
-        "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/4aafba95bd43415a8d1a84cbd39dcefa"
-      ],
-      "pago": {
-        "estado": "PENDIENTE",
-        "clasificacion": "NO_INFORMADO",
-        "etiqueta": "Pendiente de verificar",
-        "plazos_dias": [],
-        "hitos_inicio": [],
-        "documento_respaldo": null,
-        "documentos_respaldo": [],
-        "evidencias": [],
-        "prioritario": false,
-        "motivo": "SIN_CLAUSULA_COMPROBADA"
-      },
-      "condiciones_pago": "Pendiente de verificar",
-      "enlace_condiciones_pago": null,
-      "pago_prioritario": false,
-      "desierta": false,
-      "fracasada": false,
-      "segundo_llamado": false,
-      "reapertura": false,
-      "llamado_especial": false,
-      "procedimiento_canonico": "licitacion privada ASSA-1279",
-      "convocatoria": "1",
-      "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": "2026-12-03T10:00:00-03:00",
-      "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": "2026-12-03T10:00:00-03:00",
-      "fecha_referencia_vencimiento": "2026-12-03",
-      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
-      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
-      "antiguedad_publicacion": "DESCONOCIDA",
-      "estimacion_comercial": null,
-      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
-      "campos_desconocidos": [
-        "presupuesto",
-        "fecha_publicacion",
-        "enlace_pliego"
-      ],
-      "id": "2d840d3f136208e858d4981960e53bcfca64a1034194dbbc716f800078f33a42",
-      "primera_deteccion": "2026-11-13T08:56:48.728586-03:00",
-      "ultima_deteccion": "2026-12-02T05:42:56.711983-03:00",
-      "observada_esta_corrida": true,
-      "ids_historial": [
-        "2d840d3f136208e858d4981960e53bcfca64a1034194dbbc716f800078f33a42"
-      ],
-      "variantes_historial": [
-        {
-          "id": "2d840d3f136208e858d4981960e53bcfca64a1034194dbbc716f800078f33a42",
-          "numero_procedimiento": "1279",
-          "objeto": "OBRA E.P.E : TENDIDO SUBTERRÁNEO EN BAJA TENSIÓN E.E.C PALOS VERDES",
-          "fecha_apertura": "2026-12-03",
-          "fecha_limite_presentacion": "2026-12-03",
-          "evento_publicado": null,
-          "numero_convocatoria": null,
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/4aafba95bd43415a8d1a84cbd39dcefa",
-          "documentos": [
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/4b111097-4a17-476a-8171-95f2088a86ec.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/0c6bd52f-e85e-4e32-aa89-2842abe631b3.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/5ce4d170-d64e-4419-9106-0b9f1922e8fc.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/38577cfc-1b04-41e3-9d6d-5f6bc009eb6f.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/82520124-e264-447b-a5cc-3d3a01249b4d.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/2339de25-7826-4855-a013-79d1f9bdfd22.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/621cadee-2b9d-4cf6-841f-3213aefbe34d.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/33247a03-5b20-4322-a9ef-a4add30576af.pdf"
-            }
-          ]
-        }
-      ],
-      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "estado_comercial": "VIGENTE_VERIFICADA",
-      "presentacion_verificada": true,
-      "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-03T10:00:00-03:00"
-    },
-    {
       "detalle_completo": true,
       "documentos": [
         {
           "titulo": "Documento",
           "url": "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3144"
+        },
+        {
+          "titulo": "Documento",
+          "url": "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3162"
         }
       ],
       "enlace_pliego": null,
@@ -2449,7 +1465,7 @@
       "localidad": "Rosario",
       "modalidad_presentacion": [],
       "numero_procedimiento": "3/2026",
-      "objeto": "Cierre de presentación de ofertas: 04 de diciembre de 2026 a las 10:00hs Apertura de ofertas: 04 de diciembre de 2026 a las 11 hs. en la Sala de Directorio de ENAPRO, Av. Belgrano 341 de Rosario. Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Circular sin consulta nro 2 - Licitación 03-2026 • 117 kB • 44 click 25 noviembre, 2026 LP N3-2026. circular aclaratoria nº1 • 468 kB • 80 click 12 noviembre, 2026 PBCGyP Bar Terminal Fluvial Puerto Rosario • 587 kB • 269 click 9 octubre, 2026 PET Bar Terminal Fluvial Puerto Rosario • 367 kB • 206 click 9 octubre, 2026 PET - Anexo I – Plano de uso de superficies general • 962 kB • 119 click 9 octubre, 2026 PET - Anexo II – Plano de uso de superficies particular • 789 kB • 119 click 9 octubre, 2026 PET - Anexo III - Anteproyecto de referencia • 4 MB • 125 click 9 octubre, 2026 PET - Anexo IV - Instalaciones existentes • 5 MB • 123 click 9 octubre, 2026",
+      "objeto": "Cierre de presentación de ofertas: 04 de diciembre de 2026 a las 10:00hs Apertura de ofertas: 04 de diciembre de 2026 a las 11 hs. en la Sala de Directorio de ENAPRO, Av. Belgrano 341 de Rosario. Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Circular sin consulta nro 3 - Licitación 03-2026 • 159 kB • 10 click 2 diciembre, 2026 Circular sin consulta nro 2 - Licitación 03-2026 • 117 kB • 57 click 25 noviembre, 2026 LP N3-2026. circular aclaratoria nº1 • 468 kB • 88 click 12 noviembre, 2026 PBCGyP Bar Terminal Fluvial Puerto Rosario • 587 kB • 282 click 9 octubre, 2026 PET Bar Terminal Fluvial Puerto Rosario • 367 kB • 219 click 9 octubre, 2026 PET - Anexo I – Plano de uso de superficies general • 962 kB • 121 click 9 octubre, 2026 PET - Anexo II – Plano de uso de superficies particular • 789 kB • 123 click 9 octubre, 2026 PET - Anexo III - Anteproyecto de referencia • 4 MB • 126 click 9 octubre, 2026 PET - Anexo IV - Instalaciones existentes • 5 MB • 125 click 9 octubre, 2026",
       "organismo": "Ente Administrador Puerto Rosario (ENAPRO)",
       "pago_evidencias": [],
       "presupuesto": null,
@@ -2460,11 +1476,12 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion",
-      "titulo": "Cierre de presentación de ofertas: 04 de diciembre de 2026 a las 10:00hs Apertura de ofertas: 04 de diciembre de 2026 a las 11 hs. en la Sala de Directorio de ENAPRO, Av. Belgrano 341 de Rosario. Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Circular sin consulta nro 2 - Licitación 03-2026 • 117 kB • 44 click 25 noviembre, 2026 LP N3-2026. circular aclaratoria nº1 • 468 kB • 80 click 12 noviembre, 2026 PBCGyP Bar Terminal Fluvial Puerto Rosario • 587 kB • 269 click 9 octubre, 2026 PET Bar Terminal Fluvial Puerto Rosario • 367 kB • 206 click 9 octubre, 2026 PET - Anexo I – Plano de uso de superficies general • 962 kB • 119 click 9 octubre, 2026 PET - Anexo II – Plano de uso de superficies particular • 789 kB • 119 click 9 octubre, 2026 PET - Anexo III - Anteproyecto de referencia • 4 MB • 125 click 9 octubre, 2026 PET - Anexo IV - Instalaciones existentes • 5 MB • 123 click 9 octubre, 2026",
-      "url": "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3144",
+      "titulo": "Cierre de presentación de ofertas: 04 de diciembre de 2026 a las 10:00hs Apertura de ofertas: 04 de diciembre de 2026 a las 11 hs. en la Sala de Directorio de ENAPRO, Av. Belgrano 341 de Rosario. Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Circular sin consulta nro 3 - Licitación 03-2026 • 159 kB • 10 click 2 diciembre, 2026 Circular sin consulta nro 2 - Licitación 03-2026 • 117 kB • 57 click 25 noviembre, 2026 LP N3-2026. circular aclaratoria nº1 • 468 kB • 88 click 12 noviembre, 2026 PBCGyP Bar Terminal Fluvial Puerto Rosario • 587 kB • 282 click 9 octubre, 2026 PET Bar Terminal Fluvial Puerto Rosario • 367 kB • 219 click 9 octubre, 2026 PET - Anexo I – Plano de uso de superficies general • 962 kB • 121 click 9 octubre, 2026 PET - Anexo II – Plano de uso de superficies particular • 789 kB • 123 click 9 octubre, 2026 PET - Anexo III - Anteproyecto de referencia • 4 MB • 126 click 9 octubre, 2026 PET - Anexo IV - Instalaciones existentes • 5 MB • 125 click 9 octubre, 2026",
+      "url": "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3162",
       "urls_publicacion": [
         "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/",
-        "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3144"
+        "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3144",
+        "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3162"
       ],
       "pago": {
         "estado": "PENDIENTE",
@@ -2505,7 +1522,7 @@
       ],
       "id": "eab397143963fa5d8227f92fd35a4980b5a94f6fc017e4c6709f6e1f46008525",
       "primera_deteccion": "2026-11-26T17:09:15.119437-03:00",
-      "ultima_deteccion": "2026-12-02T05:42:56.711983-03:00",
+      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "eab397143963fa5d8227f92fd35a4980b5a94f6fc017e4c6709f6e1f46008525"
@@ -2514,16 +1531,20 @@
         {
           "id": "eab397143963fa5d8227f92fd35a4980b5a94f6fc017e4c6709f6e1f46008525",
           "numero_procedimiento": "3/2026",
-          "objeto": "Cierre de presentación de ofertas: 04 de diciembre de 2026 a las 10:00hs Apertura de ofertas: 04 de diciembre de 2026 a las 11 hs. en la Sala de Directorio de ENAPRO, Av. Belgrano 341 de Rosario. Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Circular sin consulta nro 2 - Licitación 03-2026 • 117 kB • 44 click 25 noviembre, 2026 LP N3-2026. circular aclaratoria nº1 • 468 kB • 80 click 12 noviembre, 2026 PBCGyP Bar Terminal Fluvial Puerto Rosario • 587 kB • 269 click 9 octubre, 2026 PET Bar Terminal Fluvial Puerto Rosario • 367 kB • 206 click 9 octubre, 2026 PET - Anexo I – Plano de uso de superficies general • 962 kB • 119 click 9 octubre, 2026 PET - Anexo II – Plano de uso de superficies particular • 789 kB • 119 click 9 octubre, 2026 PET - Anexo III - Anteproyecto de referencia • 4 MB • 125 click 9 octubre, 2026 PET - Anexo IV - Instalaciones existentes • 5 MB • 123 click 9 octubre, 2026",
+          "objeto": "Cierre de presentación de ofertas: 04 de diciembre de 2026 a las 10:00hs Apertura de ofertas: 04 de diciembre de 2026 a las 11 hs. en la Sala de Directorio de ENAPRO, Av. Belgrano 341 de Rosario. Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Circular sin consulta nro 3 - Licitación 03-2026 • 159 kB • 10 click 2 diciembre, 2026 Circular sin consulta nro 2 - Licitación 03-2026 • 117 kB • 57 click 25 noviembre, 2026 LP N3-2026. circular aclaratoria nº1 • 468 kB • 88 click 12 noviembre, 2026 PBCGyP Bar Terminal Fluvial Puerto Rosario • 587 kB • 282 click 9 octubre, 2026 PET Bar Terminal Fluvial Puerto Rosario • 367 kB • 219 click 9 octubre, 2026 PET - Anexo I – Plano de uso de superficies general • 962 kB • 121 click 9 octubre, 2026 PET - Anexo II – Plano de uso de superficies particular • 789 kB • 123 click 9 octubre, 2026 PET - Anexo III - Anteproyecto de referencia • 4 MB • 126 click 9 octubre, 2026 PET - Anexo IV - Instalaciones existentes • 5 MB • 125 click 9 octubre, 2026",
           "fecha_apertura": "2026-12-04",
           "fecha_limite_presentacion": "2026-12-04",
           "evento_publicado": null,
           "numero_convocatoria": null,
-          "url": "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3144",
+          "url": "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3162",
           "documentos": [
             {
               "titulo": "Documento",
               "url": "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3144"
+            },
+            {
+              "titulo": "Documento",
+              "url": "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3162"
             }
           ]
         }
@@ -2553,6 +1574,10 @@
         {
           "titulo": "CIRCULAR Nº2",
           "url": "https://venadotuerto.gob.ar/wp-content/uploads/2026/11/CIRCULAR-No-2_compressed.pdf"
+        },
+        {
+          "titulo": "CIRCULAR Nº3",
+          "url": "https://venadotuerto.gob.ar/wp-content/uploads/2026/12/LICITACION-PUBLICA-No-027_circular-n%C2%B03.pdf"
         }
       ],
       "enlace_pliego": "https://venadotuerto.gob.ar/wp-content/uploads/2026/11/Pliego-de-Condiciones-Licitacion-Publica-N%C2%B0-027-26.pdf",
@@ -2644,7 +1669,7 @@
       ],
       "id": "411c5221e51d86e264efc9f7db9dacc971dce1d44e4f4976c3535f1f05c3c9d9",
       "primera_deteccion": "2026-11-06T08:52:44.049074-03:00",
-      "ultima_deteccion": "2026-12-02T05:42:56.711983-03:00",
+      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "411c5221e51d86e264efc9f7db9dacc971dce1d44e4f4976c3535f1f05c3c9d9"
@@ -2675,11 +1700,16 @@
             {
               "titulo": "CIRCULAR Nº2",
               "url": "https://venadotuerto.gob.ar/wp-content/uploads/2026/11/CIRCULAR-No-2_compressed.pdf"
+            },
+            {
+              "titulo": "CIRCULAR Nº3",
+              "url": "https://venadotuerto.gob.ar/wp-content/uploads/2026/12/LICITACION-PUBLICA-No-027_circular-n%C2%B03.pdf"
             }
           ]
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -2810,7 +1840,7 @@
       ],
       "id": "acf7909ed028ea5e984c8a8d64810f6da3b4b73ac6f2a775fd23a997f852ae2a",
       "primera_deteccion": "2026-11-20T08:59:50.283797-03:00",
-      "ultima_deteccion": "2026-12-02T05:42:56.711983-03:00",
+      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "acf7909ed028ea5e984c8a8d64810f6da3b4b73ac6f2a775fd23a997f852ae2a"
@@ -3144,7 +2174,7 @@
       ],
       "id": "053677e4c64ac385df8057411117ede6e9d84417cab1b21bc28e0a575b777dee",
       "primera_deteccion": "2026-11-26T17:09:15.119437-03:00",
-      "ultima_deteccion": "2026-12-02T05:42:56.711983-03:00",
+      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "053677e4c64ac385df8057411117ede6e9d84417cab1b21bc28e0a575b777dee"
@@ -3298,7 +2328,7 @@
       ],
       "id": "0099dd82326ff35af76a79fd7b3b3c6add4ec3358add6b10e390abb82eaadc4d",
       "primera_deteccion": "2026-11-20T08:59:50.283797-03:00",
-      "ultima_deteccion": "2026-12-02T05:42:56.711983-03:00",
+      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "0099dd82326ff35af76a79fd7b3b3c6add4ec3358add6b10e390abb82eaadc4d"
@@ -3447,7 +2477,7 @@
       ],
       "id": "bc7c5a2c536a9e1d2c4d3e9faa3af456ded2d26eece6a46072cef31e92a4d221",
       "primera_deteccion": "2026-11-26T17:09:15.119437-03:00",
-      "ultima_deteccion": "2026-12-02T05:42:56.711983-03:00",
+      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "bc7c5a2c536a9e1d2c4d3e9faa3af456ded2d26eece6a46072cef31e92a4d221"
@@ -3479,7 +2509,6 @@
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -3748,7 +2777,7 @@
       ],
       "id": "71301981e086044d5497dc8677dc97302ea0c0dce2e0be3e8afc27a14c048453",
       "primera_deteccion": "2026-11-26T17:09:15.119437-03:00",
-      "ultima_deteccion": "2026-12-02T05:42:56.711983-03:00",
+      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "71301981e086044d5497dc8677dc97302ea0c0dce2e0be3e8afc27a14c048453"
@@ -3846,7 +2875,7 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Pliego de concesión Mangrullo • 523 kB • 311 click 19 octubre, 2026 ANEXO I • 2 MB • 184 click 19 octubre, 2026 Anexo II • 112 kB • 154 click 19 octubre, 2026 Anexo III • 174 kB • 173 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 165 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 165 click 19 octubre, 2026",
+      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Pliego de concesión Mangrullo • 523 kB • 316 click 19 octubre, 2026 ANEXO I • 2 MB • 186 click 19 octubre, 2026 Anexo II • 112 kB • 155 click 19 octubre, 2026 Anexo III • 174 kB • 176 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 167 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 166 click 19 octubre, 2026",
       "url": "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
       "urls_publicacion": [
         "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
@@ -3891,7 +2920,7 @@
       ],
       "id": "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99",
       "primera_deteccion": "2026-10-28T09:35:53.101913-03:00",
-      "ultima_deteccion": "2026-12-02T05:42:56.711983-03:00",
+      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99"
