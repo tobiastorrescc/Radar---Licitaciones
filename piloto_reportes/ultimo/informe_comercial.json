@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-03T10:16:26.414581-03:00",
-  "total": 16,
+  "fecha": "2026-12-04T16:48:01.815010-03:00",
+  "total": 22,
   "oportunidades": [
     {
       "detalle_completo": true,
@@ -101,7 +101,7 @@
       ],
       "id": "9be9d2e091c47261b34e4ce1e3420ff94d05df345af5aedc3a0dc89755f38f14",
       "primera_deteccion": "2026-11-27T16:59:41.068239-03:00",
-      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
+      "ultima_deteccion": "2026-12-04T16:48:01.815010-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "9be9d2e091c47261b34e4ce1e3420ff94d05df345af5aedc3a0dc89755f38f14"
@@ -129,6 +129,946 @@
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
       "limite_presentacion_comprobado": "2026-12-18T10:59:00-03:00"
+    },
+    {
+      "detalle_completo": true,
+      "documentos": [
+        {
+          "titulo": "Descargar PDF",
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2550.pdf"
+        }
+      ],
+      "enlace_pliego": null,
+      "evento_publicado": null,
+      "evidencia_url": "https://viale.gob.ar/wp-content/uploads/2026/12/2550.pdf",
+      "evidencias_campos": {
+        "fecha_limite_presentacion": {
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2550.pdf",
+          "texto": "09/12/2026 a las 10.00"
+        },
+        "fecha_publicacion": {
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2550.pdf",
+          "texto": "2026-12-04"
+        },
+        "modalidad_presentacion": {
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2550.pdf",
+          "texto": "                  Municipio de Viale                                                         COTEJO DE PRECIOS Nro.2550\n                               9 de Julio y Estrada\n                         C.P. : (3109) - Viale - E.Ríos\n                       Tel. : (0343) - 4920011-4920135\n                                                                                                     Para El :     09/12/2026 A Las 10.00 HS.\n                     IVA : Exento - CUIT : 30-99903611-9\n                      eMail : municipalidad@viale.gob.ar                              Objeto : ADQ. DE INSUMOS DE LIMPIEZA\n                           WEB : www.viale.gob.ar\n\n\n\n                                                                                                                 Viale 03 de diciembre de 2026\n                                 Señor/es : - - (0)\n                                Domicilio : -\n                                Localidad : (0000) - -\n\n                             Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : POR FAVOR, INCLUIR EN EL PRESUPUESTO EL COSTO DE ENVÍO DETALLADO O INTEGRADO EN EL\n    PRECIO FINAL\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                        Jefe de Compras\n Orden     Cantidad            Unidad          Descripción                                                                      P.Unitario       Precio Total\n\n   0        320,00                 L.            DESODORANTE PARA PISOS (LYSOFORM Y CITRONELA BLANCA)\n\n   1        380,00                 L.            LAVANDINA LIQUIDA\n\n   2         40,00                 L.            DETERGENTE\n\n   3         30,00                 L.            QUITA SARRO\n\n   4         10,00                 L.            LIMPIA VIDRIOS\n\n   5         35,00                 L.            JAVON LIQUIDO PARA MANOS\n\n   6         40,00                U.             TRAPOS DE PISO GRANDES\n\n   7         20,00                U.             REJILLAS MEDIANAS\n\n   8         10,00                 U             FRANELAS\n\n   9         40,00           ROLLOS              BOLSAS DE RESIDUOS 45X60 X 30U.\n\n   10        40,00         PAQUETES              BOLSAS DE CONSORCIO 80X100 X 10U.\n\n   11        10,00                U.             ESCOBILLON REFORZADO\n\n   12        10,00                U.             ESCOBILLAS PLASTICAS GRANDES\n\n   13        10,00                U.             ESCOBA DE PALMA\n\n   14        10,00                U.             PALOS PARA ESCOBA\n\n   15        5,00            BOLSON              ROLLO PAPEL HIGIENICO CHICOS X6U. DE 80M.\n\n   16        10,00           BOLSON              PAPEL HIGIENICO INDUSTRIAL\n\n   17        5,00            BOLSON              ROLLO DE COCINA X 3U.\n\n   18        60,00                U.             DESINFECTANTE AEROSOL\n\n   19        60,00                 U             INSECTICIDA AEROSOL\n\n   20        24,00                U.             LUSTRAMUEBLE AEROSOL\n\n   21        10,00                U.             GOMAS PARA PISO GRANDES\n\n   22        2,00                 U.             GOMA SECADOR DE VIDRIO\n\n   23        10,00             CAJAS             TOALLAS DE PAPEL PARA MANOS 20CMX24CM\n\n   24        20,00             PARES             GUANTES DE LATEX GRANDES\n\n   25        60,00                 L.            CERA LIQUIDA BLANCA\n\n   26        25,00                 L.            ALCOHOL LIQUIDO\n\f                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2550\n                               9 de Julio y Estrada\n                         C.P. : (3109) - Viale - E.Ríos\n                       Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     09/12/2026 A Las 10.00 HS.\n                     IVA : Exento - CUIT : 30-99903611-9\n                      eMail : municipalidad@viale.gob.ar                                               Objeto : ADQ. DE INSUMOS DE LIMPIEZA\n                           WEB : www.viale.gob.ar\n\n\n\n                                                                                                                                           Viale 03 de diciembre de 2026\n                                 Señor/es : - - (0)\n                                Domicilio : -\n                                Localidad : (0000) - -\n\n                             Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : POR FAVOR, INCLUIR EN EL PRESUPUESTO EL COSTO DE ENVÍO DETALLADO O INTEGRADO EN EL\n    PRECIO FINAL\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad           Unidad          Descripción                                                                                                P.Unitario       Precio Total\n   27        10,00                U.             ATOMIZADORES AMBAR\n\n                                                                                                                                                       TOTAL $\n\n        Duración de la Oferta :\n             CONDICIONES DE PAGO : - CONTADO :\n                                     - FINANCIADO :\n              PLAZO DE ENTREGA DE MATERIALES :\n                        IMPORTA LA SUMA DE PESOS :\n\n                                                     OBSERVACIONES :\n\n                                         LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 2 de 2\n\narielm_130092_pc-168-092\n                                                                                                                                                           Firma y Sello\n\f"
+        },
+        "numero_procedimiento": {
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2550.pdf",
+          "texto": "cotejo de precios 2550"
+        },
+        "tipo_procedimiento": {
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2550.pdf",
+          "texto": "cotejo de precios 2550"
+        }
+      },
+      "fecha_apertura": null,
+      "fecha_apertura_texto": null,
+      "fecha_limite_presentacion": "2026-12-09",
+      "fecha_limite_presentacion_texto": "09/12/2026 a las 10.00",
+      "fecha_publicacion": "2026-12-04",
+      "fecha_publicacion_texto": "2026-12-04",
+      "fuente": "https://viale.gob.ar/pliegos/",
+      "fuentes_observadas": [
+        "https://viale.gob.ar/pliegos/"
+      ],
+      "hora_apertura": null,
+      "hora_limite_presentacion": "10:00",
+      "localidad": "Viale",
+      "modalidad_presentacion": [
+        "PRESENCIAL"
+      ],
+      "numero_oficial_sin_interpretar": "2550",
+      "numero_procedimiento": "2550",
+      "objeto": "                  Municipio de Viale                                                         COTEJO DE PRECIOS Nro.2550\n                               9 de Julio y Estrada\n                         C.P. : (3109) - Viale - E.Ríos\n                       Tel. : (0343) - 4920011-4920135\n                                                                                                     Para El :     09/12/2026 A Las 10.00 HS.\n                     IVA : Exento - CUIT : 30-99903611-9\n                      eMail : municipalidad@viale.gob.ar                              Objeto : ADQ. DE INSUMOS DE LIMPIEZA\n                           WEB : www.viale.gob.ar\n\n\n\n                                                                                                                 Viale 03 de diciembre de 2026\n                                 Señor/es : - - (0)\n                                Domicilio : -\n                                Localidad : (0000) - -\n\n                             Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : POR FAVOR, INCLUIR EN EL PRESUPUESTO EL COSTO DE ENVÍO DETALLADO O INTEGRADO EN EL\n    PRECIO FINAL\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                        Jefe de Compras\n Orden     Cantidad            Unidad          Descripción                                                                      P.Unitario       Precio Total\n\n   0        320,00                 L.            DESODORANTE PARA PISOS (LYSOFORM Y CITRONELA BLANCA)\n\n   1        380,00                 L.            LAVANDINA LIQUIDA\n\n   2         40,00                 L.            DETERGENTE\n\n   3         30,00                 L.            QUITA SARRO\n\n   4         10,00                 L.            LIMPIA VIDRIOS\n\n   5         35,00                 L.            JAVON LIQUIDO PARA MANOS\n\n   6         40,00                U.             TRAPOS DE PISO GRANDES\n\n   7         20,00                U.             REJILLAS MEDIANAS\n\n   8         10,00                 U             FRANELAS\n\n   9         40,00           ROLLOS              BOLSAS DE RESIDUOS 45X60 X 30U.\n\n   10        40,00         PAQUETES              BOLSAS DE CONSORCIO 80X100 X 10U.\n\n   11        10,00                U.             ESCOBILLON REFORZADO\n\n   12        10,00                U.             ESCOBILLAS PLASTICAS GRANDES\n\n   13        10,00                U.             ESCOBA DE PALMA\n\n   14        10,00                U.             PALOS PARA ESCOBA\n\n   15        5,00            BOLSON              ROLLO PAPEL HIGIENICO CHICOS X6U. DE 80M.\n\n   16        10,00           BOLSON              PAPEL HIGIENICO INDUSTRIAL\n\n   17        5,00            BOLSON              ROLLO DE COCINA X 3U.\n\n   18        60,00                U.             DESINFECTANTE AEROSOL\n\n   19        60,00                 U             INSECTICIDA AEROSOL\n\n   20        24,00                U.             LUSTRAMUEBLE AEROSOL\n\n   21        10,00                U.             GOMAS PARA PISO GRANDES\n\n   22        2,00                 U.             GOMA SECADOR DE VIDRIO\n\n   23        10,00             CAJAS             TOALLAS DE PAPEL PARA MANOS 20CMX24CM\n\n   24        20,00             PARES             GUANTES DE LATEX GRANDES\n\n   25        60,00                 L.            CERA LIQUIDA BLANCA\n\n   26        25,00                 L.            ALCOHOL LIQUIDO\n\f                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2550\n                               9 de Julio y Estrada\n                         C.P. : (3109) - Viale - E.Ríos\n                       Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     09/12/2026 A Las 10.00 HS.\n                     IVA : Exento - CUIT : 30-99903611-9\n                      eMail : municipalidad@viale.gob.ar                                               Objeto : ADQ. DE INSUMOS DE LIMPIEZA\n                           WEB : www.viale.gob.ar\n\n\n\n                                                                                                                                           Viale 03 de diciembre de 2026\n                                 Señor/es : - - (0)\n                                Domicilio : -\n                                Localidad : (0000) - -\n\n                             Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : POR FAVOR, INCLUIR EN EL PRESUPUESTO EL COSTO DE ENVÍO DETALLADO O INTEGRADO EN EL\n    PRECIO FINAL\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad           Unidad          Descripción                                                                                                P.Unitario       Precio Total\n   27        10,00                U.             ATOMIZADORES AMBAR\n\n                                                                                                                                                       TOTAL $\n\n        Duración de la Oferta :\n             CONDICIONES DE PAGO : - CONTADO :\n                                     - FINANCIADO :\n              PLAZO DE ENTREGA DE MATERIALES :\n                        IMPORTA LA SUMA DE PESOS :\n\n                                                     OBSERVACIONES :\n\n                                         LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 2 de 2\n\narielm_130092_pc-168-092\n                                                                                                                                                           Firma y Sello\n\f",
+      "organismo": "Municipalidad de Viale",
+      "pago_evidencias": [
+        {
+          "acreditacion_inmediata_comprobada": false,
+          "anticipo_publicado": false,
+          "categoria": "CONTADO",
+          "cita": "CONDICIONES DE PAGO : - CONTADO : - FINANCIADO :",
+          "clausula": null,
+          "contado_mencionado": true,
+          "contra_entrega_mencionado": false,
+          "direccion": "NO_ESPECIFICADA",
+          "etiqueta": "Pago contado",
+          "facturacion_parcial": false,
+          "hitos_inicio": [],
+          "metodo_extraccion": "SECCION_DOCUMENTO",
+          "pagina": null,
+          "pagos_parciales": false,
+          "plazos_dias": [],
+          "prioritario": true,
+          "sha256": "816ce505f4f2028af58174e035e6420e2f027ca7b8a16800c0b7415e5058e2b6",
+          "unidades_dias": [],
+          "url_documento": "https://viale.gob.ar/wp-content/uploads/2026/12/2550.pdf",
+          "version_analizador": 15
+        }
+      ],
+      "presupuesto": null,
+      "procedimiento": "cotejo de precios 2550",
+      "provincia": "Entre Ríos",
+      "rango_evidencia": 3,
+      "registro_estructurado": true,
+      "requiere_revalidacion": false,
+      "situacion_publicada": null,
+      "tipo_procedimiento": "cotejo de precios",
+      "titulo": "Horario de atención de Lunes a Viernes: 6.30 hs a 12.00 hs Noticias Publicaciones Gobierno Autoridades Secretarías y Direcciones Secretaría de Gobierno Secretaría de Ingresos Públicos, Estadísticas y Modernización Subsecretaría de cultura y educación Secretaría de Desarrollo Social y Humano Subsecretaría de la mujer Subsecretaría de Obras Sanitarias Subsecretaría de Desarrollo Local y Productivo Dirección de Deportes HCD Autoridades HCD Transparente Comunicados Libro de Visitas Trámites y Servicios Atención Ciudadana Boletín Oficial Bromatologia Centro de Salud Compras Cuentas Claras Cultura y Educación Defensa Al Consumidor Emprendedurismo Expedientes Licencias de Conducir Punto Digital Recaudaciones Obras Sanitarias Subsecretaría de Servicios Públicos Sistema de ahorro previo para obras de infraestructura Ciudad Turismo Parque Industrial Recaudaciones Cotejo de Precios N° 2550 – Adquisición de Insumos de Limpieza 4 diciembre, 2026 | In Pliegos | By pliegos Descargar PDF Guía Telefónica y Servicios de la Ciudad Bomberos100 Policía101 Emergencias Médicas107 Mesa de Entrada PalacioInt. 101 Reclamos CentralInt. 111 Honorable Concejo Delib.Int. 113 Juzgado de FaltasInt. 142 Guardia UrbanaInt. 120 Centro de MonitoreoInt. 121 Centro Salud «R. Carrillo»Int. 119 Hogar «Madre Teresa»Int. 127 Sec. Desarrollo SocialInt. 129 Subsecretaría de la MujerInt. 130 ANAFInt. 131 Desarrollo Local y Prod.Int. 137 Defensa del ConsumidorInt. 136 Licencias de ConducirInt. 132 Cultura y EducaciónInt. 134 Dirección de DeportesInt. 135 Obras SanitariasInt. 141 Servicios PúblicosInt. 125 ComprasInt. 115 CatastroInt. 116 RecaudacionesInt. 117 Bromatología y AmbienteInt. 143 Obras Públicas (Tinglado)Int. 144 Guardias y Urgencias fuera de horario administrativo: Salud: 3434151615 Guardia Urbana/Monitoreo: 3434676828 Subsec. Mujer: 3434055981 ANAF: 3434524860 Licencias: 3434283457 Reclamos: 3434282868 Diseño y desarrollo por AV consultora + Minds",
+      "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2550.pdf",
+      "urls_publicacion": [
+        "https://viale.gob.ar/cotejo-de-precios-n-2550-adquisicion-de-insumos-de-limpieza/",
+        "https://viale.gob.ar/pliegos/",
+        "https://viale.gob.ar/wp-content/uploads/2026/12/2550.pdf"
+      ],
+      "pago": {
+        "estado": "VERIFICADO",
+        "clasificacion": "CONTADO",
+        "etiqueta": "Pago contado",
+        "plazos_dias": [],
+        "hitos_inicio": [],
+        "unidades_dias": [],
+        "direccion": "NO_ESPECIFICADA",
+        "documento_respaldo": "https://viale.gob.ar/wp-content/uploads/2026/12/2550.pdf",
+        "documentos_respaldo": [
+          "https://viale.gob.ar/wp-content/uploads/2026/12/2550.pdf"
+        ],
+        "evidencias": [
+          {
+            "acreditacion_inmediata_comprobada": false,
+            "anticipo_publicado": false,
+            "categoria": "CONTADO",
+            "cita": "CONDICIONES DE PAGO : - CONTADO : - FINANCIADO :",
+            "clausula": null,
+            "contado_mencionado": true,
+            "contra_entrega_mencionado": false,
+            "direccion": "NO_ESPECIFICADA",
+            "etiqueta": "Pago contado",
+            "facturacion_parcial": false,
+            "hitos_inicio": [],
+            "metodo_extraccion": "SECCION_DOCUMENTO",
+            "pagina": null,
+            "pagos_parciales": false,
+            "plazos_dias": [],
+            "prioritario": true,
+            "sha256": "816ce505f4f2028af58174e035e6420e2f027ca7b8a16800c0b7415e5058e2b6",
+            "unidades_dias": [],
+            "url_documento": "https://viale.gob.ar/wp-content/uploads/2026/12/2550.pdf",
+            "version_analizador": 15
+          }
+        ],
+        "prioritario": true,
+        "motivo": null
+      },
+      "condiciones_pago": "Pago contado",
+      "enlace_condiciones_pago": "https://viale.gob.ar/wp-content/uploads/2026/12/2550.pdf",
+      "pago_prioritario": true,
+      "desierta": false,
+      "fracasada": false,
+      "segundo_llamado": false,
+      "reapertura": false,
+      "llamado_especial": false,
+      "procedimiento_canonico": "cotejo de precios VIALE-2550",
+      "convocatoria": "1",
+      "clasificacion_registro": "PROCEDIMIENTO",
+      "fecha_hora_apertura": null,
+      "vigencia": "ABIERTA",
+      "fecha_hora_limite_presentacion": "2026-12-09T10:00:00-03:00",
+      "fecha_referencia_vencimiento": "2026-12-09",
+      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
+      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
+      "antiguedad_publicacion": "DESCONOCIDA",
+      "estimacion_comercial": null,
+      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
+      "campos_desconocidos": [
+        "presupuesto",
+        "fecha_apertura",
+        "enlace_pliego"
+      ],
+      "id": "2d31a7f67dc880c236f3376107445b7041e03bd138a9edb7dd26f7fed3455104",
+      "primera_deteccion": "2026-12-04T16:48:01.815010-03:00",
+      "ultima_deteccion": "2026-12-04T16:48:01.815010-03:00",
+      "observada_esta_corrida": true,
+      "ids_historial": [
+        "2d31a7f67dc880c236f3376107445b7041e03bd138a9edb7dd26f7fed3455104"
+      ],
+      "variantes_historial": [
+        {
+          "id": "2d31a7f67dc880c236f3376107445b7041e03bd138a9edb7dd26f7fed3455104",
+          "numero_procedimiento": "2550",
+          "objeto": "                  Municipio de Viale                                                         COTEJO DE PRECIOS Nro.2550\n                               9 de Julio y Estrada\n                         C.P. : (3109) - Viale - E.Ríos\n                       Tel. : (0343) - 4920011-4920135\n                                                                                                     Para El :     09/12/2026 A Las 10.00 HS.\n                     IVA : Exento - CUIT : 30-99903611-9\n                      eMail : municipalidad@viale.gob.ar                              Objeto : ADQ. DE INSUMOS DE LIMPIEZA\n                           WEB : www.viale.gob.ar\n\n\n\n                                                                                                                 Viale 03 de diciembre de 2026\n                                 Señor/es : - - (0)\n                                Domicilio : -\n                                Localidad : (0000) - -\n\n                             Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : POR FAVOR, INCLUIR EN EL PRESUPUESTO EL COSTO DE ENVÍO DETALLADO O INTEGRADO EN EL\n    PRECIO FINAL\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                        Jefe de Compras\n Orden     Cantidad            Unidad          Descripción                                                                      P.Unitario       Precio Total\n\n   0        320,00                 L.            DESODORANTE PARA PISOS (LYSOFORM Y CITRONELA BLANCA)\n\n   1        380,00                 L.            LAVANDINA LIQUIDA\n\n   2         40,00                 L.            DETERGENTE\n\n   3         30,00                 L.            QUITA SARRO\n\n   4         10,00                 L.            LIMPIA VIDRIOS\n\n   5         35,00                 L.            JAVON LIQUIDO PARA MANOS\n\n   6         40,00                U.             TRAPOS DE PISO GRANDES\n\n   7         20,00                U.             REJILLAS MEDIANAS\n\n   8         10,00                 U             FRANELAS\n\n   9         40,00           ROLLOS              BOLSAS DE RESIDUOS 45X60 X 30U.\n\n   10        40,00         PAQUETES              BOLSAS DE CONSORCIO 80X100 X 10U.\n\n   11        10,00                U.             ESCOBILLON REFORZADO\n\n   12        10,00                U.             ESCOBILLAS PLASTICAS GRANDES\n\n   13        10,00                U.             ESCOBA DE PALMA\n\n   14        10,00                U.             PALOS PARA ESCOBA\n\n   15        5,00            BOLSON              ROLLO PAPEL HIGIENICO CHICOS X6U. DE 80M.\n\n   16        10,00           BOLSON              PAPEL HIGIENICO INDUSTRIAL\n\n   17        5,00            BOLSON              ROLLO DE COCINA X 3U.\n\n   18        60,00                U.             DESINFECTANTE AEROSOL\n\n   19        60,00                 U             INSECTICIDA AEROSOL\n\n   20        24,00                U.             LUSTRAMUEBLE AEROSOL\n\n   21        10,00                U.             GOMAS PARA PISO GRANDES\n\n   22        2,00                 U.             GOMA SECADOR DE VIDRIO\n\n   23        10,00             CAJAS             TOALLAS DE PAPEL PARA MANOS 20CMX24CM\n\n   24        20,00             PARES             GUANTES DE LATEX GRANDES\n\n   25        60,00                 L.            CERA LIQUIDA BLANCA\n\n   26        25,00                 L.            ALCOHOL LIQUIDO\n\f                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2550\n                               9 de Julio y Estrada\n                         C.P. : (3109) - Viale - E.Ríos\n                       Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     09/12/2026 A Las 10.00 HS.\n                     IVA : Exento - CUIT : 30-99903611-9\n                      eMail : municipalidad@viale.gob.ar                                               Objeto : ADQ. DE INSUMOS DE LIMPIEZA\n                           WEB : www.viale.gob.ar\n\n\n\n                                                                                                                                           Viale 03 de diciembre de 2026\n                                 Señor/es : - - (0)\n                                Domicilio : -\n                                Localidad : (0000) - -\n\n                             Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : POR FAVOR, INCLUIR EN EL PRESUPUESTO EL COSTO DE ENVÍO DETALLADO O INTEGRADO EN EL\n    PRECIO FINAL\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad           Unidad          Descripción                                                                                                P.Unitario       Precio Total\n   27        10,00                U.             ATOMIZADORES AMBAR\n\n                                                                                                                                                       TOTAL $\n\n        Duración de la Oferta :\n             CONDICIONES DE PAGO : - CONTADO :\n                                     - FINANCIADO :\n              PLAZO DE ENTREGA DE MATERIALES :\n                        IMPORTA LA SUMA DE PESOS :\n\n                                                     OBSERVACIONES :\n\n                                         LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 2 de 2\n\narielm_130092_pc-168-092\n                                                                                                                                                           Firma y Sello\n\f",
+          "fecha_apertura": null,
+          "fecha_limite_presentacion": "2026-12-09",
+          "evento_publicado": null,
+          "numero_convocatoria": null,
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2550.pdf",
+          "documentos": [
+            {
+              "titulo": "Descargar PDF",
+              "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2550.pdf"
+            }
+          ]
+        }
+      ],
+      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "NUEVO_CONFIRMADO",
+      "estado_comercial": "VIGENTE_VERIFICADA",
+      "presentacion_verificada": true,
+      "motivo_comercial": "Plazo de presentación explícito y no vencido",
+      "limite_presentacion_comprobado": "2026-12-09T10:00:00-03:00"
+    },
+    {
+      "detalle_completo": true,
+      "documentos": [
+        {
+          "titulo": "Descargar PDF",
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2551.pdf"
+        }
+      ],
+      "enlace_pliego": null,
+      "evento_publicado": null,
+      "evidencia_url": "https://viale.gob.ar/wp-content/uploads/2026/12/2551.pdf",
+      "evidencias_campos": {
+        "fecha_limite_presentacion": {
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2551.pdf",
+          "texto": "09/12/2026 a las 11.00"
+        },
+        "fecha_publicacion": {
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2551.pdf",
+          "texto": "2026-12-04"
+        },
+        "modalidad_presentacion": {
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2551.pdf",
+          "texto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2551\n                              9 de Julio y Estrada\n                        C.P. : (3109) - Viale - E.Ríos\n                      Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     09/12/2026 A Las 11.00 HS.\n                    IVA : Exento - CUIT : 30-99903611-9\n                     eMail : municipalidad@viale.gob.ar                                                         Objeto : ADQ. DE GAS OIL G3\n                          WEB : www.viale.gob.ar\n\n\n\n                                                                                                                                           Viale 04 de diciembre de 2026\n                                Señor/es : - - (0)\n                               Domicilio : -\n                               Localidad : (0000) - -\n\n                                                Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : -\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad          Unidad          Descripción                                                                                                 P.Unitario       Precio Total\n\n   0        4500,00               L.            GAS OIL GRADO 3\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                    OBSERVACIONES :\n\n                                        LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f"
+        },
+        "numero_procedimiento": {
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2551.pdf",
+          "texto": "cotejo de precios 2551"
+        },
+        "tipo_procedimiento": {
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2551.pdf",
+          "texto": "cotejo de precios 2551"
+        }
+      },
+      "fecha_apertura": null,
+      "fecha_apertura_texto": null,
+      "fecha_limite_presentacion": "2026-12-09",
+      "fecha_limite_presentacion_texto": "09/12/2026 a las 11.00",
+      "fecha_publicacion": "2026-12-04",
+      "fecha_publicacion_texto": "2026-12-04",
+      "fuente": "https://viale.gob.ar/pliegos/",
+      "fuentes_observadas": [
+        "https://viale.gob.ar/pliegos/"
+      ],
+      "hora_apertura": null,
+      "hora_limite_presentacion": "11:00",
+      "localidad": "Viale",
+      "modalidad_presentacion": [
+        "PRESENCIAL"
+      ],
+      "numero_oficial_sin_interpretar": "2551",
+      "numero_procedimiento": "2551",
+      "objeto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2551\n                              9 de Julio y Estrada\n                        C.P. : (3109) - Viale - E.Ríos\n                      Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     09/12/2026 A Las 11.00 HS.\n                    IVA : Exento - CUIT : 30-99903611-9\n                     eMail : municipalidad@viale.gob.ar                                                         Objeto : ADQ. DE GAS OIL G3\n                          WEB : www.viale.gob.ar\n\n\n\n                                                                                                                                           Viale 04 de diciembre de 2026\n                                Señor/es : - - (0)\n                               Domicilio : -\n                               Localidad : (0000) - -\n\n                                                Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : -\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad          Unidad          Descripción                                                                                                 P.Unitario       Precio Total\n\n   0        4500,00               L.            GAS OIL GRADO 3\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                    OBSERVACIONES :\n\n                                        LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f",
+      "organismo": "Municipalidad de Viale",
+      "pago_evidencias": [
+        {
+          "acreditacion_inmediata_comprobada": false,
+          "anticipo_publicado": false,
+          "categoria": "CONTADO",
+          "cita": "CONDICIONES DE PAGO : - CONTADO : - FINANCIADO :",
+          "clausula": null,
+          "contado_mencionado": true,
+          "contra_entrega_mencionado": false,
+          "direccion": "NO_ESPECIFICADA",
+          "etiqueta": "Pago contado",
+          "facturacion_parcial": false,
+          "hitos_inicio": [],
+          "metodo_extraccion": "SECCION_DOCUMENTO",
+          "pagina": null,
+          "pagos_parciales": false,
+          "plazos_dias": [],
+          "prioritario": true,
+          "sha256": "a0fb25abeb74c01c2bd852d66b4f1edde47defa9135aecbbec43b7cc6c2de984",
+          "unidades_dias": [],
+          "url_documento": "https://viale.gob.ar/wp-content/uploads/2026/12/2551.pdf",
+          "version_analizador": 15
+        }
+      ],
+      "presupuesto": null,
+      "procedimiento": "cotejo de precios 2551",
+      "provincia": "Entre Ríos",
+      "rango_evidencia": 3,
+      "registro_estructurado": true,
+      "requiere_revalidacion": false,
+      "situacion_publicada": null,
+      "tipo_procedimiento": "cotejo de precios",
+      "titulo": "Horario de atención de Lunes a Viernes: 6.30 hs a 12.00 hs Noticias Publicaciones Gobierno Autoridades Secretarías y Direcciones Secretaría de Gobierno Secretaría de Ingresos Públicos, Estadísticas y Modernización Subsecretaría de cultura y educación Secretaría de Desarrollo Social y Humano Subsecretaría de la mujer Subsecretaría de Obras Sanitarias Subsecretaría de Desarrollo Local y Productivo Dirección de Deportes HCD Autoridades HCD Transparente Comunicados Libro de Visitas Trámites y Servicios Atención Ciudadana Boletín Oficial Bromatologia Centro de Salud Compras Cuentas Claras Cultura y Educación Defensa Al Consumidor Emprendedurismo Expedientes Licencias de Conducir Punto Digital Recaudaciones Obras Sanitarias Subsecretaría de Servicios Públicos Sistema de ahorro previo para obras de infraestructura Ciudad Turismo Parque Industrial Recaudaciones Cotejo de Precios N° 2551 – Adquisición de Gas Oil G3 4 diciembre, 2026 | In Pliegos | By pliegos Descargar PDF Guía Telefónica y Servicios de la Ciudad Bomberos100 Policía101 Emergencias Médicas107 Mesa de Entrada PalacioInt. 101 Reclamos CentralInt. 111 Honorable Concejo Delib.Int. 113 Juzgado de FaltasInt. 142 Guardia UrbanaInt. 120 Centro de MonitoreoInt. 121 Centro Salud «R. Carrillo»Int. 119 Hogar «Madre Teresa»Int. 127 Sec. Desarrollo SocialInt. 129 Subsecretaría de la MujerInt. 130 ANAFInt. 131 Desarrollo Local y Prod.Int. 137 Defensa del ConsumidorInt. 136 Licencias de ConducirInt. 132 Cultura y EducaciónInt. 134 Dirección de DeportesInt. 135 Obras SanitariasInt. 141 Servicios PúblicosInt. 125 ComprasInt. 115 CatastroInt. 116 RecaudacionesInt. 117 Bromatología y AmbienteInt. 143 Obras Públicas (Tinglado)Int. 144 Guardias y Urgencias fuera de horario administrativo: Salud: 3434151615 Guardia Urbana/Monitoreo: 3434676828 Subsec. Mujer: 3434055981 ANAF: 3434524860 Licencias: 3434283457 Reclamos: 3434282868 Diseño y desarrollo por AV consultora + Minds",
+      "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2551.pdf",
+      "urls_publicacion": [
+        "https://viale.gob.ar/cotejo-de-precios-n-2551-adquisicion-de-gas-oil-g3/",
+        "https://viale.gob.ar/pliegos/",
+        "https://viale.gob.ar/wp-content/uploads/2026/12/2551.pdf"
+      ],
+      "pago": {
+        "estado": "VERIFICADO",
+        "clasificacion": "CONTADO",
+        "etiqueta": "Pago contado",
+        "plazos_dias": [],
+        "hitos_inicio": [],
+        "unidades_dias": [],
+        "direccion": "NO_ESPECIFICADA",
+        "documento_respaldo": "https://viale.gob.ar/wp-content/uploads/2026/12/2551.pdf",
+        "documentos_respaldo": [
+          "https://viale.gob.ar/wp-content/uploads/2026/12/2551.pdf"
+        ],
+        "evidencias": [
+          {
+            "acreditacion_inmediata_comprobada": false,
+            "anticipo_publicado": false,
+            "categoria": "CONTADO",
+            "cita": "CONDICIONES DE PAGO : - CONTADO : - FINANCIADO :",
+            "clausula": null,
+            "contado_mencionado": true,
+            "contra_entrega_mencionado": false,
+            "direccion": "NO_ESPECIFICADA",
+            "etiqueta": "Pago contado",
+            "facturacion_parcial": false,
+            "hitos_inicio": [],
+            "metodo_extraccion": "SECCION_DOCUMENTO",
+            "pagina": null,
+            "pagos_parciales": false,
+            "plazos_dias": [],
+            "prioritario": true,
+            "sha256": "a0fb25abeb74c01c2bd852d66b4f1edde47defa9135aecbbec43b7cc6c2de984",
+            "unidades_dias": [],
+            "url_documento": "https://viale.gob.ar/wp-content/uploads/2026/12/2551.pdf",
+            "version_analizador": 15
+          }
+        ],
+        "prioritario": true,
+        "motivo": null
+      },
+      "condiciones_pago": "Pago contado",
+      "enlace_condiciones_pago": "https://viale.gob.ar/wp-content/uploads/2026/12/2551.pdf",
+      "pago_prioritario": true,
+      "desierta": false,
+      "fracasada": false,
+      "segundo_llamado": false,
+      "reapertura": false,
+      "llamado_especial": false,
+      "procedimiento_canonico": "cotejo de precios VIALE-2551",
+      "convocatoria": "1",
+      "clasificacion_registro": "PROCEDIMIENTO",
+      "fecha_hora_apertura": null,
+      "vigencia": "ABIERTA",
+      "fecha_hora_limite_presentacion": "2026-12-09T11:00:00-03:00",
+      "fecha_referencia_vencimiento": "2026-12-09",
+      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
+      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
+      "antiguedad_publicacion": "DESCONOCIDA",
+      "estimacion_comercial": null,
+      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
+      "campos_desconocidos": [
+        "presupuesto",
+        "fecha_apertura",
+        "enlace_pliego"
+      ],
+      "id": "7b9ccaf1a5a654ed3582f27c3be74dd44b10e4da96aeef57d7d370f399ce2b3a",
+      "primera_deteccion": "2026-12-04T16:48:01.815010-03:00",
+      "ultima_deteccion": "2026-12-04T16:48:01.815010-03:00",
+      "observada_esta_corrida": true,
+      "ids_historial": [
+        "7b9ccaf1a5a654ed3582f27c3be74dd44b10e4da96aeef57d7d370f399ce2b3a"
+      ],
+      "variantes_historial": [
+        {
+          "id": "7b9ccaf1a5a654ed3582f27c3be74dd44b10e4da96aeef57d7d370f399ce2b3a",
+          "numero_procedimiento": "2551",
+          "objeto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2551\n                              9 de Julio y Estrada\n                        C.P. : (3109) - Viale - E.Ríos\n                      Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     09/12/2026 A Las 11.00 HS.\n                    IVA : Exento - CUIT : 30-99903611-9\n                     eMail : municipalidad@viale.gob.ar                                                         Objeto : ADQ. DE GAS OIL G3\n                          WEB : www.viale.gob.ar\n\n\n\n                                                                                                                                           Viale 04 de diciembre de 2026\n                                Señor/es : - - (0)\n                               Domicilio : -\n                               Localidad : (0000) - -\n\n                                                Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : -\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad          Unidad          Descripción                                                                                                 P.Unitario       Precio Total\n\n   0        4500,00               L.            GAS OIL GRADO 3\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                    OBSERVACIONES :\n\n                                        LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f",
+          "fecha_apertura": null,
+          "fecha_limite_presentacion": "2026-12-09",
+          "evento_publicado": null,
+          "numero_convocatoria": null,
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2551.pdf",
+          "documentos": [
+            {
+              "titulo": "Descargar PDF",
+              "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2551.pdf"
+            }
+          ]
+        }
+      ],
+      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "NUEVO_CONFIRMADO",
+      "estado_comercial": "VIGENTE_VERIFICADA",
+      "presentacion_verificada": true,
+      "motivo_comercial": "Plazo de presentación explícito y no vencido",
+      "limite_presentacion_comprobado": "2026-12-09T11:00:00-03:00"
+    },
+    {
+      "detalle_completo": true,
+      "documentos": [
+        {
+          "titulo": "Descargar PDF",
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2552.pdf"
+        }
+      ],
+      "enlace_pliego": null,
+      "evento_publicado": null,
+      "evidencia_url": "https://viale.gob.ar/wp-content/uploads/2026/12/2552.pdf",
+      "evidencias_campos": {
+        "fecha_limite_presentacion": {
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2552.pdf",
+          "texto": "10/12/2026 a las 10.00"
+        },
+        "fecha_publicacion": {
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2552.pdf",
+          "texto": "2026-12-04"
+        },
+        "modalidad_presentacion": {
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2552.pdf",
+          "texto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2552\n                              9 de Julio y Estrada\n                        C.P. : (3109) - Viale - E.Ríos\n                      Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     10/12/2026 A Las 10.00 HS.\n                    IVA : Exento - CUIT : 30-99903611-9\n                     eMail : municipalidad@viale.gob.ar                                            Objeto : ADQUISICION DE PIEDRA BASALTICA\n                          WEB : www.viale.gob.ar\n\n\n\n                                                                                                                                           Viale 04 de diciembre de 2026\n                                Señor/es : - - (0)\n                               Domicilio : -\n                               Localidad : (0000) - -\n\n                                                Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : -\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad          Unidad          Descripción                                                                                                 P.Unitario       Precio Total\n\n   0        300,00               TN             PIEDRA BASALTICA\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                    OBSERVACIONES :\n\n                                        LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f"
+        },
+        "numero_procedimiento": {
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2552.pdf",
+          "texto": "cotejo de precios 2552"
+        },
+        "tipo_procedimiento": {
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2552.pdf",
+          "texto": "cotejo de precios 2552"
+        }
+      },
+      "fecha_apertura": null,
+      "fecha_apertura_texto": null,
+      "fecha_limite_presentacion": "2026-12-10",
+      "fecha_limite_presentacion_texto": "10/12/2026 a las 10.00",
+      "fecha_publicacion": "2026-12-04",
+      "fecha_publicacion_texto": "2026-12-04",
+      "fuente": "https://viale.gob.ar/pliegos/",
+      "fuentes_observadas": [
+        "https://viale.gob.ar/pliegos/"
+      ],
+      "hora_apertura": null,
+      "hora_limite_presentacion": "10:00",
+      "localidad": "Viale",
+      "modalidad_presentacion": [
+        "PRESENCIAL"
+      ],
+      "numero_oficial_sin_interpretar": "2552",
+      "numero_procedimiento": "2552",
+      "objeto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2552\n                              9 de Julio y Estrada\n                        C.P. : (3109) - Viale - E.Ríos\n                      Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     10/12/2026 A Las 10.00 HS.\n                    IVA : Exento - CUIT : 30-99903611-9\n                     eMail : municipalidad@viale.gob.ar                                            Objeto : ADQUISICION DE PIEDRA BASALTICA\n                          WEB : www.viale.gob.ar\n\n\n\n                                                                                                                                           Viale 04 de diciembre de 2026\n                                Señor/es : - - (0)\n                               Domicilio : -\n                               Localidad : (0000) - -\n\n                                                Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : -\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad          Unidad          Descripción                                                                                                 P.Unitario       Precio Total\n\n   0        300,00               TN             PIEDRA BASALTICA\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                    OBSERVACIONES :\n\n                                        LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f",
+      "organismo": "Municipalidad de Viale",
+      "pago_evidencias": [
+        {
+          "acreditacion_inmediata_comprobada": false,
+          "anticipo_publicado": false,
+          "categoria": "CONTADO",
+          "cita": "CONDICIONES DE PAGO : - CONTADO : - FINANCIADO :",
+          "clausula": null,
+          "contado_mencionado": true,
+          "contra_entrega_mencionado": false,
+          "direccion": "NO_ESPECIFICADA",
+          "etiqueta": "Pago contado",
+          "facturacion_parcial": false,
+          "hitos_inicio": [],
+          "metodo_extraccion": "SECCION_DOCUMENTO",
+          "pagina": null,
+          "pagos_parciales": false,
+          "plazos_dias": [],
+          "prioritario": true,
+          "sha256": "f73ba446639a8d84b597c08127a045d25e36c577d967f3814ffa5d9d0c99042d",
+          "unidades_dias": [],
+          "url_documento": "https://viale.gob.ar/wp-content/uploads/2026/12/2552.pdf",
+          "version_analizador": 15
+        }
+      ],
+      "presupuesto": null,
+      "procedimiento": "cotejo de precios 2552",
+      "provincia": "Entre Ríos",
+      "rango_evidencia": 3,
+      "registro_estructurado": true,
+      "requiere_revalidacion": false,
+      "situacion_publicada": null,
+      "tipo_procedimiento": "cotejo de precios",
+      "titulo": "Horario de atención de Lunes a Viernes: 6.30 hs a 12.00 hs Noticias Publicaciones Gobierno Autoridades Secretarías y Direcciones Secretaría de Gobierno Secretaría de Ingresos Públicos, Estadísticas y Modernización Subsecretaría de cultura y educación Secretaría de Desarrollo Social y Humano Subsecretaría de la mujer Subsecretaría de Obras Sanitarias Subsecretaría de Desarrollo Local y Productivo Dirección de Deportes HCD Autoridades HCD Transparente Comunicados Libro de Visitas Trámites y Servicios Atención Ciudadana Boletín Oficial Bromatologia Centro de Salud Compras Cuentas Claras Cultura y Educación Defensa Al Consumidor Emprendedurismo Expedientes Licencias de Conducir Punto Digital Recaudaciones Obras Sanitarias Subsecretaría de Servicios Públicos Sistema de ahorro previo para obras de infraestructura Ciudad Turismo Parque Industrial Recaudaciones Cotejo de Precios N° 2552 – Adquisición de Piedra Basaltica 4 diciembre, 2026 | In Pliegos | By pliegos Descargar PDF Guía Telefónica y Servicios de la Ciudad Bomberos100 Policía101 Emergencias Médicas107 Mesa de Entrada PalacioInt. 101 Reclamos CentralInt. 111 Honorable Concejo Delib.Int. 113 Juzgado de FaltasInt. 142 Guardia UrbanaInt. 120 Centro de MonitoreoInt. 121 Centro Salud «R. Carrillo»Int. 119 Hogar «Madre Teresa»Int. 127 Sec. Desarrollo SocialInt. 129 Subsecretaría de la MujerInt. 130 ANAFInt. 131 Desarrollo Local y Prod.Int. 137 Defensa del ConsumidorInt. 136 Licencias de ConducirInt. 132 Cultura y EducaciónInt. 134 Dirección de DeportesInt. 135 Obras SanitariasInt. 141 Servicios PúblicosInt. 125 ComprasInt. 115 CatastroInt. 116 RecaudacionesInt. 117 Bromatología y AmbienteInt. 143 Obras Públicas (Tinglado)Int. 144 Guardias y Urgencias fuera de horario administrativo: Salud: 3434151615 Guardia Urbana/Monitoreo: 3434676828 Subsec. Mujer: 3434055981 ANAF: 3434524860 Licencias: 3434283457 Reclamos: 3434282868 Diseño y desarrollo por AV consultora + Minds",
+      "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2552.pdf",
+      "urls_publicacion": [
+        "https://viale.gob.ar/cotejo-de-precios-n-2552-adquisicion-de-piedra-basaltica/",
+        "https://viale.gob.ar/pliegos/",
+        "https://viale.gob.ar/wp-content/uploads/2026/12/2552.pdf"
+      ],
+      "pago": {
+        "estado": "VERIFICADO",
+        "clasificacion": "CONTADO",
+        "etiqueta": "Pago contado",
+        "plazos_dias": [],
+        "hitos_inicio": [],
+        "unidades_dias": [],
+        "direccion": "NO_ESPECIFICADA",
+        "documento_respaldo": "https://viale.gob.ar/wp-content/uploads/2026/12/2552.pdf",
+        "documentos_respaldo": [
+          "https://viale.gob.ar/wp-content/uploads/2026/12/2552.pdf"
+        ],
+        "evidencias": [
+          {
+            "acreditacion_inmediata_comprobada": false,
+            "anticipo_publicado": false,
+            "categoria": "CONTADO",
+            "cita": "CONDICIONES DE PAGO : - CONTADO : - FINANCIADO :",
+            "clausula": null,
+            "contado_mencionado": true,
+            "contra_entrega_mencionado": false,
+            "direccion": "NO_ESPECIFICADA",
+            "etiqueta": "Pago contado",
+            "facturacion_parcial": false,
+            "hitos_inicio": [],
+            "metodo_extraccion": "SECCION_DOCUMENTO",
+            "pagina": null,
+            "pagos_parciales": false,
+            "plazos_dias": [],
+            "prioritario": true,
+            "sha256": "f73ba446639a8d84b597c08127a045d25e36c577d967f3814ffa5d9d0c99042d",
+            "unidades_dias": [],
+            "url_documento": "https://viale.gob.ar/wp-content/uploads/2026/12/2552.pdf",
+            "version_analizador": 15
+          }
+        ],
+        "prioritario": true,
+        "motivo": null
+      },
+      "condiciones_pago": "Pago contado",
+      "enlace_condiciones_pago": "https://viale.gob.ar/wp-content/uploads/2026/12/2552.pdf",
+      "pago_prioritario": true,
+      "desierta": false,
+      "fracasada": false,
+      "segundo_llamado": false,
+      "reapertura": false,
+      "llamado_especial": false,
+      "procedimiento_canonico": "cotejo de precios VIALE-2552",
+      "convocatoria": "1",
+      "clasificacion_registro": "PROCEDIMIENTO",
+      "fecha_hora_apertura": null,
+      "vigencia": "ABIERTA",
+      "fecha_hora_limite_presentacion": "2026-12-10T10:00:00-03:00",
+      "fecha_referencia_vencimiento": "2026-12-10",
+      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
+      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
+      "antiguedad_publicacion": "DESCONOCIDA",
+      "estimacion_comercial": null,
+      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
+      "campos_desconocidos": [
+        "presupuesto",
+        "fecha_apertura",
+        "enlace_pliego"
+      ],
+      "id": "768f37bb3f4ac260e5fe8afaac70016be492e12822b37f2621457f25cb5f9c30",
+      "primera_deteccion": "2026-12-04T16:48:01.815010-03:00",
+      "ultima_deteccion": "2026-12-04T16:48:01.815010-03:00",
+      "observada_esta_corrida": true,
+      "ids_historial": [
+        "768f37bb3f4ac260e5fe8afaac70016be492e12822b37f2621457f25cb5f9c30"
+      ],
+      "variantes_historial": [
+        {
+          "id": "768f37bb3f4ac260e5fe8afaac70016be492e12822b37f2621457f25cb5f9c30",
+          "numero_procedimiento": "2552",
+          "objeto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2552\n                              9 de Julio y Estrada\n                        C.P. : (3109) - Viale - E.Ríos\n                      Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     10/12/2026 A Las 10.00 HS.\n                    IVA : Exento - CUIT : 30-99903611-9\n                     eMail : municipalidad@viale.gob.ar                                            Objeto : ADQUISICION DE PIEDRA BASALTICA\n                          WEB : www.viale.gob.ar\n\n\n\n                                                                                                                                           Viale 04 de diciembre de 2026\n                                Señor/es : - - (0)\n                               Domicilio : -\n                               Localidad : (0000) - -\n\n                                                Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : -\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad          Unidad          Descripción                                                                                                 P.Unitario       Precio Total\n\n   0        300,00               TN             PIEDRA BASALTICA\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                    OBSERVACIONES :\n\n                                        LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f",
+          "fecha_apertura": null,
+          "fecha_limite_presentacion": "2026-12-10",
+          "evento_publicado": null,
+          "numero_convocatoria": null,
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2552.pdf",
+          "documentos": [
+            {
+              "titulo": "Descargar PDF",
+              "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2552.pdf"
+            }
+          ]
+        }
+      ],
+      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "NUEVO_CONFIRMADO",
+      "estado_comercial": "VIGENTE_VERIFICADA",
+      "presentacion_verificada": true,
+      "motivo_comercial": "Plazo de presentación explícito y no vencido",
+      "limite_presentacion_comprobado": "2026-12-10T10:00:00-03:00"
+    },
+    {
+      "detalle_completo": true,
+      "documentos": [
+        {
+          "titulo": "Descargar PDF",
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2553.pdf"
+        }
+      ],
+      "enlace_pliego": null,
+      "evento_publicado": null,
+      "evidencia_url": "https://viale.gob.ar/wp-content/uploads/2026/12/2553.pdf",
+      "evidencias_campos": {
+        "fecha_limite_presentacion": {
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2553.pdf",
+          "texto": "10/12/2026 a las 11.00"
+        },
+        "fecha_publicacion": {
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2553.pdf",
+          "texto": "2026-12-04"
+        },
+        "modalidad_presentacion": {
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2553.pdf",
+          "texto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2553\n                              9 de Julio y Estrada\n                        C.P. : (3109) - Viale - E.Ríos\n                      Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     10/12/2026 A Las 11.00 HS.\n                    IVA : Exento - CUIT : 30-99903611-9\n                     eMail : municipalidad@viale.gob.ar                                                     Objeto : TRANSPORTE DE ARIDOS\n                          WEB : www.viale.gob.ar\n\n\n\n                                                                                                                                           Viale 04 de diciembre de 2026\n                                Señor/es : - - (0)\n                               Domicilio : -\n                               Localidad : (0000) - -\n\n                                                Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : -\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad          Unidad          Descripción                                                                                                 P.Unitario       Precio Total\n\n   0        500,00               TN             FLETES DE ARIDOS DESDE CURUZA CUATIA A VIALE\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                    OBSERVACIONES :\n\n                                        LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f"
+        },
+        "numero_procedimiento": {
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2553.pdf",
+          "texto": "cotejo de precios 2553"
+        },
+        "tipo_procedimiento": {
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2553.pdf",
+          "texto": "cotejo de precios 2553"
+        }
+      },
+      "fecha_apertura": null,
+      "fecha_apertura_texto": null,
+      "fecha_limite_presentacion": "2026-12-10",
+      "fecha_limite_presentacion_texto": "10/12/2026 a las 11.00",
+      "fecha_publicacion": "2026-12-04",
+      "fecha_publicacion_texto": "2026-12-04",
+      "fuente": "https://viale.gob.ar/pliegos/",
+      "fuentes_observadas": [
+        "https://viale.gob.ar/pliegos/"
+      ],
+      "hora_apertura": null,
+      "hora_limite_presentacion": "11:00",
+      "localidad": "Viale",
+      "modalidad_presentacion": [
+        "PRESENCIAL"
+      ],
+      "numero_oficial_sin_interpretar": "2553",
+      "numero_procedimiento": "2553",
+      "objeto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2553\n                              9 de Julio y Estrada\n                        C.P. : (3109) - Viale - E.Ríos\n                      Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     10/12/2026 A Las 11.00 HS.\n                    IVA : Exento - CUIT : 30-99903611-9\n                     eMail : municipalidad@viale.gob.ar                                                     Objeto : TRANSPORTE DE ARIDOS\n                          WEB : www.viale.gob.ar\n\n\n\n                                                                                                                                           Viale 04 de diciembre de 2026\n                                Señor/es : - - (0)\n                               Domicilio : -\n                               Localidad : (0000) - -\n\n                                                Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : -\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad          Unidad          Descripción                                                                                                 P.Unitario       Precio Total\n\n   0        500,00               TN             FLETES DE ARIDOS DESDE CURUZA CUATIA A VIALE\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                    OBSERVACIONES :\n\n                                        LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f",
+      "organismo": "Municipalidad de Viale",
+      "pago_evidencias": [
+        {
+          "acreditacion_inmediata_comprobada": false,
+          "anticipo_publicado": false,
+          "categoria": "CONTADO",
+          "cita": "CONDICIONES DE PAGO : - CONTADO : - FINANCIADO :",
+          "clausula": null,
+          "contado_mencionado": true,
+          "contra_entrega_mencionado": false,
+          "direccion": "NO_ESPECIFICADA",
+          "etiqueta": "Pago contado",
+          "facturacion_parcial": false,
+          "hitos_inicio": [],
+          "metodo_extraccion": "SECCION_DOCUMENTO",
+          "pagina": null,
+          "pagos_parciales": false,
+          "plazos_dias": [],
+          "prioritario": true,
+          "sha256": "6d098acc43e445c3a71aed3221e973bf3f577fa5526c908e946d754f8884cc3e",
+          "unidades_dias": [],
+          "url_documento": "https://viale.gob.ar/wp-content/uploads/2026/12/2553.pdf",
+          "version_analizador": 15
+        }
+      ],
+      "presupuesto": null,
+      "procedimiento": "cotejo de precios 2553",
+      "provincia": "Entre Ríos",
+      "rango_evidencia": 3,
+      "registro_estructurado": true,
+      "requiere_revalidacion": false,
+      "situacion_publicada": null,
+      "tipo_procedimiento": "cotejo de precios",
+      "titulo": "Horario de atención de Lunes a Viernes: 6.30 hs a 12.00 hs Noticias Publicaciones Gobierno Autoridades Secretarías y Direcciones Secretaría de Gobierno Secretaría de Ingresos Públicos, Estadísticas y Modernización Subsecretaría de cultura y educación Secretaría de Desarrollo Social y Humano Subsecretaría de la mujer Subsecretaría de Obras Sanitarias Subsecretaría de Desarrollo Local y Productivo Dirección de Deportes HCD Autoridades HCD Transparente Comunicados Libro de Visitas Trámites y Servicios Atención Ciudadana Boletín Oficial Bromatologia Centro de Salud Compras Cuentas Claras Cultura y Educación Defensa Al Consumidor Emprendedurismo Expedientes Licencias de Conducir Punto Digital Recaudaciones Obras Sanitarias Subsecretaría de Servicios Públicos Sistema de ahorro previo para obras de infraestructura Ciudad Turismo Parque Industrial Recaudaciones Cotejo de Precios N° 2553 – Transporte de Aridos 4 diciembre, 2026 | In Pliegos | By pliegos Descargar PDF Guía Telefónica y Servicios de la Ciudad Bomberos100 Policía101 Emergencias Médicas107 Mesa de Entrada PalacioInt. 101 Reclamos CentralInt. 111 Honorable Concejo Delib.Int. 113 Juzgado de FaltasInt. 142 Guardia UrbanaInt. 120 Centro de MonitoreoInt. 121 Centro Salud «R. Carrillo»Int. 119 Hogar «Madre Teresa»Int. 127 Sec. Desarrollo SocialInt. 129 Subsecretaría de la MujerInt. 130 ANAFInt. 131 Desarrollo Local y Prod.Int. 137 Defensa del ConsumidorInt. 136 Licencias de ConducirInt. 132 Cultura y EducaciónInt. 134 Dirección de DeportesInt. 135 Obras SanitariasInt. 141 Servicios PúblicosInt. 125 ComprasInt. 115 CatastroInt. 116 RecaudacionesInt. 117 Bromatología y AmbienteInt. 143 Obras Públicas (Tinglado)Int. 144 Guardias y Urgencias fuera de horario administrativo: Salud: 3434151615 Guardia Urbana/Monitoreo: 3434676828 Subsec. Mujer: 3434055981 ANAF: 3434524860 Licencias: 3434283457 Reclamos: 3434282868 Diseño y desarrollo por AV consultora + Minds",
+      "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2553.pdf",
+      "urls_publicacion": [
+        "https://viale.gob.ar/cotejo-de-precios-n-2553-transporte-de-aridos/",
+        "https://viale.gob.ar/pliegos/",
+        "https://viale.gob.ar/wp-content/uploads/2026/12/2553.pdf"
+      ],
+      "pago": {
+        "estado": "VERIFICADO",
+        "clasificacion": "CONTADO",
+        "etiqueta": "Pago contado",
+        "plazos_dias": [],
+        "hitos_inicio": [],
+        "unidades_dias": [],
+        "direccion": "NO_ESPECIFICADA",
+        "documento_respaldo": "https://viale.gob.ar/wp-content/uploads/2026/12/2553.pdf",
+        "documentos_respaldo": [
+          "https://viale.gob.ar/wp-content/uploads/2026/12/2553.pdf"
+        ],
+        "evidencias": [
+          {
+            "acreditacion_inmediata_comprobada": false,
+            "anticipo_publicado": false,
+            "categoria": "CONTADO",
+            "cita": "CONDICIONES DE PAGO : - CONTADO : - FINANCIADO :",
+            "clausula": null,
+            "contado_mencionado": true,
+            "contra_entrega_mencionado": false,
+            "direccion": "NO_ESPECIFICADA",
+            "etiqueta": "Pago contado",
+            "facturacion_parcial": false,
+            "hitos_inicio": [],
+            "metodo_extraccion": "SECCION_DOCUMENTO",
+            "pagina": null,
+            "pagos_parciales": false,
+            "plazos_dias": [],
+            "prioritario": true,
+            "sha256": "6d098acc43e445c3a71aed3221e973bf3f577fa5526c908e946d754f8884cc3e",
+            "unidades_dias": [],
+            "url_documento": "https://viale.gob.ar/wp-content/uploads/2026/12/2553.pdf",
+            "version_analizador": 15
+          }
+        ],
+        "prioritario": true,
+        "motivo": null
+      },
+      "condiciones_pago": "Pago contado",
+      "enlace_condiciones_pago": "https://viale.gob.ar/wp-content/uploads/2026/12/2553.pdf",
+      "pago_prioritario": true,
+      "desierta": false,
+      "fracasada": false,
+      "segundo_llamado": false,
+      "reapertura": false,
+      "llamado_especial": false,
+      "procedimiento_canonico": "cotejo de precios VIALE-2553",
+      "convocatoria": "1",
+      "clasificacion_registro": "PROCEDIMIENTO",
+      "fecha_hora_apertura": null,
+      "vigencia": "ABIERTA",
+      "fecha_hora_limite_presentacion": "2026-12-10T11:00:00-03:00",
+      "fecha_referencia_vencimiento": "2026-12-10",
+      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
+      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
+      "antiguedad_publicacion": "DESCONOCIDA",
+      "estimacion_comercial": null,
+      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
+      "campos_desconocidos": [
+        "presupuesto",
+        "fecha_apertura",
+        "enlace_pliego"
+      ],
+      "id": "cd2a9ca3646ea7281fbcb08626392c2cf74348db8f3aed7c72f6200008d17348",
+      "primera_deteccion": "2026-12-04T16:48:01.815010-03:00",
+      "ultima_deteccion": "2026-12-04T16:48:01.815010-03:00",
+      "observada_esta_corrida": true,
+      "ids_historial": [
+        "cd2a9ca3646ea7281fbcb08626392c2cf74348db8f3aed7c72f6200008d17348"
+      ],
+      "variantes_historial": [
+        {
+          "id": "cd2a9ca3646ea7281fbcb08626392c2cf74348db8f3aed7c72f6200008d17348",
+          "numero_procedimiento": "2553",
+          "objeto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2553\n                              9 de Julio y Estrada\n                        C.P. : (3109) - Viale - E.Ríos\n                      Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     10/12/2026 A Las 11.00 HS.\n                    IVA : Exento - CUIT : 30-99903611-9\n                     eMail : municipalidad@viale.gob.ar                                                     Objeto : TRANSPORTE DE ARIDOS\n                          WEB : www.viale.gob.ar\n\n\n\n                                                                                                                                           Viale 04 de diciembre de 2026\n                                Señor/es : - - (0)\n                               Domicilio : -\n                               Localidad : (0000) - -\n\n                                                Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : -\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad          Unidad          Descripción                                                                                                 P.Unitario       Precio Total\n\n   0        500,00               TN             FLETES DE ARIDOS DESDE CURUZA CUATIA A VIALE\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                    OBSERVACIONES :\n\n                                        LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f",
+          "fecha_apertura": null,
+          "fecha_limite_presentacion": "2026-12-10",
+          "evento_publicado": null,
+          "numero_convocatoria": null,
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2553.pdf",
+          "documentos": [
+            {
+              "titulo": "Descargar PDF",
+              "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2553.pdf"
+            }
+          ]
+        }
+      ],
+      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "NUEVO_CONFIRMADO",
+      "estado_comercial": "VIGENTE_VERIFICADA",
+      "presentacion_verificada": true,
+      "motivo_comercial": "Plazo de presentación explícito y no vencido",
+      "limite_presentacion_comprobado": "2026-12-10T11:00:00-03:00"
+    },
+    {
+      "detalle_completo": true,
+      "documentos": [
+        {
+          "titulo": "Descargar PDF",
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2554.pdf"
+        }
+      ],
+      "enlace_pliego": null,
+      "evento_publicado": null,
+      "evidencia_url": "https://viale.gob.ar/wp-content/uploads/2026/12/2554.pdf",
+      "evidencias_campos": {
+        "fecha_limite_presentacion": {
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2554.pdf",
+          "texto": "11/12/2026 a las 10.00"
+        },
+        "fecha_publicacion": {
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2554.pdf",
+          "texto": "2026-12-04"
+        },
+        "modalidad_presentacion": {
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2554.pdf",
+          "texto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2554\n                               9 de Julio y Estrada\n                         C.P. : (3109) - Viale - E.Ríos\n                       Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     11/12/2026 A Las 10.00 HS.\n                     IVA : Exento - CUIT : 30-99903611-9\n                      eMail : municipalidad@viale.gob.ar                     Objeto : REPARACION INTEGRAL DE CHAPA Y PINTURA CHEVROLET S10\n                           WEB : www.viale.gob.ar\n                                                                                                        (NBV659)\n\n                                                                                                                                           Viale 04 de diciembre de 2026\n                                 Señor/es : - - (0)\n                                Domicilio : -\n                                Localidad : (0000) - -\n\n                                                 Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : -\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad           Unidad          Descripción                                                                                                P.Unitario       Precio Total\n\n   0          1,00                U.             REPARACION Y ACONDICIONAMIOENTODE SECTORES DETERIORADOS\n                                                 DE LA CARROCERIA, TRATAMIENTO DE POSIBLES FOCOS DE\n                                                 CORROSION, RECUPERACION DE SUPERFICIES, PREPARACION Y\n                                                 APLICACION DE PINTURA, ASI COMO TAMBIEN EL\n                                                 REACONDICIONAMIENTOS DE LAS PARTES INTERIORES\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                     OBSERVACIONES :\n\n                                         LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f"
+        },
+        "numero_procedimiento": {
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2554.pdf",
+          "texto": "cotejo de precios 2554"
+        },
+        "tipo_procedimiento": {
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2554.pdf",
+          "texto": "cotejo de precios 2554"
+        }
+      },
+      "fecha_apertura": null,
+      "fecha_apertura_texto": null,
+      "fecha_limite_presentacion": "2026-12-11",
+      "fecha_limite_presentacion_texto": "11/12/2026 a las 10.00",
+      "fecha_publicacion": "2026-12-04",
+      "fecha_publicacion_texto": "2026-12-04",
+      "fuente": "https://viale.gob.ar/pliegos/",
+      "fuentes_observadas": [
+        "https://viale.gob.ar/pliegos/"
+      ],
+      "hora_apertura": null,
+      "hora_limite_presentacion": "10:00",
+      "localidad": "Viale",
+      "modalidad_presentacion": [
+        "PRESENCIAL"
+      ],
+      "numero_oficial_sin_interpretar": "2554",
+      "numero_procedimiento": "2554",
+      "objeto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2554\n                               9 de Julio y Estrada\n                         C.P. : (3109) - Viale - E.Ríos\n                       Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     11/12/2026 A Las 10.00 HS.\n                     IVA : Exento - CUIT : 30-99903611-9\n                      eMail : municipalidad@viale.gob.ar                     Objeto : REPARACION INTEGRAL DE CHAPA Y PINTURA CHEVROLET S10\n                           WEB : www.viale.gob.ar\n                                                                                                        (NBV659)\n\n                                                                                                                                           Viale 04 de diciembre de 2026\n                                 Señor/es : - - (0)\n                                Domicilio : -\n                                Localidad : (0000) - -\n\n                                                 Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : -\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad           Unidad          Descripción                                                                                                P.Unitario       Precio Total\n\n   0          1,00                U.             REPARACION Y ACONDICIONAMIOENTODE SECTORES DETERIORADOS\n                                                 DE LA CARROCERIA, TRATAMIENTO DE POSIBLES FOCOS DE\n                                                 CORROSION, RECUPERACION DE SUPERFICIES, PREPARACION Y\n                                                 APLICACION DE PINTURA, ASI COMO TAMBIEN EL\n                                                 REACONDICIONAMIENTOS DE LAS PARTES INTERIORES\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                     OBSERVACIONES :\n\n                                         LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f",
+      "organismo": "Municipalidad de Viale",
+      "pago_evidencias": [
+        {
+          "acreditacion_inmediata_comprobada": false,
+          "anticipo_publicado": false,
+          "categoria": "CONTADO",
+          "cita": "CONDICIONES DE PAGO : - CONTADO : - FINANCIADO :",
+          "clausula": null,
+          "contado_mencionado": true,
+          "contra_entrega_mencionado": false,
+          "direccion": "NO_ESPECIFICADA",
+          "etiqueta": "Pago contado",
+          "facturacion_parcial": false,
+          "hitos_inicio": [],
+          "metodo_extraccion": "SECCION_DOCUMENTO",
+          "pagina": null,
+          "pagos_parciales": false,
+          "plazos_dias": [],
+          "prioritario": true,
+          "sha256": "46b33dd16061801bcacad9f1f4fa8a96064880e3cf372887d057856bb559e743",
+          "unidades_dias": [],
+          "url_documento": "https://viale.gob.ar/wp-content/uploads/2026/12/2554.pdf",
+          "version_analizador": 15
+        }
+      ],
+      "presupuesto": null,
+      "procedimiento": "cotejo de precios 2554",
+      "provincia": "Entre Ríos",
+      "rango_evidencia": 3,
+      "registro_estructurado": true,
+      "requiere_revalidacion": false,
+      "situacion_publicada": null,
+      "tipo_procedimiento": "cotejo de precios",
+      "titulo": "Horario de atención de Lunes a Viernes: 6.30 hs a 12.00 hs Noticias Publicaciones Gobierno Autoridades Secretarías y Direcciones Secretaría de Gobierno Secretaría de Ingresos Públicos, Estadísticas y Modernización Subsecretaría de cultura y educación Secretaría de Desarrollo Social y Humano Subsecretaría de la mujer Subsecretaría de Obras Sanitarias Subsecretaría de Desarrollo Local y Productivo Dirección de Deportes HCD Autoridades HCD Transparente Comunicados Libro de Visitas Trámites y Servicios Atención Ciudadana Boletín Oficial Bromatologia Centro de Salud Compras Cuentas Claras Cultura y Educación Defensa Al Consumidor Emprendedurismo Expedientes Licencias de Conducir Punto Digital Recaudaciones Obras Sanitarias Subsecretaría de Servicios Públicos Sistema de ahorro previo para obras de infraestructura Ciudad Turismo Parque Industrial Recaudaciones Cotejo de Precios N° 2554 – Reparacion Integral de Chapa y Pintura Chevrolet S10 (NBV659) 4 diciembre, 2026 | In Pliegos | By pliegos Descargar PDF Guía Telefónica y Servicios de la Ciudad Bomberos100 Policía101 Emergencias Médicas107 Mesa de Entrada PalacioInt. 101 Reclamos CentralInt. 111 Honorable Concejo Delib.Int. 113 Juzgado de FaltasInt. 142 Guardia UrbanaInt. 120 Centro de MonitoreoInt. 121 Centro Salud «R. Carrillo»Int. 119 Hogar «Madre Teresa»Int. 127 Sec. Desarrollo SocialInt. 129 Subsecretaría de la MujerInt. 130 ANAFInt. 131 Desarrollo Local y Prod.Int. 137 Defensa del ConsumidorInt. 136 Licencias de ConducirInt. 132 Cultura y EducaciónInt. 134 Dirección de DeportesInt. 135 Obras SanitariasInt. 141 Servicios PúblicosInt. 125 ComprasInt. 115 CatastroInt. 116 RecaudacionesInt. 117 Bromatología y AmbienteInt. 143 Obras Públicas (Tinglado)Int. 144 Guardias y Urgencias fuera de horario administrativo: Salud: 3434151615 Guardia Urbana/Monitoreo: 3434676828 Subsec. Mujer: 3434055981 ANAF: 3434524860 Licencias: 3434283457 Reclamos: 3434282868 Diseño y desarrollo por AV consultora + Minds",
+      "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2554.pdf",
+      "urls_publicacion": [
+        "https://viale.gob.ar/cotejo-de-precios-n-2554-reparacion-integral-de-chapa-y-pintura-chevrolet-s10-nbv659/",
+        "https://viale.gob.ar/pliegos/",
+        "https://viale.gob.ar/wp-content/uploads/2026/12/2554.pdf"
+      ],
+      "pago": {
+        "estado": "VERIFICADO",
+        "clasificacion": "CONTADO",
+        "etiqueta": "Pago contado",
+        "plazos_dias": [],
+        "hitos_inicio": [],
+        "unidades_dias": [],
+        "direccion": "NO_ESPECIFICADA",
+        "documento_respaldo": "https://viale.gob.ar/wp-content/uploads/2026/12/2554.pdf",
+        "documentos_respaldo": [
+          "https://viale.gob.ar/wp-content/uploads/2026/12/2554.pdf"
+        ],
+        "evidencias": [
+          {
+            "acreditacion_inmediata_comprobada": false,
+            "anticipo_publicado": false,
+            "categoria": "CONTADO",
+            "cita": "CONDICIONES DE PAGO : - CONTADO : - FINANCIADO :",
+            "clausula": null,
+            "contado_mencionado": true,
+            "contra_entrega_mencionado": false,
+            "direccion": "NO_ESPECIFICADA",
+            "etiqueta": "Pago contado",
+            "facturacion_parcial": false,
+            "hitos_inicio": [],
+            "metodo_extraccion": "SECCION_DOCUMENTO",
+            "pagina": null,
+            "pagos_parciales": false,
+            "plazos_dias": [],
+            "prioritario": true,
+            "sha256": "46b33dd16061801bcacad9f1f4fa8a96064880e3cf372887d057856bb559e743",
+            "unidades_dias": [],
+            "url_documento": "https://viale.gob.ar/wp-content/uploads/2026/12/2554.pdf",
+            "version_analizador": 15
+          }
+        ],
+        "prioritario": true,
+        "motivo": null
+      },
+      "condiciones_pago": "Pago contado",
+      "enlace_condiciones_pago": "https://viale.gob.ar/wp-content/uploads/2026/12/2554.pdf",
+      "pago_prioritario": true,
+      "desierta": false,
+      "fracasada": false,
+      "segundo_llamado": false,
+      "reapertura": false,
+      "llamado_especial": false,
+      "procedimiento_canonico": "cotejo de precios VIALE-2554",
+      "convocatoria": "1",
+      "clasificacion_registro": "PROCEDIMIENTO",
+      "fecha_hora_apertura": null,
+      "vigencia": "ABIERTA",
+      "fecha_hora_limite_presentacion": "2026-12-11T10:00:00-03:00",
+      "fecha_referencia_vencimiento": "2026-12-11",
+      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
+      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
+      "antiguedad_publicacion": "DESCONOCIDA",
+      "estimacion_comercial": null,
+      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
+      "campos_desconocidos": [
+        "presupuesto",
+        "fecha_apertura",
+        "enlace_pliego"
+      ],
+      "id": "ad043ed8c265052c0f4c8bbe3e9ea52e9e191785c87f9287d77ac3ce1351d47b",
+      "primera_deteccion": "2026-12-04T16:48:01.815010-03:00",
+      "ultima_deteccion": "2026-12-04T16:48:01.815010-03:00",
+      "observada_esta_corrida": true,
+      "ids_historial": [
+        "ad043ed8c265052c0f4c8bbe3e9ea52e9e191785c87f9287d77ac3ce1351d47b"
+      ],
+      "variantes_historial": [
+        {
+          "id": "ad043ed8c265052c0f4c8bbe3e9ea52e9e191785c87f9287d77ac3ce1351d47b",
+          "numero_procedimiento": "2554",
+          "objeto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2554\n                               9 de Julio y Estrada\n                         C.P. : (3109) - Viale - E.Ríos\n                       Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     11/12/2026 A Las 10.00 HS.\n                     IVA : Exento - CUIT : 30-99903611-9\n                      eMail : municipalidad@viale.gob.ar                     Objeto : REPARACION INTEGRAL DE CHAPA Y PINTURA CHEVROLET S10\n                           WEB : www.viale.gob.ar\n                                                                                                        (NBV659)\n\n                                                                                                                                           Viale 04 de diciembre de 2026\n                                 Señor/es : - - (0)\n                                Domicilio : -\n                                Localidad : (0000) - -\n\n                                                 Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : -\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad           Unidad          Descripción                                                                                                P.Unitario       Precio Total\n\n   0          1,00                U.             REPARACION Y ACONDICIONAMIOENTODE SECTORES DETERIORADOS\n                                                 DE LA CARROCERIA, TRATAMIENTO DE POSIBLES FOCOS DE\n                                                 CORROSION, RECUPERACION DE SUPERFICIES, PREPARACION Y\n                                                 APLICACION DE PINTURA, ASI COMO TAMBIEN EL\n                                                 REACONDICIONAMIENTOS DE LAS PARTES INTERIORES\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                     OBSERVACIONES :\n\n                                         LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f",
+          "fecha_apertura": null,
+          "fecha_limite_presentacion": "2026-12-11",
+          "evento_publicado": null,
+          "numero_convocatoria": null,
+          "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2554.pdf",
+          "documentos": [
+            {
+              "titulo": "Descargar PDF",
+              "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2554.pdf"
+            }
+          ]
+        }
+      ],
+      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "NUEVO_CONFIRMADO",
+      "estado_comercial": "VIGENTE_VERIFICADA",
+      "presentacion_verificada": true,
+      "motivo_comercial": "Plazo de presentación explícito y no vencido",
+      "limite_presentacion_comprobado": "2026-12-11T10:00:00-03:00"
     },
     {
       "detalle_completo": true,
@@ -348,7 +1288,7 @@
       ],
       "id": "34d565f0222b37d67653f09c8db30b5945b36b2027ec19a665bd9d9bc76acfba",
       "primera_deteccion": "2026-11-24T18:10:31.411068-03:00",
-      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
+      "ultima_deteccion": "2026-12-04T16:48:01.815010-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "34d565f0222b37d67653f09c8db30b5945b36b2027ec19a665bd9d9bc76acfba"
@@ -487,84 +1427,70 @@
     },
     {
       "detalle_completo": true,
-      "documentos": [
-        {
-          "titulo": "Descargar",
-          "url": "https://alvear.gob.ar/archivos/501_1795021250_PLIEGOBASESYCONDICIONES6-2026GENERAL.pdf"
-        },
-        {
-          "titulo": "Descargar",
-          "url": "https://alvear.gob.ar/archivos/501_1795112671_PLIEGODEESPECIFICACIONESTECNICASLIC6-2026_comprimido1.pdf"
-        }
-      ],
-      "enlace_pliego": "https://alvear.gob.ar/archivos/501_1795021250_PLIEGOBASESYCONDICIONES6-2026GENERAL.pdf",
+      "documentos": [],
+      "enlace_pliego": null,
       "evento_publicado": null,
-      "evidencia_url": "https://alvear.gob.ar/index.php?pagina=licitaciones&id=501",
+      "evidencia_url": "https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/",
       "evidencias_campos": {
         "fecha_apertura": {
-          "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&id=501",
-          "texto": "viernes 4 de diciembre de 2026 a las 9:00 hs. en sede municipal en calle buenos aires 1877"
+          "url": "https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/",
+          "texto": "15/01/2027 – 11hs. acto de "
         },
         "fecha_limite_presentacion": {
-          "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&id=501",
-          "texto": "4/12/2026 en sobre cerrado entregar personalmente en mesa de entrada en calle pellegrini 2"
+          "url": "https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/",
+          "texto": "15/01/2027 11 hs. oficina 248 maipu 1065 rosario, santa fe. en el sobre debera figurar num"
         },
-        "modalidad_presentacion": {
-          "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&id=501",
-          "texto": "Volver al listado LICITACIÓN PÚBLICA N° 06/2026 18/11/2026 LICITACIÓN PÚBLICA N° 06/2026 OBRA: “OBRA DE CIRCULACIÓN INTERNA CAMPUS ASTENGO” PRESUPUESTO OFICIAL: $443.532.400 Valor del pliego: $70.200 Garantía de la oferta: $ 4.435.324 Recepción de sobres: 4/12/2026 En sobre cerrado entregar personalmente en Mesa de Entrada en calle Pellegrini 2064 hasta las 8:30 hs. Del día 4 de Diciembre de 2026. Apertura de ofertas: Viernes 4 de Diciembre de 2026 a las 9:00 hs. En sede Municipal en calle Buenos Aires 1877 Alvear. Informes: Secretaría de Planificación Urbana Por Correo: • planeamiento@alvear.gob.ar Por Teléfono: • 341 - 3177621 - Sec. de Planificación Urbana • 341 - 3 581298 - Área de Compras • 341- 4922109 – Conmutador Archivos PLIEGO DE BASES Y CONDICIONES LIC 6-2026 PDF Ver Descargar PLIEGO ESPECIFICACIONES TECNICAS - LIC 5 PDF Ver Descargar"
+        "fecha_publicacion": {
+          "url": "https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/",
+          "texto": "2026-12-01"
         },
         "numero_procedimiento": {
-          "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&id=501",
+          "url": "https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/",
           "texto": "licitacion publica 6/2026"
         },
         "presupuesto": {
-          "texto": "presupuesto oficial: $443.532.400",
-          "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&id=501"
+          "texto": "presupuesto oficial: $ 351.683.231,71",
+          "url": "https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/"
         },
         "tipo_procedimiento": {
-          "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&id=501",
+          "url": "https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/",
           "texto": "licitacion publica 6/2026"
         }
       },
-      "fecha_apertura": "2026-12-04",
+      "fecha_apertura": "2027-01-15",
       "fecha_apertura_texto": null,
-      "fecha_limite_presentacion": "2026-12-04",
-      "fecha_publicacion": null,
-      "fecha_publicacion_texto": null,
-      "fuente": "https://alvear.gob.ar/index.php?anio=2025&pagina=licitaciones",
+      "fecha_limite_presentacion": "2027-01-15",
+      "fecha_publicacion": "2026-12-01",
+      "fecha_publicacion_texto": "2026-12-01",
+      "fuente": "https://unr.edu.ar/obras-publicas/",
       "fuentes_observadas": [
-        "https://alvear.gob.ar/index.php?anio=2025&pagina=licitaciones"
+        "https://unr.edu.ar/obras-publicas/"
       ],
-      "hora_apertura": "09:00",
+      "hora_apertura": null,
       "hora_limite_presentacion": null,
-      "localidad": "Alvear",
-      "modalidad_presentacion": [
-        "PRESENCIAL"
-      ],
+      "identidad_ambito": "https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/",
+      "localidad": "Rosario",
+      "modalidad_presentacion": [],
       "numero_procedimiento": "6/2026",
-      "objeto": "Volver al listado LICITACIÓN PÚBLICA N° 06/2026 18/11/2026 LICITACIÓN PÚBLICA N° 06/2026 OBRA: “OBRA DE CIRCULACIÓN INTERNA CAMPUS ASTENGO” PRESUPUESTO OFICIAL: $443.532.400 Valor del pliego: $70.200 Garantía de la oferta: $ 4.435.324 Recepción de sobres: 4/12/2026 En sobre cerrado entregar personalmente en Mesa de Entrada en calle Pellegrini 2064 hasta las 8:30 hs. Del día 4 de Diciembre de 2026. Apertura de ofertas: Viernes 4 de Diciembre de 2026 a las 9:00 hs. En sede Municipal en calle Buenos Aires 1877 Alvear. Informes: Secretaría de Planificación Urbana Por Correo: • planeamiento@alvear.gob.ar Por Teléfono: • 341 - 3177621 - Sec. de Planificación Urbana • 341 - 3 581298 - Área de Compras • 341- 4922109 – Conmutador Archivos PLIEGO DE BASES Y CONDICIONES LIC 6-2026 PDF Ver Descargar PLIEGO ESPECIFICACIONES TECNICAS - LIC 5 PDF Ver Descargar",
-      "organismo": "Municipalidad de Alvear",
+      "objeto": "1 diciembre, 2026 Obra Pública Plaza de la Memoria – Facultad de Psicología – Área CUR. La Universidad Nacional de Rosario convoca a participar de la Licitación Pública N.º 6/2026, destinada a la ejecución de la obra “Plaza de la Memoria – Facultad de Psicología – Área CUR.”, en el marco de las acciones orientadas al fortalecimiento de la infraestructura universitaria y a la mejora de las condiciones de estudio y permanencia de la comunidad estudiantil. A continuación, se detallan las condiciones y especificaciones del llamado, así como los plazos, requisitos y procedimientos para la presentación de ofertas: PRESUPUESTO OFICIAL: $ 351.683.231,71 GARANTIA DE OFERTA: $ 3.516.832,32 PRINCIPALES REQUISITOS CALIFICATORIOS: Capacidad Requerida en el Registro de Constructores y Firmas Consultoras de Obras Consultoras: $ 527.524.847,57 PRESENTACIÓN DE OFERTAS: 15/01/2027 11 hs. Oficina 248 Maipú 1065 Rosario, Santa Fe. En el sobre deberá figurar número de expediente, tipo y numero de contratación, así como también fecha y horario de apertura. Las mismas serán recibidas hasta la hora fijada para la apertura. El oferente deberá remitir la póliza original de mantenimiento de oferta en formato digital, con firma certificada, dentro de las dos (2) horas contadas desde la presentación de ofertas, conforme lo dispuesto en el artículo 6°. FECHA APERTURA: 15/01/2027 – 11hs. ACTO DE APERTURA: Maipú 1065 – Rosario, Santa Fe. RETIRO DE PLIEGO: https://compras.unr.edu.ar/aplicacion.php?ah=st6b0ef58f21c040.56359701&ai=diaguita%7C%7C110000003&v=19322 Cualquier persona podrá tomar vista del la documentación en el Portal de Publicaciones de la UNR (https://compras.unr.edu.ar/). En oportunidad de descargar los pliegos en el mencionado portal, será obligación y responsabilidad pura del interesado, notificar a la Dirección de Contrataciones, vía mail obrapublica-dgc@unr.edu.ar, su nombre o razón social y dirección de correo electrónico en los que serán validas las comunicaciones que deban cursarse hasta el día de apertura de las ofertas. No será requisito para presentar ofertas, ni para la admisibilidad de las mismas, ni para contratar, haber recibido invitación directa a participar del procedimiento. No obstante, quienes los hubiesen retirado, descargado, comprado u obtenido de cualquier otro medio, no podrán alegar desconocimiento de las actuaciones que se hubieran producido hasta el día de la apertura de ofertas, quedando bajo su responsabilidad llevar adelante las gestiones necesarias para tomar conocimiento de aquellas. CONSULTAS SOBRE PLIEGO: obrapublica-dgc@unr.edu.ar / Teléfono: 4201200 interno 9248, en el horario de 9 a 15.00 horas de Lunes a Viernes. Solicitamos que cualquier consulta realizada sobre la presente en el asunto del mail se detalle número de expediente, tipo y número de contratación. La presentación de la oferta significará de parte del oferente el pleno conocimiento y aceptación de las normas y cláusulas que rijan el procedimiento de selección al que se presente, por lo que no será necesaria la presentación de pliegos firmados junto con la oferta económica. VISITA DE OBRA: Primera visita: 15/12/2026, a las 08:30 hs. Segunda visita: 22/12/2026, a las 08:30 hs. Lugar de encuentro: ingreso Facultad de Psicología. Riobamba 250 bis. Personal a cargo de la UNR: Arq. Maximiliano Sala. Pueden solicitar teléfono de contacto vía correo electrónico a la Dirección de Contrataciones. Los interesados deberán concurrir a, por lo menos, una de las visitas programadas, oportunidad en la cual se les extenderá el correspondiente Certificado de Visita de Obra, que deberá integrar la documentación de la oferta, conforme a lo establecido en el artículo 7° del presente pliego. Atento a la programación de las actividades de la Universidad Nacional de Rosario durante el período de receso de verano, las fechas y horarios establecidos para las visitas de obra tendrán carácter improrrogable, no previéndose la realización de visitas adicionales, salvo circunstancias excepcionales debidamente justificadas por la Universidad. Compartir Contenido Share this content Opens in a new window Opens in a new window Opens in a new window Opens in a new window",
+      "organismo": "Universidad Nacional de Rosario",
       "pago_evidencias": [],
       "presupuesto": {
-        "importe": "443532400",
+        "importe": "351683231.71",
         "moneda": null
       },
       "procedimiento": "licitacion publica 6/2026",
       "provincia": "Santa Fe",
-      "rango_evidencia": 1,
+      "rango_evidencia": 3,
       "registro_estructurado": false,
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "Volver al listado LICITACIÓN PÚBLICA N° 06/2026 18/11/2026 LICITACIÓN PÚBLICA N° 06/2026 OBRA: “OBRA DE CIRCULACIÓN INTERNA CAMPUS ASTENGO” PRESUPUESTO OFICIAL: $443.532.400 Valor del pliego: $70.200 Garantía de la oferta: $ 4.435.324 Recepción de sobres: 4/12/2026 En sobre cerrado entregar personalmente en Mesa de Entrada en calle Pellegrini 2064 hasta las 8:30 hs. Del día 4 de Diciembre de 2026. Apertura de ofertas: Viernes 4 de Diciembre de 2026 a las 9:00 hs. En sede Municipal en calle Buenos Aires 1877 Alvear. Informes: Secretaría de Planificación Urbana Por Correo: • planeamiento@alvear.gob.ar Por Teléfono: • 341 - 3177621 - Sec. de Planificación Urbana • 341 - 3 581298 - Área de Compras • 341- 4922109 – Conmutador Archivos PLIEGO DE BASES Y CONDICIONES LIC 6-2026 PDF Ver Descargar PLIEGO ESPECIFICACIONES TECNICAS - LIC 5 PDF Ver Descargar",
-      "url": "https://alvear.gob.ar/archivos/501_1795021250_PLIEGOBASESYCONDICIONES6-2026GENERAL.pdf",
+      "titulo": "1 diciembre, 2026 Obra Pública Plaza de la Memoria – Facultad de Psicología – Área CUR. La Universidad Nacional de Rosario convoca a participar de la Licitación Pública N.º 6/2026, destinada a la ejecución de la obra “Plaza de la Memoria – Facultad de Psicología – Área CUR.”, en el marco de las acciones orientadas al fortalecimiento de la infraestructura universitaria y a la mejora de las condiciones de estudio y permanencia de la comunidad estudiantil. A continuación, se detallan las condiciones y especificaciones del llamado, así como los plazos, requisitos y procedimientos para la presentación de ofertas: PRESUPUESTO OFICIAL: $ 351.683.231,71 GARANTIA DE OFERTA: $ 3.516.832,32 PRINCIPALES REQUISITOS CALIFICATORIOS: Capacidad Requerida en el Registro de Constructores y Firmas Consultoras de Obras Consultoras: $ 527.524.847,57 PRESENTACIÓN DE OFERTAS: 15/01/2027 11 hs. Oficina 248 Maipú 1065 Rosario, Santa Fe. En el sobre deberá figurar número de expediente, tipo y numero de contratación, así como también fecha y horario de apertura. Las mismas serán recibidas hasta la hora fijada para la apertura. El oferente deberá remitir la póliza original de mantenimiento de oferta en formato digital, con firma certificada, dentro de las dos (2) horas contadas desde la presentación de ofertas, conforme lo dispuesto en el artículo 6°. FECHA APERTURA: 15/01/2027 – 11hs. ACTO DE APERTURA: Maipú 1065 – Rosario, Santa Fe. RETIRO DE PLIEGO: https://compras.unr.edu.ar/aplicacion.php?ah=st6b0ef58f21c040.56359701&ai=diaguita%7C%7C110000003&v=19322 Cualquier persona podrá tomar vista del la documentación en el Portal de Publicaciones de la UNR (https://compras.unr.edu.ar/). En oportunidad de descargar los pliegos en el mencionado portal, será obligación y responsabilidad pura del interesado, notificar a la Dirección de Contrataciones, vía mail obrapublica-dgc@unr.edu.ar, su nombre o razón social y dirección de correo electrónico en los que serán validas las comunicaciones que deban cursarse hasta el día de apertura de las ofertas. No será requisito para presentar ofertas, ni para la admisibilidad de las mismas, ni para contratar, haber recibido invitación directa a participar del procedimiento. No obstante, quienes los hubiesen retirado, descargado, comprado u obtenido de cualquier otro medio, no podrán alegar desconocimiento de las actuaciones que se hubieran producido hasta el día de la apertura de ofertas, quedando bajo su responsabilidad llevar adelante las gestiones necesarias para tomar conocimiento de aquellas. CONSULTAS SOBRE PLIEGO: obrapublica-dgc@unr.edu.ar / Teléfono: 4201200 interno 9248, en el horario de 9 a 15.00 horas de Lunes a Viernes. Solicitamos que cualquier consulta realizada sobre la presente en el asunto del mail se detalle número de expediente, tipo y número de contratación. La presentación de la oferta significará de parte del oferente el pleno conocimiento y aceptación de las normas y cláusulas que rijan el procedimiento de selección al que se presente, por lo que no será necesaria la presentación de pliegos firmados junto con la oferta económica. VISITA DE OBRA: Primera visita: 15/12/2026, a las 08:30 hs. Segunda visita: 22/12/2026, a las 08:30 hs. Lugar de encuentro: ingreso Facultad de Psicología. Riobamba 250 bis. Personal a cargo de la UNR: Arq. Maximiliano Sala. Pueden solicitar teléfono de contacto vía correo electrónico a la Dirección de Contrataciones. Los interesados deberán concurrir a, por lo menos, una de las visitas programadas, oportunidad en la cual se les extenderá el correspondiente Certificado de Visita de Obra, que deberá integrar la documentación de la oferta, conforme a lo establecido en el artículo 7° del presente pliego. Atento a la programación de las actividades de la Universidad Nacional de Rosario durante el período de receso de verano, las fechas y horarios establecidos para las visitas de obra tendrán carácter improrrogable, no previéndose la realización de visitas adicionales, salvo circunstancias excepcionales debidamente justificadas por la Universidad. Compartir Contenido Share this content Opens in a new window Opens in a new window Opens in a new window Opens in a new window",
+      "url": "https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/",
       "urls_publicacion": [
-        "https://alvear.gob.ar/archivos/501_1795021250_PLIEGOBASESYCONDICIONES6-2026GENERAL.pdf",
-        "https://alvear.gob.ar/index.php?pagina=licitaciones",
-        "https://alvear.gob.ar/index.php?pagina=licitaciones&anio=2026",
-        "https://alvear.gob.ar/index.php?pagina=licitaciones&id=501",
-        "https://alvear.gob.ar/index.php?pagina=licitaciones&pag=0",
-        "https://alvear.gob.ar/index.php?pagina=licitaciones&pag=1"
+        "https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/",
+        "https://unr.edu.ar/obras-publicas/"
       ],
       "pago": {
         "estado": "PENDIENTE",
@@ -589,203 +1515,43 @@
       "procedimiento_canonico": "licitacion publica 6/2026",
       "convocatoria": "1",
       "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": "2026-12-04T09:00:00-03:00",
+      "fecha_hora_apertura": null,
       "vigencia": "ABIERTA",
       "fecha_hora_limite_presentacion": null,
-      "fecha_referencia_vencimiento": "2026-12-04",
+      "fecha_referencia_vencimiento": "2027-01-15",
       "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
       "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
-      "antiguedad_publicacion": "DESCONOCIDA",
+      "antiguedad_publicacion": "HISTORICA",
       "estimacion_comercial": null,
       "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
       "campos_desconocidos": [
-        "fecha_publicacion"
+        "enlace_pliego"
       ],
-      "id": "e4906d645499e0b70adbbcb02fc4ccf657789be0c08f1690ac24c8d60fd93564",
-      "primera_deteccion": "2026-11-19T09:01:25.836369-03:00",
-      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
+      "id": "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a",
+      "primera_deteccion": "2026-12-02T05:42:56.711983-03:00",
+      "ultima_deteccion": "2026-12-04T16:48:01.815010-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
-        "e4906d645499e0b70adbbcb02fc4ccf657789be0c08f1690ac24c8d60fd93564"
+        "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a"
       ],
       "variantes_historial": [
         {
-          "id": "e4906d645499e0b70adbbcb02fc4ccf657789be0c08f1690ac24c8d60fd93564",
+          "id": "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a",
           "numero_procedimiento": "6/2026",
-          "objeto": "Volver al listado LICITACIÓN PÚBLICA N° 06/2026 18/11/2026 LICITACIÓN PÚBLICA N° 06/2026 OBRA: “OBRA DE CIRCULACIÓN INTERNA CAMPUS ASTENGO” PRESUPUESTO OFICIAL: $443.532.400 Valor del pliego: $70.200 Garantía de la oferta: $ 4.435.324 Recepción de sobres: 4/12/2026 En sobre cerrado entregar personalmente en Mesa de Entrada en calle Pellegrini 2064 hasta las 8:30 hs. Del día 4 de Diciembre de 2026. Apertura de ofertas: Viernes 4 de Diciembre de 2026 a las 9:00 hs. En sede Municipal en calle Buenos Aires 1877 Alvear. Informes: Secretaría de Planificación Urbana Por Correo: • planeamiento@alvear.gob.ar Por Teléfono: • 341 - 3177621 - Sec. de Planificación Urbana • 341 - 3 581298 - Área de Compras • 341- 4922109 – Conmutador Archivos PLIEGO DE BASES Y CONDICIONES LIC 6-2026 PDF Ver Descargar PLIEGO ESPECIFICACIONES TECNICAS - LIC 5 PDF Ver Descargar",
-          "fecha_apertura": "2026-12-04",
-          "fecha_limite_presentacion": "2026-12-04",
+          "objeto": "1 diciembre, 2026 Obra Pública Plaza de la Memoria – Facultad de Psicología – Área CUR. La Universidad Nacional de Rosario convoca a participar de la Licitación Pública N.º 6/2026, destinada a la ejecución de la obra “Plaza de la Memoria – Facultad de Psicología – Área CUR.”, en el marco de las acciones orientadas al fortalecimiento de la infraestructura universitaria y a la mejora de las condiciones de estudio y permanencia de la comunidad estudiantil. A continuación, se detallan las condiciones y especificaciones del llamado, así como los plazos, requisitos y procedimientos para la presentación de ofertas: PRESUPUESTO OFICIAL: $ 351.683.231,71 GARANTIA DE OFERTA: $ 3.516.832,32 PRINCIPALES REQUISITOS CALIFICATORIOS: Capacidad Requerida en el Registro de Constructores y Firmas Consultoras de Obras Consultoras: $ 527.524.847,57 PRESENTACIÓN DE OFERTAS: 15/01/2027 11 hs. Oficina 248 Maipú 1065 Rosario, Santa Fe. En el sobre deberá figurar número de expediente, tipo y numero de contratación, así como también fecha y horario de apertura. Las mismas serán recibidas hasta la hora fijada para la apertura. El oferente deberá remitir la póliza original de mantenimiento de oferta en formato digital, con firma certificada, dentro de las dos (2) horas contadas desde la presentación de ofertas, conforme lo dispuesto en el artículo 6°. FECHA APERTURA: 15/01/2027 – 11hs. ACTO DE APERTURA: Maipú 1065 – Rosario, Santa Fe. RETIRO DE PLIEGO: https://compras.unr.edu.ar/aplicacion.php?ah=st6b0ef58f21c040.56359701&ai=diaguita%7C%7C110000003&v=19322 Cualquier persona podrá tomar vista del la documentación en el Portal de Publicaciones de la UNR (https://compras.unr.edu.ar/). En oportunidad de descargar los pliegos en el mencionado portal, será obligación y responsabilidad pura del interesado, notificar a la Dirección de Contrataciones, vía mail obrapublica-dgc@unr.edu.ar, su nombre o razón social y dirección de correo electrónico en los que serán validas las comunicaciones que deban cursarse hasta el día de apertura de las ofertas. No será requisito para presentar ofertas, ni para la admisibilidad de las mismas, ni para contratar, haber recibido invitación directa a participar del procedimiento. No obstante, quienes los hubiesen retirado, descargado, comprado u obtenido de cualquier otro medio, no podrán alegar desconocimiento de las actuaciones que se hubieran producido hasta el día de la apertura de ofertas, quedando bajo su responsabilidad llevar adelante las gestiones necesarias para tomar conocimiento de aquellas. CONSULTAS SOBRE PLIEGO: obrapublica-dgc@unr.edu.ar / Teléfono: 4201200 interno 9248, en el horario de 9 a 15.00 horas de Lunes a Viernes. Solicitamos que cualquier consulta realizada sobre la presente en el asunto del mail se detalle número de expediente, tipo y número de contratación. La presentación de la oferta significará de parte del oferente el pleno conocimiento y aceptación de las normas y cláusulas que rijan el procedimiento de selección al que se presente, por lo que no será necesaria la presentación de pliegos firmados junto con la oferta económica. VISITA DE OBRA: Primera visita: 15/12/2026, a las 08:30 hs. Segunda visita: 22/12/2026, a las 08:30 hs. Lugar de encuentro: ingreso Facultad de Psicología. Riobamba 250 bis. Personal a cargo de la UNR: Arq. Maximiliano Sala. Pueden solicitar teléfono de contacto vía correo electrónico a la Dirección de Contrataciones. Los interesados deberán concurrir a, por lo menos, una de las visitas programadas, oportunidad en la cual se les extenderá el correspondiente Certificado de Visita de Obra, que deberá integrar la documentación de la oferta, conforme a lo establecido en el artículo 7° del presente pliego. Atento a la programación de las actividades de la Universidad Nacional de Rosario durante el período de receso de verano, las fechas y horarios establecidos para las visitas de obra tendrán carácter improrrogable, no previéndose la realización de visitas adicionales, salvo circunstancias excepcionales debidamente justificadas por la Universidad. Compartir Contenido Share this content Opens in a new window Opens in a new window Opens in a new window Opens in a new window",
+          "fecha_apertura": "2027-01-15",
+          "fecha_limite_presentacion": "2027-01-15",
           "evento_publicado": null,
           "numero_convocatoria": null,
-          "url": "https://alvear.gob.ar/archivos/501_1795021250_PLIEGOBASESYCONDICIONES6-2026GENERAL.pdf",
-          "documentos": [
-            {
-              "titulo": "Descargar",
-              "url": "https://alvear.gob.ar/archivos/501_1795021250_PLIEGOBASESYCONDICIONES6-2026GENERAL.pdf"
-            },
-            {
-              "titulo": "Descargar",
-              "url": "https://alvear.gob.ar/archivos/501_1795112671_PLIEGODEESPECIFICACIONESTECNICASLIC6-2026_comprimido1.pdf"
-            }
-          ]
+          "url": "https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/",
+          "documentos": []
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-04"
-    },
-    {
-      "detalle_completo": true,
-      "documentos": [
-        {
-          "titulo": "Descargar",
-          "url": "https://alvear.gob.ar/archivos/500_1795018491_PLIEODEBASESYCONDICIONESLICITACINN5.pdf"
-        },
-        {
-          "titulo": "Descargar",
-          "url": "https://alvear.gob.ar/archivos/500_1795018521_PLIEGODEESPECIFICACIONESTECNICASYPROYECTOEJECUTIVON5.pdf"
-        }
-      ],
-      "enlace_pliego": "https://alvear.gob.ar/archivos/500_1795018521_PLIEGODEESPECIFICACIONESTECNICASYPROYECTOEJECUTIVON5.pdf",
-      "evento_publicado": null,
-      "evidencia_url": "https://alvear.gob.ar/index.php?pagina=licitaciones&id=500",
-      "evidencias_campos": {
-        "fecha_apertura": {
-          "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&id=500",
-          "texto": "viernes 4 de diciembre de 2026 a las 9:00 hs. en sede municipal en calle buenos aires 1877"
-        },
-        "fecha_limite_presentacion": {
-          "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&id=500",
-          "texto": "4/12/2026 en sobre cerrado entregar personalmente en mesa de entrada en calle pellegrini 2"
-        },
-        "modalidad_presentacion": {
-          "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&id=500",
-          "texto": "Volver al listado LICITACIÓN PÚBLICA N° 05/2026 17/11/2026 LICITACIÓN PÚBLICA N° 05/2026 OBRA: “PAVIMENTACIÓN ASFÁLTICA EN AV. BROWN E/ CALLE GUIDO SPANO Y CALLE PIEDRABUENA” PRESUPUESTO OFICIAL: $ 249.408.250,00 Valor del pliego: $ 70.200 Garantía de la oferta: $ 2.494.082,5 Recepción de sobres: 4/12/2026 En sobre cerrado entregar personalmente en Mesa de Entrada en calle Pellegrini 2064 hasta las 8:30 hs. Del día 4 de Diciembre de 2026. Apertura de ofertas: Viernes 4 de Diciembre de 2026 a las 9:00 hs. En sede Municipal en calle Buenos Aires 1877 Alvear. Informes: Secretaría de Planificación Urbana Por Correo: planeamiento@alvear.gob.ar Por Teléfono: 341 - 3177621 - Sec. de Planificación Urbana 341 - 3 581298 - Área de Compras 341- 4922109 - Conmutador Archivos PLIEGO DE BASES Y CONDICIONES LIC 5-2026 PDF Ver Descargar PLIEGO DE ESPECIFICACIONES TECNICAS LIC 5-2026 PDF Ver Descargar"
-        },
-        "numero_procedimiento": {
-          "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&id=500",
-          "texto": "licitacion publica 5/2026"
-        },
-        "presupuesto": {
-          "texto": "presupuesto oficial: $ 249.408.250,00",
-          "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&id=500"
-        },
-        "tipo_procedimiento": {
-          "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&id=500",
-          "texto": "licitacion publica 5/2026"
-        }
-      },
-      "fecha_apertura": "2026-12-04",
-      "fecha_apertura_texto": null,
-      "fecha_limite_presentacion": "2026-12-04",
-      "fecha_publicacion": null,
-      "fecha_publicacion_texto": null,
-      "fuente": "https://alvear.gob.ar/index.php?anio=2025&pagina=licitaciones",
-      "fuentes_observadas": [
-        "https://alvear.gob.ar/index.php?anio=2025&pagina=licitaciones"
-      ],
-      "hora_apertura": "09:00",
-      "hora_limite_presentacion": null,
-      "localidad": "Alvear",
-      "modalidad_presentacion": [
-        "PRESENCIAL"
-      ],
-      "numero_procedimiento": "5/2026",
-      "objeto": "Volver al listado LICITACIÓN PÚBLICA N° 05/2026 17/11/2026 LICITACIÓN PÚBLICA N° 05/2026 OBRA: “PAVIMENTACIÓN ASFÁLTICA EN AV. BROWN E/ CALLE GUIDO SPANO Y CALLE PIEDRABUENA” PRESUPUESTO OFICIAL: $ 249.408.250,00 Valor del pliego: $ 70.200 Garantía de la oferta: $ 2.494.082,5 Recepción de sobres: 4/12/2026 En sobre cerrado entregar personalmente en Mesa de Entrada en calle Pellegrini 2064 hasta las 8:30 hs. Del día 4 de Diciembre de 2026. Apertura de ofertas: Viernes 4 de Diciembre de 2026 a las 9:00 hs. En sede Municipal en calle Buenos Aires 1877 Alvear. Informes: Secretaría de Planificación Urbana Por Correo: planeamiento@alvear.gob.ar Por Teléfono: 341 - 3177621 - Sec. de Planificación Urbana 341 - 3 581298 - Área de Compras 341- 4922109 - Conmutador Archivos PLIEGO DE BASES Y CONDICIONES LIC 5-2026 PDF Ver Descargar PLIEGO DE ESPECIFICACIONES TECNICAS LIC 5-2026 PDF Ver Descargar",
-      "organismo": "Municipalidad de Alvear",
-      "pago_evidencias": [],
-      "presupuesto": {
-        "importe": "249408250.00",
-        "moneda": null
-      },
-      "procedimiento": "licitacion publica 5/2026",
-      "provincia": "Santa Fe",
-      "rango_evidencia": 1,
-      "registro_estructurado": false,
-      "requiere_revalidacion": false,
-      "situacion_publicada": null,
-      "tipo_procedimiento": "licitacion publica",
-      "titulo": "Volver al listado LICITACIÓN PÚBLICA N° 05/2026 17/11/2026 LICITACIÓN PÚBLICA N° 05/2026 OBRA: “PAVIMENTACIÓN ASFÁLTICA EN AV. BROWN E/ CALLE GUIDO SPANO Y CALLE PIEDRABUENA” PRESUPUESTO OFICIAL: $ 249.408.250,00 Valor del pliego: $ 70.200 Garantía de la oferta: $ 2.494.082,5 Recepción de sobres: 4/12/2026 En sobre cerrado entregar personalmente en Mesa de Entrada en calle Pellegrini 2064 hasta las 8:30 hs. Del día 4 de Diciembre de 2026. Apertura de ofertas: Viernes 4 de Diciembre de 2026 a las 9:00 hs. En sede Municipal en calle Buenos Aires 1877 Alvear. Informes: Secretaría de Planificación Urbana Por Correo: planeamiento@alvear.gob.ar Por Teléfono: 341 - 3177621 - Sec. de Planificación Urbana 341 - 3 581298 - Área de Compras 341- 4922109 - Conmutador Archivos PLIEGO DE BASES Y CONDICIONES LIC 5-2026 PDF Ver Descargar PLIEGO DE ESPECIFICACIONES TECNICAS LIC 5-2026 PDF Ver Descargar",
-      "url": "https://alvear.gob.ar/archivos/500_1795018491_PLIEODEBASESYCONDICIONESLICITACINN5.pdf",
-      "urls_publicacion": [
-        "https://alvear.gob.ar/archivos/500_1795018491_PLIEODEBASESYCONDICIONESLICITACINN5.pdf",
-        "https://alvear.gob.ar/index.php?pagina=licitaciones",
-        "https://alvear.gob.ar/index.php?pagina=licitaciones&anio=2026",
-        "https://alvear.gob.ar/index.php?pagina=licitaciones&id=500",
-        "https://alvear.gob.ar/index.php?pagina=licitaciones&pag=0",
-        "https://alvear.gob.ar/index.php?pagina=licitaciones&pag=1"
-      ],
-      "pago": {
-        "estado": "PENDIENTE",
-        "clasificacion": "NO_INFORMADO",
-        "etiqueta": "Pendiente de verificar",
-        "plazos_dias": [],
-        "hitos_inicio": [],
-        "documento_respaldo": null,
-        "documentos_respaldo": [],
-        "evidencias": [],
-        "prioritario": false,
-        "motivo": "SIN_CLAUSULA_COMPROBADA"
-      },
-      "condiciones_pago": "Pendiente de verificar",
-      "enlace_condiciones_pago": null,
-      "pago_prioritario": false,
-      "desierta": false,
-      "fracasada": false,
-      "segundo_llamado": false,
-      "reapertura": false,
-      "llamado_especial": false,
-      "procedimiento_canonico": "licitacion publica 5/2026",
-      "convocatoria": "1",
-      "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": "2026-12-04T09:00:00-03:00",
-      "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": null,
-      "fecha_referencia_vencimiento": "2026-12-04",
-      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
-      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
-      "antiguedad_publicacion": "DESCONOCIDA",
-      "estimacion_comercial": null,
-      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
-      "campos_desconocidos": [
-        "fecha_publicacion"
-      ],
-      "id": "c17e2391c519e2c59fabf3773a29e1ef2728c9b23172fc8b219085d8a7990c78",
-      "primera_deteccion": "2026-11-19T09:01:25.836369-03:00",
-      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
-      "observada_esta_corrida": true,
-      "ids_historial": [
-        "c17e2391c519e2c59fabf3773a29e1ef2728c9b23172fc8b219085d8a7990c78"
-      ],
-      "variantes_historial": [
-        {
-          "id": "c17e2391c519e2c59fabf3773a29e1ef2728c9b23172fc8b219085d8a7990c78",
-          "numero_procedimiento": "5/2026",
-          "objeto": "Volver al listado LICITACIÓN PÚBLICA N° 05/2026 17/11/2026 LICITACIÓN PÚBLICA N° 05/2026 OBRA: “PAVIMENTACIÓN ASFÁLTICA EN AV. BROWN E/ CALLE GUIDO SPANO Y CALLE PIEDRABUENA” PRESUPUESTO OFICIAL: $ 249.408.250,00 Valor del pliego: $ 70.200 Garantía de la oferta: $ 2.494.082,5 Recepción de sobres: 4/12/2026 En sobre cerrado entregar personalmente en Mesa de Entrada en calle Pellegrini 2064 hasta las 8:30 hs. Del día 4 de Diciembre de 2026. Apertura de ofertas: Viernes 4 de Diciembre de 2026 a las 9:00 hs. En sede Municipal en calle Buenos Aires 1877 Alvear. Informes: Secretaría de Planificación Urbana Por Correo: planeamiento@alvear.gob.ar Por Teléfono: 341 - 3177621 - Sec. de Planificación Urbana 341 - 3 581298 - Área de Compras 341- 4922109 - Conmutador Archivos PLIEGO DE BASES Y CONDICIONES LIC 5-2026 PDF Ver Descargar PLIEGO DE ESPECIFICACIONES TECNICAS LIC 5-2026 PDF Ver Descargar",
-          "fecha_apertura": "2026-12-04",
-          "fecha_limite_presentacion": "2026-12-04",
-          "evento_publicado": null,
-          "numero_convocatoria": null,
-          "url": "https://alvear.gob.ar/archivos/500_1795018491_PLIEODEBASESYCONDICIONESLICITACINN5.pdf",
-          "documentos": [
-            {
-              "titulo": "Descargar",
-              "url": "https://alvear.gob.ar/archivos/500_1795018491_PLIEODEBASESYCONDICIONESLICITACINN5.pdf"
-            },
-            {
-              "titulo": "Descargar",
-              "url": "https://alvear.gob.ar/archivos/500_1795018521_PLIEGODEESPECIFICACIONESTECNICASYPROYECTOEJECUTIVON5.pdf"
-            }
-          ]
-        }
-      ],
-      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "estado_comercial": "VIGENTE_VERIFICADA",
-      "presentacion_verificada": true,
-      "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-04"
+      "limite_presentacion_comprobado": "2027-01-15"
     },
     {
       "detalle_completo": true,
@@ -905,7 +1671,7 @@
       ],
       "id": "97b4e17a4ac179140d8f640ec62524b7070763a3a6f7a0cf62143502ef74c738",
       "primera_deteccion": "2026-11-25T17:33:59.808815-03:00",
-      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
+      "ultima_deteccion": "2026-12-04T16:48:01.815010-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "97b4e17a4ac179140d8f640ec62524b7070763a3a6f7a0cf62143502ef74c738"
@@ -1068,7 +1834,7 @@
       ],
       "id": "b50f9685cd9b602852c8ecad5f641fd53d4a33141a9379218e62d2a0a3c001e3",
       "primera_deteccion": "2026-11-20T08:59:50.283797-03:00",
-      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
+      "ultima_deteccion": "2026-12-04T16:48:01.815010-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "b50f9685cd9b602852c8ecad5f641fd53d4a33141a9379218e62d2a0a3c001e3"
@@ -1108,7 +1874,6 @@
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -1117,37 +1882,37 @@
     {
       "aviso_oficial_sin_numero": true,
       "campos_oficiales": {
-        "consultas tecnicas": "zonaluruguayarq@gmail.com",
-        "documentos": "Ver proyecto y pliego (PDF, 1,6 MB) Ver requisitos para presentar cotizaciones (PDF, 69 KB) Ver declaración jurada (PDF, 244 KB)",
-        "lugar de presentacion": "Jefatura Zonal Uruguay, Congreso de Tucumán 330, entre Estrada y Artusi, ciudad de Concepción del Uruguay.",
-        "plazo de ejecucion": "30 días corridos",
-        "presupuesto oficial": "$ 43.496.168,26"
+        "consultas tecnicas": "br30137@gmail.com",
+        "documentos": "Ver proyecto y pliego (PDF, 3,9 MB) Ver requisitos para presentar cotizaciones (PDF, 69 KB) Ver declaración jurada (PDF, 243 KB)",
+        "lugar de presentacion": "Jefatura Zonal San Salvador, San Martín 335, ciudad de San Salvador.",
+        "plazo de ejecucion": "40 días corridos",
+        "presupuesto oficial": "$ 44.195.977,27"
       },
       "detalle_completo": true,
       "documentos": [
         {
-          "titulo": "Ver proyecto y pliego (PDF, 1,6 MB)",
-          "url": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/pliego_emergencia_escuelas_8_y_28_colonia_elia_uruguay.pdf"
+          "titulo": "Ver proyecto y pliego (PDF, 3,9 MB)",
+          "url": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/pliego_emergencia_escuela_155_jose_hernandez_colonia_la_perla.pdf"
         },
         {
           "titulo": "Ver requisitos para presentar cotizaciones (PDF, 69 KB)",
           "url": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/requisitos_presentacion_cotizaciones_dec_3627_17.pdf"
         },
         {
-          "titulo": "Ver declaración jurada (PDF, 244 KB)",
-          "url": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/declaracion_jurada_emergencia_escuelas_8_y_28_colonia_elia_uruguay.pdf"
+          "titulo": "Ver declaración jurada (PDF, 243 KB)",
+          "url": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/declaracion_jurada_emergencia_escuela_155_jose_hernandez_colonia_la_perla.pdf"
         }
       ],
-      "enlace_pliego": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/pliego_emergencia_escuelas_8_y_28_colonia_elia_uruguay.pdf",
+      "enlace_pliego": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/pliego_emergencia_escuela_155_jose_hernandez_colonia_la_perla.pdf",
       "evento_publicado": null,
       "evidencia_url": "https://www.entrerios.gov.ar/minplan/contrataciones",
       "evidencias_campos": {
         "fecha_limite_presentacion": {
           "url": "https://www.entrerios.gov.ar/minplan/contrataciones",
-          "texto": "2026-12-04t10:00:00-03:00"
+          "texto": "2026-12-11t10:00:00-03:00"
         },
         "presupuesto": {
-          "texto": "presupuesto oficial $ 43.496.168,26",
+          "texto": "presupuesto oficial $ 44.195.977,27",
           "url": "https://www.entrerios.gov.ar/minplan/contrataciones"
         },
         "tipo_procedimiento": {
@@ -1157,19 +1922,19 @@
       },
       "fecha_apertura": null,
       "fecha_apertura_texto": null,
-      "fecha_limite_presentacion": "2026-12-04",
-      "fecha_limite_presentacion_texto": "2026-12-04T10:00:00-03:00",
+      "fecha_limite_presentacion": "2026-12-11",
+      "fecha_limite_presentacion_texto": "2026-12-11T10:00:00-03:00",
       "fecha_publicacion": null,
       "fuente": "https://www.entrerios.gov.ar/minplan/licitaciones",
       "hora_apertura": null,
       "hora_limite_presentacion": "10:00",
-      "localidad": "Colonia Elía",
+      "localidad": "Colonia La Perla",
       "modalidad_presentacion": [],
       "numero_procedimiento": null,
-      "objeto": "Reparación Integral de Núcleos Sanitarios. Escuela Secundaria Nº 8 “Héctor de Elia” y Escuela Primaria Nº 28 “Presidente Hipólito Irigoyen”",
+      "objeto": "Abastecimiento y reserva de agua potable. Escuela Agrotécnica Nº 155 “José Hernández”",
       "organismo": "Coordinación Ministerial del MPeI",
       "presupuesto": {
-        "importe": "43496168.26",
+        "importe": "44195977.27",
         "moneda": null
       },
       "procedimiento": null,
@@ -1179,7 +1944,7 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "emergencia (decreto 3627/17)",
-      "titulo": "Emergencia (Decreto 3627/17) Reparación Integral de Núcleos Sanitarios. Escuela Secundaria Nº 8 “Héctor de Elia” y Escuela Primaria Nº 28 “Presidente Hipólito Irigoyen”",
+      "titulo": "Emergencia (Decreto 3627/17) Abastecimiento y reserva de agua potable. Escuela Agrotécnica Nº 155 “José Hernández”",
       "url": "https://www.entrerios.gov.ar/minplan/contrataciones",
       "pago": {
         "estado": "PENDIENTE",
@@ -1206,8 +1971,8 @@
       "clasificacion_registro": "PROCEDIMIENTO",
       "fecha_hora_apertura": null,
       "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": "2026-12-04T10:00:00-03:00",
-      "fecha_referencia_vencimiento": "2026-12-04",
+      "fecha_hora_limite_presentacion": "2026-12-11T10:00:00-03:00",
+      "fecha_referencia_vencimiento": "2026-12-11",
       "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
       "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
       "antiguedad_publicacion": "DESCONOCIDA",
@@ -1218,44 +1983,45 @@
         "fecha_apertura",
         "fecha_publicacion"
       ],
-      "id": "7316f785a587d5076c5a0388f8df970d717f86d8804286f7d11878a8aec1d038",
-      "primera_deteccion": "2026-11-26T17:09:15.119437-03:00",
-      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
+      "id": "c85f433fce902a7e299dcd335b20838fd9146130697bb92f32f285a83d52b381",
+      "primera_deteccion": "2026-12-04T16:48:01.815010-03:00",
+      "ultima_deteccion": "2026-12-04T16:48:01.815010-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
-        "7316f785a587d5076c5a0388f8df970d717f86d8804286f7d11878a8aec1d038"
+        "c85f433fce902a7e299dcd335b20838fd9146130697bb92f32f285a83d52b381"
       ],
       "variantes_historial": [
         {
-          "id": "7316f785a587d5076c5a0388f8df970d717f86d8804286f7d11878a8aec1d038",
+          "id": "c85f433fce902a7e299dcd335b20838fd9146130697bb92f32f285a83d52b381",
           "numero_procedimiento": null,
-          "objeto": "Reparación Integral de Núcleos Sanitarios. Escuela Secundaria Nº 8 “Héctor de Elia” y Escuela Primaria Nº 28 “Presidente Hipólito Irigoyen”",
+          "objeto": "Abastecimiento y reserva de agua potable. Escuela Agrotécnica Nº 155 “José Hernández”",
           "fecha_apertura": null,
-          "fecha_limite_presentacion": "2026-12-04",
+          "fecha_limite_presentacion": "2026-12-11",
           "evento_publicado": null,
           "numero_convocatoria": null,
           "url": "https://www.entrerios.gov.ar/minplan/contrataciones",
           "documentos": [
             {
-              "titulo": "Ver proyecto y pliego (PDF, 1,6 MB)",
-              "url": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/pliego_emergencia_escuelas_8_y_28_colonia_elia_uruguay.pdf"
+              "titulo": "Ver proyecto y pliego (PDF, 3,9 MB)",
+              "url": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/pliego_emergencia_escuela_155_jose_hernandez_colonia_la_perla.pdf"
             },
             {
               "titulo": "Ver requisitos para presentar cotizaciones (PDF, 69 KB)",
               "url": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/requisitos_presentacion_cotizaciones_dec_3627_17.pdf"
             },
             {
-              "titulo": "Ver declaración jurada (PDF, 244 KB)",
-              "url": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/declaracion_jurada_emergencia_escuelas_8_y_28_colonia_elia_uruguay.pdf"
+              "titulo": "Ver declaración jurada (PDF, 243 KB)",
+              "url": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/declaracion_jurada_emergencia_escuela_155_jose_hernandez_colonia_la_perla.pdf"
             }
           ]
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-04T10:00:00-03:00"
+      "limite_presentacion_comprobado": "2026-12-11T10:00:00-03:00"
     },
     {
       "detalle_completo": true,
@@ -1377,7 +2143,7 @@
       ],
       "id": "b29aab0135e86eaa750337167cac966f3c1f3935936d2961d9a98ecb17395d59",
       "primera_deteccion": "2026-11-06T08:52:44.049074-03:00",
-      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
+      "ultima_deteccion": "2026-12-04T16:48:01.815010-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "b29aab0135e86eaa750337167cac966f3c1f3935936d2961d9a98ecb17395d59"
@@ -1422,67 +2188,62 @@
       "detalle_completo": true,
       "documentos": [
         {
-          "titulo": "Documento",
-          "url": "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3144"
-        },
-        {
-          "titulo": "Documento",
-          "url": "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3162"
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/03-12-26.pdf"
         }
       ],
       "enlace_pliego": null,
       "evento_publicado": null,
-      "evidencia_url": "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/",
+      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/03-12-26.pdf",
       "evidencias_campos": {
         "fecha_apertura": {
-          "url": "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/",
-          "texto": "04 de diciembre de 2026 a las 11 hs. en la sala de directorio de enapro, av. belgrano 341"
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/03-12-26.pdf",
+          "texto": "a partir de las 10:00 horas del dia lunes 14 de diciembre de 2026, en el edificio municipa"
         },
         "fecha_limite_presentacion": {
-          "url": "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/",
-          "texto": "04 de diciembre de 2026 a las 10:00hs "
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/03-12-26.pdf",
+          "texto": "2026-12-14t09:30:00-03:00"
         },
         "numero_procedimiento": {
-          "url": "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/",
-          "texto": "licitacion 3-2026"
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/03-12-26.pdf",
+          "texto": "licitacion privada 1/2026"
+        },
+        "presupuesto": {
+          "texto": "presupuesto oficial ARS 25.000.000",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/03-12-26.pdf"
         },
         "tipo_procedimiento": {
-          "url": "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/",
-          "texto": "licitacion 3-2026"
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/03-12-26.pdf",
+          "texto": "licitacion privada 1/2026"
         }
       },
-      "fecha_apertura": "2026-12-04",
+      "fecha_apertura": "2026-12-14",
       "fecha_apertura_texto": null,
-      "fecha_limite_presentacion": "2026-12-04",
+      "fecha_limite_presentacion": "2026-12-14",
+      "fecha_limite_presentacion_texto": "2026-12-14T09:30:00-03:00",
       "fecha_publicacion": null,
-      "fecha_publicacion_texto": null,
-      "fuente": "https://enapro.com.ar/category/licitaciones/",
-      "fuentes_observadas": [
-        "https://enapro.com.ar/category/licitaciones/"
-      ],
-      "hora_apertura": null,
-      "hora_limite_presentacion": "10:00",
-      "localidad": "Rosario",
+      "fuente": "https://www.entrerios.gov.ar/boletin/",
+      "hora_apertura": "10:00",
+      "hora_limite_presentacion": "09:30",
+      "localidad": "Enrique Carbó",
       "modalidad_presentacion": [],
-      "numero_procedimiento": "3/2026",
-      "objeto": "Cierre de presentación de ofertas: 04 de diciembre de 2026 a las 10:00hs Apertura de ofertas: 04 de diciembre de 2026 a las 11 hs. en la Sala de Directorio de ENAPRO, Av. Belgrano 341 de Rosario. Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Circular sin consulta nro 3 - Licitación 03-2026 • 159 kB • 10 click 2 diciembre, 2026 Circular sin consulta nro 2 - Licitación 03-2026 • 117 kB • 57 click 25 noviembre, 2026 LP N3-2026. circular aclaratoria nº1 • 468 kB • 88 click 12 noviembre, 2026 PBCGyP Bar Terminal Fluvial Puerto Rosario • 587 kB • 282 click 9 octubre, 2026 PET Bar Terminal Fluvial Puerto Rosario • 367 kB • 219 click 9 octubre, 2026 PET - Anexo I – Plano de uso de superficies general • 962 kB • 121 click 9 octubre, 2026 PET - Anexo II – Plano de uso de superficies particular • 789 kB • 123 click 9 octubre, 2026 PET - Anexo III - Anteproyecto de referencia • 4 MB • 126 click 9 octubre, 2026 PET - Anexo IV - Instalaciones existentes • 5 MB • 125 click 9 octubre, 2026",
-      "organismo": "Ente Administrador Puerto Rosario (ENAPRO)",
+      "numero_oficial_sin_interpretar": "1/2026",
+      "numero_procedimiento": "1/2026",
+      "objeto": "MUNICIPALIDAD DE ENRIQUE CARBÓ\n                                             Licitación Privada Nº 01/2026\n                                                Decreto Nº 1372/2026\n  Objeto: adquirir 90 palets de 905 unidades cada uno, de “adoquín” Holanda gris de 8 CM de alto x 10 de ancho x\n20 de largo, a los fines de construir pavimento articulado intertrabado en calles de la localidad. Puestos en obra\n(flete incluido).\n  Recepción de Ofertas: Hasta las 09:30 horas del día 14 de Diciembre de 2026 en el Edificio Municipal sito en San\nMartin S/Nº, Enrique Carbó – Entre Ríos.\n  Apertura de Sobres: A partir de las 10:00 horas del día lunes 14 de Diciembre de 2026, en el Edificio Municipal\nsito en San Martin S/Nº, Enrique Carbó – Entre Ríos.\n  Presupuesto Oficial: Pesos veinticinco millones ($ 25.000.000).\n  Pliegos       (sin    cargo):      descargar       de      página      web     en       el     siguiente     link:\nhttps://www.municipioecarbo.gob.ar/transparencia.asp?sid=6 o bien solicitar copia al correo oficial:\nmuniecarbo@entrerios.gov.ar y/o retirar por mesa de entradas.\n  Garantía oferta: 1% del Presupuesto Oficial.\n  Dr. Rodolfo Romero, Presidente Municipal.- Lucas G. Caffarena, Secretario de Gobierno.-",
+      "organismo": "Municipalidad de Enrique Carbó",
       "pago_evidencias": [],
-      "presupuesto": null,
-      "procedimiento": "licitacion 3-2026",
-      "provincia": "Santa Fe",
-      "rango_evidencia": 3,
-      "registro_estructurado": false,
+      "presupuesto": {
+        "importe": "25000000",
+        "moneda": "ARS"
+      },
+      "procedimiento": "licitacion privada 1/2026",
+      "provincia": "Entre Ríos",
+      "registro_estructurado": true,
       "requiere_revalidacion": false,
       "situacion_publicada": null,
-      "tipo_procedimiento": "licitacion",
-      "titulo": "Cierre de presentación de ofertas: 04 de diciembre de 2026 a las 10:00hs Apertura de ofertas: 04 de diciembre de 2026 a las 11 hs. en la Sala de Directorio de ENAPRO, Av. Belgrano 341 de Rosario. Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Circular sin consulta nro 3 - Licitación 03-2026 • 159 kB • 10 click 2 diciembre, 2026 Circular sin consulta nro 2 - Licitación 03-2026 • 117 kB • 57 click 25 noviembre, 2026 LP N3-2026. circular aclaratoria nº1 • 468 kB • 88 click 12 noviembre, 2026 PBCGyP Bar Terminal Fluvial Puerto Rosario • 587 kB • 282 click 9 octubre, 2026 PET Bar Terminal Fluvial Puerto Rosario • 367 kB • 219 click 9 octubre, 2026 PET - Anexo I – Plano de uso de superficies general • 962 kB • 121 click 9 octubre, 2026 PET - Anexo II – Plano de uso de superficies particular • 789 kB • 123 click 9 octubre, 2026 PET - Anexo III - Anteproyecto de referencia • 4 MB • 126 click 9 octubre, 2026 PET - Anexo IV - Instalaciones existentes • 5 MB • 125 click 9 octubre, 2026",
-      "url": "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3162",
-      "urls_publicacion": [
-        "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/",
-        "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3144",
-        "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3162"
-      ],
+      "tipo_procedimiento": "licitacion privada",
+      "titulo": "licitacion privada 1/2026 MUNICIPALIDAD DE ENRIQUE CARBÓ\n                                             Licitación Privada Nº 01/2026\n                                                Decreto Nº 1372/2026\n  Objeto: adquirir 90 palets de 905 unidades cada uno, de “adoquín” Holanda gris de 8 CM de alto x 10 de ancho x\n20 de largo, a los fines de construir pavimento articulado intertrabado en calles de la localidad. Puestos en obra\n(flete incluido).\n  Recepción de Ofertas: Hasta las 09:30 horas del día 14 de Diciembre de 2026 en el Edificio Municipal sito en San\nMartin S/Nº, Enrique Carbó – Entre Ríos.\n  Apertura de Sobres: A partir de las 10:00 horas del día lunes 14 de Diciembre de 2026, en el Edificio Municipal\nsito en San Martin S/Nº, Enrique Carbó – Entre Ríos.\n  Presupuesto Oficial: Pesos veinticinco millones ($ 25.000.000).\n  Pliegos       (sin    cargo):      descargar       de      página      web     en       el     siguiente     link:\nhttps://www.municipioecarbo.gob.ar/transparencia.asp?sid=6 o bien solicitar copia al correo oficial:\nmuniecarbo@entrerios.gov.ar y/o retirar por mesa de entradas.\n  Garantía oferta: 1% del Presupuesto Oficial.\n  Dr. Rodolfo Romero, Presidente Municipal.- Lucas G. Caffarena, Secretario de Gobierno.-",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/03-12-26.pdf",
       "pago": {
         "estado": "PENDIENTE",
         "clasificacion": "NO_INFORMADO",
@@ -1503,58 +2264,53 @@
       "segundo_llamado": false,
       "reapertura": false,
       "llamado_especial": false,
-      "procedimiento_canonico": "licitacion 3/2026",
+      "procedimiento_canonico": "licitacion privada 1/2026",
       "convocatoria": "1",
       "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": null,
+      "fecha_hora_apertura": "2026-12-14T10:00:00-03:00",
       "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": "2026-12-04T10:00:00-03:00",
-      "fecha_referencia_vencimiento": "2026-12-04",
+      "fecha_hora_limite_presentacion": "2026-12-14T09:30:00-03:00",
+      "fecha_referencia_vencimiento": "2026-12-14",
       "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
       "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
       "antiguedad_publicacion": "DESCONOCIDA",
       "estimacion_comercial": null,
       "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
       "campos_desconocidos": [
-        "presupuesto",
         "fecha_publicacion",
         "enlace_pliego"
       ],
-      "id": "eab397143963fa5d8227f92fd35a4980b5a94f6fc017e4c6709f6e1f46008525",
-      "primera_deteccion": "2026-11-26T17:09:15.119437-03:00",
-      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
+      "id": "e0ee645ebace22dd961ff70d888999e6aa6675f48c60a0ee2fdcd211034a40ac",
+      "primera_deteccion": "2026-12-04T16:48:01.815010-03:00",
+      "ultima_deteccion": "2026-12-04T16:48:01.815010-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
-        "eab397143963fa5d8227f92fd35a4980b5a94f6fc017e4c6709f6e1f46008525"
+        "e0ee645ebace22dd961ff70d888999e6aa6675f48c60a0ee2fdcd211034a40ac"
       ],
       "variantes_historial": [
         {
-          "id": "eab397143963fa5d8227f92fd35a4980b5a94f6fc017e4c6709f6e1f46008525",
-          "numero_procedimiento": "3/2026",
-          "objeto": "Cierre de presentación de ofertas: 04 de diciembre de 2026 a las 10:00hs Apertura de ofertas: 04 de diciembre de 2026 a las 11 hs. en la Sala de Directorio de ENAPRO, Av. Belgrano 341 de Rosario. Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Circular sin consulta nro 3 - Licitación 03-2026 • 159 kB • 10 click 2 diciembre, 2026 Circular sin consulta nro 2 - Licitación 03-2026 • 117 kB • 57 click 25 noviembre, 2026 LP N3-2026. circular aclaratoria nº1 • 468 kB • 88 click 12 noviembre, 2026 PBCGyP Bar Terminal Fluvial Puerto Rosario • 587 kB • 282 click 9 octubre, 2026 PET Bar Terminal Fluvial Puerto Rosario • 367 kB • 219 click 9 octubre, 2026 PET - Anexo I – Plano de uso de superficies general • 962 kB • 121 click 9 octubre, 2026 PET - Anexo II – Plano de uso de superficies particular • 789 kB • 123 click 9 octubre, 2026 PET - Anexo III - Anteproyecto de referencia • 4 MB • 126 click 9 octubre, 2026 PET - Anexo IV - Instalaciones existentes • 5 MB • 125 click 9 octubre, 2026",
-          "fecha_apertura": "2026-12-04",
-          "fecha_limite_presentacion": "2026-12-04",
+          "id": "e0ee645ebace22dd961ff70d888999e6aa6675f48c60a0ee2fdcd211034a40ac",
+          "numero_procedimiento": "1/2026",
+          "objeto": "MUNICIPALIDAD DE ENRIQUE CARBÓ\n                                             Licitación Privada Nº 01/2026\n                                                Decreto Nº 1372/2026\n  Objeto: adquirir 90 palets de 905 unidades cada uno, de “adoquín” Holanda gris de 8 CM de alto x 10 de ancho x\n20 de largo, a los fines de construir pavimento articulado intertrabado en calles de la localidad. Puestos en obra\n(flete incluido).\n  Recepción de Ofertas: Hasta las 09:30 horas del día 14 de Diciembre de 2026 en el Edificio Municipal sito en San\nMartin S/Nº, Enrique Carbó – Entre Ríos.\n  Apertura de Sobres: A partir de las 10:00 horas del día lunes 14 de Diciembre de 2026, en el Edificio Municipal\nsito en San Martin S/Nº, Enrique Carbó – Entre Ríos.\n  Presupuesto Oficial: Pesos veinticinco millones ($ 25.000.000).\n  Pliegos       (sin    cargo):      descargar       de      página      web     en       el     siguiente     link:\nhttps://www.municipioecarbo.gob.ar/transparencia.asp?sid=6 o bien solicitar copia al correo oficial:\nmuniecarbo@entrerios.gov.ar y/o retirar por mesa de entradas.\n  Garantía oferta: 1% del Presupuesto Oficial.\n  Dr. Rodolfo Romero, Presidente Municipal.- Lucas G. Caffarena, Secretario de Gobierno.-",
+          "fecha_apertura": "2026-12-14",
+          "fecha_limite_presentacion": "2026-12-14",
           "evento_publicado": null,
           "numero_convocatoria": null,
-          "url": "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3162",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/03-12-26.pdf",
           "documentos": [
             {
-              "titulo": "Documento",
-              "url": "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3144"
-            },
-            {
-              "titulo": "Documento",
-              "url": "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3162"
+              "titulo": "Boletín complementario",
+              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/03-12-26.pdf"
             }
           ]
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "MODIFICADO",
+      "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-04T10:00:00-03:00"
+      "limite_presentacion_comprobado": "2026-12-14T09:30:00-03:00"
     },
     {
       "detalle_completo": true,
@@ -1669,7 +2425,7 @@
       ],
       "id": "411c5221e51d86e264efc9f7db9dacc971dce1d44e4f4976c3535f1f05c3c9d9",
       "primera_deteccion": "2026-11-06T08:52:44.049074-03:00",
-      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
+      "ultima_deteccion": "2026-12-04T16:48:01.815010-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "411c5221e51d86e264efc9f7db9dacc971dce1d44e4f4976c3535f1f05c3c9d9"
@@ -1709,7 +2465,6 @@
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -1840,7 +2595,7 @@
       ],
       "id": "acf7909ed028ea5e984c8a8d64810f6da3b4b73ac6f2a775fd23a997f852ae2a",
       "primera_deteccion": "2026-11-20T08:59:50.283797-03:00",
-      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
+      "ultima_deteccion": "2026-12-04T16:48:01.815010-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "acf7909ed028ea5e984c8a8d64810f6da3b4b73ac6f2a775fd23a997f852ae2a"
@@ -1884,6 +2639,140 @@
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
       "limite_presentacion_comprobado": "2026-12-10T09:00:00-03:00"
+    },
+    {
+      "detalle_completo": true,
+      "documentos": [
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/03-12-26.pdf"
+        }
+      ],
+      "enlace_pliego": null,
+      "evento_publicado": null,
+      "evidencia_url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+      "evidencias_campos": {
+        "fecha_apertura": {
+          "texto": "el dia 14 de diciembre del ano 2026 a las 11:00 horas. ",
+          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones"
+        },
+        "fecha_limite_presentacion": {
+          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+          "texto": "2026-12-14t10:00:00-03:00"
+        },
+        "numero_procedimiento": {
+          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+          "texto": "licitacion publica 26/2026"
+        },
+        "tipo_procedimiento": {
+          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+          "texto": "licitacion publica 26/2026"
+        }
+      },
+      "fecha_apertura": "2026-12-14",
+      "fecha_apertura_texto": null,
+      "fecha_limite_presentacion": "2026-12-14",
+      "fecha_limite_presentacion_texto": "2026-12-14T10:00:00-03:00",
+      "fecha_publicacion": null,
+      "fecha_publicacion_texto": null,
+      "fuente": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+      "fuentes_observadas": [
+        "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+        "https://www.entrerios.gov.ar/boletin/"
+      ],
+      "hora_apertura": "11:00",
+      "hora_limite_presentacion": "10:00",
+      "localidad": "Gualeguaychú",
+      "modalidad_presentacion": [],
+      "numero_oficial_sin_interpretar": "26/2026",
+      "numero_procedimiento": "26/2026",
+      "objeto": "LICITACIÓN PÚBLICA Nº 26/2026 SUBSECRETARÍA DE OBRAS PÚBLICAS ADQUISICIÓN de SESENTA (60) TONELADAS de CEMENTO ASFÁLTICO del TIPO CA30, destinados a los trabajos de pavimentación de mantenimiento de calles por parte de la Subsecretaría de Obras Públicas... pdf",
+      "organismo": "Municipalidad de Gualeguaychú",
+      "pago_evidencias": [],
+      "presupuesto": null,
+      "procedimiento": "licitacion publica 26/2026",
+      "provincia": "Entre Ríos",
+      "rango_evidencia": 1,
+      "registro_estructurado": false,
+      "requiere_revalidacion": false,
+      "situacion_publicada": null,
+      "tipo_procedimiento": "licitacion publica",
+      "titulo": "LICITACIÓN PÚBLICA Nº 26/2026 SUBSECRETARÍA DE OBRAS PÚBLICAS ADQUISICIÓN de SESENTA (60) TONELADAS de CEMENTO ASFÁLTICO del TIPO CA30, destinados a los trabajos de pavimentación de mantenimiento de calles por parte de la Subsecretaría de Obras Públicas... pdf",
+      "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-26-2026",
+      "urls_publicacion": [
+        "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-26-2026",
+        "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+        "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones&page=1",
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/03-12-26.pdf"
+      ],
+      "pago": {
+        "estado": "PENDIENTE",
+        "clasificacion": "NO_INFORMADO",
+        "etiqueta": "Pendiente de verificar",
+        "plazos_dias": [],
+        "hitos_inicio": [],
+        "documento_respaldo": null,
+        "documentos_respaldo": [],
+        "evidencias": [],
+        "prioritario": false,
+        "motivo": "SIN_CLAUSULA_COMPROBADA"
+      },
+      "condiciones_pago": "Pendiente de verificar",
+      "enlace_condiciones_pago": null,
+      "pago_prioritario": false,
+      "desierta": false,
+      "fracasada": false,
+      "segundo_llamado": false,
+      "reapertura": false,
+      "llamado_especial": false,
+      "procedimiento_canonico": "licitacion publica 26/2026",
+      "convocatoria": "1",
+      "clasificacion_registro": "PROCEDIMIENTO",
+      "fecha_hora_apertura": "2026-12-14T11:00:00-03:00",
+      "vigencia": "ABIERTA",
+      "fecha_hora_limite_presentacion": "2026-12-14T10:00:00-03:00",
+      "fecha_referencia_vencimiento": "2026-12-14",
+      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
+      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
+      "antiguedad_publicacion": "DESCONOCIDA",
+      "estimacion_comercial": null,
+      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
+      "campos_desconocidos": [
+        "presupuesto",
+        "fecha_publicacion",
+        "enlace_pliego"
+      ],
+      "id": "17699861cc158aafa85472d09b949707140b80a82924b3e17129628f13e9acaa",
+      "primera_deteccion": "2026-12-03T10:16:26.414581-03:00",
+      "ultima_deteccion": "2026-12-04T16:48:01.815010-03:00",
+      "observada_esta_corrida": true,
+      "ids_historial": [
+        "17699861cc158aafa85472d09b949707140b80a82924b3e17129628f13e9acaa"
+      ],
+      "variantes_historial": [
+        {
+          "id": "17699861cc158aafa85472d09b949707140b80a82924b3e17129628f13e9acaa",
+          "numero_procedimiento": "26/2026",
+          "objeto": "LICITACIÓN PÚBLICA Nº 26/2026 SUBSECRETARÍA DE OBRAS PÚBLICAS ADQUISICIÓN de SESENTA (60) TONELADAS de CEMENTO ASFÁLTICO del TIPO CA30, destinados a los trabajos de pavimentación de mantenimiento de calles por parte de la Subsecretaría de Obras Públicas... pdf",
+          "fecha_apertura": "2026-12-14",
+          "fecha_limite_presentacion": "2026-12-14",
+          "evento_publicado": null,
+          "numero_convocatoria": null,
+          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-26-2026",
+          "documentos": [
+            {
+              "titulo": "Boletín complementario",
+              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/03-12-26.pdf"
+            }
+          ]
+        }
+      ],
+      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "DATOS_COMPLETADOS",
+      "estado_comercial": "VIGENTE_VERIFICADA",
+      "presentacion_verificada": true,
+      "motivo_comercial": "Plazo de presentación explícito y no vencido",
+      "limite_presentacion_comprobado": "2026-12-14T10:00:00-03:00"
     },
     {
       "campos_oficiales": {
@@ -2174,7 +3063,7 @@
       ],
       "id": "053677e4c64ac385df8057411117ede6e9d84417cab1b21bc28e0a575b777dee",
       "primera_deteccion": "2026-11-26T17:09:15.119437-03:00",
-      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
+      "ultima_deteccion": "2026-12-04T16:48:01.815010-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "053677e4c64ac385df8057411117ede6e9d84417cab1b21bc28e0a575b777dee"
@@ -2328,7 +3217,7 @@
       ],
       "id": "0099dd82326ff35af76a79fd7b3b3c6add4ec3358add6b10e390abb82eaadc4d",
       "primera_deteccion": "2026-11-20T08:59:50.283797-03:00",
-      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
+      "ultima_deteccion": "2026-12-04T16:48:01.815010-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "0099dd82326ff35af76a79fd7b3b3c6add4ec3358add6b10e390abb82eaadc4d"
@@ -2477,7 +3366,7 @@
       ],
       "id": "bc7c5a2c536a9e1d2c4d3e9faa3af456ded2d26eece6a46072cef31e92a4d221",
       "primera_deteccion": "2026-11-26T17:09:15.119437-03:00",
-      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
+      "ultima_deteccion": "2026-12-04T16:48:01.815010-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "bc7c5a2c536a9e1d2c4d3e9faa3af456ded2d26eece6a46072cef31e92a4d221"
@@ -2777,7 +3666,7 @@
       ],
       "id": "71301981e086044d5497dc8677dc97302ea0c0dce2e0be3e8afc27a14c048453",
       "primera_deteccion": "2026-11-26T17:09:15.119437-03:00",
-      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
+      "ultima_deteccion": "2026-12-04T16:48:01.815010-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "71301981e086044d5497dc8677dc97302ea0c0dce2e0be3e8afc27a14c048453"
@@ -2817,6 +3706,143 @@
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
       "limite_presentacion_comprobado": "2026-12-17T11:30:00-03:00"
+    },
+    {
+      "detalle_completo": true,
+      "documentos": [
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/04-12-26.pdf"
+        }
+      ],
+      "enlace_pliego": null,
+      "evento_publicado": null,
+      "evidencia_url": "https://municipalidad.gualeguay.gob.ar/modulos/transparencia/licitaciones_publicas.php",
+      "evidencias_campos": {
+        "fecha_apertura": {
+          "texto": "de propuestas: dia 21 de diciembre de 2026 - a las 10:00 horas en la secretaria de haciend",
+          "url": "https://municipalidad.gualeguay.gob.ar/modulos/transparencia/licitaciones_publicas.php"
+        },
+        "fecha_limite_presentacion": {
+          "url": "https://municipalidad.gualeguay.gob.ar/modulos/transparencia/licitaciones_publicas.php",
+          "texto": "2026-12-21t09:30:00-03:00"
+        },
+        "modalidad_presentacion": {
+          "texto": "licitacion publica 18/2026 GUALEGUAY\n\n                                       MUNICIPALIDAD DE GUALEGUAY\n                                          Licitación Pública Nº 18/2026\n                                        Decreto de Llamado Nº 1011/2026\n  La Municipalidad de Gualeguay, llama a la Licitación Pública Nº 18/2026 - convocada para la concesión de tres\ncantinas ubicadas en el Corsódromo por el total de la temporada en que se desarrollan las noches de Corsos\nOficiales Edición 2027, Cantinas N° 03, 04 y 06 y se encuentran numeradas en el croquis que se adjunta como\nAnexo I.\n  RECEPCIÓN DE PROPUESTAS: Día 21 de Diciembre de 2026 - hasta las 09:30 horas en Mesa de Entradas de\nla Municipalidad de Gualeguay Entre Ríos.\n  APERTURA DE PROPUESTAS: Día 21 de Diciembre de 2026 - a las 10:00 horas en la Secretaría de Hacienda\nde la Municipalidad de Gualeguay Entre Ríos.\n  VALOR DEL PLIEGO: SIN COSTO\n  Sra. Moron Fernanda Jefa Del Departamento de Compras Municipalidad de Gualeguay.-",
+          "url": "https://municipalidad.gualeguay.gob.ar/modulos/transparencia/licitaciones_publicas.php"
+        },
+        "numero_procedimiento": {
+          "url": "https://municipalidad.gualeguay.gob.ar/modulos/transparencia/licitaciones_publicas.php",
+          "texto": "licitacion publica 18-2026"
+        },
+        "tipo_procedimiento": {
+          "url": "https://municipalidad.gualeguay.gob.ar/modulos/transparencia/licitaciones_publicas.php",
+          "texto": "licitacion publica 18-2026"
+        }
+      },
+      "fecha_apertura": "2026-12-21",
+      "fecha_apertura_texto": null,
+      "fecha_limite_presentacion": "2026-12-21",
+      "fecha_limite_presentacion_texto": "2026-12-21T09:30:00-03:00",
+      "fecha_publicacion": null,
+      "fecha_publicacion_texto": null,
+      "fuente": "https://municipalidad.gualeguay.gob.ar/modulos/transparencia/licitaciones_publicas.php",
+      "fuentes_observadas": [
+        "https://municipalidad.gualeguay.gob.ar/modulos/transparencia/licitaciones_publicas.php",
+        "https://www.entrerios.gov.ar/boletin/"
+      ],
+      "hora_apertura": "10:00",
+      "hora_limite_presentacion": "09:30",
+      "localidad": "Gualeguay",
+      "modalidad_presentacion": [
+        "PRESENCIAL"
+      ],
+      "numero_oficial_sin_interpretar": "18/2026",
+      "numero_procedimiento": "18/2026",
+      "objeto": "Licitacion Publica N 18-2026 - CONCESION CANTINAS 3, 4 y 6 CORSO 2027 02.12.26 08:51:10 630 KB",
+      "organismo": "Municipalidad de Gualeguay",
+      "presupuesto": null,
+      "procedimiento": "licitacion publica 18-2026",
+      "provincia": "Entre Ríos",
+      "rango_evidencia": 1,
+      "registro_estructurado": false,
+      "requiere_revalidacion": false,
+      "situacion_publicada": null,
+      "tipo_procedimiento": "licitacion publica",
+      "titulo": "Licitacion Publica N 18-2026 - CONCESION CANTINAS 3, 4 y 6 CORSO 2027 02.12.26 08:51:10 630 KB",
+      "url": "https://municipalidad.gualeguay.gob.ar/modulos/transparencia/licitaciones_publicas.php",
+      "urls_publicacion": [
+        "https://municipalidad.gualeguay.gob.ar/modulos/transparencia/licitaciones_publicas.php",
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/04-12-26.pdf"
+      ],
+      "pago": {
+        "estado": "PENDIENTE",
+        "clasificacion": "NO_INFORMADO",
+        "etiqueta": "Pendiente de verificar",
+        "plazos_dias": [],
+        "hitos_inicio": [],
+        "documento_respaldo": null,
+        "documentos_respaldo": [],
+        "evidencias": [],
+        "prioritario": false,
+        "motivo": "SIN_CLAUSULA_COMPROBADA"
+      },
+      "condiciones_pago": "Pendiente de verificar",
+      "enlace_condiciones_pago": null,
+      "pago_prioritario": false,
+      "desierta": false,
+      "fracasada": false,
+      "segundo_llamado": false,
+      "reapertura": false,
+      "llamado_especial": false,
+      "procedimiento_canonico": "licitacion publica 18/2026",
+      "convocatoria": "1",
+      "clasificacion_registro": "PROCEDIMIENTO",
+      "fecha_hora_apertura": "2026-12-21T10:00:00-03:00",
+      "vigencia": "ABIERTA",
+      "fecha_hora_limite_presentacion": "2026-12-21T09:30:00-03:00",
+      "fecha_referencia_vencimiento": "2026-12-21",
+      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
+      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
+      "antiguedad_publicacion": "DESCONOCIDA",
+      "estimacion_comercial": null,
+      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
+      "campos_desconocidos": [
+        "presupuesto",
+        "fecha_publicacion",
+        "enlace_pliego"
+      ],
+      "id": "2fcbac38cc133d1bbe6c26435e5198aa63a5e1bda92e143629a3e4ae8cd6bdf7",
+      "primera_deteccion": "2026-12-03T10:16:26.414581-03:00",
+      "ultima_deteccion": "2026-12-04T16:48:01.815010-03:00",
+      "observada_esta_corrida": true,
+      "ids_historial": [
+        "2fcbac38cc133d1bbe6c26435e5198aa63a5e1bda92e143629a3e4ae8cd6bdf7"
+      ],
+      "variantes_historial": [
+        {
+          "id": "2fcbac38cc133d1bbe6c26435e5198aa63a5e1bda92e143629a3e4ae8cd6bdf7",
+          "numero_procedimiento": "18/2026",
+          "objeto": "Licitacion Publica N 18-2026 - CONCESION CANTINAS 3, 4 y 6 CORSO 2027 02.12.26 08:51:10 630 KB",
+          "fecha_apertura": "2026-12-21",
+          "fecha_limite_presentacion": "2026-12-21",
+          "evento_publicado": null,
+          "numero_convocatoria": null,
+          "url": "https://municipalidad.gualeguay.gob.ar/modulos/transparencia/licitaciones_publicas.php",
+          "documentos": [
+            {
+              "titulo": "Boletín complementario",
+              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/04-12-26.pdf"
+            }
+          ]
+        }
+      ],
+      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "DATOS_COMPLETADOS",
+      "estado_comercial": "VIGENTE_VERIFICADA",
+      "presentacion_verificada": true,
+      "motivo_comercial": "Plazo de presentación explícito y no vencido",
+      "limite_presentacion_comprobado": "2026-12-21T09:30:00-03:00"
     },
     {
       "comprobacion_pliego": {
@@ -2875,7 +3901,7 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Pliego de concesión Mangrullo • 523 kB • 316 click 19 octubre, 2026 ANEXO I • 2 MB • 186 click 19 octubre, 2026 Anexo II • 112 kB • 155 click 19 octubre, 2026 Anexo III • 174 kB • 176 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 167 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 166 click 19 octubre, 2026",
+      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Pliego de concesión Mangrullo • 523 kB • 318 click 19 octubre, 2026 ANEXO I • 2 MB • 187 click 19 octubre, 2026 Anexo II • 112 kB • 157 click 19 octubre, 2026 Anexo III • 174 kB • 177 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 169 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 168 click 19 octubre, 2026",
       "url": "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
       "urls_publicacion": [
         "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
@@ -2920,7 +3946,7 @@
       ],
       "id": "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99",
       "primera_deteccion": "2026-10-28T09:35:53.101913-03:00",
-      "ultima_deteccion": "2026-12-03T10:16:26.414581-03:00",
+      "ultima_deteccion": "2026-12-04T16:48:01.815010-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99"
