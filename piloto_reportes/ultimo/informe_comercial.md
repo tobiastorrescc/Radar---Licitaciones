@@ -1,6 +1,6 @@
 # Convocatorias con recepción vigente comprobada
 
-Fecha: 2026-12-04T16:48:01.815010-03:00. Total: 22. Sin recortes por rubro, monto ni pago.
+Fecha: 2026-12-05T16:14:56.853452-03:00. Total: 22. Sin recortes por rubro, monto ni pago.
 
 | organismo | provincia | localidad | numero | objeto | fecha_publicacion_comprobada | apertura | limite_presentacion | estado_vigencia | presupuesto | pago | modalidad_presentacion | url | pliego |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -58,7 +58,7 @@ Fecha: 2026-12-04T16:48:01.815010-03:00. Total: 22. Sin recortes por rubro, mont
 - [Municipalidad de San Pedro](https://sanpedro.net.ar/portal.php): PENDIENTE
 - [Municipalidad de Ramallo](https://ramallo.gob.ar/boletines): TIEMPO_FUENTE
 - [Municipalidad de Pergamino](https://compras.pergamino.gob.ar/): PENDIENTE
-- [Municipalidad de Alvear](https://alvear.gob.ar/index.php?anio=2025&pagina=licitaciones): TIEMPO_FUENTE
+- [Municipalidad de Alvear](https://alvear.gob.ar/index.php?anio=2025&pagina=licitaciones): PARCIAL
 - [Municipalidad de San Lorenzo](https://sanlorenzo.gob.ar/licitaciones/): PENDIENTE
 - [IAFAS](https://www.iafas.gov.ar/proveedores/licitaciones/): PARCIAL
 - [Universidad Nacional de Entre Ríos (UNER)](https://compras.uner.edu.ar/): BLOQUEADA
@@ -67,8 +67,8 @@ Fecha: 2026-12-04T16:48:01.815010-03:00. Total: 22. Sin recortes por rubro, mont
 - [Comuna de General Lagos](https://cglagos.gob.ar/comuna/compras-y-licitaciones): PARCIAL
 - [Gobierno de Timbúes](https://www.timbues.gob.ar/index.php?pagina=lista&sec=210): TIEMPO_FUENTE
 - [Municipalidad de Villa Elisa](https://villaelisa.gov.ar/transparencia/): PARCIAL
+- [Municipalidad de Salto](https://salto.gob.ar/licitaciones/): PARCIAL
 - [Municipalidad de Junín](https://www.junin.gob.ar/servicio/licitaciones-y-concursos): TIEMPO_FUENTE
-- [Universidad Nacional de Rosario](https://unr.edu.ar/obras-publicas/): TIEMPO_FUENTE
 - [Municipalidad de Viale](https://viale.gob.ar/pliegos/): TIEMPO_FUENTE
 - [Municipio de Oro Verde](https://oroverde.gob.ar/portal/secciones/licitaciones/): TIEMPO_FUENTE
 - [Municipalidad de Seguí](https://www.segui.gob.ar/sitio/?cat=26): PARCIAL
@@ -80,8 +80,7 @@ Fecha: 2026-12-04T16:48:01.815010-03:00. Total: 22. Sin recortes por rubro, mont
 - [Ministerio Público de Buenos Aires](https://www.mpba.gov.ar/licitaciones): TIEMPO_FUENTE
 - [Municipalidad de Santa Ana](https://www.santaana.gob.ar/home/licitaciones/): PARCIAL
 - [Municipalidad de Ceres](https://ceres.gob.ar/compras/): PARCIAL
-- [Comuna de María Teresa](https://mariateresa.gob.ar/): TIEMPO_FUENTE
 - [Municipalidad de Funes](https://funes.gob.ar/boletin_oficial): PARCIAL
-- [Municipalidad de Arrecifes](https://arrecifes.gob.ar/informacion-publica/boletin-oficial/): PARCIAL
-- [Municipalidad de Sastre y Ortiz](https://sastreciudad.gob.ar/intendencia/): TIEMPO_FUENTE
+- [Municipalidad de Arrecifes](https://arrecifes.gob.ar/informacion-publica/boletin-oficial/): PENDIENTE
+- [Municipalidad de Sastre y Ortiz](https://sastreciudad.gob.ar/intendencia/): BLOQUEADA
 - [Municipalidad de General Galarza](https://galarza.gov.ar/autoridades/): PENDIENTE
