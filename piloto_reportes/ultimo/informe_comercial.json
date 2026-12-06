@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-05T16:14:56.853452-03:00",
+  "fecha": "2026-12-06T16:12:27.673537-03:00",
   "total": 22,
   "oportunidades": [
     {
@@ -101,7 +101,7 @@
       ],
       "id": "9be9d2e091c47261b34e4ce1e3420ff94d05df345af5aedc3a0dc89755f38f14",
       "primera_deteccion": "2026-11-27T16:59:41.068239-03:00",
-      "ultima_deteccion": "2026-12-05T16:14:56.853452-03:00",
+      "ultima_deteccion": "2026-12-06T16:12:27.673537-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "9be9d2e091c47261b34e4ce1e3420ff94d05df345af5aedc3a0dc89755f38f14"
@@ -288,7 +288,7 @@
       ],
       "id": "2d31a7f67dc880c236f3376107445b7041e03bd138a9edb7dd26f7fed3455104",
       "primera_deteccion": "2026-12-04T16:48:01.815010-03:00",
-      "ultima_deteccion": "2026-12-05T16:14:56.853452-03:00",
+      "ultima_deteccion": "2026-12-06T16:12:27.673537-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "2d31a7f67dc880c236f3376107445b7041e03bd138a9edb7dd26f7fed3455104"
@@ -475,7 +475,7 @@
       ],
       "id": "7b9ccaf1a5a654ed3582f27c3be74dd44b10e4da96aeef57d7d370f399ce2b3a",
       "primera_deteccion": "2026-12-04T16:48:01.815010-03:00",
-      "ultima_deteccion": "2026-12-05T16:14:56.853452-03:00",
+      "ultima_deteccion": "2026-12-06T16:12:27.673537-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "7b9ccaf1a5a654ed3582f27c3be74dd44b10e4da96aeef57d7d370f399ce2b3a"
@@ -662,7 +662,7 @@
       ],
       "id": "768f37bb3f4ac260e5fe8afaac70016be492e12822b37f2621457f25cb5f9c30",
       "primera_deteccion": "2026-12-04T16:48:01.815010-03:00",
-      "ultima_deteccion": "2026-12-05T16:14:56.853452-03:00",
+      "ultima_deteccion": "2026-12-06T16:12:27.673537-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "768f37bb3f4ac260e5fe8afaac70016be492e12822b37f2621457f25cb5f9c30"
@@ -849,7 +849,7 @@
       ],
       "id": "cd2a9ca3646ea7281fbcb08626392c2cf74348db8f3aed7c72f6200008d17348",
       "primera_deteccion": "2026-12-04T16:48:01.815010-03:00",
-      "ultima_deteccion": "2026-12-05T16:14:56.853452-03:00",
+      "ultima_deteccion": "2026-12-06T16:12:27.673537-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "cd2a9ca3646ea7281fbcb08626392c2cf74348db8f3aed7c72f6200008d17348"
@@ -1036,7 +1036,7 @@
       ],
       "id": "ad043ed8c265052c0f4c8bbe3e9ea52e9e191785c87f9287d77ac3ce1351d47b",
       "primera_deteccion": "2026-12-04T16:48:01.815010-03:00",
-      "ultima_deteccion": "2026-12-05T16:14:56.853452-03:00",
+      "ultima_deteccion": "2026-12-06T16:12:27.673537-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "ad043ed8c265052c0f4c8bbe3e9ea52e9e191785c87f9287d77ac3ce1351d47b"
@@ -1283,7 +1283,7 @@
       ],
       "id": "34d565f0222b37d67653f09c8db30b5945b36b2027ec19a665bd9d9bc76acfba",
       "primera_deteccion": "2026-11-24T18:10:31.411068-03:00",
-      "ultima_deteccion": "2026-12-05T16:14:56.853452-03:00",
+      "ultima_deteccion": "2026-12-06T16:12:27.673537-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "34d565f0222b37d67653f09c8db30b5945b36b2027ec19a665bd9d9bc76acfba"
@@ -1524,7 +1524,7 @@
       ],
       "id": "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a",
       "primera_deteccion": "2026-12-02T05:42:56.711983-03:00",
-      "ultima_deteccion": "2026-12-05T16:14:56.853452-03:00",
+      "ultima_deteccion": "2026-12-06T16:12:27.673537-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a"
@@ -1666,7 +1666,7 @@
       ],
       "id": "97b4e17a4ac179140d8f640ec62524b7070763a3a6f7a0cf62143502ef74c738",
       "primera_deteccion": "2026-11-25T17:33:59.808815-03:00",
-      "ultima_deteccion": "2026-12-05T16:14:56.853452-03:00",
+      "ultima_deteccion": "2026-12-06T16:12:27.673537-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "97b4e17a4ac179140d8f640ec62524b7070763a3a6f7a0cf62143502ef74c738"
@@ -1829,7 +1829,7 @@
       ],
       "id": "b50f9685cd9b602852c8ecad5f641fd53d4a33141a9379218e62d2a0a3c001e3",
       "primera_deteccion": "2026-11-20T08:59:50.283797-03:00",
-      "ultima_deteccion": "2026-12-05T16:14:56.853452-03:00",
+      "ultima_deteccion": "2026-12-06T16:12:27.673537-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "b50f9685cd9b602852c8ecad5f641fd53d4a33141a9379218e62d2a0a3c001e3"
@@ -1980,7 +1980,7 @@
       ],
       "id": "c85f433fce902a7e299dcd335b20838fd9146130697bb92f32f285a83d52b381",
       "primera_deteccion": "2026-12-04T16:48:01.815010-03:00",
-      "ultima_deteccion": "2026-12-05T16:14:56.853452-03:00",
+      "ultima_deteccion": "2026-12-06T16:12:27.673537-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "c85f433fce902a7e299dcd335b20838fd9146130697bb92f32f285a83d52b381"
@@ -2137,7 +2137,7 @@
       ],
       "id": "b29aab0135e86eaa750337167cac966f3c1f3935936d2961d9a98ecb17395d59",
       "primera_deteccion": "2026-11-06T08:52:44.049074-03:00",
-      "ultima_deteccion": "2026-12-05T16:14:56.853452-03:00",
+      "ultima_deteccion": "2026-12-06T16:12:27.673537-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "b29aab0135e86eaa750337167cac966f3c1f3935936d2961d9a98ecb17395d59"
@@ -2277,7 +2277,7 @@
       ],
       "id": "e0ee645ebace22dd961ff70d888999e6aa6675f48c60a0ee2fdcd211034a40ac",
       "primera_deteccion": "2026-12-04T16:48:01.815010-03:00",
-      "ultima_deteccion": "2026-12-05T16:14:56.853452-03:00",
+      "ultima_deteccion": "2026-12-06T16:12:27.673537-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "e0ee645ebace22dd961ff70d888999e6aa6675f48c60a0ee2fdcd211034a40ac"
@@ -2419,7 +2419,7 @@
       ],
       "id": "411c5221e51d86e264efc9f7db9dacc971dce1d44e4f4976c3535f1f05c3c9d9",
       "primera_deteccion": "2026-11-06T08:52:44.049074-03:00",
-      "ultima_deteccion": "2026-12-05T16:14:56.853452-03:00",
+      "ultima_deteccion": "2026-12-06T16:12:27.673537-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "411c5221e51d86e264efc9f7db9dacc971dce1d44e4f4976c3535f1f05c3c9d9"
@@ -2589,7 +2589,7 @@
       ],
       "id": "acf7909ed028ea5e984c8a8d64810f6da3b4b73ac6f2a775fd23a997f852ae2a",
       "primera_deteccion": "2026-11-20T08:59:50.283797-03:00",
-      "ultima_deteccion": "2026-12-05T16:14:56.853452-03:00",
+      "ultima_deteccion": "2026-12-06T16:12:27.673537-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "acf7909ed028ea5e984c8a8d64810f6da3b4b73ac6f2a775fd23a997f852ae2a"
@@ -2739,7 +2739,7 @@
       ],
       "id": "17699861cc158aafa85472d09b949707140b80a82924b3e17129628f13e9acaa",
       "primera_deteccion": "2026-12-03T10:16:26.414581-03:00",
-      "ultima_deteccion": "2026-12-05T16:14:56.853452-03:00",
+      "ultima_deteccion": "2026-12-06T16:12:27.673537-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "17699861cc158aafa85472d09b949707140b80a82924b3e17129628f13e9acaa"
@@ -3057,7 +3057,7 @@
       ],
       "id": "053677e4c64ac385df8057411117ede6e9d84417cab1b21bc28e0a575b777dee",
       "primera_deteccion": "2026-11-26T17:09:15.119437-03:00",
-      "ultima_deteccion": "2026-12-05T16:14:56.853452-03:00",
+      "ultima_deteccion": "2026-12-06T16:12:27.673537-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "053677e4c64ac385df8057411117ede6e9d84417cab1b21bc28e0a575b777dee"
@@ -3211,7 +3211,7 @@
       ],
       "id": "0099dd82326ff35af76a79fd7b3b3c6add4ec3358add6b10e390abb82eaadc4d",
       "primera_deteccion": "2026-11-20T08:59:50.283797-03:00",
-      "ultima_deteccion": "2026-12-05T16:14:56.853452-03:00",
+      "ultima_deteccion": "2026-12-06T16:12:27.673537-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "0099dd82326ff35af76a79fd7b3b3c6add4ec3358add6b10e390abb82eaadc4d"
@@ -3360,7 +3360,7 @@
       ],
       "id": "bc7c5a2c536a9e1d2c4d3e9faa3af456ded2d26eece6a46072cef31e92a4d221",
       "primera_deteccion": "2026-11-26T17:09:15.119437-03:00",
-      "ultima_deteccion": "2026-12-05T16:14:56.853452-03:00",
+      "ultima_deteccion": "2026-12-06T16:12:27.673537-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "bc7c5a2c536a9e1d2c4d3e9faa3af456ded2d26eece6a46072cef31e92a4d221"
@@ -3660,7 +3660,7 @@
       ],
       "id": "71301981e086044d5497dc8677dc97302ea0c0dce2e0be3e8afc27a14c048453",
       "primera_deteccion": "2026-11-26T17:09:15.119437-03:00",
-      "ultima_deteccion": "2026-12-05T16:14:56.853452-03:00",
+      "ultima_deteccion": "2026-12-06T16:12:27.673537-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "71301981e086044d5497dc8677dc97302ea0c0dce2e0be3e8afc27a14c048453"
@@ -3809,7 +3809,7 @@
       ],
       "id": "2fcbac38cc133d1bbe6c26435e5198aa63a5e1bda92e143629a3e4ae8cd6bdf7",
       "primera_deteccion": "2026-12-03T10:16:26.414581-03:00",
-      "ultima_deteccion": "2026-12-05T16:14:56.853452-03:00",
+      "ultima_deteccion": "2026-12-06T16:12:27.673537-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "2fcbac38cc133d1bbe6c26435e5198aa63a5e1bda92e143629a3e4ae8cd6bdf7"
@@ -3895,7 +3895,7 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Pliego de concesión Mangrullo • 523 kB • 323 click 19 octubre, 2026 ANEXO I • 2 MB • 190 click 19 octubre, 2026 Anexo II • 112 kB • 157 click 19 octubre, 2026 Anexo III • 174 kB • 178 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 174 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 170 click 19 octubre, 2026",
+      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Pliego de concesión Mangrullo • 523 kB • 329 click 19 octubre, 2026 ANEXO I • 2 MB • 192 click 19 octubre, 2026 Anexo II • 112 kB • 158 click 19 octubre, 2026 Anexo III • 174 kB • 183 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 176 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 172 click 19 octubre, 2026",
       "url": "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
       "urls_publicacion": [
         "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
@@ -3940,7 +3940,7 @@
       ],
       "id": "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99",
       "primera_deteccion": "2026-10-28T09:35:53.101913-03:00",
-      "ultima_deteccion": "2026-12-05T16:14:56.853452-03:00",
+      "ultima_deteccion": "2026-12-06T16:12:27.673537-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99"

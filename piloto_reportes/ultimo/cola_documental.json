@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-05T16:14:56.853452-03:00",
+  "fecha": "2026-12-06T16:12:27.673537-03:00",
   "pendientes": [
     {
       "id": "fff8b90ae9ecd95cc930087a2e3065cd613aea4dde21e1c151302c35e3d39611",
@@ -1463,15 +1463,6 @@
       ]
     },
     {
-      "id": "94f8b8d93d5087e951a2fddf56ed40bf338c06e673f69d803260d294804bf887",
-      "organismo": "Concejo Municipal de Rosario",
-      "numero_procedimiento": "18/2026",
-      "objeto": "Compras y Contrataciones Compra Ágil 18/2026 Provisión e instalación de aire acondicionado tipo Piso/Techo e insumos eléctricos Para Apertura Número Compra Ágil 18/2026 Tipo de compra Compra Ágil Valor oficial $ 7.050.000,00 Fecha y hora de Apertura 11/12/2026 08:00:00 Fecha de publicación 25/11/2026 Última actualización 25/11/2026 09:23:08 Documentación Pliego Compra Ágil 18/2026 Otro",
-      "url": "https://compras.concejorosario.gov.ar/compras/3319/descargar/6",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
       "id": "f31d96580b480db2250eba8fac44a4be4ba54e996fded08c673d2718735f6150",
       "organismo": "Comuna de Jubileo",
       "numero_procedimiento": "6/2026",
@@ -1504,6 +1495,15 @@
       "numero_procedimiento": "31/2026",
       "objeto": null,
       "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39022",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "94f8b8d93d5087e951a2fddf56ed40bf338c06e673f69d803260d294804bf887",
+      "organismo": "Concejo Municipal de Rosario",
+      "numero_procedimiento": "18/2026",
+      "objeto": "Compras y Contrataciones Compra Ágil 18/2026 Provisión e instalación de aire acondicionado tipo Piso/Techo e insumos eléctricos Para Apertura Número Compra Ágil 18/2026 Tipo de compra Compra Ágil Valor oficial $ 7.050.000,00 Fecha y hora de Apertura 11/12/2026 09:00:00 Fecha de publicación 25/11/2026 Última actualización 25/11/2026 10:23:08 Documentación Pliego Compra Ágil 18/2026 Otro",
+      "url": "https://compras.concejorosario.gov.ar/compras/3319/descargar/6",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
