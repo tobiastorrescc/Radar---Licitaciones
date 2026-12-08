@@ -78,7 +78,7 @@
     "reparar:fuente-069": "2026-10-27T23:29:52.451036+00:00",
     "territorio:823981": "2026-10-27T23:29:52.451036+00:00",
     "directorio:fuente-073": "2026-10-27T23:29:52.451036+00:00",
-    "reparar:fuente-073": "2026-10-27T23:29:52.451036+00:00",
+    "reparar:fuente-073": "2026-12-08T00:33:36.826158+00:00",
     "territorio:300074": "2026-10-27T23:29:52.451036+00:00",
     "directorio:fuente-074": "2026-10-27T23:29:52.451036+00:00",
     "reparar:fuente-074": "2026-10-27T23:29:52.451036+00:00",
@@ -87,10 +87,10 @@
     "territorio:060224": "2026-12-04T19:51:46.269966+00:00",
     "territorio:823484": "2026-10-27T23:29:52.451036+00:00",
     "territorio:309080": "2026-10-27T23:29:52.451036+00:00",
-    "territorio:060252": "2026-10-27T23:29:52.451036+00:00",
+    "territorio:060252": "2026-12-08T00:33:36.826158+00:00",
     "territorio:822581": "2026-10-27T23:29:52.451036+00:00",
     "territorio:300291": "2026-10-27T23:29:52.451036+00:00",
-    "territorio:060266": "2026-10-27T23:29:52.451036+00:00",
+    "territorio:060266": "2026-12-08T00:33:36.826158+00:00",
     "territorio:823862": "2026-10-27T23:29:52.451036+00:00",
     "territorio:302112": "2026-10-27T23:29:52.451036+00:00",
     "territorio:060277": "2026-10-27T23:29:52.451036+00:00",
@@ -786,7 +786,16 @@
     "territorio:300007": "2026-12-04T19:51:46.269966+00:00",
     "territorio:820049": "2026-12-04T19:51:46.269966+00:00",
     "territorio:822364": "2026-12-04T19:51:46.269966+00:00",
-    "territorio:300427": "2026-12-04T19:51:46.269966+00:00"
+    "territorio:300427": "2026-12-04T19:51:46.269966+00:00",
+    "territorio:822861": "2026-12-08T00:33:36.826158+00:00",
+    "territorio:822371": "2026-12-08T00:33:36.826158+00:00",
+    "territorio:300301": "2026-12-08T00:33:36.826158+00:00",
+    "territorio:822378": "2026-12-08T00:33:36.826158+00:00",
+    "territorio:824198": "2026-12-08T00:33:36.826158+00:00",
+    "territorio:300112": "2026-12-08T00:33:36.826158+00:00",
+    "territorio:822749": "2026-12-08T00:33:36.826158+00:00",
+    "territorio:822532": "2026-12-08T00:33:36.826158+00:00",
+    "territorio:300091": "2026-12-08T00:33:36.826158+00:00"
   },
   "candidatos": {
     "inventario-fuente-034": {
@@ -9320,16 +9329,11 @@
       "errores": [],
       "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento/verificacion_ejecuciones/20261031T120626-193e272a/0001.json",
       "prioridad_rapida": {
-        "puntos": 8,
+        "puntos": 6,
         "razones": [
           {
-            "criterio": "seccion_compras",
+            "criterio": "identidad_verificada",
             "peso": 4,
-            "evidencia": true
-          },
-          {
-            "criterio": "historial_convocatorias",
-            "peso": 2,
             "evidencia": true
           },
           {
@@ -9344,10 +9348,12 @@
           }
         ],
         "desconocidos": [
-          "publicacion_ultimos_7_dias"
+          "seccion_compras",
+          "publicacion_ultimos_7_dias",
+          "historial_convocatorias"
         ],
-        "distancia_geodesica_km": null,
-        "ultima_revision": "2026-11-16T12:10:27.342616+00:00"
+        "distancia_geodesica_km": 187.7,
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-04T19:51:46.269966+00:00",
       "estado_nivel1": "PENDIENTE_IDENTIDAD_O_CONVOCATORIAS"
@@ -9376,7 +9382,7 @@
         "puntos": 6,
         "razones": [
           {
-            "criterio": "seccion_compras",
+            "criterio": "identidad_verificada",
             "peso": 4,
             "evidencia": true
           },
@@ -9392,11 +9398,12 @@
           }
         ],
         "desconocidos": [
+          "seccion_compras",
           "publicacion_ultimos_7_dias",
           "historial_convocatorias"
         ],
-        "distancia_geodesica_km": null,
-        "ultima_revision": "2026-11-16T12:10:27.342616+00:00"
+        "distancia_geodesica_km": 187.7,
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-04T19:51:46.269966+00:00",
       "estado_nivel1": "PENDIENTE_IDENTIDAD_O_CONVOCATORIAS"
@@ -9425,7 +9432,7 @@
         "puntos": 6,
         "razones": [
           {
-            "criterio": "seccion_compras",
+            "criterio": "identidad_verificada",
             "peso": 4,
             "evidencia": true
           },
@@ -9441,11 +9448,12 @@
           }
         ],
         "desconocidos": [
+          "seccion_compras",
           "publicacion_ultimos_7_dias",
           "historial_convocatorias"
         ],
-        "distancia_geodesica_km": null,
-        "ultima_revision": "2026-11-16T12:10:27.342616+00:00"
+        "distancia_geodesica_km": 187.7,
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-04T19:51:46.269966+00:00",
       "estado_nivel1": "PENDIENTE_IDENTIDAD_O_CONVOCATORIAS"
@@ -11563,8 +11571,8 @@
           "publicacion_ultimos_7_dias",
           "historial_convocatorias"
         ],
-        "distancia_geodesica_km": null,
-        "ultima_revision": "2026-11-09T12:00:09.556636+00:00"
+        "distancia_geodesica_km": 19.92,
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-04T19:51:46.269966+00:00",
       "estado_nivel1": "PENDIENTE_IDENTIDAD_O_CONVOCATORIAS"
@@ -15713,18 +15721,18 @@
         "estado": "PENDIENTE",
         "motivo": "Plazo agotado o worker incompleto; resultados parciales conservados"
       },
-      "ultima_revision": "2026-11-27T20:02:47.788622+00:00",
+      "ultima_revision": "2026-12-08T00:33:36.826158+00:00",
       "version_verificador": 4,
       "errores": [
         {
-          "categoria": "RED",
+          "categoria": "EXTRACCION",
           "tipo": "TIEMPO_FUENTE",
           "timeout": true,
           "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "DESCARGA"
+          "fase": "EXTRACCION"
         }
       ],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261127T200301-9aaf60ae/0001.json",
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261208T003350-18e9fd89/0001.json",
       "prioridad_rapida": {
         "puntos": 12,
         "razones": [
@@ -15757,10 +15765,10 @@
         "desconocidos": [
           "publicacion_ultimos_7_dias"
         ],
-        "distancia_geodesica_km": 153.62,
-        "ultima_revision": null
+        "distancia_geodesica_km": null,
+        "ultima_revision": "2026-11-27T20:02:47.788622+00:00"
       },
-      "ultima_exploracion_rapida": "2026-11-27T20:02:47.788622+00:00",
+      "ultima_exploracion_rapida": "2026-12-08T00:33:36.826158+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
     },
     "contraste-ed8d46d54e3e33b0f3d2": {
@@ -15778,18 +15786,18 @@
         "estado": "PENDIENTE",
         "motivo": "Plazo agotado o worker incompleto; resultados parciales conservados"
       },
-      "ultima_revision": "2026-11-27T20:02:47.788622+00:00",
+      "ultima_revision": "2026-12-08T00:33:36.826158+00:00",
       "version_verificador": 4,
       "errores": [
         {
-          "categoria": "RED",
+          "categoria": "EXTRACCION",
           "tipo": "TIEMPO_FUENTE",
           "timeout": true,
           "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "DESCARGA"
+          "fase": "EXTRACCION"
         }
       ],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261127T200301-9aaf60ae/0002.json",
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261208T003350-18e9fd89/0002.json",
       "prioridad_rapida": {
         "puntos": 12,
         "razones": [
@@ -15822,10 +15830,10 @@
         "desconocidos": [
           "publicacion_ultimos_7_dias"
         ],
-        "distancia_geodesica_km": 153.62,
-        "ultima_revision": null
+        "distancia_geodesica_km": null,
+        "ultima_revision": "2026-11-27T20:02:47.788622+00:00"
       },
-      "ultima_exploracion_rapida": "2026-11-27T20:02:47.788622+00:00",
+      "ultima_exploracion_rapida": "2026-12-08T00:33:36.826158+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
     },
     "contraste-c5be17888381e26f2acc": {
@@ -15843,7 +15851,7 @@
         "estado": "PENDIENTE",
         "motivo": "Plazo agotado o worker incompleto; resultados parciales conservados"
       },
-      "ultima_revision": "2026-11-27T20:02:47.788622+00:00",
+      "ultima_revision": "2026-12-08T00:33:36.826158+00:00",
       "version_verificador": 4,
       "errores": [
         {
@@ -15854,7 +15862,7 @@
           "fase": "DESCARGA"
         }
       ],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261127T200301-9aaf60ae/0000.json",
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261208T003350-18e9fd89/0000.json",
       "prioridad_rapida": {
         "puntos": 12,
         "razones": [
@@ -15887,10 +15895,10 @@
         "desconocidos": [
           "publicacion_ultimos_7_dias"
         ],
-        "distancia_geodesica_km": 153.62,
-        "ultima_revision": null
+        "distancia_geodesica_km": null,
+        "ultima_revision": "2026-11-27T20:02:47.788622+00:00"
       },
-      "ultima_exploracion_rapida": "2026-11-27T20:02:47.788622+00:00",
+      "ultima_exploracion_rapida": "2026-12-08T00:33:36.826158+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
     },
     "contraste-bb0735d982707f361f2f": {
@@ -18229,7 +18237,7 @@
       ],
       "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261204T195207-e309e94d/0000.json",
       "prioridad_rapida": {
-        "puntos": 11,
+        "puntos": 9,
         "razones": [
           {
             "criterio": "identidad_verificada",
@@ -18242,11 +18250,6 @@
             "evidencia": true
           },
           {
-            "criterio": "historial_convocatorias",
-            "peso": 2,
-            "evidencia": true
-          },
-          {
             "criterio": "accesible",
             "peso": 1,
             "evidencia": true
@@ -18254,10 +18257,11 @@
         ],
         "desconocidos": [
           "publicacion_ultimos_7_dias",
+          "historial_convocatorias",
           "documentos_publicados"
         ],
-        "distancia_geodesica_km": null,
-        "ultima_revision": "2026-11-23T22:41:25.297940+00:00"
+        "distancia_geodesica_km": 159.04,
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-04T19:51:46.269966+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
@@ -18311,7 +18315,7 @@
         "estado": "PENDIENTE",
         "motivo": "Plazo agotado o worker incompleto; resultados parciales conservados"
       },
-      "ultima_revision": "2026-11-27T20:02:47.788622+00:00",
+      "ultima_revision": "2026-12-08T00:33:36.826158+00:00",
       "version_verificador": 4,
       "errores": [
         {
@@ -18322,7 +18326,7 @@
           "fase": "DESCARGA"
         }
       ],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261127T200301-9aaf60ae/0003.json",
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261208T003350-18e9fd89/0003.json",
       "prioridad_rapida": {
         "puntos": 12,
         "razones": [
@@ -18355,10 +18359,10 @@
         "desconocidos": [
           "publicacion_ultimos_7_dias"
         ],
-        "distancia_geodesica_km": 153.62,
-        "ultima_revision": null
+        "distancia_geodesica_km": null,
+        "ultima_revision": "2026-11-27T20:02:47.788622+00:00"
       },
-      "ultima_exploracion_rapida": "2026-11-27T20:02:47.788622+00:00",
+      "ultima_exploracion_rapida": "2026-12-08T00:33:36.826158+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
     },
     "contraste-c2cad7e488ba79eb67f3": {
@@ -20239,7 +20243,9 @@
       "fecha_descubrimiento": "2026-11-13T11:58:54.416318+00:00",
       "validacion": {
         "estado": "PENDIENTE",
-        "motivo": "Nivel rápido sin identidad/señales suficientes; no acredita ausencia de compras"
+        "motivo": "HTTP Error 429: Too Many Requests",
+        "identidad_verificada": false,
+        "procedimientos_con_objeto": 0
       },
       "prioridad_rapida": {
         "puntos": 12,
@@ -20274,11 +20280,11 @@
           "publicacion_ultimos_7_dias"
         ],
         "distancia_geodesica_km": 175.67,
-        "ultima_revision": null
+        "ultima_revision": "2026-11-27T20:02:47.788622+00:00"
       },
-      "ultima_exploracion_rapida": "2026-11-27T20:02:47.788622+00:00",
-      "estado_nivel1": "PENDIENTE_IDENTIDAD_O_CONVOCATORIAS",
-      "ultima_revision": "2026-11-27T20:02:47.788622+00:00",
+      "ultima_exploracion_rapida": "2026-12-08T00:33:36.826158+00:00",
+      "estado_nivel1": "CANDIDATA_CON_SENALES",
+      "ultima_revision": "2026-12-08T00:33:36.826158+00:00",
       "version_verificador": 4,
       "errores": [
         {
@@ -20292,7 +20298,7 @@
           "permanencia": "NO_DETERMINADA"
         }
       ],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261120T120316-d0a2de37/0006.json"
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261208T003350-18e9fd89/0006.json"
     },
     "contraste-5a84f92066c1f8d5905d": {
       "localidad": "Tabossi",
@@ -20456,15 +20462,10 @@
         "motivo": "Plazo agotado o worker incompleto; resultados parciales conservados"
       },
       "prioridad_rapida": {
-        "puntos": 10,
+        "puntos": 6,
         "razones": [
           {
             "criterio": "identidad_verificada",
-            "peso": 4,
-            "evidencia": true
-          },
-          {
-            "criterio": "seccion_compras",
             "peso": 4,
             "evidencia": true
           },
@@ -20480,11 +20481,12 @@
           }
         ],
         "desconocidos": [
+          "seccion_compras",
           "publicacion_ultimos_7_dias",
           "historial_convocatorias"
         ],
         "distancia_geodesica_km": 187.7,
-        "ultima_revision": "2026-11-16T12:10:27.342616+00:00"
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-04T19:51:46.269966+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES",
@@ -20537,15 +20539,10 @@
         "motivo": "Plazo agotado o worker incompleto; resultados parciales conservados"
       },
       "prioridad_rapida": {
-        "puntos": 14,
+        "puntos": 8,
         "razones": [
           {
             "criterio": "identidad_verificada",
-            "peso": 4,
-            "evidencia": true
-          },
-          {
-            "criterio": "seccion_compras",
             "peso": 4,
             "evidencia": true
           },
@@ -20555,21 +20552,18 @@
             "evidencia": true
           },
           {
-            "criterio": "historial_convocatorias",
-            "peso": 2,
-            "evidencia": true
-          },
-          {
             "criterio": "accesible",
             "peso": 1,
             "evidencia": true
           }
         ],
         "desconocidos": [
+          "seccion_compras",
+          "historial_convocatorias",
           "documentos_publicados"
         ],
         "distancia_geodesica_km": 161.86,
-        "ultima_revision": "2026-11-16T12:10:27.342616+00:00"
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-04T19:51:46.269966+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES",
@@ -20627,7 +20621,7 @@
           "documentos_publicados"
         ],
         "distancia_geodesica_km": 128.95,
-        "ultima_revision": "2026-11-23T22:41:25.297940+00:00"
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-04T19:51:46.269966+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES",
@@ -20755,11 +20749,11 @@
           "publicacion_ultimos_7_dias"
         ],
         "distancia_geodesica_km": 177.18,
-        "ultima_revision": null
+        "ultima_revision": "2026-11-27T20:02:47.788622+00:00"
       },
-      "ultima_exploracion_rapida": "2026-11-27T20:02:47.788622+00:00",
+      "ultima_exploracion_rapida": "2026-12-08T00:33:36.826158+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES",
-      "ultima_revision": "2026-11-27T20:02:47.788622+00:00",
+      "ultima_revision": "2026-12-08T00:33:36.826158+00:00",
       "version_verificador": 4,
       "errores": [
         {
@@ -20770,7 +20764,7 @@
           "fase": "DESCARGA"
         }
       ],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261127T200301-9aaf60ae/0004.json"
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261208T003350-18e9fd89/0004.json"
     },
     "contraste-a407d0343e2a7a4c7677": {
       "id": "auto-contraste-a407d0343e2a7a4c7677",
@@ -20786,10 +20780,10 @@
       "fecha_descubrimiento": "2026-11-13T11:58:54.416318+00:00",
       "validacion": {
         "estado": "PENDIENTE",
-        "motivo": "Nivel rápido sin identidad/señales suficientes; no acredita ausencia de compras"
+        "motivo": "Plazo agotado o worker incompleto; resultados parciales conservados"
       },
       "prioridad_rapida": {
-        "puntos": 12,
+        "puntos": 9,
         "razones": [
           {
             "criterio": "identidad_verificada",
@@ -20802,26 +20796,22 @@
             "evidencia": true
           },
           {
-            "criterio": "publicacion_ultimos_7_dias",
-            "peso": 3,
-            "evidencia": true
-          },
-          {
             "criterio": "accesible",
             "peso": 1,
             "evidencia": true
           }
         ],
         "desconocidos": [
+          "publicacion_ultimos_7_dias",
           "historial_convocatorias",
           "documentos_publicados"
         ],
         "distancia_geodesica_km": 145.62,
-        "ultima_revision": null
+        "ultima_revision": "2026-11-27T20:02:47.788622+00:00"
       },
-      "ultima_exploracion_rapida": "2026-11-27T20:02:47.788622+00:00",
-      "estado_nivel1": "PENDIENTE_IDENTIDAD_O_CONVOCATORIAS",
-      "ultima_revision": "2026-11-27T20:02:47.788622+00:00",
+      "ultima_exploracion_rapida": "2026-12-08T00:33:36.826158+00:00",
+      "estado_nivel1": "CANDIDATA_CON_SENALES",
+      "ultima_revision": "2026-12-08T00:33:36.826158+00:00",
       "version_verificador": 4,
       "errores": [
         {
@@ -20832,7 +20822,7 @@
           "fase": "DESCARGA"
         }
       ],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261120T120316-d0a2de37/0007.json"
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261208T003350-18e9fd89/0007.json"
     },
     "contraste-785f62a580e00d748d85": {
       "id": "auto-contraste-785f62a580e00d748d85",
@@ -21010,8 +21000,299 @@
       "origen": "INVESTIGACION_AGENTE",
       "fecha_descubrimiento": "2026-11-13T11:58:54.416318+00:00",
       "validacion": {
-        "estado": "PENDIENTE",
-        "motivo": "Nivel rápido sin identidad/señales suficientes; no acredita ausencia de compras"
+        "estado": "VALIDADA",
+        "identidad_verificada": true,
+        "identidad": {
+          "verificada": true,
+          "organismo": "Municipalidad de Villa Cañás",
+          "localidad": "Villa Cañás",
+          "ubicacion": {
+            "verificado": true,
+            "criterio": "PROVINCIA_DENTRO_DEL_ALCANCE"
+          },
+          "dominio_oficial": true,
+          "nombre_publicado": true,
+          "jurisdiccion_publicada": true,
+          "url": "https://www.muvc.gob.ar/",
+          "sha256": "4aaf2c4a82a4d4d663849b078a02407d87ac4a2837dc0b09b0f98ed9e66d48ab",
+          "cabecera": "Municipalidad de Villa Cañas",
+          "motivo": null
+        },
+        "procedimientos_con_objeto": 27,
+        "fecha": "2026-12-08T00:34:28.076041+00:00",
+        "motivo": null,
+        "ejemplos": [
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "6/2026",
+            "objeto": "Licitación Pública N° 06/2026 - Octubre Compra de camión volcador y tractor",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/175.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "5/2026",
+            "objeto": "Licitación Pública N° 05/2026 - Agosto Compra de arena, piedra y cemento a granel",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/174.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "4/2026",
+            "objeto": "Licitación Pública N°04/2026 - Junio Contratación de Seguros",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/173.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "3/2026",
+            "objeto": "Licitación Pública N°03/2026 - Abril Compra de hormigón",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/172.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "2/2026",
+            "objeto": "Licitación Pública N° 02/2026 - Marzo Compra de escoria descargada en obra",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/171.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "1/2026",
+            "objeto": "Licitación Pública N° 01/2026 - Enero Compra de 1 camión ligero apto para transporte de materiales y herramientas",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/170.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "11/2025",
+            "objeto": "Lictación Pública N°11/2025-Diciembre Compra y venta de motoniveladora",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/169.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "10/2025",
+            "objeto": "Lictación Pública N°10/2025-Diciembre Compra de hormigón",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/168.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "9/2025",
+            "objeto": "Licitación Pública N°09/2025-Diciembre Compra de 1 camión ligero apto para transporte de materiales y herramientas",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/167.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "8/2025",
+            "objeto": "Licitación Pública N° 08/2025 - Noviembre Concesión de la administración y explotación del quincho del Balneario Municipal",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/166.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "7/2025",
+            "objeto": "Licitación Pública N° 07/2025 - Noviembre Compra de 1 camión ligero apto para transporte de materiales y herramientas",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/165.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "6/2025",
+            "objeto": "Licitación Pública N° 06/2025 - Agosto Adquisición de tanque regador, una pick up, una niveladora de arrastre y un tractor usado",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/164.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "5/2025",
+            "objeto": "Licitación Pública N°05/2025 - Agosto Contratación obra de cordón cuneta, compra de módulos de hormigos y compra de hormigon H30 y H8",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/163.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "4/2025",
+            "objeto": "Licitación Pública N° 04/2025 - Julio Contratación de Seguros",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/162.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "3/2025",
+            "objeto": "Licitación Pública N° 03/2025 - Abril Compra de hormigón",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/161.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "2/2025",
+            "objeto": "Licitación Pública N° 02/2025 - Abril Compra de escoria descargada en obra",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/160.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "1/2025",
+            "objeto": "Licitación Pública N° 01/2025 - Abril Compra de luminarias de tecnología LED",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/159.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "10/2024",
+            "objeto": "Licitación Pública N° 10/2024 - Diciembre Compra de escoria descargada en obra",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/158.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "9/2024",
+            "objeto": "Licitación Pública N° 09/2024 - Diciembre Compra luminarias, contenedores y nomecladores",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/157.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "8/2024",
+            "objeto": "Licitación Pública N° 08/2024 - Noviembre Compra de tractor y niveladora de arrastre",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/156.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "7/2024",
+            "objeto": "Licitación Pública N° 07/2024 - Octubre Compra de cemento a granel",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/155.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "6/2024",
+            "objeto": "Licitación Pública N° 06/2024 - Agosto Compra de luminarias de tecnología LED",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/154.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "5/2024",
+            "objeto": "Licitación Pública N° 05/2024 - Agosto Compra de piedra granítica o escoria",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/153.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "4/2024",
+            "objeto": "Licitación Pública N° 04/2024 - Julio Contratación de Seguros",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/152.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "3/2024",
+            "objeto": "Licitación Pública N° 03/2024 - Julio Compra de cemento a granel",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/151.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "2/2024",
+            "objeto": "Licitación Pública N° 02/2024 - Abril Compra de movilidad para tareas generales",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/150.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          },
+          {
+            "organismo": "Municipalidad de Villa Cañás",
+            "numero_procedimiento": "1/2024",
+            "objeto": "Licitación Pública N° 01/2024 - Abril Compra de luminarias de tecnología LED",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://www.muvc.gob.ar/imagenes/licitaciones/149.pdf",
+            "evidencia_url": "https://www.muvc.gob.ar/licitaciones.php"
+          }
+        ]
       },
       "prioridad_rapida": {
         "puntos": 12,
@@ -21046,14 +21327,14 @@
           "publicacion_ultimos_7_dias"
         ],
         "distancia_geodesica_km": 149.14,
-        "ultima_revision": null
+        "ultima_revision": "2026-11-27T20:02:47.788622+00:00"
       },
-      "ultima_exploracion_rapida": "2026-11-27T20:02:47.788622+00:00",
-      "estado_nivel1": "PENDIENTE_IDENTIDAD_O_CONVOCATORIAS",
-      "ultima_revision": "2026-11-27T20:02:47.788622+00:00",
+      "ultima_exploracion_rapida": "2026-12-08T00:33:36.826158+00:00",
+      "estado_nivel1": "CANDIDATA_CON_SENALES",
+      "ultima_revision": "2026-12-08T00:33:36.826158+00:00",
       "version_verificador": 4,
       "errores": [],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261120T120316-d0a2de37/0005.json"
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261208T003350-18e9fd89/0005.json"
     },
     "contraste-0caa4d8b60ae860b0222": {
       "id": "auto-contraste-0caa4d8b60ae860b0222",
@@ -21583,5 +21864,5 @@
       "fecha_descubrimiento": "2026-12-01T00:08:12.316342+00:00"
     }
   },
-  "ultima_ejecucion": "2026-12-04T19:51:46.269966+00:00"
+  "ultima_ejecucion": "2026-12-08T00:33:36.826158+00:00"
 }
