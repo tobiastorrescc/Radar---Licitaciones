@@ -1,23 +1,23 @@
 {
-  "fecha": "2026-12-07T21:29:58.710888-03:00",
+  "fecha": "2026-12-08T19:26:52.867198-03:00",
   "estado": "COMPLETA_CON_INCIDENCIAS",
   "totales": {
     "recuperadas_vigentes": 0,
     "nuevas_confirmadas": 0,
-    "publicaciones_nuevas_no_cotizables": 0,
-    "detecciones_sin_fecha_o_mismo_dia": 0,
-    "cambios": 30,
-    "recuperaciones_historicas": 0,
+    "publicaciones_nuevas_no_cotizables": 1,
+    "detecciones_sin_fecha_o_mismo_dia": 6,
+    "cambios": 50,
+    "recuperaciones_historicas": 2,
     "recuperaciones_vigencia_pendiente": 2
   },
   "linea_base_sin_alerta": 0,
-  "total_informadas": 32,
+  "total_informadas": 61,
   "limite_cantidad": null,
   "envio_activado": false,
-  "ejecucion": "https://github.com/tobiastorrescc/Radar---Licitaciones/actions/runs/47952591979",
+  "ejecucion": "https://github.com/tobiastorrescc/Radar---Licitaciones/actions/runs/48173846243",
   "cobertura_estricta": {
-    "PARCIAL": 30,
-    "BLOQUEADA": 17,
+    "PARCIAL": 29,
+    "BLOQUEADA": 18,
     "OPERATIVA": 48,
     "PENDIENTE": 10,
     "SIN_PUBLICACIONES_CONFIRMADO": 2
