@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-06T16:12:27.673537-03:00",
+  "fecha": "2026-12-07T21:29:58.710888-03:00",
   "pendientes": [
     {
       "id": "fff8b90ae9ecd95cc930087a2e3065cd613aea4dde21e1c151302c35e3d39611",
@@ -766,24 +766,6 @@
           "url": "https://aeropuertorosario.com/wp-content/uploads/2026/11/DO-2026-00014911-APPSF-ODAeroRos-1.pdf"
         }
       ]
-    },
-    {
-      "id": "f3a54971d436a0e2ab956b39c5dec2f1ea0cba37f59439865525f652ccc1f7ac",
-      "organismo": "CONSEJO GRAL. EDUCACION - MIN. GOBIERNO Y TRABAJO - PODER EJECUTIVO",
-      "numero_procedimiento": "287/2026",
-      "objeto": "COMPRA DE BATERIA CICLO PROFUNDO",
-      "url": "https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "904208527bb6c3773f453d498510a739b3046d727d36786973bd93a41db37938",
-      "organismo": "CONSEJO GRAL. EDUCACION - MIN. GOBIERNO Y TRABAJO - PODER EJECUTIVO",
-      "numero_procedimiento": "288/2026",
-      "objeto": "fumigacion de instituciones educativas",
-      "url": "https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
     },
     {
       "id": "3d27766f13b08b4ba82b7f8725ce3c29de5ace1e2facbb0391871b4b6bf9eb15",

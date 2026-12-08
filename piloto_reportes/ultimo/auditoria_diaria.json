@@ -1,29 +1,29 @@
 {
-  "corrida_anterior": "20261205T190619-d201fcff",
-  "corrida_actual": "20261206T190401-250fcf68",
-  "fecha": "2026-12-06T16:12:27.673537-03:00",
+  "corrida_anterior": "20261206T190401-250fcf68",
+  "corrida_actual": "20261208T002113-4b6c8258",
+  "fecha": "2026-12-07T21:29:58.710888-03:00",
   "consulta_nueva_realizada": true,
   "estado": "AUDITADA",
-  "ids_anteriores": 8241,
-  "ids_actuales": 8243,
+  "ids_anteriores": 8243,
+  "ids_actuales": 8245,
   "ids_perdidos": [],
   "versiones_perdidas": [],
   "conteos": {
     "nuevas_confirmadas": 0,
     "detecciones_sin_fecha_suficiente": 0,
     "recuperaciones_historicas": 2,
-    "modificaciones": 46,
-    "datos_completados": 3
+    "modificaciones": 28,
+    "datos_completados": 2
   },
   "eventos": {
     "nuevas_confirmadas": [],
     "detecciones_sin_fecha_suficiente": [],
     "recuperaciones_historicas": [
       {
-        "id": "f479112c59ad84d460ca3095c1167c812f0e648d716b434b84d13f0e66afbc69",
+        "id": "a87e474358ff074708ee3fa2c4448d872a8fb6ad348fe1756f54fea93e62efc6",
         "organismo": "Gobierno de Timbúes",
         "numero_procedimiento": "15",
-        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 331 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
+        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 338 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
         "fecha_publicacion": "2026-10-19",
         "fecha_apertura": null,
         "url": "https://www.timbues.gob.ar/archivos/1440_1796037119_Ordenanza1152026Licitacion152026PisosyZocalos.pdf",
@@ -31,10 +31,10 @@
         "campos_modificados": []
       },
       {
-        "id": "578ed4f23f9716308a55c455d4aec5b8d09a946cebb25fd9da910609287bf9f2",
+        "id": "f2a2e0037f9bde8042c995ecd7e0b37407b7d70bf1c89a02183c2fd062424d5f",
         "organismo": "Gobierno de Timbúes",
         "numero_procedimiento": "15",
-        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 332 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
+        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 339 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
         "fecha_publicacion": "2026-10-19",
         "fecha_apertura": null,
         "url": "https://timbues.gob.ar/archivos/1440_1796037119_Ordenanza1152026Licitacion152026PisosyZocalos.pdf",
@@ -44,36 +44,10 @@
     ],
     "modificaciones": [
       {
-        "id": "f3b8b48e9fd135db87807a06e2e78a547479ea7eafca08b28ce0bb9473fa966c",
-        "organismo": "Concejo Municipal de Rosario",
-        "numero_procedimiento": "13/2026",
-        "objeto": "Contratación de tareas de “Trabajos de yesería y pintura de ingresos en los edificios Palacio Vasallo y Oficina Municipal de los Derechos Ciudadanos, Consumidores y Usuarios”, ubicados en calle 1º de Mayo 828 y Córdoba 852, respectivamente. Incluye tareas de preparación de paredes y cielorrasos, modificación de cielorraso de roca de yeso y pintura.  El/La       proponente...............................................................................................................,   con domicilio legal en calle ........................................................................ N.º ............, de la ciudad de ………………………………………………………………………….., presenta su oferta para la ejecución de la obra objeto de la presente Compra Ágil, conforme a los Pliegos de Bases y Condiciones, Especificaciones Técnicas y demás documentación que rige la contratación.  Monto total de la oferta: $ ........................................................................  En letras: pesos ............................................................................................  La presente oferta tendrá una vigencia de treinta (30) días corridos, de acuerdo con lo establecido en el artículo 4 del Pliego de Bases y Condiciones.    Rosario, ........................................................ de 2026.    Firma: ..............................................................  Aclaración: .........................................................................................................................  Carácter: ............................................................................................................................  ANEXO IV - PLANILLA MODELO DE LA OFERTA  ANEXO V HIGIENE Y SEGURIDAD La empresa CONTRATISTA ADJUDICATARIA y sus SUBCONTRATISTAS (si hubiera) deberán cumplir con todas las normas de seguridad e higiene en el trabajo normado por la Ley 19.587 de Higiene y Seguridad en el Trabajo, Decreto 351/79 y del Decreto 911/96 “Reglamento de Higiene y Seguridad para la industria de la Construcción”. Ley 24.557 de Riesgos del Trabajo, y sus modificatorias. Resoluciones S.R.T 231/96; 51/97; 35/98; 319/99; y toda Resolución SRT aplicable. Ley 11717 de la Provincia de Santa Fe (Medio Ambiente y Desarrollo Sustentable). Y demás Leyes, Decretos, Ordenanzas y/o Reglamentos Nacionales, Provinciales y/o Municipales aplicables al momento de la ejecución de obra. Antes del inicio de los trabajos, la Contratista/Subcontratista deberá presentar la documentación requerida para obtener la autorización del ingreso a obra y poder iniciar los mismos. Toda la documentación debe presentarse con antelación en la Dirección de Arquitectura para su revisión y aprobación. El mero hecho de la presentación de documentación por cualquier vía no autoriza al ingreso a obra hasta tanto se obtenga la aprobación por parte del Área de Higiene y Seguridad del Concejo Municipal de Rosario. Los responsables de Higiene y Seguridad de las empresas involucradas serán los interlocutores directos con el personal de Higiene y Seguridad del Concejo Municipal de Rosario y deberán dejar registro de las visitas a obra semanales con recomendaciones en Libro de Actas de Visitas de Profesionales de Higiene y Seguridad, que se encuentra en la Dirección de Arquitectura del Concejo Municipal de Rosario. Todo accidente o incidente que ocurra debe ser denunciado a Higiene y Seguridad del Concejo Municipal de Rosario en forma inmediata para su registro e investigación. El uso de Elementos de Protección Personal básicos es obligatorio en todos los sectores de obra. Los mismos consisten en ropa adecuada de trabajo, casco de seguridad con mentonera, calzado con puntera de acero y protección visual. Otros EPP serán exigidos para situaciones especiales de acuerdo a lo recomendado por el responsable de Higiene y Seguridad de cada empresa y su análisis de riesgo. La empresa CONTRATISTA es la única responsable por el cumplimiento de todas las obligaciones frente al personal propio y contratado para el desarrollo de los trabajos y se hace responsable por sus bienes y herramientas durante la obra. Asimismo, es responsable por las consecuencias derivadas de todas las actividades desarrolladas en la obra por su personal, contratistas y subcontratistas y de todos los daños ocasionados por estos y/o con las cosas de propiedad y/o por el vicio o riesgo de estas. La CONTRATISTA ADJUDICATARIA deberá contratar seguros necesarios a fin de cubrir todos los riesgos que conlleven las actividades a desarrollar.  1. Seguros Seguro de Accidentes del trabajo (Ley de Riesgos del Trabajo): La CONTRATISTA deberá contratar un Seguro de Riesgos del Trabajo, realizado ante una ART, controlada por la Superintendencia de Riesgos del Trabajo, que cubra en los términos de la Ley N° 24.557 y sus modificatorias, a todo el personal en relación de dependencia laboral afectado a tareas en obra. El mismo deberá contar con cláusula de NO REPETICIÓN a favor del Concejo Municipal de Rosario, sus funcionarios y empleados en caso de que le ocurra un siniestro a alguno de los empleados y/o al personal dependiente de la CONTRATISTA. La CONTRATISTA deberá entregar previamente al inicio de obra, copia sellada por la ART del Certificado de Cobertura del personal cubierto en póliza, donde se aclara que no existe deuda pendiente al período de pago inmediato anterior. Dicho certificado será actualizado en forma mensual. Convenio Colectivo de Trabajo según actividad: Certificado con nómina de personal y libre deuda a la fecha de ingreso. Seguro de Vida: El Contratista deberá contratar para su personal, el seguro de vida obligatorio (Decreto/Ley N° 1.567/74 y sus modificatorias), como asimismo todo otro seguro de vida que, por convenio de trabajo, convención colectiva u otra disposición específica al gremio en cuestión, fuese obligatorio contratar. Seguro de Accidentes Personales: La CONTRATISTA deberá contratar además una póliza de seguro de accidentes personales completa, realizado ante una Compañía de seguros, controlada por la Superintendencia de Seguros de la Nación, para su personal autónomo, monotributista y/o el personal autónomo, monotributista de sus contratistas y subcontratistas, si los hubiere. El monto mínimo de la misma será de $ 100.000.000 (cien millones de pesos), por muerte accidental e invalidez, sin franquicia; y para asistencia médica y farmacia el monto mínimo de la misma será de $ 10.000.000 (diez millones de pesos), sin franquicia. La misma deberá contar con cláusula de NO REPETICIÓN a favor del Concejo Municipal de Rosario, sus funcionarios y empleados en caso de que le ocurra un accidente a dicho personal autónomo o monotributista. Asimismo, el Concejo Municipal de Rosario, titular de la C.U.I.T. N° 30-68467937-2, debe figurar en la póliza y/o certificado como beneficiario principal. La CONTRATISTA deberá presentar el certificado de cobertura de la referida póliza conteniendo los nombres de dicho personal autónomo o monotributista, N° de CUIT, actividad, límites asegurados y constancia de inscripción de esas personas ante la ARCA. Seguro de Responsabilidad Civil: La CONTRATISTA deberá presentar una póliza de seguro amparando la Responsabilidad Civil como consecuencia de todas las tareas a desarrollar por la empresa contratista y subcontratistas a su cargo. Debe cubrir lesiones y/o daños a terceros y/o a bienes de terceros, ocasionados por la Contratista o Subcontratistas de ella en el ejercicio de su actividad en obra. La misma deberá contar con cláusula de NO  REPETICIÓN a favor del Concejo Municipal de Rosario, sus funcionarios y empleados en caso de que ocurra alguno de dichos hechos. La suma asegurada deberá ser acorde con los riesgos frente a terceros que implican los trabajos en cuestión. La suma asegurada mínima debe ser de $100.000.000 (cien millones de pesos), sin franquicia.   Los equipos y vehículos afectados a las tareas deberán contar con la documentación actualizada requerida para su habilitación y/o circulación. El o los conductores de los vehículos deberán contar con carnet habilitante para el uso de los mismos. El COMITENTE no admitirá en los edificios objeto la presente contratación la presencia de personal y/o equipos por los que no se haya acreditado la cobertura correspondiente. A tal efecto, se establece que la CONTRATISTA deberá presentar, obligatoriamente, copia certificada del recibo o factura que acredite fehacientemente el cumplimiento de las obligaciones emanadas del plan de pagos acordado para la Póliza contratada. La fecha de pago deberá ser, inexcusablemente, coincidente o anterior a la establecida en el correspondiente plan de pagos. Dicha presentación deberá hacerse, obligatoriamente, dentro de las veinticuatro (24) horas de haberse efectuado el pago, ante las áreas encargadas de la INSPECCIÓN que se licita. De no cumplimentarse lo dispuesto precedentemente, en tiempo y/o en forma, el COMITENTE suspenderá la prestación del servicio hasta tanto se revierta la situación planteada. El incumplimiento de lo dispuesto por este artículo faculta al COMITENTE a anular la adjudicación y a aplicar las sanciones que pudieren corresponder según las normas en vigencia.   2. Requisitos para el inicio de las tareas objeto de la contratación La CONTRATISTA, deberá presentar previo al inicio de las tareas licitadas la siguiente documentación: 1.     Nómina de personal autorizado por la adjudicataria a efectuar las tareas objeto de la presente contratación, el cual deberá mantener actualizado en caso de cambios. El personal que concurra deberá presentar acreditación por parte de la empresa; 2.     Fotocopia de la matrícula del Responsable de Higiene y Seguridad y habilitación del Colegio Profesional correspondiente para el año en curso; 3.     Nota que acredita la relación contractual de la empresa con el profesional de Higiene y Seguridad actuante, firmado por ambas partes, donde se especifiquen número de matrícula, teléfono y mail de contacto.  Además, la CONTRATISTA deberá presentar previo al inicio de las tareas licitadas la documentación indicada en los puntos 2.1 y/o 2.2, según el personal afectado a la presente se encuentre en relación de dependencia o autónomo/monotributista.   2.1. Empresas con personal en relación de dependencia y ART contratada De forma adicional a lo expresado en el punto 3 del presente Anexo, en caso de que la empresa que resultare adjudicataria cuente con personal en relación de dependencia y ART contratada, deberá presentar previo a la firma del contrato los siguientes elementos: 1.     Programa de Higiene y Seguridad (Res. SRT 51/97, Res. 35/98, Res. SRT 319/99 o Programa de Trabajo Seguro, según correspondiere) conforme lo exige la legislación vigente, aprobado por la ART; 2.     Aviso de Inicio de Obra presentado con 5 días antes del inicio de obra en la ART, con datos coincidentes con el Programa de Seguridad presentado; 3.     Certificado de Cobertura de la ART, con actualización mensual de la nómina de personal asegurado y comprobantes de pago mensuales; 4.     Cláusula de No Repetición a favor del Concejo Municipal de Rosario y sus funcionarios y empleados. Constancias firmadas de capacitación inicial en Higiene y Seguridad a todo el personal, de acuerdo a lo indicado en el Programa de Higiene y Seguridad; 5.     Constancia de capacitación al personal afectado a la presente de acuerdo a lo Previsto por el programa de Higiene y Seguridad; 6.    Constancias de entrega de Elementos de Protección Personal (EPP) y de prevención, de acuerdo a lo previsto por el Programa de Higiene y Seguridad, al personal a ingresar y con una antigüedad menor a 3 meses de la fecha de entrega.   2.2. Empresas con personal monotributista o autónomo De forma adicional a lo expresado en el punto 3 del presente Anexo, en caso de que la empresa que resultare adjudicataria cuente con personal monotributista o autónomo, deberá presentar previo a la firma del contrato los siguientes elementos: 1.      Listado de personal contratado con número de CUIT; 2.      Constancia de Pago mensual del Monotributo de cada persona; 3.      Seguro de Accidentes Personales por el monto mínimo de $ 100.000.000 por muerte accidental e invalidez, sin franquicia; y de $ 10.000.000 para asistencia médica y farmacia, sin franquicia, para titulares de empresas y/o personal técnico sin relación de dependencia que preste servicios por encargo de la CONTRATISTA. Dicha póliza deberá contar con cláusula de NO REPETICIÓN a favor del Concejo Municipal de Rosario, sus funcionarios y  empleados en caso de que le ocurra un accidente al personal sin relación de dependencia (monotributista o autónomo) de la CONTRATISTA. 4.      Constancia de pago mensual de la Póliza de Accidentes Personales con cláusula de No Repetición a favor del Concejo Municipal de Rosario y sus funcionarios y empleados. 5.      Programa de Seguridad (PS) firmado por el profesional habilitado y por el titular de la CONTRATISTA, que abarque cada una de las tareas a realizar por sus empleados en los distintos puestos de trabajo, donde se declaren los pasos de las tareas a realizar, sus riesgos asociados, medidas de mitigación de los mismos y elementos de protección personal necesarios. El tipo de conformación societaria de la CONTRATISTA (Sociedad, Cooperativa, Asociaciones, ONG, etc. de cualquier tipo) no exime a la misma de contar con un Profesional (propio o contratado) como Responsable de Higiene y Seguridad de la misma con las mismas obligaciones que para empresas con ART; 6.      Constancias firmadas de capacitación en Higiene y Seguridad a todo el personal, de acuerdo a lo indicado en el PS. 7.      Constancias de entrega de Elementos de Protección Personal (EPP) y de prevención correspondientes al personal a ingresar y con una antigüedad menor a 3 meses de la fecha de entrega, de acuerdo a lo indicado en el PS.    3. Equipos y elementos de protección personal (EPP) La CONTRATISTA sin perjuicio del cumplimiento de la Legislación vigente respecto a las normativas de Higiene y Seguridad en el Trabajo (Ley Nº 19.587 de Seguridad e Higiene en el Trabajo, los Artículos 98 al 115 del Decreto 911/96 y la Resolución SRT 231/96, Resoluciones SRT, Leyes y Disposiciones Nacionales, Provinciales y Municipales), deberá cumplir con las siguientes obligaciones básicas: 1.      Proveer a todo su personal de los equipos y elementos de protección personal y de prevención que fuera a ser necesario según el Análisis de Riesgo por Puesto de Trabajo realizado por la empresa (calzado de seguridad, ropa de trabajo acorde a la tarea que realiza, guantes, máscara facial, lentes de seguridad, protectores auditivos, etc). Dicho análisis deberá estar documentado. No obstante, el Área de Higiene y Seguridad del CONCEJO MUNICIPAL DE ROSARIO puede requerir el uso de EPP específicos o adicionales en sus auditorías periódicas de seguridad. 2.      Los EPP deberán conservarse en buen estado de uso y cambiarse ante el primer signo de envejecimiento o deterioro. No podrá repararse ningún elemento de protección personal, debiéndose reemplazar por otro nuevo. Su tipo y calidad darán cumplimiento con las normas IRAM vigentes para cada uno de ellos. 3.      El personal operativo deberá cumplir con las normas de Higiene y Seguridad Laboral vigente, debiendo utilizar todo elemento de Protección Personal (EPP) que le fuera provisto por la empresa.  4. Política de seguridad y medio ambiente Todos los accidentes pueden y deben ser evitados. La prevención de riesgos en el trabajo es un compromiso de toda persona física y/o jurídica que se encuentre, aunque sea temporalmente, desarrollando tareas o prestando servicios en los distintos edificios donde desarrolla sus funciones el Concejo Municipal de Rosario, constituyendo además una condición de empleo. Es obligación de la CONTRATISTA, cumplir con todas las leyes, decretos y/o reglamentos provinciales y/o municipales referidos a Protección y Conservación del Medio Ambiente. En consecuencia, la CONTRATISTA debe asumir el compromiso y responsabilidad para el logro de las siguientes metas: 1.     Cumplimiento de toda la legislación vigente en materia de Higiene y Seguridad y Medio Ambiente; 2.     La prevención de riesgos es tan importante como la calidad, la productividad y los costos; 3.     Disponer los controles y acciones en el sentido de la preservación y cuidado ambiental. 4.     Integrar a toda práctica laboral, la preservación de vidas y bienes; 5.     Intervenir activamente en los programas y metas de prevención; 6.     Asumir la prevención mediante actitudes seguras. 7.     Disponer de sus propios residuos y de los que la obra genere en forma segura. 8.     Capacitar al personal en forma permanente sobre prácticas de trabajo seguro y buenas prácticas ambientales en el trabajo.   5. Prohibiciones Queda estrictamente prohibido: 1.      Ingresar a los edificios con bebidas alcohólicas, drogas o estupefacientes, como así también en estado de ebriedad o bajo efecto de drogas o estupefacientes; 2.      Ingresar armas de cualquier tipo, incluido armas blancas; 3.      Dejar materiales, vehículos o cualquier otro elemento obstruyendo pasos y circulaciones. 4.      Hacer fuego o utilizar equipos o herramientas de llama abierta sin previa autorización. 5.      Tomar mate. 6.     Ingresar animales de cualquier especie. 7.     Ingresar personas ajenas a la obra. En caso de requerirse el ingreso de alguna persona como proveedor, asesor profesional, etc. deberá solicitarse autorización de ingreso a la oficina de Higiene y Seguridad del CONCEJO MUNICIPAL DE ROSARIO y deberá cumplir lo requerido en cada caso.  8.     Realizar actividades no autorizadas por el Comitente que generen ruidos molestos o residuos peligrosos. 9.     Instalar cables aéreos o conexiones no indicadas expresamente por el Comitente. 10.    Circular dentro del Concejo en sectores ajenos a la obra. 11.    Filmar, transmitir en vivo o sacar fotos. 12.    Utilizar instalaciones sanitarias del Concejo Municipal, el Contratista deberá proveer sus propios servicios sanitarios que serán ubicados donde indique la inspección de obra. 13.    Escuchar música con cualquier dispositivo, incluido los celulares. 14.    Fumar dentro del ámbito del Concejo Municipal.  ANEXO VI REGISTRO FOTOGRÁFICO Ingreso Palacio Vassallo – 1º de Mayo 828, Rosario:  Ingreso Oficina Municipal de los Derechos Ciudadanos, Consumidores y Usuarios:  ANEXO VI PLANOS  01 – Palacio Vassallo – 1º de Mayo 828 02 – Oficina Municipal de los Derechos Ciudadanos, Consumidores y Usuarios  00-29 Deposito                                                                                                             5,15 1,32 m2                                                                                                                                                                               CORTINA DE AIRE                                                                                                                                           PROYECCIÓN NUEVO CAJÓN                                                                                                                                                                               A COLOCAR                                                                                               00-36 Recepción                                                  2,50                                           00-31 Despacho Concejal                                                                                                                                    00-36 Ingreso 1º de Mayo                                                                                      3,63                                                                             3,85         00-30 Despacho Concejal                                                               19,50 m2         14,20 m2                          15,00 m2                                                                                                                                                   7,75 m2                                                                                              ALTURA 2,20 metros                                                                                              CIELORRASO 33,00 m²                                                                                                                                         0,55                                                                                                                                     2,27                                                   12,00   1,37                                                 CIELORRASO DESMONTABLE                                             10,54                             00-32 Asesores                              00-33 Asesores                         15,40 m2                                    12,40 m2                                        00-35 Depósito                                                                                                         6,90                                                                                                5,77                   00-32 Despacho Concejal                      00-33 Despacho Concejal                                                                                                 00-34 Protocolo               14,40 m2                                     12,20 m2                                                                                                                15,36 m2                                                                                                     1,15                                                                                                                                                                           CONCEJO MUNICIPAL DE ROSARIO                                                                                              EDIFICIO:              CONCEJO MUNCIPAL DE ROSARIO                                                 DIBUJO:     DIRECCIÓN DE ARQUITECTURA   PLANTA BAJA                                                                                              DIRECCION: 1º DE MAYO 828                                                                          INICIO:     07/2026                     RECEPCIÓN                                                                                              OBRA:                                                                                              REVISION: 09/2026                       PLANO N°       01                                                                                             TRABAJOS EN INGRESOS CMR                                                                                                                                                                                                APROBO: Arq. Graciela Garate            ESC.:         1:75                             00-02 Sala de audiencias                                                                  6,37                                                      00-01 Recepción                                                  35 m2                  5,47                                                 ALTURA 2,70 metros                                                                                                   4,92                                                 CIELORRASO 35,00 m²                   2 TAPAS INSPECCIÓN                                            2 TAPAS INSPECCIÓN                    40x40 cm                                                            40x40 cm                                                       6,23                                                       2,20                                                                          PROYECCIÓN NUEVO CAJÓN                                    0,50                                            CORTINA DE AIRE A COLOCAR     L.E.            L.M.                                                                                              L.M.                                    PEATONAL CÓRDOBA                                                                                                                     CONCEJO MUNICIPAL DE ROSARIO                                                                      EDIFICIO:       OFICINA MUNICIPAL CONSUMIDOR        DIBUJO:   DIRECCIÓN DE ARQUITECTURA   PLANTA BAJA                                                                      DIRECCION: CÓRDOBA 852                              INICIO:   07/2026                     RECEPCIÓN                                                                      OBRA:                                               REVISION: 09/2026                     PLANO N°       02                                                                     TRABAJOS EN INGRESOS CMR                                                                                                                         APROBO: Arq. Graciela Garate          ESC.:         1:75  Firmado digitalmente por Firmador de la Provincia de Santa Fe Fecha: 2026.09.21 13:27:51 ART Razón: 27331900767 ARPI, PAOLA ANDREA",
-        "fecha_publicacion": "2026-09-22",
-        "fecha_apertura": "2026-10-01",
-        "url": "https://compras.concejorosario.gov.ar/compras/3185/descargar/2",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "hora_apertura"
-        ]
-      },
-      {
-        "id": "1f34e0bbcf756c9a0abaceb01fec2ead6d2d180c54eeebc4942ffbbc26fb7d28",
-        "organismo": "Concejo Municipal de Rosario",
-        "numero_procedimiento": "17/2026",
-        "objeto": "                       CONCEJO MUNICIPAL DE ROSARIO\n                             Compra Ágil 17/2026\n                       PLIEGO DE BASES Y CONDICIONES\n\nART. 1.- OBJETO\nProvisión de cajas navideñas.\n\nART. 2.- ARTÍCULO SOLICITADO\n\nCantidad: 230\nDescripción: cajas navideñas de cartón, armadas, conteniendo los productos\ndetallados a continuación.\nLas unidades de peso y tamaño solicitadas para cada producto son las mínimas a\ncotizar, pudiendo cotizar pesos y tamaños superiores:\n    ●​ 1 pan dulces con frutas de 400grs.\n    ●​ 1 pan dulces con chips de chocolate de 400grs.\n    ●​ 1 budín con frutas de 200grs.\n    ●​ 1 budín sin frutas de 200grs.\n    ●​ 1 turrón de maní/almendras de 80grs.\n    ●​ 1 postre de maní de 100grs.\n    ●​ 1 pasas de uvas bañadas en chocolate de 80grs.\n    ●​ 1 vino tinto de 750cc.\n    ●​ 1 vino espumante Extra Brut de 750cc.\n    ●​ 1 caja microcorrugada con manija.\n\nTodos los artículos ofertados deben incluir aclaración de sus respectivas marcas.\nEn todos los casos se deberá cotizar “primeras marcas” debido a que se tendrá especial\natención a la calidad de los productos ofertados al momento de la evaluación de las\nofertas.\n\nEn caso de ser necesario se podrá requerir muestras de los productos ofertados.\n\nART. 3.- FORMA DE COTIZAR\n\nDeberá presentar la oferta en sobre cerrado identificándose el número de compra, fecha\ny hora de apertura.\nLa Propuesta Económica deberá ser en pesos y con I.V.A. incluido y por el valor unitario\nde cada caja. Se considerará incluido en el precio final todo aquel costo o gasto que se\nrefiera al armado, desarmado, entrega, traslado, descarga en depósito, diferencia de\ncambio, etc., ya que no se aceptará adicional alguno por sobre la cotización presentada\nbajo ningún motivo. Conteniendo el sobre de la propuesta lo siguiente:\n   °​ El oferente deberá estar inscripto y habilitado en el Padrón de Agentes de Cobro\n      (P.A.C) de la municipalidad de Rosario. En caso de no contar con la inscripción\n      se deberá tener iniciado el trámite de inscripción al momento de la apertura de\n      las ofertas y finalizado previo a la adjudicación, debiendo figurar como habilitado\n\f         para dicha instancia. En caso de representación, el firmante de la oferta deberá\n         acreditar la representación jurídica suficiente para obligar a quien la formule.\n   °​ Oferta económica firmada y aclarada la firma por el oferente en todas sus\n         páginas.\n\n   °​ Declaraciones juradas firmadas según Anexo I.\n\nLa entrega de los sobres se efectuará en la Dirección General de Compras y\nSuministros del CM, Córdoba 501, y se aceptarán hasta media hora antes del día y\nhora establecidos para la apertura.\n\nEn caso de comprobarse errores de operación en cualquiera de los importes parciales,\nse reajustará el importe total de la propuesta dando validez a los precios unitarios de los\nítems.\n\nART. 4.- MANTENIMIENTO DE LA PROPUESTA\nEl oferente queda obligado a mantener la validez de su propuesta durante 30 (treinta)\ndías corridos contados a partir de la fecha de apertura de la compra. Pasados los\nmismos, sin haberse dispuesto la adjudicación definitiva, se considerará prorrogada la\noferta, salvo manifestación en contrario del proponente antes del vencimiento, por otros\n30 (treinta) días corridos.\n\nART. 5.- ADJUDICACIÓN\nLa adjudicación se efectuará de forma global.\n\nLuego del análisis de la documentación presentada y de las correspondientes\npropuestas económicas, el CM se reserva el derecho de aceptar la oferta que considere\nmás conveniente a sus intereses o rechazarlas a todas sin lugar a reclamo alguno.\n\nART. 6.- PLAZO DE ENTREGA\nLos artículos adjudicados deberán ser entregados dentro de un plazo máximo de 7 días\ncorridos contados a partir de la comunicación de adjudicación. Los mismos deberán ser\nentregados en el edificio del Palacio Vassallo sito en calle Córdoba 501 de la ciudad de\nRosario.\nLas cajas Navideñas deberán entregarse completamente armadas, con la totalidad de\nlos productos que componen cada una, debidamente acondicionados y colocados en su\ninterior, listas para su entrega.\n\fART. 7.- FACTURACIÓN\nLa misma se efectuará al momento de la entrega del total de lo adjudicado.\n\nART. 8.- PLAZO DE PAGO\nEl pago se efectuará a los 10 días corridos de conformidad de la entrega.\n\nART. 9.- VALOR ESTIMADO\nEl valor estimado de la presente compra asciende a la suma de $7.820.000.-\n\nART. 10.- FECHA DE APERTURA\nLa apertura de las propuestas se llevará a cabo el día 24 de noviembre de 2026 a las\n11hs en el ámbito del Concejo Municipal de Rosario.\n\f                                      ANEXO I\n                               Declaraciones Juradas\n\n\na) Quien suscribe ________________________________________________ y en mi\n\ncarácter   de     _____________________________________________________           con\n\nfacultades suficientes para este acto, declaro bajo juramento el pleno conocimiento,\n\naceptación y sometimiento a las cláusulas del pliego de bases y condiciones y, de\n\ncorresponder, de las circulares aclaratorias/modificatorias, de las especificaciones\n\ntécnicas complementarias, anexos y planos que integren el presente legajo.\n\n\n\nb)​   Declaro/amos el siguiente domicilio legal en la ciudad de Rosario:\n\n___________________________________________________________________________\n\nNúmero telefónico de contacto: _______________________________________________\n\nCorreo electrónico donde serán válidas todas y cada una de las notificaciones que\n\neventualmente se cursen: ____________________________________________________\n\n\n\n\nManifiesto asimismo nuestro consentimiento a someter cualquier cuestión judicial\n\nque se suscite a la jurisdicción de los Tribunales ordinarios de la ciudad de Rosario,\n\nrenunciando a cualquier otro fuero que pudiere corresponder.\n\fFirmado digitalmente por Firmador de la Provincia de Santa Fe\nFecha: 2026.11.17 11:52:49 ART\nRazón: 27331900767 ARPI, PAOLA ANDREA\n\f",
-        "fecha_publicacion": "2026-11-17",
-        "fecha_apertura": "2026-11-24",
-        "url": "https://compras.concejorosario.gov.ar/compras/3311/descargar/5",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "hora_apertura"
-        ]
-      },
-      {
         "id": "7be9f266bce39f62ef5517df11432b38920fc3789dcc3ee9b5de201dc2036fbc",
         "organismo": "Municipalidad de El Trébol",
         "numero_procedimiento": "10/2015",
-        "objeto": "NewsPaper El Trébol NewsPaper the art of publishing 27.4 C El Trébol Estación Meteorológica Facebook Instagram X Licitaciones Reclamos La Ciudad Gobierno Gabinete Ejecutivo Informes de Gestión Reseña Histórica Ubicación Mapas de la Ciudad Organismos y Ámbitos Públicos Espacios Municipales Festejos Populares Concejo Municipal Banco de Ordenanzas Teléfonos Útiles El Trébol a Futuro Plan de Ordenamiento Urbano y Desarrollo Territorial 2009 Plan de ordenamiento urbano y desarrollo territorial 2019 Boletín Oficial Áreas Intendencia D. Humano y Acción Comunitaria Cultura y Comunicación Producción, Capac. y Empleo Hacienda y Finanzas Convivencia y Seguridad Gestión Urbana y Obras Públicas Servicios Públicos Desarrollo Educativo Ambiente Oficina Virtual Contacto Protección Civil LICITACIÓN PÚBLICA PARA LA GESTIÓN Y EL COBRO EXTRAJUDICIAL DE LAS DEUDAS DE PATENTE 23 de julio de 2015 Facebook X Pinterest WhatsApp El Gobierno de la ciudad comunica que a través de Licitación Nº 10/2015 se implementará la gestión y cobro extrajudicial de las deudas generadas por el impuesto provincial de patente única sobre vehículos. ADQUISICIÓN DEL PLIEGO: En la Administración de la Municipalidad de El Trébol, de 7.15 a 12.15, hasta el día 04/08/2015, a las 9.45 horas. VALOR DEL PLIEGO: $ 2000 (pesos dos mil) RECEPCIÓN DE OFERTAS: Hasta el 04/08/2015, a las 9.45 hs. Informes: Secretaría de Coordinación y Logística – Mail: produccion@eltrebol.gov.ar. Teléfonos: (03401) 422181 – 422271. DÍA DE APERTURA: 04/08/2015, a las 10 hs, en Salón Municipal, sito en Bv. América 1091 – El Trébol. Adjudicado Volver Francisco Díaz de Azevedo Corsaliniweb © Municipalidad de El Trébol - Todos los derechos reservados",
+        "objeto": "NewsPaper El Trébol NewsPaper the art of publishing 33.7 C El Trébol Estación Meteorológica Facebook Instagram X Licitaciones Reclamos La Ciudad Gobierno Gabinete Ejecutivo Informes de Gestión Reseña Histórica Ubicación Mapas de la Ciudad Organismos y Ámbitos Públicos Espacios Municipales Festejos Populares Concejo Municipal Banco de Ordenanzas Teléfonos Útiles El Trébol a Futuro Plan de Ordenamiento Urbano y Desarrollo Territorial 2009 Plan de ordenamiento urbano y desarrollo territorial 2019 Boletín Oficial Áreas Intendencia D. Humano y Acción Comunitaria Cultura y Comunicación Producción, Capac. y Empleo Hacienda y Finanzas Convivencia y Seguridad Gestión Urbana y Obras Públicas Servicios Públicos Desarrollo Educativo Ambiente Oficina Virtual Contacto Protección Civil LICITACIÓN PÚBLICA PARA LA GESTIÓN Y EL COBRO EXTRAJUDICIAL DE LAS DEUDAS DE PATENTE 23 de julio de 2015 Facebook X Pinterest WhatsApp El Gobierno de la ciudad comunica que a través de Licitación Nº 10/2015 se implementará la gestión y cobro extrajudicial de las deudas generadas por el impuesto provincial de patente única sobre vehículos. ADQUISICIÓN DEL PLIEGO: En la Administración de la Municipalidad de El Trébol, de 7.15 a 12.15, hasta el día 04/08/2015, a las 9.45 horas. VALOR DEL PLIEGO: $ 2000 (pesos dos mil) RECEPCIÓN DE OFERTAS: Hasta el 04/08/2015, a las 9.45 hs. Informes: Secretaría de Coordinación y Logística – Mail: produccion@eltrebol.gov.ar. Teléfonos: (03401) 422181 – 422271. DÍA DE APERTURA: 04/08/2015, a las 10 hs, en Salón Municipal, sito en Bv. América 1091 – El Trébol. Adjudicado Volver Francisco Díaz de Azevedo Corsaliniweb © Municipalidad de El Trébol - Todos los derechos reservados",
         "fecha_publicacion": null,
         "fecha_apertura": "2015-08-04",
         "url": "https://eltrebol.gov.ar/wp-content/uploads/2022/04/POUyDT-2009.pdf",
@@ -86,7 +60,7 @@
         "id": "cdbea01dda00f76bfa9e0c16852afc00b975b9e1c14687e206010b7f4e88eccb",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "5/2023",
-        "objeto": "LICITACION PÚBLICA N° 005/2023 Home / Formularios y Descargas / ADQUISICIÓN DE EQUIPOS: LOTE 1: UN MINIBUS 23+1 LOTE 2: UN MINIBUS 23+1 LOTE 3: UN MINIBUS 17+1 Financiados con recursos provenientes de Fondo Municipal de Inversiones – Operatoria en Pesos – PROMUDI” APERTURA DE OFERTAS: 9 hs. de 18/05/2023 FECHA Y HORA DE RECEPCIÓN DE OFERTAS: 18/05/2023 – 8.45 Horas VALOR DEL PLIEGO: $10.000 (pesos diez mil) MODIFICADO POR CIRCULAR ACLARATORIA SIN CONSULTA: FECHA APERTURA 24/5/23 Consultas al email: obraspublicas@roldan.gov.ar Archivos adjuntos decretoLU00523 File extension: pdf File size: 2 MB licitacionpublica00523_2 File extension: pdf File size: 22 MB prorroga File extension: pdf File size: 276 kB Licitación Pública N°005/23",
+        "objeto": "Licitación Pública N°005/23 decretoLU00523 File extension: pdf File size: 2 MB licitacionpublica00523_2 File extension: pdf File size: 22 MB prorroga File extension: pdf File size: 276 kB",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-05-18",
         "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-publica-n005-23/",
@@ -96,101 +70,10 @@
         ]
       },
       {
-        "id": "4bf11ba4c88b7fb0fdfda36e04e21f33a003cba7ad34c95a8a75962778ec29ef",
-        "organismo": "Municipalidad de Roldán",
-        "numero_procedimiento": "5/2023",
-        "objeto": "LICITACION PRIVADA N° 005/2023 Home / Formularios y Descargas / “CONTRATACIÓN DE MAQUINARIA PARA REALIZAR OBRAS PÚBLICAS EN EL EJIDO URBANO” PRESUPUESTO OFICIAL: Hasta $ 2.200.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Secretaría de Obras Públicas. Email: obraspublicas@roldan.gov.ar GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 29/06/2023 – 10 horas Archivos adjuntos Licitación Privada N°005/23 File extension: pdf File size: 15 MB Licitación Privada N°005/23",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2023-06-29",
-        "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-privada-n005-23/",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto"
-        ]
-      },
-      {
-        "id": "0643ee5de5310fd6be41a2b9ab0b18785c7bc55b45dc2fe359fb74e4a553c9c7",
-        "organismo": "Municipalidad de Roldán",
-        "numero_procedimiento": "6/2023",
-        "objeto": "CONCURSO DE PRECIOS Nº 006/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE EQUIPO PARA SERVICIO DE MONITOREO” Presupuesto oficial: hasta $ 1.300.000 Fecha y Hora de apertura ofertas: 25/07/2023 a las 10 horas Lugar: Municipalidad de Roldán Sargento – Cabral N° 48 – Roldán. Consultas: Secretaría de Seguridad y Control seguridadycontrol@roldan.gov.ar Archivos adjuntos ConcursoPrecios006 File extension: pdf File size: 3 MB Concurso de Precios N°006/23",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2023-07-25",
-        "url": "https://www.roldan.gov.ar/wp/document-category/concurso-de-precios-n006-23/",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto"
-        ]
-      },
-      {
-        "id": "d566206f9a55b5d0b02aa561eba3a5239cb6fa30dda9be2e8717f896473454b6",
-        "organismo": "Municipalidad de Roldán",
-        "numero_procedimiento": "7/2023",
-        "objeto": "LICITACION PRIVADA N° 007/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE 2 MOTOCICLETAS DESTINADAS AL CONTROL DE LA SEGURIDAD PÚBLICA” PRESUPUESTO OFICIAL: Hasta $ 1.800.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Subsecretaría de Seguridad Pública y Control GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 04/10/2023 – 10 horas Archivos adjuntos Licitación Privada N°007/23 File extension: pdf File size: 19 MB Licitación Privada N°007/23",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2023-10-04",
-        "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-privada-n007-23/",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto"
-        ]
-      },
-      {
-        "id": "7343121cd8962ce6474438cafe453fd52fad229190d68ca71a00e9812d37849a",
-        "organismo": "Municipalidad de Roldán",
-        "numero_procedimiento": "9/2023",
-        "objeto": "LICITACIÓN PRIVADA N° 009/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE 4 MOTOGUADAÑAS PARA EL DESMALEZAMIENTO DE ESPACIO PÚBLICO” PRESUPUESTO OFICIAL: hasta $ 2.050.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Secretaría de Servicios Públicos GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 16/11/2023 10 horas. Archivos adjuntos Pliego Licitación Privada N °9_2023 File extension: pdf File size: 5 MB Licitación privada N°009/23",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2023-11-16",
-        "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-privada-n009-23/",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto"
-        ]
-      },
-      {
-        "id": "4a5e65d2decf0619128c783bd328dca1231ee4a99599133873b969cfd84e4cfe",
-        "organismo": "Municipalidad de Roldán",
-        "numero_procedimiento": "8/2023",
-        "objeto": "LICITACION PRIVADA N° 008/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE 2 MOTOCICLETAS DESTINADAS AL CONTROL DE LA SEGURIDAD PÚBLICA” PRESUPUESTO OFICIAL: Hasta $ 1.800.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Subsecretaría de Seguridad Pública y Control – lyt@roldan.gov.ar GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 17/11/2023 – 11 horas Archivos adjuntos Licitación Privada N°008/23 File extension: pdf File size: 4 MB Licitación Privada N°008/23",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2023-11-17",
-        "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-privada-n008-23/",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto"
-        ]
-      },
-      {
-        "id": "f448c5fae70660e97bc9fc0d426df5205d3cabde3a2a87d0d9fceaf4e862c3f7",
-        "organismo": "Municipalidad de Roldán",
-        "numero_procedimiento": "10/2023",
-        "objeto": "LICITACION PRIVADA N° 010/2023 Home / Formularios y Descargas / “CONTRATACIÓN DE MOTONIVELADORA CON CHOFER PARA REALIZAR REPARACIONES EN LOS CAMINOS RURALES” PRESUPUESTO OFICIAL: Hasta $ 2.200.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: obraspublicas@roldan.gov.ar lyt@roldan.gov.ar GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 11/12/2023 a las 10 horas Archivos adjuntos licitacionPrivada010_23 File extension: pdf File size: 10 MB Licitación Privada N°010/23",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2023-12-11",
-        "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-privada-n010-23/",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto"
-        ]
-      },
-      {
-        "id": "893e25f47fe931c35bb67eea47249f8b4d352b5695a2d4c1a70d539cc5cc578b",
-        "organismo": "Municipalidad de Roldán",
-        "numero_procedimiento": "11/2023",
-        "objeto": "LICITACION PRIVADA N° 011/2023 Home / Formularios y Descargas / “CONTRATACIÓN DE RETROEXCAVADORA CON CHOFER PARA REALIZAR REPARACIONES EN LOS CAMINOS RURALES” PRESUPUESTO OFICIAL: Hasta $2.200.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: obraspublicas@roldan.gov.ar lyt@roldan.gov.ar GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 11/12/2023 A LAS 12 HORAS Archivos adjuntos LicitacionPrivada011_23 File extension: pdf File size: 10 MB Licitación Privada N°011/23",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2023-12-11",
-        "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-privada-n011-23/",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto"
-        ]
-      },
-      {
         "id": "f335d9be6b472df7d55c9e7555c9417ac5354de81c2649db760bb51a85f2a761",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "12/2023",
-        "objeto": "LICITACION PRIVADA N° 012/2023 Home / Formularios y Descargas / “CONTRATACIÓN DE UN TRACTOR CON CHOFER PARA REALIZAR REPARACIONES EN LOS CAMINOS RURALES” PRESUPUESTO OFICIAL: Hasta $ 2.200.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: obraspublicas@roldan.gov.ar lyt@roldan.gov.ar GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 11/12/2023 A LAS 12.30 HORAS Archivos adjuntos LicitaciónPrivada012_23 File extension: pdf File size: 10 MB Licitación Privada N°012/23",
+        "objeto": "Licitación Privada N°012/23 LicitaciónPrivada012_23 File extension: pdf File size: 10 MB",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-12-11",
         "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-privada-n012-23/",
@@ -200,64 +83,10 @@
         ]
       },
       {
-        "id": "9d6cbaee8ed98c38821f1fb25416500e4f1aa379217b180fe593073da8fa65d3",
-        "organismo": "Concejo Municipal de Rosario",
-        "numero_procedimiento": "6/2026",
-        "objeto": "Lic. Priv. 06/2026 Adquisición de artículos e insumos informáticos Tipo: Licitación Privada Apertura: 03/11/2026 09:00:00 En evaluación Ver detalle",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-11-03",
-        "url": "https://compras.concejorosario.gov.ar/compras/3209",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto",
-          "hora_apertura"
-        ]
-      },
-      {
-        "id": "e7414e21b95f006aa752afd7d9d3a001fce1651bca564814f8f653a8f20feff3",
-        "organismo": "Concejo Municipal de Rosario",
-        "numero_procedimiento": "16/2026",
-        "objeto": "Compra ágil 16/2026 Contratación del servicio de \"Verificación anual de disyuntores, medición de puesta a tierra y continuidad de las masas\" en los edificios del Concejo Municipal de Rosario. Tipo: Compra Ágil Apertura: 25/11/2026 09:00:00 Adjudicada Ver detalle",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-11-25",
-        "url": "https://compras.concejorosario.gov.ar/compras/3281",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto",
-          "hora_apertura"
-        ]
-      },
-      {
-        "id": "27fd85721cc68acbc5272fab2aa2c8d19c9d76b438b1d2c52126d9171e22edd6",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "140181/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-02",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38912",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "586fb37a90c8925eda233565ce9296db7a9ab8453ed0de0f07fb8bcfa3219909",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "81631/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-02",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38913",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
         "id": "eab397143963fa5d8227f92fd35a4980b5a94f6fc017e4c6709f6e1f46008525",
         "organismo": "Ente Administrador Puerto Rosario (ENAPRO)",
         "numero_procedimiento": "3/2026",
-        "objeto": "Cierre de presentación de ofertas: 04 de diciembre de 2026 a las 10:00hs Apertura de ofertas: 04 de diciembre de 2026 a las 11 hs. en la Sala de Directorio de ENAPRO, Av. Belgrano 341 de Rosario. Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Circular sin consulta nro 3 - Licitación 03-2026 • 159 kB • 38 click 2 diciembre, 2026 Circular sin consulta nro 2 - Licitación 03-2026 • 117 kB • 68 click 25 noviembre, 2026 LP N3-2026. circular aclaratoria nº1 • 468 kB • 99 click 12 noviembre, 2026 PBCGyP Bar Terminal Fluvial Puerto Rosario • 587 kB • 295 click 9 octubre, 2026 PET Bar Terminal Fluvial Puerto Rosario • 367 kB • 228 click 9 octubre, 2026 PET - Anexo I – Plano de uso de superficies general • 962 kB • 128 click 9 octubre, 2026 PET - Anexo II – Plano de uso de superficies particular • 789 kB • 128 click 9 octubre, 2026 PET - Anexo III - Anteproyecto de referencia • 4 MB • 135 click 9 octubre, 2026 PET - Anexo IV - Instalaciones existentes • 5 MB • 131 click 9 octubre, 2026",
+        "objeto": "Cierre de presentación de ofertas: 04 de diciembre de 2026 a las 10:00hs Apertura de ofertas: 04 de diciembre de 2026 a las 11 hs. en la Sala de Directorio de ENAPRO, Av. Belgrano 341 de Rosario. Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Circular sin consulta nro 3 - Licitación 03-2026 • 159 kB • 44 click 2 diciembre, 2026 Circular sin consulta nro 2 - Licitación 03-2026 • 117 kB • 74 click 25 noviembre, 2026 LP N3-2026. circular aclaratoria nº1 • 468 kB • 101 click 12 noviembre, 2026 PBCGyP Bar Terminal Fluvial Puerto Rosario • 587 kB • 300 click 9 octubre, 2026 PET Bar Terminal Fluvial Puerto Rosario • 367 kB • 234 click 9 octubre, 2026 PET - Anexo I – Plano de uso de superficies general • 962 kB • 128 click 9 octubre, 2026 PET - Anexo II – Plano de uso de superficies particular • 789 kB • 128 click 9 octubre, 2026 PET - Anexo III - Anteproyecto de referencia • 4 MB • 137 click 9 octubre, 2026 PET - Anexo IV - Instalaciones existentes • 5 MB • 132 click 9 octubre, 2026",
         "fecha_publicacion": null,
         "fecha_apertura": "2026-12-04",
         "url": "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3162",
@@ -267,66 +96,13 @@
         ]
       },
       {
-        "id": "94f8b8d93d5087e951a2fddf56ed40bf338c06e673f69d803260d294804bf887",
-        "organismo": "Concejo Municipal de Rosario",
-        "numero_procedimiento": "18/2026",
-        "objeto": "Compras y Contrataciones Compra Ágil 18/2026 Provisión e instalación de aire acondicionado tipo Piso/Techo e insumos eléctricos Para Apertura Número Compra Ágil 18/2026 Tipo de compra Compra Ágil Valor oficial $ 7.050.000,00 Fecha y hora de Apertura 11/12/2026 09:00:00 Fecha de publicación 25/11/2026 Última actualización 25/11/2026 10:23:08 Documentación Pliego Compra Ágil 18/2026 Otro",
-        "fecha_publicacion": "2026-11-25",
-        "fecha_apertura": "2026-12-11",
-        "url": "https://compras.concejorosario.gov.ar/compras/3319/descargar/6",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto",
-          "hora_apertura"
-        ]
-      },
-      {
-        "id": "4f407e30aab4f67ea6e56ed6fdc64e910882a9904309f8c91e2c45d5b3385a13",
+        "id": "42553197c53bb75f083ad27dc000f14e3f75e8509308760f9aa2ad233e5bb1dd",
         "organismo": "Municipalidad de Armstrong",
-        "numero_procedimiento": "2/2023",
-        "objeto": "Categoría: 2023 Visitas: 103 Licitación 02/2023 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2023/Licitacion%2002-2023.pdf\">Descargar PDF</a>",
+        "numero_procedimiento": "8/2024",
+        "objeto": "Categoría: 2024 Visitas: 104 Licitación 08/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2008-2024.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
-        "url": "https://armstrong.gov.ar/index.php/licitaciones/2023/licitacion-02-2023",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto"
-        ]
-      },
-      {
-        "id": "f47655948c7070512e60a59369472f17b2c8936bb7cb156ceedb8763640df4d4",
-        "organismo": "Municipalidad de Armstrong",
-        "numero_procedimiento": "3/2023",
-        "objeto": "Categoría: 2023 Visitas: 119 Licitación 03/2023 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2023/Licitacion%2003-2023.pdf\">Descargar PDF</a>",
-        "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://armstrong.gov.ar/index.php/licitaciones/2023/licitacion-03-2023",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto"
-        ]
-      },
-      {
-        "id": "85cfb3644a17e0ea223c3d9c626aa9d6c387f2e7154ec261d7822004d2ba5115",
-        "organismo": "Municipalidad de Armstrong",
-        "numero_procedimiento": "4/2023",
-        "objeto": "Categoría: 2023 Visitas: 120 Licitación 04/2023 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2023/Licitacion%2004-2023.pdf\">Descargar PDF</a>",
-        "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://armstrong.gov.ar/index.php/licitaciones/2023/licitacion-04-2023",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto"
-        ]
-      },
-      {
-        "id": "9b30615179a056feeeb780329036eeb46a469c7a5fd358e2df8d3b413cf881ac",
-        "organismo": "Municipalidad de Armstrong",
-        "numero_procedimiento": "1/2023",
-        "objeto": "Categoría: 2023 Visitas: 151 Licitación 01/2023 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2023/Licitacion%2001-2023.pdf\">Descargar PDF</a>",
-        "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://armstrong.gov.ar/index.php/licitaciones/2023/licitacion-01-2023",
+        "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-08-2024",
         "clasificacion_novedad": "MODIFICADO",
         "campos_modificados": [
           "objeto"
@@ -336,7 +112,7 @@
         "id": "ff350e43056acad03a85a2bef54c90c600a68d8b3d6db2d0fb2e43a6349568b4",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "6/2024",
-        "objeto": "Categoría: 2024 Visitas: 100 Licitación 06/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2006-2024.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2024 Visitas: 106 Licitación 06/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2006-2024.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-06-2024",
@@ -349,7 +125,7 @@
         "id": "fa9739df40e47a0149ba827bf78de11326ba0a4d47544d6a5a22d95ae8a23ae5",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "5/2024",
-        "objeto": "Categoría: 2024 Visitas: 103 Licitación 05/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2023/Licitacion%2005-2024.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2024 Visitas: 108 Licitación 05/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2023/Licitacion%2005-2024.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-05-2024",
@@ -359,23 +135,10 @@
         ]
       },
       {
-        "id": "42553197c53bb75f083ad27dc000f14e3f75e8509308760f9aa2ad233e5bb1dd",
-        "organismo": "Municipalidad de Armstrong",
-        "numero_procedimiento": "8/2024",
-        "objeto": "Categoría: 2024 Visitas: 103 Licitación 08/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2008-2024.pdf\">Descargar PDF</a>",
-        "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-08-2024",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto"
-        ]
-      },
-      {
         "id": "0f5d85c51eeeab1f3ad6494cc757aeb303d59e13b4c2495112c0c3e11c74bf79",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "9/2024",
-        "objeto": "Categoría: 2024 Visitas: 104 Licitación 09/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2009-2024.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2024 Visitas: 109 Licitación 09/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2009-2024.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-09-2024",
@@ -388,7 +151,7 @@
         "id": "01dcf24790c72cc8ec127de9c83f7ec92552d9ee605e970788ef78447e4f9f6e",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "7/2024",
-        "objeto": "Categoría: 2024 Visitas: 133 Licitación 07/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2007-2024.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2024 Visitas: 138 Licitación 07/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2007-2024.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-07-2024",
@@ -401,7 +164,7 @@
         "id": "fe0138b0f2f7cd0425e623d5cc3778225248e452c60cc3e942d373fcf56e2411",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "1/2025",
-        "objeto": "Categoría: 2025 Visitas: 122 Licitación 01/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2001-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 128 Licitación 01/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2001-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-01-2025",
@@ -414,7 +177,7 @@
         "id": "fd50621fe4a0505b484ea95f665d0c8c3ab057d88d58bd0c220ec4f1eb2a77df",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "2/2025",
-        "objeto": "Categoría: 2025 Visitas: 130 Licitación 02/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2002-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 136 Licitación 02/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2002-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-02-2025",
@@ -427,7 +190,7 @@
         "id": "9652bec25a013f8a4c36a6615762b66b167bc7a8e711b54dbf1f920bb8c2551c",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "1/2026",
-        "objeto": "Categoría: 2026 Visitas: 189 Licitación 01/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2001-2026.pdf\">Descargar PDF</a> 1 2 Página 2 de 2",
+        "objeto": "Categoría: 2026 Visitas: 194 Licitación 01/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2001-2026.pdf\">Descargar PDF</a> 1 2 Página 2 de 2",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2026/licitacion-01-2026",
@@ -440,7 +203,7 @@
         "id": "2061bf5c684b468b31ba685c8c3d63897d015cacbb3ff641ccc101ffe368ceb4",
         "organismo": "Municipalidad de Seguí",
         "numero_procedimiento": "1/2021",
-        "objeto": "Home Licitaciones Apertura de sobres de la Licitación Pública Nº 01/2021 Licitaciones Noticias Apertura de sobres de la Licitación Pública Nº 01/2021 by arcast 11 febrero, 2021 0 275 0 En la mañana de hoy, el Presidente Municipal Dr. Gerardo Heberlein junto a su equipo de Gestión y titulares de empresas llevaron a cabo la apertura de sobres de la Licitación Pública Nº 01/2021 aprobada por Decreto Nº 001/2021 DEM en el Salón Auditorio Municipal.El objetivo de este proceso es adquirir los materiales para la ejecución de la obra denominada “Pavimentación con Hormigón Armado, Cordones Cuneta y Alumbrado Público en el Parque Industrial Seguí”. Gerardo Heberlein Municipalidad de Segui segui entre rios 0 previous post No Habrá recolección de Residuos next post Torneo de Golf Croquet y de Tejo",
+        "objeto": "Home Licitaciones Apertura de sobres de la Licitación Pública Nº 01/2021 Licitaciones Noticias Apertura de sobres de la Licitación Pública Nº 01/2021 by arcast 11 febrero, 2021 0 278 0 En la mañana de hoy, el Presidente Municipal Dr. Gerardo Heberlein junto a su equipo de Gestión y titulares de empresas llevaron a cabo la apertura de sobres de la Licitación Pública Nº 01/2021 aprobada por Decreto Nº 001/2021 DEM en el Salón Auditorio Municipal.El objetivo de este proceso es adquirir los materiales para la ejecución de la obra denominada “Pavimentación con Hormigón Armado, Cordones Cuneta y Alumbrado Público en el Parque Industrial Seguí”. Gerardo Heberlein Municipalidad de Segui segui entre rios 0 previous post No Habrá recolección de Residuos next post Torneo de Golf Croquet y de Tejo",
         "fecha_publicacion": "2021-02-11",
         "fecha_apertura": null,
         "url": "https://www.segui.gob.ar/sitio/?p=3668",
@@ -453,7 +216,7 @@
         "id": "251cb4878ef2a5726b13f2be1fc6e492cb7b577af913909e50cc5291895ee7d6",
         "organismo": "Municipalidad de Seguí",
         "numero_procedimiento": "1/2024",
-        "objeto": "Licitaciones Noticias Apertura de sobres – Solicitud de cotización N° 01/2024 by arcast 9 marzo, 2024 9 marzo, 2024 0 278 0 Objeto de la cotización: Adquisición de materiales con destino a la obra y mejora de la traza vial en el Barrio «Nuestra Señora de la Merced» de la localidad de Seguí. 0",
+        "objeto": "Licitaciones Noticias Apertura de sobres – Solicitud de cotización N° 01/2024 by arcast 9 marzo, 2024 9 marzo, 2024 0 280 0 Objeto de la cotización: Adquisición de materiales con destino a la obra y mejora de la traza vial en el Barrio «Nuestra Señora de la Merced» de la localidad de Seguí. 0",
         "fecha_publicacion": "2024-03-09",
         "fecha_apertura": null,
         "url": "https://www.segui.gob.ar/sitio/?p=7537",
@@ -466,7 +229,7 @@
         "id": "39aff9c4a272aaf527dded724f257a5844a3ccb0d652e64487f103dd7a99b79d",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "7/2026",
-        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 119 Licitación 07/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2007-2026.pdf\">Descargar PDF</a>",
+        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 126 Licitación 07/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2007-2026.pdf\">Descargar PDF</a>",
         "fecha_publicacion": "2026-09-18",
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2026/licitacion-07-2026",
@@ -479,7 +242,7 @@
         "id": "7387eff03513bd9fa3afe8cafcc8755c5cfdce9f6b34847aba191b25ad6c8394",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "8/2025",
-        "objeto": "Categoría: 2025 Visitas: 171 Licitación 08/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2008-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 176 Licitación 08/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2008-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-08-2025",
@@ -492,7 +255,7 @@
         "id": "d5051ec19f2759ccc49da0e0791fbe9cf4632a150c0906faa9a5f509953d2d17",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "8/2026",
-        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 124 Licitación 08/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2008-2026.pdf\">Descargar PDF</a>",
+        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 131 Licitación 08/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2008-2026.pdf\">Descargar PDF</a>",
         "fecha_publicacion": "2026-09-18",
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2026/licitacion-08-2026",
@@ -505,7 +268,7 @@
         "id": "23f6dbc388e198f56fb0b34ca214a74647e7cb9ca867853434f3dfc49bf6d35d",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "9/2025",
-        "objeto": "Categoría: 2025 Visitas: 173 Licitación 09/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2009-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 178 Licitación 09/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2009-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-09-2025",
@@ -518,7 +281,7 @@
         "id": "81097874d56937bc864c41d112b4b20f23744c678504d49634c55eb4681bfb05",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "9/2026",
-        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 164 Licitación 09/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2009-2026.pdf\">Descargar PDF</a>",
+        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 173 Licitación 09/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2009-2026.pdf\">Descargar PDF</a>",
         "fecha_publicacion": "2026-09-18",
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2026/licitacion-09-2026",
@@ -531,7 +294,7 @@
         "id": "cb8c41c08c9e95fe7f9769c6887b1fbda110280b6e247a6f8506f616d96a05eb",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "10/2025",
-        "objeto": "Categoría: 2025 Visitas: 168 Licitación 10/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2010-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 174 Licitación 10/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2010-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-10-2025",
@@ -544,7 +307,7 @@
         "id": "dce25b6f40beea4a6744b1eb443316f97d503ee9555326aabd44c4f259dc6094",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "11/2025",
-        "objeto": "Categoría: 2025 Visitas: 171 Licitación 11/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2011-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 177 Licitación 11/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2011-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-11-2025",
@@ -557,7 +320,7 @@
         "id": "dbcfba2063658ee1c370eee9efa36dd11a9ee6c79ce85b30fe439a92c2361745",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "12/2025",
-        "objeto": "Categoría: 2025 Visitas: 185 Licitación 12/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2012-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 192 Licitación 12/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2012-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-12-2025",
@@ -570,7 +333,7 @@
         "id": "3d22048c5737561acf91741e71c9427a8456e9dd5c8e2dfdfc1c39d854e48f5b",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "13/2023",
-        "objeto": "Categoría: 2023 Visitas: 172 Licitación 13/2023 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2023/Licitacion%2013-2023.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2023 Visitas: 179 Licitación 13/2023 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2023/Licitacion%2013-2023.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2023/licitacion-13-2023",
@@ -583,7 +346,7 @@
         "id": "4dd5c8af943b52125e8a9939de3583370f54684c463918c64c3f6b1f9510dfa2",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "15/2024",
-        "objeto": "Categoría: 2024 Visitas: 173 Licitación 15/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2015-2024.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2024 Visitas: 178 Licitación 15/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2015-2024.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-15-2024",
@@ -596,7 +359,7 @@
         "id": "70cc8f504c1117c4ad84b152794f61f13837f72d2f60f5f82c64b1a5d7970978",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "16/2024",
-        "objeto": "Categoría: 2024 Visitas: 162 Licitación 16/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2016-2024.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2024 Visitas: 167 Licitación 16/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2016-2024.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-16-2024",
@@ -609,7 +372,7 @@
         "id": "f4bea3988861ef33db56983d68770c7361ab1b82b8b48ca6d09ed99a5744b158",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "17/2024",
-        "objeto": "Categoría: 2024 Visitas: 173 Licitación 17/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2017-2024.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2024 Visitas: 178 Licitación 17/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2017-2024.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-17-2024",
@@ -622,7 +385,7 @@
         "id": "029b5818f67a34ada9b2ee7252c2a3c59618e08a850169652a0899cccc1978c7",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "18/2024",
-        "objeto": "Categoría: 2024 Visitas: 165 Licitación 18/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2018-2024.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2024 Visitas: 170 Licitación 18/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2018-2024.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-18-2024",
@@ -635,7 +398,7 @@
         "id": "5d2a9feba100a0057e1ebbb0a5fa3c4464594e0a055b98140962da60ba6b1de7",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "19/2024",
-        "objeto": "Categoría: 2024 Visitas: 147 Licitación 19/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2019-2024.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2024 Visitas: 152 Licitación 19/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2019-2024.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-19-2024",
@@ -647,13 +410,13 @@
     ],
     "datos_completados": [
       {
-        "id": "df5927bb86a1209b7fed8032e032e8e99946b16cac4252e77d68dc27c1a3d0e2",
+        "id": "9ad4fff9c8aa3572a25705b2114e0afb7c76ccc7eceff4b5aa130b8b04775c4f",
         "organismo": "Aeropuerto Internacional Rosario",
-        "numero_procedimiento": "3/2025",
-        "objeto": "Servicio de limpieza y desinfección para el Aeropuerto Internacional de Rosario",
+        "numero_procedimiento": "32/2025",
+        "objeto": "Servicio de Jardinería para Interior y Exterior del AIR",
         "fecha_publicacion": null,
-        "fecha_apertura": "2025-10-27",
-        "url": "https://aeropuertorosario.com/licitaciones/licitacion-publica-no-03-2025/",
+        "fecha_apertura": "2025-10-28",
+        "url": "https://aeropuertorosario.com/licitaciones/licitacion-privada-n-32-2025/",
         "clasificacion_novedad": "DATOS_COMPLETADOS",
         "campos_modificados": [
           "objeto",
@@ -662,28 +425,13 @@
         ]
       },
       {
-        "id": "4ae38e39cf200b344dfc3c129549cb6a70a0a01b7ad0d6d05b57418edcc8416a",
+        "id": "1ecff6d10844b2961f741e6046ddc4b4908b0af82b51c711c41653cdd6babe1b",
         "organismo": "Aeropuerto Internacional Rosario",
-        "numero_procedimiento": "34/2025",
-        "objeto": "Adquisición de postes de ordenadores de filas para la nueva terminal de pasajeros del AIR",
+        "numero_procedimiento": "86/2025",
+        "objeto": "Adquisición de materiales para proyecto reestructuración cableado de datos sala de embarque internacional y embarque cabotaje durante el cierre de pista del Aeropuerto Internacional de Rosario.",
         "fecha_publicacion": null,
-        "fecha_apertura": "2025-10-22",
-        "url": "https://aeropuertorosario.com/licitaciones/licitacion-privada-n-34-2025/",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "objeto",
-          "presupuesto",
-          "documentos"
-        ]
-      },
-      {
-        "id": "310e99e0252d4fad88648469590222624da80d8fae8882e162bcc15b22112195",
-        "organismo": "Aeropuerto Internacional Rosario",
-        "numero_procedimiento": "85/2025",
-        "objeto": "Adquisición de proyectores led para iluminación de plataforma del Aeropuerto Internacional Rosario.",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2025-10-24",
-        "url": "https://aeropuertorosario.com/licitaciones/contratacion-directa-no-85-2025/",
+        "fecha_apertura": "2025-10-28",
+        "url": "https://aeropuertorosario.com/licitaciones/contratacion-directa-no-86-2025/",
         "clasificacion_novedad": "DATOS_COMPLETADOS",
         "campos_modificados": [
           "objeto",
@@ -866,9 +614,9 @@
       "estado_actual": "PARCIAL",
       "errores": [
         {
-          "categoria": "RED",
+          "categoria": "EXTRACCION",
           "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "DESCARGA",
+          "fase": "EXTRACCION",
           "timeout": true,
           "tipo": "TIEMPO_FUENTE",
           "causa": "TIEMPO_ESPERA",
@@ -882,10 +630,10 @@
       "organismo": "IAFAS",
       "provincia": "Entre Ríos",
       "localidad": "Paraná",
-      "procedimientos": 133,
+      "procedimientos": 136,
       "abiertas": 20,
       "proximas_a_vencer": 0,
-      "pagos_verificados": 4,
+      "pagos_verificados": 5,
       "unificaciones_revision": 0,
       "url": "https://www.entrerios.gov.ar/boletin/",
       "estado_anterior": "OPERATIVA",
@@ -903,7 +651,7 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://salto.gob.ar/licitaciones/",
-      "estado_anterior": "PARCIAL",
+      "estado_anterior": "OPERATIVA",
       "estado_actual": "OPERATIVA",
       "errores": [],
       "consultada_esta_corrida": true
@@ -1043,6 +791,63 @@
           "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?recomendada=apertura&tipoRecomendada=1"
         },
         {
+          "categoria": "RED",
+          "causa": "TIEMPO_ESPERA",
+          "error": "<urlopen error timed out>",
+          "permanencia": "NO_DETERMINADA",
+          "reintento_diferido": true,
+          "restriccion_acceso_comprobada": false,
+          "timeout": true,
+          "tipo": "URLError",
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?recomendada=apertura&tipoRecomendada=5"
+        },
+        {
+          "categoria": "RED",
+          "causa": "TIEMPO_ESPERA",
+          "error": "<urlopen error timed out>",
+          "permanencia": "NO_DETERMINADA",
+          "restriccion_acceso_comprobada": false,
+          "timeout": true,
+          "tipo": "URLError",
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?recomendada=apertura&tipoRecomendada=5"
+        },
+        {
+          "acceso_recuperado": true,
+          "categoria": "RED",
+          "causa": "TIEMPO_ESPERA",
+          "error": "<urlopen error timed out>",
+          "permanencia": "NO_DETERMINADA",
+          "reintento_diferido": true,
+          "restriccion_acceso_comprobada": false,
+          "timeout": true,
+          "tipo": "URLError",
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5"
+        },
+        {
+          "acceso_recuperado": true,
+          "categoria": "RED",
+          "causa": "TIEMPO_ESPERA",
+          "error": "<urlopen error timed out>",
+          "permanencia": "NO_DETERMINADA",
+          "reintento_diferido": true,
+          "restriccion_acceso_comprobada": false,
+          "timeout": true,
+          "tipo": "URLError",
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=1"
+        },
+        {
+          "acceso_recuperado": true,
+          "categoria": "RED",
+          "causa": "TIEMPO_ESPERA",
+          "error": "<urlopen error timed out>",
+          "permanencia": "NO_DETERMINADA",
+          "reintento_diferido": true,
+          "restriccion_acceso_comprobada": false,
+          "timeout": true,
+          "tipo": "URLError",
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=3"
+        },
+        {
           "acceso_recuperado": true,
           "categoria": "RED",
           "causa": "TIEMPO_ESPERA",
@@ -1064,9 +869,10 @@
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5"
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&page=1&situacionApertura=apertura"
         },
         {
+          "acceso_recuperado": true,
           "categoria": "RED",
           "causa": "TIEMPO_ESPERA",
           "error": "<urlopen error timed out>",
@@ -1075,17 +881,7 @@
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&page=1&situacionApertura=apertura"
-        },
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&page=1&situacionApertura=apertura"
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&page=3&situacionApertura=apertura"
         }
       ],
       "consultada_esta_corrida": true
@@ -1109,7 +905,7 @@
       "organismo": "Gobierno de Timbúes",
       "provincia": "Santa Fe",
       "localidad": "Timbúes",
-      "procedimientos": 209,
+      "procedimientos": 211,
       "abiertas": 0,
       "proximas_a_vencer": 0,
       "pagos_verificados": 1,
@@ -1135,15 +931,46 @@
       "organismo": "Municipalidad de Chajarí",
       "provincia": "Entre Ríos",
       "localidad": "Chajarí",
-      "procedimientos": 710,
+      "procedimientos": 707,
       "abiertas": 0,
       "proximas_a_vencer": 0,
-      "pagos_verificados": 1,
+      "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://chajari.gob.ar/",
       "estado_anterior": "OPERATIVA",
-      "estado_actual": "OPERATIVA",
-      "errores": [],
+      "estado_actual": "BLOQUEADA",
+      "errores": [
+        {
+          "categoria": "RED",
+          "causa": "ERROR_RED_POR_CONFIRMAR",
+          "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+          "permanencia": "NO_DETERMINADA",
+          "restriccion_acceso_comprobada": false,
+          "timeout": false,
+          "tipo": "URLError",
+          "url": "https://licitaciones.chajari.gob.ar/licitaciones/para_apertura/0"
+        },
+        {
+          "categoria": "RED",
+          "causa": "ERROR_RED_POR_CONFIRMAR",
+          "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+          "permanencia": "NO_DETERMINADA",
+          "restriccion_acceso_comprobada": false,
+          "timeout": false,
+          "tipo": "URLError",
+          "url": "https://licitaciones.chajari.gob.ar/licitaciones/en_evaluacion/0"
+        },
+        {
+          "categoria": "RED",
+          "causa": "ERROR_RED_POR_CONFIRMAR",
+          "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+          "permanencia": "NO_DETERMINADA",
+          "restriccion_acceso_comprobada": false,
+          "timeout": false,
+          "tipo": "URLError",
+          "url": "https://licitaciones.chajari.gob.ar/licitaciones/adjudicada/0"
+        }
+      ],
       "consultada_esta_corrida": true
     },
     {
@@ -1371,13 +1198,13 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://municrespo.gov.ar/digesto/consulta.php?s=consulta",
-      "estado_anterior": "PARCIAL",
-      "estado_actual": "PENDIENTE",
+      "estado_anterior": "PENDIENTE",
+      "estado_actual": "PARCIAL",
       "errores": [
         {
-          "categoria": "EXTRACCION",
+          "categoria": "RED",
           "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "EXTRACCION",
+          "fase": "DESCARGA",
           "timeout": true,
           "tipo": "TIEMPO_FUENTE",
           "causa": "TIEMPO_ESPERA",
@@ -2173,26 +2000,6 @@
           "url": "https://armstrong.gov.ar/index.php/licitaciones/2024?format=feed&type=rss"
         },
         {
-          "categoria": "EXTRACCION",
-          "causa": "ERROR_EXTRACCION",
-          "error": "Formato de documento no admitido: application/atom+xml; charset=utf-8",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": false,
-          "tipo": "ValueError",
-          "url": "https://armstrong.gov.ar/index.php/licitaciones/2023?format=feed&type=atom"
-        },
-        {
-          "categoria": "EXTRACCION",
-          "causa": "ERROR_EXTRACCION",
-          "error": "Formato de documento no admitido: application/rss+xml; charset=utf-8",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": false,
-          "tipo": "ValueError",
-          "url": "https://armstrong.gov.ar/index.php/licitaciones/2023?format=feed&type=rss"
-        },
-        {
           "categoria": "RED",
           "error": "Plazo agotado; se conserva lo extraído",
           "fase": "DESCARGA",
@@ -2327,7 +2134,7 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://unr.edu.ar/obras-publicas/",
-      "estado_anterior": "OPERATIVA",
+      "estado_anterior": "PARCIAL",
       "estado_actual": "PARCIAL",
       "errores": [
         {
@@ -2380,8 +2187,19 @@
       "unificaciones_revision": 0,
       "url": "https://vrosario.gob.ar/",
       "estado_anterior": "OPERATIVA",
-      "estado_actual": "OPERATIVA",
-      "errores": [],
+      "estado_actual": "PARCIAL",
+      "errores": [
+        {
+          "categoria": "RED",
+          "causa": "TIEMPO_ESPERA",
+          "error": "The read operation timed out",
+          "permanencia": "NO_DETERMINADA",
+          "restriccion_acceso_comprobada": false,
+          "timeout": true,
+          "tipo": "TimeoutError",
+          "url": "https://vrosario.gob.ar/?s=licitacion&paged=5"
+        }
+      ],
       "consultada_esta_corrida": true
     },
     {
@@ -2565,19 +2383,9 @@
       "estado_actual": "PARCIAL",
       "errores": [
         {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "The read operation timed out",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "TimeoutError",
-          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones&page=15"
-        },
-        {
-          "categoria": "RED",
+          "categoria": "EXTRACCION",
           "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "DESCARGA",
+          "fase": "EXTRACCION",
           "timeout": true,
           "tipo": "TIEMPO_FUENTE",
           "causa": "TIEMPO_ESPERA",
@@ -2802,7 +2610,7 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://sastreciudad.gob.ar/intendencia/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "OPERATIVA",
       "estado_actual": "OPERATIVA",
       "errores": [],
       "consultada_esta_corrida": true
@@ -2842,7 +2650,7 @@
       "provincia": "Entre Ríos",
       "localidad": "Paraná",
       "procedimientos": 91,
-      "abiertas": 20,
+      "abiertas": 18,
       "proximas_a_vencer": 0,
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
@@ -2863,8 +2671,19 @@
       "unificaciones_revision": 0,
       "url": "https://venadotuerto.gob.ar/licitaciones/",
       "estado_anterior": "OPERATIVA",
-      "estado_actual": "OPERATIVA",
-      "errores": [],
+      "estado_actual": "BLOQUEADA",
+      "errores": [
+        {
+          "categoria": "RED",
+          "causa": "ERROR_RED_POR_CONFIRMAR",
+          "error": "Remote end closed connection without response",
+          "permanencia": "NO_DETERMINADA",
+          "restriccion_acceso_comprobada": false,
+          "timeout": false,
+          "tipo": "RemoteDisconnected",
+          "url": "https://venadotuerto.gob.ar/licitaciones/"
+        }
+      ],
       "consultada_esta_corrida": true
     },
     {
@@ -3201,17 +3020,17 @@
       "provincia": "Buenos Aires",
       "url": "https://compras.pergamino.gob.ar/",
       "estado_anterior": "PENDIENTE",
-      "estado_actual": "PENDIENTE",
+      "estado_actual": "BLOQUEADA",
       "errores": [
         {
-          "categoria": "ACCESO",
-          "error": "El portal requiere autenticación o red privada; no se elude",
-          "timeout": false,
-          "tipo": "AccesoRestringido",
-          "url": "https://compras.pergamino.gob.ar/",
-          "causa": "DESAFIO_ACCESO",
-          "restriccion_acceso_comprobada": true,
-          "permanencia": "NO_DETERMINADA"
+          "categoria": "RED",
+          "causa": "TIEMPO_ESPERA",
+          "error": "The read operation timed out",
+          "permanencia": "NO_DETERMINADA",
+          "restriccion_acceso_comprobada": false,
+          "timeout": true,
+          "tipo": "TimeoutError",
+          "url": "https://compras.pergamino.gob.ar/"
         }
       ],
       "consultada_esta_corrida": true
@@ -3397,24 +3216,14 @@
           "url": "https://perez.opendata.junar.com/datasets/199847-listados-de-licitaciones-publicas-2024.download/"
         },
         {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "The read operation timed out",
+          "categoria": "EXTRACCION",
+          "causa": "ERROR_EXTRACCION",
+          "error": "Redirección fuera de dominios oficiales declarados",
           "permanencia": "NO_DETERMINADA",
           "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "TimeoutError",
-          "url": "https://perez.opendata.junar.com/dataviews/264105/LISTA-DE-LICIT-PUBLI-2024/"
-        },
-        {
-          "categoria": "RED",
-          "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "DESCARGA",
-          "timeout": true,
-          "tipo": "TIEMPO_FUENTE",
-          "causa": "TIEMPO_ESPERA",
-          "restriccion_acceso_comprobada": false,
-          "permanencia": "NO_DETERMINADA"
+          "timeout": false,
+          "tipo": "ValueError",
+          "url": "https://perez.opendata.junar.com/datasets/199259-listados-de-licitaciones-publicas-2023.download/"
         }
       ],
       "consultada_esta_corrida": true
@@ -3621,6 +3430,16 @@
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
+          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-07licitaciones.html"
+        },
+        {
+          "categoria": "RED",
+          "causa": "TIEMPO_ESPERA",
+          "error": "<urlopen error timed out>",
+          "permanencia": "NO_DETERMINADA",
+          "restriccion_acceso_comprobada": false,
+          "timeout": true,
+          "tipo": "URLError",
           "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-04licitaciones.html"
         },
         {
@@ -3651,16 +3470,6 @@
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-01licitaciones.html"
-        },
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
           "url": "https://www.santafe.gov.ar/boletinoficial/"
         },
         {
@@ -3671,7 +3480,7 @@
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.santafe.gov.ar/boletinoficial/recursos/boletines/pdf/2026/12/BO04122026.pdf"
+          "url": "https://www.santafe.gov.ar/boletinoficial/recursos/boletines/pdf/2026/12/BO07122026.pdf"
         }
       ],
       "consultada_esta_corrida": true
@@ -3763,12 +3572,12 @@
   ],
   "estado_ejecucion": "COMPLETA_CON_INCIDENCIAS",
   "cobertura_estricta": {
-    "PARCIAL": 28,
-    "BLOQUEADA": 14,
-    "OPERATIVA": 51,
-    "PENDIENTE": 12,
+    "PARCIAL": 30,
+    "BLOQUEADA": 17,
+    "OPERATIVA": 48,
+    "PENDIENTE": 10,
     "SIN_PUBLICACIONES_CONFIRMADO": 2
   },
-  "abiertas": 166,
-  "proximas_a_vencer": 105
+  "abiertas": 164,
+  "proximas_a_vencer": 116
 }
