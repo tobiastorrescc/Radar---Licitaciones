@@ -81,7 +81,7 @@
     "reparar:fuente-073": "2026-12-08T00:33:36.826158+00:00",
     "territorio:300074": "2026-10-27T23:29:52.451036+00:00",
     "directorio:fuente-074": "2026-10-27T23:29:52.451036+00:00",
-    "reparar:fuente-074": "2026-10-27T23:29:52.451036+00:00",
+    "reparar:fuente-074": "2026-12-11T04:23:56.962681+00:00",
     "territorio:823687": "2026-10-27T23:29:52.451036+00:00",
     "territorio:309575": "2026-10-27T23:29:52.451036+00:00",
     "territorio:060224": "2026-12-04T19:51:46.269966+00:00",
@@ -93,10 +93,10 @@
     "territorio:060266": "2026-12-08T00:33:36.826158+00:00",
     "territorio:823862": "2026-10-27T23:29:52.451036+00:00",
     "territorio:302112": "2026-10-27T23:29:52.451036+00:00",
-    "territorio:060277": "2026-10-27T23:29:52.451036+00:00",
+    "territorio:060277": "2026-12-11T04:23:56.962681+00:00",
     "territorio:822112": "2026-10-27T23:29:52.451036+00:00",
     "territorio:309090": "2026-10-27T23:29:52.451036+00:00",
-    "territorio:060294": "2026-10-27T23:29:52.451036+00:00",
+    "territorio:060294": "2026-12-11T04:23:56.962681+00:00",
     "territorio:823379": "2026-10-27T23:34:38.381656+00:00",
     "territorio:309585": "2026-10-27T23:34:38.381656+00:00",
     "territorio:060329": "2026-10-27T23:34:38.381656+00:00",
@@ -795,7 +795,16 @@
     "territorio:300112": "2026-12-08T00:33:36.826158+00:00",
     "territorio:822749": "2026-12-08T00:33:36.826158+00:00",
     "territorio:822532": "2026-12-08T00:33:36.826158+00:00",
-    "territorio:300091": "2026-12-08T00:33:36.826158+00:00"
+    "territorio:300091": "2026-12-08T00:33:36.826158+00:00",
+    "territorio:824030": "2026-12-11T04:23:56.962681+00:00",
+    "territorio:824205": "2026-12-11T04:23:56.962681+00:00",
+    "territorio:300175": "2026-12-11T04:23:56.962681+00:00",
+    "territorio:822021": "2026-12-11T04:23:56.962681+00:00",
+    "territorio:820175": "2026-12-11T04:23:56.962681+00:00",
+    "territorio:300189": "2026-12-11T04:23:56.962681+00:00",
+    "territorio:820133": "2026-12-11T04:23:56.962681+00:00",
+    "territorio:824135": "2026-12-11T04:23:56.962681+00:00",
+    "territorio:300245": "2026-12-11T04:23:56.962681+00:00"
   },
   "candidatos": {
     "inventario-fuente-034": {
@@ -11384,16 +11393,16 @@
           "nombre_publicado": true,
           "jurisdiccion_publicada": true,
           "url": "https://baigorria.gob.ar/compras/",
-          "sha256": "611868a86fc59e735d250c347660dbd6620211aeabafece98370bdb6c1bde622",
+          "sha256": "320b9f0077b4a99b433afd009828556176b86f1552151a595a09636017b858b5",
           "cabecera": "▷ Compras | Municipalidad de Granadero Baigorria  COMPRAS",
           "motivo": null
         },
         "procedimientos_con_objeto": 0,
-        "fecha": "2026-12-01T00:09:10.090063+00:00",
+        "fecha": "2026-12-11T04:24:48.113764+00:00",
         "motivo": "Extracción incompleta, sin procedimiento/objeto comprobado o con incidencias",
         "ejemplos": []
       },
-      "ultima_revision": "2026-12-01T00:08:12.316342+00:00",
+      "ultima_revision": "2026-12-11T04:23:56.962681+00:00",
       "version_verificador": 4,
       "errores": [
         {
@@ -11404,7 +11413,7 @@
           "error": "Listado no reconocido; no se declara vacío"
         }
       ],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261201T000834-73b525a0/0005.json",
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261211T042412-3ab7af03/0005.json",
       "prioridad_rapida": {
         "puntos": 9,
         "razones": [
@@ -11429,10 +11438,10 @@
           "historial_convocatorias",
           "documentos_publicados"
         ],
-        "distancia_geodesica_km": 12.29,
-        "ultima_revision": null
+        "distancia_geodesica_km": null,
+        "ultima_revision": "2026-12-01T00:08:12.316342+00:00"
       },
-      "ultima_exploracion_rapida": "2026-12-01T00:08:12.316342+00:00",
+      "ultima_exploracion_rapida": "2026-12-11T04:23:56.962681+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
     },
     "contraste-d7fcb0585e932c70f66c": {
@@ -11463,16 +11472,16 @@
           "nombre_publicado": true,
           "jurisdiccion_publicada": true,
           "url": "https://pujato.gob.ar/",
-          "sha256": "0a0aeadec6d0e74a0b36be4d5d030c5777b58a89689952353dee0ffb880c771e",
+          "sha256": "ad220e668b6684315f80f9fd8a2a2104de1db0e740c0bd322e2733ed4715f87e",
           "cabecera": "Pujato – El cambio lo hacemos juntos.  PUJATO. ORGULLO DE UN PUEBLO EN MOVIMIENTO Larga “La Scaloneta” en el Rally de Pujato. Pujato mejora, progresa y cambia. Continúan las mejoras en la ruta 33 La Comuna recupera un camión con personal propio. Obras en la Ruta 33: Avanzan las reparación entre Casilda y Pujato Así homenajeamos a nuestro Lionel. Se esperan 80 mil personas para la nueva edición de la Fiesta del Transporte en Pujato La gestión del Presidente Comunal prioriza la seguridad trabajando personalmente en conjunto con la policía. Daniel Quacquarini asumió su cuarta gestión al frente de la comuna de Pujato Nueva ambulancia para Pujato. Fue reelecto el presidente comunal de Pujato Daniel Quacquarini. Comenzamos con la recolección de residuos diferenciada. Eventos en diciembre 2026",
           "motivo": null
         },
         "procedimientos_con_objeto": 0,
-        "fecha": "2026-12-01T00:09:37.049727+00:00",
+        "fecha": "2026-12-11T04:25:16.631373+00:00",
         "motivo": "Extracción incompleta, sin procedimiento/objeto comprobado o con incidencias",
         "ejemplos": []
       },
-      "ultima_revision": "2026-12-01T00:08:12.316342+00:00",
+      "ultima_revision": "2026-12-11T04:23:56.962681+00:00",
       "version_verificador": 4,
       "errores": [
         {
@@ -11483,7 +11492,7 @@
           "error": "Listado no reconocido; no se declara vacío"
         }
       ],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261201T000834-73b525a0/0007.json",
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261211T042412-3ab7af03/0007.json",
       "config_publica": {
         "noticias_comunales": true,
         "documentos_para_descubrimiento": true
@@ -11512,10 +11521,10 @@
           "historial_convocatorias",
           "documentos_publicados"
         ],
-        "distancia_geodesica_km": 38.55,
-        "ultima_revision": null
+        "distancia_geodesica_km": null,
+        "ultima_revision": "2026-12-01T00:08:12.316342+00:00"
       },
-      "ultima_exploracion_rapida": "2026-12-01T00:08:12.316342+00:00",
+      "ultima_exploracion_rapida": "2026-12-11T04:23:56.962681+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
     },
     "contraste-589ecca9cfe42860c58e": {
@@ -11594,7 +11603,7 @@
         "estado": "PENDIENTE",
         "motivo": "Plazo agotado o worker incompleto; resultados parciales conservados"
       },
-      "ultima_revision": "2026-12-01T00:08:12.316342+00:00",
+      "ultima_revision": "2026-12-11T04:23:56.962681+00:00",
       "version_verificador": 4,
       "errores": [
         {
@@ -11605,7 +11614,7 @@
           "fase": "DESCARGA"
         }
       ],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261201T000834-73b525a0/0006.json",
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261211T042412-3ab7af03/0006.json",
       "prioridad_rapida": {
         "puntos": 9,
         "razones": [
@@ -11630,10 +11639,10 @@
           "historial_convocatorias",
           "documentos_publicados"
         ],
-        "distancia_geodesica_km": 159.04,
-        "ultima_revision": null
+        "distancia_geodesica_km": null,
+        "ultima_revision": "2026-12-01T00:08:12.316342+00:00"
       },
-      "ultima_exploracion_rapida": "2026-12-01T00:08:12.316342+00:00",
+      "ultima_exploracion_rapida": "2026-12-11T04:23:56.962681+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
     },
     "contraste-2a9c9db420d4820a158f": {
@@ -15765,8 +15774,8 @@
         "desconocidos": [
           "publicacion_ultimos_7_dias"
         ],
-        "distancia_geodesica_km": null,
-        "ultima_revision": "2026-11-27T20:02:47.788622+00:00"
+        "distancia_geodesica_km": 153.62,
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-08T00:33:36.826158+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
@@ -15830,8 +15839,8 @@
         "desconocidos": [
           "publicacion_ultimos_7_dias"
         ],
-        "distancia_geodesica_km": null,
-        "ultima_revision": "2026-11-27T20:02:47.788622+00:00"
+        "distancia_geodesica_km": 153.62,
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-08T00:33:36.826158+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
@@ -15895,8 +15904,8 @@
         "desconocidos": [
           "publicacion_ultimos_7_dias"
         ],
-        "distancia_geodesica_km": null,
-        "ultima_revision": "2026-11-27T20:02:47.788622+00:00"
+        "distancia_geodesica_km": 153.62,
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-08T00:33:36.826158+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
@@ -15956,7 +15965,7 @@
         "estado": "PENDIENTE",
         "motivo": "Plazo agotado o worker incompleto; resultados parciales conservados"
       },
-      "ultima_revision": "2026-12-01T00:08:12.316342+00:00",
+      "ultima_revision": "2026-12-11T04:23:56.962681+00:00",
       "version_verificador": 4,
       "errores": [
         {
@@ -15977,7 +15986,7 @@
           "fase": "DESCARGA"
         }
       ],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261201T000834-73b525a0/0000.json",
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261211T042412-3ab7af03/0000.json",
       "prioridad_rapida": {
         "puntos": 11,
         "razones": [
@@ -16006,10 +16015,10 @@
           "publicacion_ultimos_7_dias",
           "documentos_publicados"
         ],
-        "distancia_geodesica_km": 165.34,
-        "ultima_revision": null
+        "distancia_geodesica_km": null,
+        "ultima_revision": "2026-12-01T00:08:12.316342+00:00"
       },
-      "ultima_exploracion_rapida": "2026-12-01T00:08:12.316342+00:00",
+      "ultima_exploracion_rapida": "2026-12-11T04:23:56.962681+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
     },
     "contraste-31a38639b6e55f3e5ebf": {
@@ -18359,8 +18368,8 @@
         "desconocidos": [
           "publicacion_ultimos_7_dias"
         ],
-        "distancia_geodesica_km": null,
-        "ultima_revision": "2026-11-27T20:02:47.788622+00:00"
+        "distancia_geodesica_km": 153.62,
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-08T00:33:36.826158+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
@@ -18426,7 +18435,7 @@
         "estado": "PENDIENTE",
         "motivo": "Plazo agotado o worker incompleto; resultados parciales conservados"
       },
-      "ultima_revision": "2026-12-01T00:08:12.316342+00:00",
+      "ultima_revision": "2026-12-11T04:23:56.962681+00:00",
       "version_verificador": 4,
       "errores": [
         {
@@ -18447,7 +18456,7 @@
           "fase": "DESCARGA"
         }
       ],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261201T000834-73b525a0/0001.json",
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261211T042412-3ab7af03/0001.json",
       "prioridad_rapida": {
         "puntos": 11,
         "razones": [
@@ -18476,10 +18485,10 @@
           "publicacion_ultimos_7_dias",
           "documentos_publicados"
         ],
-        "distancia_geodesica_km": 165.34,
-        "ultima_revision": null
+        "distancia_geodesica_km": null,
+        "ultima_revision": "2026-12-01T00:08:12.316342+00:00"
       },
-      "ultima_exploracion_rapida": "2026-12-01T00:08:12.316342+00:00",
+      "ultima_exploracion_rapida": "2026-12-11T04:23:56.962681+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
     },
     "contraste-51829e55452257e786a9": {
@@ -19822,11 +19831,11 @@
           "historial_convocatorias"
         ],
         "distancia_geodesica_km": 46.32,
-        "ultima_revision": null
+        "ultima_revision": "2026-12-01T00:08:12.316342+00:00"
       },
-      "ultima_exploracion_rapida": "2026-12-01T00:08:12.316342+00:00",
+      "ultima_exploracion_rapida": "2026-12-11T04:23:56.962681+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES",
-      "ultima_revision": "2026-12-01T00:08:12.316342+00:00",
+      "ultima_revision": "2026-12-11T04:23:56.962681+00:00",
       "version_verificador": 4,
       "errores": [
         {
@@ -19837,7 +19846,7 @@
           "fase": "DESCARGA"
         }
       ],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261201T000834-73b525a0/0002.json"
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261211T042412-3ab7af03/0002.json"
     },
     "contraste-ee6b40d3593487020036": {
       "localidad": "Máximo Paz",
@@ -20172,11 +20181,11 @@
           "historial_convocatorias"
         ],
         "distancia_geodesica_km": 52.97,
-        "ultima_revision": null
+        "ultima_revision": "2026-12-01T00:08:12.316342+00:00"
       },
-      "ultima_exploracion_rapida": "2026-12-01T00:08:12.316342+00:00",
+      "ultima_exploracion_rapida": "2026-12-11T04:23:56.962681+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES",
-      "ultima_revision": "2026-12-01T00:08:12.316342+00:00",
+      "ultima_revision": "2026-12-11T04:23:56.962681+00:00",
       "version_verificador": 4,
       "errores": [
         {
@@ -20190,7 +20199,7 @@
           "permanencia": "NO_DETERMINADA"
         }
       ],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261201T000834-73b525a0/0004.json"
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261211T042412-3ab7af03/0004.json"
     },
     "contraste-3e822485e7900ba1d0ec": {
       "localidad": "Serodino",
@@ -20280,7 +20289,7 @@
           "publicacion_ultimos_7_dias"
         ],
         "distancia_geodesica_km": 175.67,
-        "ultima_revision": "2026-11-27T20:02:47.788622+00:00"
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-08T00:33:36.826158+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES",
@@ -20749,7 +20758,7 @@
           "publicacion_ultimos_7_dias"
         ],
         "distancia_geodesica_km": 177.18,
-        "ultima_revision": "2026-11-27T20:02:47.788622+00:00"
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-08T00:33:36.826158+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES",
@@ -20783,7 +20792,7 @@
         "motivo": "Plazo agotado o worker incompleto; resultados parciales conservados"
       },
       "prioridad_rapida": {
-        "puntos": 9,
+        "puntos": 12,
         "razones": [
           {
             "criterio": "identidad_verificada",
@@ -20796,18 +20805,22 @@
             "evidencia": true
           },
           {
+            "criterio": "publicacion_ultimos_7_dias",
+            "peso": 3,
+            "evidencia": true
+          },
+          {
             "criterio": "accesible",
             "peso": 1,
             "evidencia": true
           }
         ],
         "desconocidos": [
-          "publicacion_ultimos_7_dias",
           "historial_convocatorias",
           "documentos_publicados"
         ],
         "distancia_geodesica_km": 145.62,
-        "ultima_revision": "2026-11-27T20:02:47.788622+00:00"
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-08T00:33:36.826158+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES",
@@ -20919,12 +20932,12 @@
           "nombre_publicado": true,
           "jurisdiccion_publicada": true,
           "url": "https://vrosario.gob.ar/",
-          "sha256": "f0fbccb05d6e938dde25a92e105b9e0a3ab8d8792d95421a8528dcbdaf1596f2",
-          "cabecera": "Municipio Villa del Rosario | ¡CELEBRAMOS EL DÍA DEL GAUCHO! CIERRE TALLERES MUNICIPALES 2026 HABERES MUNICIPALES CHARLA | ENTRE EL MANDATO Y LA VIOLENCIA TALLER EN AGRICULTURA DE PRECISIÓN DESPEDIMOS EL 2026 A PURO FÚTBOL! CAPACITACIÓN EN REANIMACIÓN CARDIOPULMONAR (RCP) INSTALACIÓN DE NUEVAS LUMINARIAS CAPACITACIÓN EN RCP ABIERTA A LA COMUNIDAD MAS SERVICOS TRÁMITES TELÉFONOS ÚTILES",
+          "sha256": "6e651c66fd59b38b3527698942d73cafe90f01b7d9457cde3d665a04fc1d1b26",
+          "cabecera": "Municipio Villa del Rosario | VILLA DEL ROSARIO CELEBRA EL DÍA DEL GAUCHO CAMPAÑA DE DESCACHARRIZADO PALPITAMOS LAS FIESTAS DE FIN DE AÑO TALLER EN AGRICULTURA DE PRECISIÓN REACONDICIONAMIENTO DEL PAVIMENTO ACOMPAÑAMOS A LAS INSTITUCIONES LOCALES DICIEMBRE 2026 | VENCIMIENTOS RECOLECCIÓN DE RESIDUOS CONSTRUIMOS NUEVAS FORMAS DE SER VARÓN MAS SERVICOS TRÁMITES TELÉFONOS ÚTILES",
           "motivo": null
         },
         "procedimientos_con_objeto": 2,
-        "fecha": "2026-12-01T00:09:30.217450+00:00",
+        "fecha": "2026-12-11T04:25:08.202016+00:00",
         "motivo": null,
         "ejemplos": [
           {
@@ -20978,14 +20991,14 @@
           "historial_convocatorias"
         ],
         "distancia_geodesica_km": 354.1,
-        "ultima_revision": null
+        "ultima_revision": "2026-12-01T00:08:12.316342+00:00"
       },
-      "ultima_exploracion_rapida": "2026-12-01T00:08:12.316342+00:00",
+      "ultima_exploracion_rapida": "2026-12-11T04:23:56.962681+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES",
-      "ultima_revision": "2026-12-01T00:08:12.316342+00:00",
+      "ultima_revision": "2026-12-11T04:23:56.962681+00:00",
       "version_verificador": 4,
       "errores": [],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261201T000834-73b525a0/0003.json"
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261211T042412-3ab7af03/0003.json"
     },
     "contraste-356aef1e689182cc8043": {
       "id": "auto-contraste-356aef1e689182cc8043",
@@ -21327,7 +21340,7 @@
           "publicacion_ultimos_7_dias"
         ],
         "distancia_geodesica_km": 149.14,
-        "ultima_revision": "2026-11-27T20:02:47.788622+00:00"
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-08T00:33:36.826158+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES",
@@ -21864,5 +21877,5 @@
       "fecha_descubrimiento": "2026-12-01T00:08:12.316342+00:00"
     }
   },
-  "ultima_ejecucion": "2026-12-08T00:33:36.826158+00:00"
+  "ultima_ejecucion": "2026-12-11T04:23:56.962681+00:00"
 }
