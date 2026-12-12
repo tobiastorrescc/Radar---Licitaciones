@@ -1,12 +1,12 @@
 {
-  "fecha": "2026-12-11T01:20:23.481636-03:00",
+  "fecha": "2026-12-12T01:07:23.500128-03:00",
   "pendientes": [
     {
       "id": "fff8b90ae9ecd95cc930087a2e3065cd613aea4dde21e1c151302c35e3d39611",
       "organismo": "Municipalidad de Colón",
       "numero_procedimiento": "12/2026",
       "objeto": "“ADQUISICIÓN DE MOBILIARIO URBANO” SEGUNDO LLAMADO",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/10-12-26.pdf",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": [
         {
@@ -20,6 +20,10 @@
         {
           "titulo": "Boletín complementario",
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/10-12-26.pdf"
+        },
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf"
         }
       ]
     },
@@ -34,24 +38,6 @@
         {
           "titulo": "Boletín complementario",
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/27-11-26.pdf"
-        }
-      ]
-    },
-    {
-      "id": "984d9a7fea462404a2ab9edf93235b9a8840ae2b78a424508f7bbd552da1de73",
-      "organismo": "Municipalidad de Villa Gobernador Gálvez",
-      "numero_procedimiento": "27/2026",
-      "objeto": "LICITACIÓN PÚBLICA N° 27/2026, bajo la modalidad de Convenio Marco, para la “PROVISIÓN DE COMBUSTIBLES PARA EL PARQUE AUTOMOTOR MUNICIPAL POR UN PERIODO DE 12 MESES\"",
-      "url": "https://vggmunicipalidad.gov.ar/galeria/licitaciones/17963998182409.pdf",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": [
-        {
-          "titulo": "Pliego",
-          "url": "https://vggmunicipalidad.gov.ar/galeria/licitaciones/17960522111074.pdf"
-        },
-        {
-          "titulo": "Pliego",
-          "url": "https://vggmunicipalidad.gov.ar/galeria/licitaciones/17963998182409.pdf"
         }
       ]
     },
@@ -290,38 +276,16 @@
       ]
     },
     {
-      "id": "346a59c2aaad23f25664a0544369e201fdc150dea47c0695281b22e1735e98e0",
-      "organismo": "Poder Judicial de Entre Ríos",
-      "numero_procedimiento": "12/2026",
-      "objeto": "De conformidad a lo dispuesto por el Tribunal de Superintendencia de la Provincia de Entre Ríos, por Resolución Nº131/26, llámese a Licitación Pública Nº12/26 , por la Renovación de licencias antivirus institucional para la cobertura del volumen total del parque informático del Poder Judicial de Entre Ríos .",
-      "url": "https://www.jusentrerios.gov.ar/compras/licitacion-publica-no12-26-renovacion-de-licencias-antivirus-institucional-para-la-cobertura-del-volumen-total-del-parque-informatico-del-poder-judicial-de-entre-rios/lic-publica-n-12-26/",
+      "id": "a016fe04373fb3e2168a791254fbae2297cfc19784c930f1b49280d67451730b",
+      "organismo": "Municipalidad de Villa Gobernador Gálvez",
+      "numero_procedimiento": "28/2026",
+      "objeto": "“LICITACIÓN PÚBLICA NACIONAL N° 28/26: para la ejecución de la obra: MEJORAMIENTO DEL ENTORNO Y PUESTA EN VALOR DE LAS ESCUELAS N° 1204 Y 364\"",
+      "url": "https://vggmunicipalidad.gov.ar/galeria/licitaciones/17970073971135.pdf",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": [
         {
-          "titulo": "LIC PUBLICA N° 12-26",
-          "url": "https://www.jusentrerios.gov.ar/wp-content/uploads/2026/11/LIC-PUBLICA-N%C2%B0-12-26.zip"
-        },
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/27-11-26.pdf"
-        }
-      ]
-    },
-    {
-      "id": "63d2909c37c20dd2bf59e18e07176cb32aa49fc9a4f2bcaea9b8b257875aad5c",
-      "organismo": "PODER JUDICIAL DE ENTRE RÍ OS",
-      "numero_procedimiento": "12/2026",
-      "objeto": "PARANA\n\n                                          PODER JUDICIAL DE ENTRE RÍ OS\n                                              Licitación Pública Nº 12/26\n De conformidad a lo dispuesto por el Tribunal de Superintendencia de la Provincia de Entre Ríos, por Resolución\nNº 131/26, llámese a Licitación Pública Nº 12/26, por la Renovación de licencias antivirus institucional para la\ncobertura del volumen total del parque informático del Poder Judicial de Entre Ríos.\n PROVISION DE PLIEGOS: Consultas en la Oficina de Compras y Asesoramiento del Poder Judicial, sita en\nPlanta Baja - Edificio Tribunales – Laprida Nº 250 - Paraná - Entre Ríos - de Lunes a Viernes de 7.00 hs a 13.00\nhs. Tel: 0343-4206100 Interno 6306.- Mail: compras@jusentrerios.gov.ar\n VALOR DEL PLIEGO: Sin costo.\n PRESUPUESTO OFICIAL: $ 86.000.000,00 (PESOS: ochenta y seis millones con 00/100).-\n LUGAR DE PRESENTACION DE LAS OFERTAS: en la Oficina de Compras y Asesoramiento del Poder Judicial\n– Planta Baja - Edificio Tribunales – Laprida Nº 250- Paraná - Entre Ríos.-\n APERTURA DE LAS PROPUESTAS: 11 de Diciembre de 2026 a las 10:00 horas en el Superior Tribunal de\nJusticia – Oficina de Compras y Asesoramiento – Planta Baja – Edificio Tribunales – Laprida Nº 250 - Paraná -\nEntre Ríos.",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/26-11-26.pdf",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": [
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/25-11-26.pdf"
-        },
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/26-11-26.pdf"
+          "titulo": "Pliego",
+          "url": "https://vggmunicipalidad.gov.ar/galeria/licitaciones/17970073971135.pdf"
         }
       ]
     },
@@ -376,28 +340,6 @@
       ]
     },
     {
-      "id": "c85f433fce902a7e299dcd335b20838fd9146130697bb92f32f285a83d52b381",
-      "organismo": "Coordinación Ministerial del MPeI",
-      "numero_procedimiento": null,
-      "objeto": "Abastecimiento y reserva de agua potable. Escuela Agrotécnica Nº 155 “José Hernández”",
-      "url": "https://www.entrerios.gov.ar/minplan/contrataciones",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": [
-        {
-          "titulo": "Ver proyecto y pliego (PDF, 3,9 MB)",
-          "url": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/pliego_emergencia_escuela_155_jose_hernandez_colonia_la_perla.pdf"
-        },
-        {
-          "titulo": "Ver requisitos para presentar cotizaciones (PDF, 69 KB)",
-          "url": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/requisitos_presentacion_cotizaciones_dec_3627_17.pdf"
-        },
-        {
-          "titulo": "Ver declaración jurada (PDF, 243 KB)",
-          "url": "https://www.entrerios.gov.ar/minplan/lic/files/CM/emergencias-2026/declaracion_jurada_emergencia_escuela_155_jose_hernandez_colonia_la_perla.pdf"
-        }
-      ]
-    },
-    {
       "id": "dd6e0a4b96d11877a98853a29efb8bd784141420142948df865bbf558fb84768",
       "organismo": "Aeropuerto Internacional Rosario",
       "numero_procedimiento": "LPR-2026-00000002-APPSF-OD-OF-LEGALES-AIR",
@@ -420,6 +362,20 @@
         {
           "titulo": "RESCONJ-2026-00000382-APPSF-ODAeroRosMEyD-AIR-ROS.pdf",
           "url": "https://aeropuertorosario.com/wp-content/uploads/2026/11/RESCONJ-2026-00000382-APPSF-ODAeroRosMEyD-AIR-ROS.pdf"
+        }
+      ]
+    },
+    {
+      "id": "b3b2499425003b3b685b57fc1405f41ac32f8836142ba860f304540deda4dac6",
+      "organismo": "Municipalidad de El Pingo",
+      "numero_procedimiento": "4/2026",
+      "objeto": "-- -- --\n                                           MUNICIPIO DE EL PINGO\n                               Primer Llamado a Licitación Pública Nº 04/2026\n                                     Decreto de Llamado Nº 079/2026\n PLIEGO DE BASES Y CONDICIONES PARA LA CONTRATACIÓN DE SISTEMA DE SONIDO, ILUMINACIÓN,\nPANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A REALIZARSE LOS DÍAS\n12 Y 13 DE FEBRERO DE 2027.-\n  FECHA LÍMITE DE RECEPCIÓN DE OFERTAS: 22/12/2026- 12 HS\n  FECHA DE APERTURA DE OFERTA: 23/12/2026- 10 HS\n  LUGAR DE APERTURA DE OFERTAS: – Oficina de Compras, Edificio Municipal, calle Juan D. Perón 232\n  PRESUPUESTO OFICIAL: $ 40.000.000,00 (Pesos CUARENTA MILLONES CON 00/100) IVA INCLUIDO.\n  VALOR DEL PLIEGO: SIN COSTO\n  ARTÍCULO 1º: El presente llamado a Licitación Pública tiene por objeto la CONTRATACIÓN DE SISTEMA DE\nSONIDO, ILUMINACIÓN, PANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A\nREALIZARSE LOS DÍAS 12 Y 13 DE FEBRERO DE 2027.-\n  ARTÍCULO 2º: CANTIDADES Y CARACTERÍSTICAS\n\n\n   OBJETO DE LA CONTRATACIÓN La presente gestión tiene por objeto la contratación del servicio de sonido,\niluminación, pantallas LED y escenario para la “6° Fiesta Provincial del Guiso”, a realizarse los días 12 y 13 de\nfebrero de 2027 en nuestra localidad.",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": [
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf"
         }
       ]
     },
@@ -536,24 +492,33 @@
       "documentos": []
     },
     {
-      "id": "ef339038c507c3cc867500eeb7a71254832b4b38cfc837b0a238d92952abb3d8",
-      "organismo": "Aeropuerto Internacional Rosario",
-      "numero_procedimiento": "57/2026",
-      "objeto": "Compra de insumos destinados al personal del Aeropuerto Internacional Rosario, correspondientes a los meses de noviembre y diciembre de 2026",
-      "url": "https://aeropuertorosario.com/licitaciones/contratacion-directa-no-57-2026/",
+      "id": "d709fecf94c5aa20e1b9d8d95aef2d6447cfe16e320aeca9194635692b0a38bf",
+      "organismo": "Municipalidad de San Salvador",
+      "numero_procedimiento": "36/2026",
+      "objeto": "El Departamento de Compras y Suministros llama a Concurso de Precios N° 36/2026 previsto para la MOTOVEHICULO OKM , conforme pliegos aprobados por Decreto N° 398/26. Apertura de sobres está prevista para el día 15 de diciembre de 2026 a las 10:00 horas . Presupuesto Oficial $6.700.000,00.- (Pesos seis millones setecientos mil con 00/100). Costo del Pliego: $6.700.- (Pesos seis mil setecientos.-). Depósito en Garantía: 1% del presupuesto oficial. El pago para la adquisición de los pliegos y/o depósito en garantía puede realizarse por Caja de la Tesorería Municipal o, mediante depósito en cuenta corriente Nº 1973 Nuevo Banco de Entre Ríos Suc. San Salvador (E.R.) o mediante transferencia a la cuenta de referencia, titular Municipalidad de San Salvador (ER) CBU 3860016401000000197374 , CUIT 33-99904393-9 Se adjuntan PLIEGO en un total de doce fojas útiles.",
+      "url": "https://sansalvadorer.gob.ar/llamado-a-concurso-de-precios-n-36-2026-motovehiculo/",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "036dbf54202af8cd88bed1eb6709ceed24458f7157b6fef98ed292662aebed90",
+      "organismo": "Municipalidad de La Paz",
+      "numero_procedimiento": "45/2026",
+      "objeto": "ADQUISICIÓN DE MATERIALES PARA REALIZAR PAVIMENTACIÓN EN LA INTERSECCIÓN DE CALLE FRENCH Y 3 DE FEBRERO.",
+      "url": "https://haciendalapaz.gob.ar/archivos/20261211072948-f_pliego.pdf",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": [
         {
-          "titulo": "DOC-2026-00015429-APPSF-ODAeroRos.pdf",
-          "url": "https://aeropuertorosario.com/wp-content/uploads/2026/12/DOC-2026-00015429-APPSF-ODAeroRos.pdf"
+          "titulo": "VER PLIEGO",
+          "url": "https://haciendalapaz.gob.ar/archivos/20261211072948-f_pliego.pdf"
         },
         {
-          "titulo": "MODELO-DE-DECLARACION-JURADA-PERSONA-HUMANA-ley-14451.docx",
-          "url": "https://aeropuertorosario.com/wp-content/uploads/2026/12/MODELO-DE-DECLARACION-JURADA-PERSONA-HUMANA-ley-14451.docx"
+          "titulo": "PLANILLA COTIZACIÓN",
+          "url": "https://haciendalapaz.gob.ar/archivos/20261211072948-f_planilla.docx"
         },
         {
-          "titulo": "MODELO-DE-DECLARACION-JURADA-PERSONA-JURIDICA-OFERENTE-ley-14451.docx",
-          "url": "https://aeropuertorosario.com/wp-content/uploads/2026/12/MODELO-DE-DECLARACION-JURADA-PERSONA-JURIDICA-OFERENTE-ley-14451.docx"
+          "titulo": "DJ CORREO ELECTRÓNICO",
+          "url": "https://haciendalapaz.gob.ar/archivos/20261211072948-f_dj.docx"
         }
       ]
     },
@@ -583,13 +548,17 @@
       "id": "f809a005d1feba4cbe2bc21060824d246aac7a79de2757726fa05e0b09b7deb1",
       "organismo": "Comuna de Colonia Crespo",
       "numero_procedimiento": "3/2026",
-      "objeto": "-- -- --\n                                           COMUNA COLONIA CRESPO\n                                         DEPARTAMENTO PARANÁ – E. R.\n                                        Llama a Licitación Pública N° 03/2026\n  Autorizada por Resolución del Consejo Comunal Nº 101/2026 de fecha 01/12/2026.\n  Para la ADQUISICIÓN de un TRACTOR 0 Km (puesto en la Comuna), con las siguientes características: de\n115/120 hp, 4 cilindros turboalimentado, sistema de bomba convencional “no common raid”, con cabina, con sus\ncontrapesos de trabajo delanteros y traseros, aire acondicionado calefacción, 4 X4 sistema hidráulico abierto,\nacción seca de 14 pulgadas, eje delantero – marchas sincronizadas, con inversor de marchas, dirección hidráulica,\ntoma de fuerza de 540/1000 rpm. Frenos a disco. Especificar procedencia, marca de bomba inyectora (no\ncommon-rail) tiempo y tipo de Garantías. Peso total. Si los rodados de fábrica son compatibles con los usuales de\nventa en el mercado local.\n  El Presupuesto Oficial asciende a la suma de Pesos Ochenta y siete millones ($ 87.000.000);\n  según los Pliegos “GENERAL DE BASES Y CONDICIONES - CONDICIONES PARTICULARES” que podrán los\ninteresados reunir en la sede comunal RUTA NAC Nº 12 KM 470 S/Nº 0 de la localidad homónima CP 3118 e-mail\ncomunacoloniacrespo@gmail.com.\n  La fecha de apertura se realizará el día 22 de diciembre de 2026 a las 08: 00 horas en la Sede Comunal, con\nrecepción de ofertas apertura del primer sobre.-",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf",
+      "objeto": "-- -- --\n                                           COMUNA COLONIA CRESPO\n                                         DEPARTAMENTO PARANÁ – E. R.\n                                        Llama a Licitación Pública N° 03/2026\n  Autorizada por Resolución del Consejo Comunal Nº 101/2026 de fecha 01/12/2026.\n  Para la ADQUISICIÓN de un TRACTOR 0 Km (puesto en la Comuna), con las siguientes características:\n  de 115/120 hp, 4 cilindros turboalimentado, sistema de bomba convencional “no common raid”, con cabina, con\nsus contrapesos de trabajo delanteros y traseros, aire acondicionado calefacción, 4 X4 sistema hidráulico abierto,\nacción seca de 14 pulgadas, eje delantero – marchas sincronizadas, con inversor de marchas, dirección hidráulica,\ntoma de fuerza de 540/1000 rpm. Frenos a disco. Especificar procedencia, marca de bomba inyectora (no\ncommon-rail) tiempo y tipo de Garantías. Peso total. Si los rodados de fábrica son compatibles con los usuales de\nventa en el mercado local.\n  El Presupuesto Oficial asciende ala suma de Pesos Ochenta y siete millones ($ 87.000.000); según los Pliegos\n“GENERAL DE BASES Y CONDICIONES - CONDICIONES PARTICULARES” que podrán los interesados reunir\nen la sede comunal RUTA NAC Nº 12 KM 470 S/Nº 0 de la localidad homónima CP 3118 e-mail\ncomunacoloniacrespo@gmail.com.\n  La fecha de apertura se realizará el día 22 de diciembre de 2026 a las 08: 00 horas en la Sede Comunal, con\nrecepción de ofertas apertura del primer sobre.-",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": [
         {
           "titulo": "Boletín complementario",
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf"
+        },
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf"
         }
       ]
     },
@@ -680,169 +649,11 @@
       ]
     },
     {
-      "id": "f31d96580b480db2250eba8fac44a4be4ba54e996fded08c673d2718735f6150",
-      "organismo": "Comuna de Jubileo",
-      "numero_procedimiento": "6/2026",
-      "objeto": "VILLAGUAY\n\n                                                COMUNA DE JUBILEO\n                                            Licitación Pública N° 06/2026\n  OBJETO: Explotación comercial temporaria y onerosa de un Kiosco-Proveeduría dentro del predio Natatorio\nComunal de la Comuna de Jubileo, desde 14 de diciembre de 2026 hasta 21 de febrero de 2027, inclusive. -\n  CANON MINIMO: PESOS SEISCIENTOS ($ 600.000). -\n  PLIEGO GRATUITO: Disponible para su adquisición en la Sede Comunal, sita en Atahualpa Yupanqui –\nEstación Ferrocarril, Jubileo, Entre Ríos, en el horario de lunes a viernes de 7:00 a 12:00 horas, o mediante\nsolicitud al correo electrónico: comunadejubileo@gmail.com. -\n  RECEPCION DE OFERTA: Hasta el día viernes 11 de diciembre de 2026 a las 08:00 horas, en la Sede\nComunal, solo se recibirán ofertas en sobre cerrado. -\n  APERTURA DE OFERTA: Viernes 11 de diciembre de 2026 a las 08:30 horas en la Sede Comunal. -",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/03-12-26.pdf",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": [
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/02-12-26.pdf"
-        },
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/03-12-26.pdf"
-        }
-      ]
-    },
-    {
-      "id": "932429935f220dc20cd45bfbef07e1fa3702724347f8ffef6fcd3df2b4096752",
+      "id": "cf8226b0c95f4c335c1a629d190c362460cf29fcafc6ea6732e86f4d1fa8106a",
       "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "140191/2026",
+      "numero_procedimiento": "15/2026",
       "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38975",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "61fbf419c51609b8914f9389151d4ec62e43dacbaf68365455685463a927c285",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "31/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39022",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "94f8b8d93d5087e951a2fddf56ed40bf338c06e673f69d803260d294804bf887",
-      "organismo": "Concejo Municipal de Rosario",
-      "numero_procedimiento": "18/2026",
-      "objeto": "Compras y Contrataciones Compra Ágil 18/2026 Provisión e instalación de aire acondicionado tipo Piso/Techo e insumos eléctricos Para Apertura Número Compra Ágil 18/2026 Tipo de compra Compra Ágil Valor oficial $ 7.050.000,00 Fecha y hora de Apertura 11/12/2026 09:00:00 Fecha de publicación 25/11/2026 Última actualización 25/11/2026 10:23:08 Documentación Pliego Compra Ágil 18/2026 Otro",
-      "url": "https://compras.concejorosario.gov.ar/compras/3319/descargar/6",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "402adcce8b654739bd6856f69e84a2d3231c3241d572c47e1a8998e7d09ca6ed",
-      "organismo": "Poder Judicial de Entre Ríos",
-      "numero_procedimiento": "297/2026",
-      "objeto": "Contrataciones Solicitud de Cotización Nº297/26: “Servicio de limpieza de las dependencias de la Unidad Fiscal de Colón y de Diamante” PODER JUDICIAL DE ENTRE RIOS SUPERIOR TRIBUNAL DE JUSTICIA SOLICITUD DE COTIZACIÓN Nº 297/26 De conformidad a lo dispuesto por el Excmo. Superior Tribunal de Justicia de Entre Ríos, llámese a Solicitud de Cotización Nº297/26: “Servicio de limpieza de las dependencias de la Unidad Fiscal de Colón y de Diamante” PROVISIÓN DE PLIEGOS : por consultas dirigirse a la Oficina de Compras y Asesoramiento del Poder Judicial sita en planta baja del Edificio Tribunales de Paraná calle Laprida Nº 251 en el horario de Lunes a Viernes de 7.00 hs a 13.00 hs. Tel: (0343) 4206100 int. 6306.- VALOR DEL PLIEGO : sin costo.- LUGAR DE PRESENTACIÓN DE LAS OFERTAS : en la Oficina de Compras y Asesoramiento del Poder Judicial – Planta baja – Edificio Tribunales – Paraná – Entre Ríos.- APERTURA DE LAS PROPUESTAS : 11 de diciembre de 2026 a las 09.30 horas en el Superior Tribunal de Justicia – Oficina de Compras y Asesoramiento – Planta Baja – Paraná – Entre Ríos. DESCARGAS : SC 297-26 Descargar Imprmir",
-      "url": "https://www.jusentrerios.gov.ar/compras/solicitud-de-cotizacion-no297-26-servicio-de-limpieza-de-las-dependencias-de-la-unidad-fiscal-de-colon-y-de-diamante/",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "e45f574b5bb26019d6667b29675d7a9c9c3f7000d674f99ad9a1f0cb201034a8",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "101361/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39018",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "ba2168d18c8cb67bc0e93132972957fbea85c663ed8ed12980fec57e81c3e219",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "101371/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39007",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "6740b2291e9ac526294b5ee89e0aa7b105f9c82b69e2232ee6f3e719698ed7da",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "110971/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38987",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "b2ab02c9d53e45e5d0ef467b31d7b9df4ab7db7a46e8dfb3cdf9ff58e32ba5e3",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "25155/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38993",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "d36a248e6fe829581c55904709547983ea46bcf55fdecb7fadf9775330c3a569",
-      "organismo": "Ministerio de Planeamiento e Infraestructura",
-      "numero_procedimiento": "14/2026",
-      "objeto": "Dirección General de Arquitectura y Construcciones Licitación Pública 14/2026 DGAyC Restauración y Puesta en Valor \"Palacio San José\", San Justo Apertura: viernes, 11 de diciembre de 2026 - 10:00hs",
-      "url": "https://www.entrerios.gov.ar/minplan/contrataciones/lpn_dgayc_2026-14",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "7b4022e8a4a31d73b01f1b117164628d7a99211eb9c06de5ab4bbb62d0b068ce",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "38330/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38965",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "c86fd72d1f7114f53cc37a9c6f4e29edcff9e1448308ee2d631cb67e639c79e8",
-      "organismo": "Vialidad Entre Ríos",
-      "numero_procedimiento": "88/2026",
-      "objeto": "ADQUISICIÓN DE ELEMENTOS DE SEGURIDAD",
-      "url": "https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "a1129cf16ebf3d849853983e8cb155ae5c0930314a5b6108457ae443400505bb",
-      "organismo": "Vialidad Entre Ríos",
-      "numero_procedimiento": "88",
-      "objeto": "ADQUISICIÓN DE ELEMENTOS DE SEGURIDAD",
-      "url": "https://aplicaciones.vialidadentrerios.gob.ar/api/contrataciones-licitaciones/537/adjunto",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": [
-        {
-          "titulo": "Pliego oficial",
-          "url": "https://aplicaciones.vialidadentrerios.gob.ar/api/contrataciones-licitaciones/537/adjunto"
-        }
-      ]
-    },
-    {
-      "id": "739f49013597be6a5d97143619bf415b7663556cb86a89de37dc176690460f59",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "101391/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39012",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "2dbcca050b0e773166a95bfa71c6c39136f03b33c4b2389da318cd6d1d214bcc",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "101381/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39025",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "5f2a4d14ed49bb2382de8ce15b07c0bb0ea78812455113e09a2c83ac4a93bb8e",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "55/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38956",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "f13a15da50f258f24df17889a1c45ee5938d3164480d013bfe829f9eb65c5261",
-      "organismo": "Poder Judicial de Entre Ríos",
-      "numero_procedimiento": "300/2026",
-      "objeto": "Contrataciones Solicitud de Cotización Nº300/26: “Provisión e instalación de rejas en el sector de ingreso del inmueble alquilado sito en calle Córdoba Nº 522, de Paraná” PODER JUDICIAL DE ENTRE RIOS SUPERIOR TRIBUNAL DE JUSTICIA SOLICITUD DE COTIZACIÓN Nº 300/26 De conformidad a lo dispuesto por el Excmo. Superior Tribunal de Justicia de Entre Ríos, llámese a Solicitud de Cotización Nº300/26: “Provisión e instalación de rejas en el sector de ingreso del inmueble alquilado sito en calle Córdoba Nº 522, de Paraná” PROVISIÓN DE PLIEGOS : por consultas dirigirse a la Oficina de Compras y Asesoramiento del Poder Judicial sita en planta baja del Edificio Tribunales de Paraná calle Laprida Nº 251 en el horario de Lunes a Viernes de 7.00 hs a 13.00 hs. Tel: (0343) 4206100 int. 6306.- VALOR DEL PLIEGO : sin costo.- LUGAR DE PRESENTACIÓN DE LAS OFERTAS : en la Oficina de Compras y Asesoramiento del Poder Judicial – Planta baja – Edificio Tribunales – Paraná – Entre Ríos.- APERTURA DE LAS PROPUESTAS : 11 de diciembre de 2026 a las 11:30 horas en el Superior Tribunal de Justicia – Oficina de Compras y Asesoramiento – Planta Baja – Paraná – Entre Ríos. DESCARGAS : SC 300-26 Descargar Imprmir",
-      "url": "https://www.jusentrerios.gov.ar/compras/solicitud-de-cotizacion-no300-26-provision-e-instalacion-de-rejas-en-el-sector-de-ingreso-del-inmueble-alquilado-sito-en-calle-cordoba-no-522-de-parana/",
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39053",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
@@ -852,6 +663,15 @@
       "numero_procedimiento": "35838/2026",
       "objeto": null,
       "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38960",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "7658f557ad33f6aed09aefb281de309436a141d1c5585deca975f72974599059",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "25215/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39038",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
@@ -888,6 +708,24 @@
       "numero_procedimiento": "111001/2026",
       "objeto": null,
       "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39027",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "0a09cb787a1760a4b7fc1fad91c82eb0e4fd383261fad669b37e4697904a4379",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "121041/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39041",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "0c31dc33765fb3f6ecf8d4893ec10e9dc48eda5313fedb06f0e53182de2174d4",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "131591/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39040",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
@@ -995,6 +833,15 @@
       "numero_procedimiento": "300/2026",
       "objeto": "SERVICIO DE IMPRESION DE STICKERS (10.000 UNIDADES)",
       "url": "https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "c6c40f4317a6cec153ed5c3064d9a4c10fe1e0170136573ad1908a1dc91300ef",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "131601/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39039",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
@@ -1107,6 +954,15 @@
       "documentos": []
     },
     {
+      "id": "882a1caeea127a6def6d81f05f5e487099222ed3c2d3ca4a4ecb3fbf4dac68c4",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "25235/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39078",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
       "id": "800f9dce92fac2d1d5a07c21059e5f35856ced63f195a4db0eb3103f52b72805",
       "organismo": "Municipalidad de Rosario",
       "numero_procedimiento": "3236/2026",
@@ -1162,6 +1018,15 @@
       "numero_procedimiento": "3/2026",
       "objeto": null,
       "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38992",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "de785da033c9d623f77e5579b8136dc4b36b98a6cb37035336e69883171278e1",
+      "organismo": "Ministerio de Planeamiento e Infraestructura",
+      "numero_procedimiento": "15/2026",
+      "objeto": "Próximas Aperturas de Licitación Pública Unidad Ejecutora Provincial Licitación Pública PROSAF 03/2026 UEP Adquisición de Equipamiento e Infraestructura para Salas Apícolas Apertura: martes, 15 de diciembre de 2026 - 10:00hs Dirección General de Arquitectura y Construcciones Licitación Pública 15/2026 DGAyC Refuncionalización y Reparaciones de Registro Civil y Capacidad de las Personas, Paraná Apertura: miércoles, 16 de diciembre de 2026 - 10:00hs Unidad Ejecutora Provincial Licitación Pública PROSAF 01/2026 UEP Ejecución de Obras Básicas, Calzadas de Ripio y Obras de Arte - PROSAF E.R. Apertura: jueves, 17 de diciembre de 2026 - 10:00hs",
+      "url": "https://www.entrerios.gov.ar/minplan/contrataciones/lpn_dgayc_2026-15",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
@@ -1328,20 +1193,20 @@
       "documentos": []
     },
     {
+      "id": "fa0daf42f524de0f2c85469b50fafe7abbcd60f6cd93bcdb137e2a11a9da609f",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "25255/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39077",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
       "id": "e7d79800401b0c17a651311db877229a528dac3aed43187d923058e8fc71a8b3",
       "organismo": "Municipalidad de Rosario",
       "numero_procedimiento": "53/2026",
       "objeto": null,
       "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39047",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "de785da033c9d623f77e5579b8136dc4b36b98a6cb37035336e69883171278e1",
-      "organismo": "Ministerio de Planeamiento e Infraestructura",
-      "numero_procedimiento": "15/2026",
-      "objeto": "Dirección General de Arquitectura y Construcciones Licitación Pública 15/2026 DGAyC Refuncionalización y Reparaciones de Registro Civil y Capacidad de las Personas, Paraná Apertura: miércoles, 16 de diciembre de 2026 - 10:00hs",
-      "url": "https://www.entrerios.gov.ar/minplan/contrataciones/lpn_dgayc_2026-15",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
@@ -1391,6 +1256,38 @@
       "documentos": []
     },
     {
+      "id": "5996ab96f4cde52ceed6e8d0bdeb5056f02490c4a96dbe2d8409862bce392889",
+      "organismo": "CONSEJO GRAL. EDUCACION - MIN. GOBIERNO Y TRABAJO - PODER EJECUTIVO",
+      "numero_procedimiento": "304/2026",
+      "objeto": "CONTRATACION DE SERVICIO DE CENTRAL TELEFONICA",
+      "url": "https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "9298dfe3747c669edbb3dd34815a0db728037ca27d5894597233ac1da800519f",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "50981/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39074",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "187295df4f9aef059770c3ac3a4c0b943f237b7b6408004f5fbadc791e634d66",
+      "organismo": "Poder Judicial de Entre Ríos",
+      "numero_procedimiento": "37/2026",
+      "objeto": "De conformidad a lo dispuesto por el Excmo. Superior Tribunal de Justicia de Entre Ríos, por Resolución Nº 142/26, llámese a Licitación Privada Nº 37/26: “Adquisición de resmas para ser distribuidas en todo el Poder Judicial de la Provincia de Entre Ríos” .",
+      "url": "https://www.jusentrerios.gov.ar/compras/licitacion-privada-no-37-26-adquisicion-de-resmas-para-ser-distribuidas-en-todo-el-poder-judicial-de-la-provincia-de-entre-rios/lic-privada-n-37-26/",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": [
+        {
+          "titulo": "LIC PRIVADA N° 37-26",
+          "url": "https://www.jusentrerios.gov.ar/wp-content/uploads/2026/12/LIC-PRIVADA-N%C2%B0-37-26.zip"
+        }
+      ]
+    },
+    {
       "id": "eb00f5527ecd41af921f48dc801d4db398999b5b57f6047dc925066d0f29f451",
       "organismo": "Municipalidad de Rosario",
       "numero_procedimiento": "80428/2026",
@@ -1427,6 +1324,24 @@
       "documentos": []
     },
     {
+      "id": "fcdb00680eccebcf87ab63b3fd85d0f0d8ed5be043f38ba61eb537b2b84d64c9",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "3/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39072",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "2954d643430218bea9650c55f369cd062f48bcd2ea461ea64df03bf24af59656",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "81721/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39065",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
       "id": "fbfe518a8c9c1988bd2b886f3816336c8130d35483b04e3c5ac733622039ee08",
       "organismo": "MIN. SALUD - PODER EJECUTIVO",
       "numero_procedimiento": "23/2026",
@@ -1449,6 +1364,15 @@
       ]
     },
     {
+      "id": "6845ab0fb016815535daa1a26fc7a919644dc3fee391717ca2a845f4ac65121f",
+      "organismo": "Poder Judicial de Entre Ríos",
+      "numero_procedimiento": "1/2026",
+      "objeto": "Concurso de Antecedentes Nº. 01/26: \"Contratación de un servicio profesional especializado en revelamiento, diagnóstico y elaboración del Proyecto Ejecutivo de Intervención para la restauración y consolidación del balcón central de la fachada principal del edificio de Tribunales de Gualeguay, sito en Monte Caseros Nº. 239, esquina Rocamora, Gualeguay, Entre Ríos\"",
+      "url": "https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
       "id": "18e4174649097e116cd9a190bd818e73a34886223f6478fa4fc1a8a11564742d",
       "organismo": "Ministerio de Planeamiento e Infraestructura",
       "numero_procedimiento": "1/2026",
@@ -1467,11 +1391,47 @@
       "documentos": []
     },
     {
+      "id": "9d2eae63cfb933a0dfc84557a1a3f2c5853f9fafe5061f9bcd19d77313dacdd0",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "100931/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39069",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
       "id": "3ee4576902741adbc65863b55f00fb89305d39cf716cb7263f3ba2fe88845399",
       "organismo": "Municipalidad de Rosario",
       "numero_procedimiento": "8/2026",
       "objeto": null,
       "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39048",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "38b6f972198a6d14708df3dd933a6aa2115ffdd54f543972c19562cb24941bfb",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "80072/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39063",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "d6f880714c130b0f8c96507a4854be2355c928623f72ec42bbdb555e982c31a1",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "9/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39068",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "10f09f36f8d944aa96a5558e23a23638f0fa908a9e2204e2697addfe95622d70",
+      "organismo": "Poder Judicial de Entre Ríos",
+      "numero_procedimiento": "303/2026",
+      "objeto": "Contrataciones Solicitud de Cotización Nº303/26: “Sírvase cotizarnos la provisión y envío del insumo (Cera líquida color roble oscuro), para ser destinado al Edificio Tribunales Jurisdicción Gualeguay” PODER JUDICIAL DE ENTRE RIOS SUPERIOR TRIBUNAL DE JUSTICIA SOLICITUD DE COTIZACIÓN Nº 303/26 De conformidad a lo dispuesto por el Excmo. Superior Tribunal de Justicia de Entre Ríos, llámese a Solicitud de Cotización Nº303/26: “Sírvase cotizarnos la provisión y envío del insumo (Cera líquida color roble oscuro), para ser destinado al Edificio Tribunales Jurisdicción Gualeguay” PROVISIÓN DE PLIEGOS : por consultas dirigirse a la Oficina de Compras y Asesoramiento del Poder Judicial sita en planta baja del Edificio Tribunales de Paraná calle Laprida Nº 251 en el horario de Lunes a Viernes de 7.00 hs a 13.00 hs. Tel: (0343) 4206100 int. 6306.- VALOR DEL PLIEGO : sin costo.- LUGAR DE PRESENTACIÓN DE LAS OFERTAS : en la Oficina de Compras y Asesoramiento del Poder Judicial – Planta baja – Edificio Tribunales – Paraná – Entre Ríos.- APERTURA DE LAS PROPUESTAS : 17 de diciembre de 2026 a las 11:30 horas en el Superior Tribunal de Justicia – Oficina de Compras y Asesoramiento – Planta Baja – Paraná – Entre Ríos. DESCARGAS : SC 303-26 Descargar Imprmir",
+      "url": "https://www.jusentrerios.gov.ar/compras/solicitud-de-cotizacion-no303-26-sirvase-cotizarnos-la-provision-y-envio-del-insumo-cera-liquida-color-roble-oscuro-para-ser-destinado-al-edificio-tribunales-jurisdiccion-gualeguay/",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
@@ -1500,6 +1460,15 @@
           "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/f465ef68-b16d-4849-ab7f-a3eef508bf8f.pdf"
         }
       ]
+    },
+    {
+      "id": "f0162d188b4cd8b09f5d4c690e3007b3e33bd762fa931bad802d5a9790f578e9",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "80063/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39064",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
     },
     {
       "id": "ff51aa51cf5a620d0d2c38f4e85e5f8da3fc3871de6a130ac485b8c825c0c105",
@@ -1595,6 +1564,51 @@
       ]
     },
     {
+      "id": "c174c8dff5c33d816614c5575a2d4ecc8de45ddab88af4aa50cbc1bbd1e7ad34",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "82136/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39066",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "1ddf8f116e589608f58c0be345167dd9a31fcc65aaa16fab808decd038ccaa18",
+      "organismo": "Poder Judicial de Entre Ríos",
+      "numero_procedimiento": "304/2026",
+      "objeto": "Contrataciones Solicitud de Cotización Nº304/26: “Contratación del servicio de internet en el inmueble ubicado en calle San Martín Nº239 de San José de Feliciano donde funciona el Equipo Técnico Interdisciplinario local, por el término de doce (12) meses y a partir del 01/02/2027” PODER JUDICIAL DE ENTRE RIOS SUPERIOR TRIBUNAL DE JUSTICIA SOLICITUD DE COTIZACIÓN Nº 304/26 De conformidad a lo dispuesto por el Excmo. Superior Tribunal de Justicia de Entre Ríos, llámese a Solicitud de Cotización Nº304/26: “Contratación del servicio de internet en el inmueble ubicado en calle San Martín Nº239 de San José de Feliciano donde funciona el Equipo Técnico Interdisciplinario local, por el término de doce (12) meses y a partir del 01/02/2027” PROVISIÓN DE PLIEGOS : por consultas dirigirse a la Oficina de Compras y Asesoramiento del Poder Judicial sita en planta baja del Edificio Tribunales de Paraná calle Laprida Nº 251 en el horario de Lunes a Viernes de 7.00 hs a 13.00 hs. Tel: (0343) 4206100 int. 6306.- VALOR DEL PLIEGO : sin costo.- LUGAR DE PRESENTACIÓN DE LAS OFERTAS : en la Oficina de Compras y Asesoramiento del Poder Judicial – Planta baja – Edificio Tribunales – Paraná – Entre Ríos.- APERTURA DE LAS PROPUESTAS : 18 de diciembre de 2026 a las 09:30 horas en el Superior Tribunal de Justicia – Oficina de Compras y Asesoramiento – Planta Baja – Paraná – Entre Ríos. DESCARGAS : SC 304-26 Descargar Imprmir",
+      "url": "https://www.jusentrerios.gov.ar/compras/solicitud-de-cotizacion-no304-26-contratacion-del-servicio-de-internet-en-el-inmueble-ubicado-en-calle-san-martin-no239-de-san-jose-de-feliciano-donde-funciona-el-equipo-tecnico-interdiscipl/",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "b32101c53daec8f6d2b11288b26923e2a66e1c67b823fb77a1c4cbc8f9896640",
+      "organismo": "Poder Judicial de Entre Ríos",
+      "numero_procedimiento": "305/2026",
+      "objeto": "Contrataciones Solicitud de Cotización Nº305/26: “Sírvase cotizarnos la provisión y envío del equipo de soldar completo que se detalla a continuación, para ser destinado a la Intendencia del STJ Paraná” PODER JUDICIAL DE ENTRE RIOS SUPERIOR TRIBUNAL DE JUSTICIA SOLICITUD DE COTIZACIÓN Nº 305/26 De conformidad a lo dispuesto por el Excmo. Superior Tribunal de Justicia de Entre Ríos, llámese a Solicitud de Cotización Nº305/26: “Sírvase cotizarnos la provisión y envío del equipo de soldar completo que se detalla a continuación, para ser destinado a la Intendencia del STJ Paraná” PROVISIÓN DE PLIEGOS : por consultas dirigirse a la Oficina de Compras y Asesoramiento del Poder Judicial sita en planta baja del Edificio Tribunales de Paraná calle Laprida Nº 251 en el horario de Lunes a Viernes de 7.00 hs a 13.00 hs. Tel: (0343) 4206100 int. 6306.- VALOR DEL PLIEGO : sin costo.- LUGAR DE PRESENTACIÓN DE LAS OFERTAS : en la Oficina de Compras y Asesoramiento del Poder Judicial – Planta baja – Edificio Tribunales – Paraná – Entre Ríos.- APERTURA DE LAS PROPUESTAS : 18 de diciembre de 2026 a las 09:30 horas en el Superior Tribunal de Justicia – Oficina de Compras y Asesoramiento – Planta Baja – Paraná – Entre Ríos. DESCARGAS : SC 305-26 Descargar Imprmir",
+      "url": "https://www.jusentrerios.gov.ar/compras/solicitud-de-cotizacion-no305-26-sirvase-cotizarnos-la-provision-y-envio-del-equipo-de-soldar-completo-que-se-detalla-a-continuacion-para-ser-destinado-a-la-intendencia-del-stj-parana/",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "57946a1d704a0db2711d00bddb18689c611477cd4ebc63a98cf85b3bc5493581",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "101411/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39070",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "c4da3f3bfb57b1d9e94050966db82b4ba83c664091d9d028c452822c01144864",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "11291/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39075",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
       "id": "687bd5e8efc2b6a85f806dea6515fe77c79f840da275f81c2c749e43e7f613f0",
       "organismo": "MIN. SALUD - PODER EJECUTIVO",
       "numero_procedimiento": "24/2026",
@@ -1627,6 +1641,20 @@
         {
           "titulo": "Boletín complementario",
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/01-12-26.pdf"
+        }
+      ]
+    },
+    {
+      "id": "20c8fb86c980616be6c8aa2a5085815f165aa198076a8308ef65f97b6ec2e421",
+      "organismo": "Poder Judicial de Entre Ríos",
+      "numero_procedimiento": "20/2026",
+      "objeto": "De conformidad a lo dispuesto por el Excmo. Superior Tribunal de Justicia de Entre Ríos, llámese a Cotejo de precios Nº20/26: “Obra: Refuncionalización de las oficinas de la Procuración General – 2° piso, Edificio Tribunales – de Paraná”",
+      "url": "https://www.jusentrerios.gov.ar/compras/cotejo-de-precios-no20-26-obra-refuncionalizacion-de-las-oficinas-de-la-procuracion-general-2-piso-edificio-tribunales-de-parana/cotejo-de-precios-n-20-26/",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": [
+        {
+          "titulo": "COTEJO DE PRECIOS N° 20-26",
+          "url": "https://www.jusentrerios.gov.ar/wp-content/uploads/2026/12/COTEJO-DE-PRECIOS-N%C2%B0-20-26.zip"
         }
       ]
     },
@@ -1698,11 +1726,29 @@
       ]
     },
     {
+      "id": "b8ad4ca473e976df8518346bfe56fe936bbd763831e32f6935e7b01b387d469f",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "1/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39071",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
       "id": "e54f0a2d7922ec73c9f123259e4a532e21b7d3c720b41101c902d71f45585cdd",
       "organismo": "DIR. GRAL. DE CONTRATACIONES DEL ESTADO - MIN. DE ECONOMIA Y SERVICIOS PUBLICOS - PODER EJECUTIVO",
       "numero_procedimiento": "1/2026",
       "objeto": "Servicio de capacitación en desarrollo de software, bases de datos y aplicaciones móviles",
       "url": "https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "6a9ff175d23ce81e7a92ea06b2002e36ab26b5d2903e927f8cc8752e31fd41fe",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "2/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39073",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
@@ -1739,6 +1785,15 @@
       "numero_procedimiento": "16/2026",
       "objeto": "“AMPLIACION COCINA Y REFACCION SECTORES 1, 2 Y 3 - HOSPITAL “JUSTO JOSE DE URQUIZA”– CIUDAD DE FEDERAL - DEPARTAMENTO FEDERAL – PROVINCIA DE ENTRE RIOS”",
       "url": "https://cafesg.gob.ar/cafesg2/licitacion/licitacion-publica-16-2026/",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "a4ab11f424d9078946abeeb78a3b1bbd5c5aa97f55e8c19fbf8412f45dff240c",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "120130/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39067",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
@@ -1784,13 +1839,17 @@
       "id": "60c9d99b7352f11942e938570390f378d8ff3189a3594d237df980320165d5c0",
       "organismo": "Municipalidad de Seguí",
       "numero_procedimiento": "10/2026",
-      "objeto": "-- -- --\n                                               MUNICIPALIDAD DE SEGUI\n                                              Licitación Pública N°10-2026\n                         Aprobada por Decreto N° 354-2026 de fecha 04 de Diciembre 2026.\n VENTA: a)-Una (01) Cargadora - Retroexcavadora, Marca Perkins, Motor Modelo Perkins 79 HP, Serie LD8788\nB571880 C, con Balde cargador de 0,75 m3 y balde retro de 600 mm.-\n PRECIO BASE: $ 14.800.000 (PESOS CATORCE MILLONES OCHOCIENTOS MIL).- , en las actuales\ncondiciones en que se encuentra.\n b)-Un (01) Tractor Massey Ferguson 1078, Motor N° PA6209942, Año 1974, Chasis 9942.-\n PRECIO BASE: $ 13.160.000(PESOS TRECE MILLONES CIENTO SESENTA MIL . , en las actuales\ncondiciones en que se encuentra.\n C) Un (1) Vehículo Coche Fúnebre Ford Fairlane 500, Motor 93 WF1157, Chasis KA34 JP18765, Dominio XJX\n655, tipo de Carrozado Fúnebre, Año 1970, KM 141.820, en las actuales condiciones en que se encuentra;\nPRECIO BASE: pesos UN MILLON SETECIENTOS MIL ($ 1.700.000).-\n Apertura de Sobres 28/12/2026 a las 08:00 hs, en el Edificio Municipal.. El pliego será Gratuito. El mismo se\nencontrará para su consulta y entrega en Área de Suministro del Municipio, y también se podrá descargar en el\nSitio Oficial Digital Municipal https://www.segui.gob.ar\n Edgardo Muller Presidente Municipal.-",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/10-12-26.pdf",
+      "objeto": "-- -- --\n                                            MUNICIPALIDAD DE SEGUI\n                                           Licitación Pública N°10-2026\n                                        Aprobada por Decreto N° 354-2026\n                                         de fecha 04 de Diciembre 2026.\n  VENTA:\n  a)-Una (01) Cargadora - Retroexcavadora, Marca Perkins, Motor Modelo Perkins 79 HP, Serie LD8788 B571880\nC, con Balde cargador de 0,75 m3 y balde retro de 600 mm.-\n  PRECIO BASE: $ 14.800.000 (PESOS CATORCE MILLONES OCHOCIENTOS MIL).- , en las actuales\ncondiciones en que se encuentra.\n  b)-Un (01) Tractor Massey Ferguson 1078, Motor N° PA6209942, Año 1974, Chasis 9942.-\n  PRECIO BASE: $ 13.160.000 (PESOS TRECE MILLONES CIENTO SESENTA MIL) , en las actuales\ncondiciones en que se encuentra.\n  C) Un (1) Vehículo Coche Fúnebre Ford Fairlane 500, Motor 93 WF1157, Chasis KA34 JP18765, Dominio XJX\n655, tipo de Carrozado Fúnebre, Año 1970, KM 141.820, en las actuales condiciones en que se encuentra;\nPRECIO BASE: pesos UN MILLON SETECIENTOS MIL ($ 1.700.000).-\n  Apertura de Sobres 28/12/2026 a las 08:00 hs, en el Edificio Municipal.\n  El pliego será Gratuito. El mismo se encontrará para su consulta y entrega en Área de Suministro del Municipio, y\ntambién se podrá descargar en el Sitio Oficial Digital Municipal https://www.segui.gob.ar.\n  Edgardo Muller Presidente Municipal.-",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": [
         {
           "titulo": "Boletín complementario",
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/10-12-26.pdf"
+        },
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf"
         }
       ]
     },
@@ -1798,13 +1857,17 @@
       "id": "af83b5bed21b01ed2e5370b26d7fabf7e1d898b5e7bb8726d4247bd701cdcb9d",
       "organismo": "Municipalidad de Seguí",
       "numero_procedimiento": "11/2026",
-      "objeto": "-- -- --\n                                            MUNICIPALIDAD DE SEGUI\n                                            Licitación Pública N°11-2026\n                                         Aprobada por Decreto N° 355-2026\n                                          de fecha 04 de Diciembre 2026.\n  VENTA: Dos (2) lotes de Terreno.\n a) Una fracción de terreno identificada como Lote 6, resultante del Proyecto de Subdivisión Parcelaria del Lote 10\nde la Manzana Nº 182 (Ex Manzana Nº 105), Barrio Nuestra Señora de la Merced, Plano de Mensura Nº 233.643,\nPartida Provincial Nº 283.987, Matrícula Nº 317.183; con una superficie aproximada de doscientos metros\ncuadrados (200,00 m²), compuesta por diez metros (10,00 m) de frente al Este sobre Calle Pública (Bv. Público\n30) por veinte metros (20,00 m) de fondo; sujetas a mensura definitiva, conforme al croquis de subdivisión que se\nadjunta; en las actuales condiciones en que se encuentra;\n b) Una Fracción de terreno identificado como Lote 18 con una superficie aproximada de doscientos metros\ncuadrados (200,00 m²), emplazada en esquina, compuesta por diez metros (10,00 m) de frente sobre calle Dr.\nHoracio V. Figueroa por veinte metros (20,00 m) de frente lateral sobre calle Bolívar, integrante de un inmueble de\nsuperficie mayor que se identifica de la siguiente manera: Provincia de Entre Ríos, Departamento Paraná, Distrito\nQuebracho, Villa Seguí, Planta Urbana, Manzana N° 156, Lote N° 18, Plano Mensura N° 217.578, Partida\nProvincial N° 270.415; , conforme al croquis de subdivisión que se adjunta; en las actuales condiciones en que se\nencuentra;\n Apertura de Sobres 28/12/2026 a las 10:00 hs, en el Edificio Municipal.\n  El pliego será Gratuito. El mismo se encontrará para su consulta y entrega en Área de Suministro del Municipio,\ny también se podrá descargar en el Sitio Oficial Digital Municipal https://www.segui.gob.ar .\n Edgardo Muller Presidente Municipal.-",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/10-12-26.pdf",
+      "objeto": "-- -- --\n                                              MUNICIPALIDAD DE SEGUI\n                                             Licitación Pública N°11-2026\n                                          Aprobada por Decreto N° 355-2026\n                                           de fecha 04 de Diciembre 2026.\n  VENTA: Dos (2) lotes de Terreno.\n a) Una fracción de terreno identificada como Lote 6, resultante del Proyecto de Subdivisión Parcelaria del Lote 10\nde la Manzana Nº 182 (Ex Manzana Nº 105), Barrio Nuestra Señora de la Merced, Plano de Mensura Nº 233.643,\nPartida Provincial Nº 283.987, Matrícula Nº 317.183; con una superficie aproximada de doscientos metros\ncuadrados (200,00 m²), compuesta por diez metros (10,00 m) de frente al Este sobre Calle Pública (Bv. Público\n30) por veinte metros (20,00 m) de fondo; sujetas a mensura definitiva, conforme al croquis de subdivisión que se\nadjunta; en las actuales condiciones en que se encuentra;\n\n\n\n b) Una Fracción de terreno identificado como Lote 18 con una superficie aproximada de doscientos metros\ncuadrados (200,00 m²), emplazada en esquina, compuesta por diez metros (10,00 m) de frente sobre calle Dr.\nHoracio V. Figueroa por veinte metros (20,00 m) de frente lateral sobre calle Bolívar, integrante de un inmueble de\nsuperficie mayor que se identifica de la siguiente manera: Provincia de Entre Ríos, Departamento Paraná, Distrito\nQuebracho, Villa Seguí, Planta Urbana, Manzana N° 156, Lote N° 18, Plano Mensura N° 217.578, Partida\nProvincial N° 270.415; , conforme al croquis de subdivisión que se adjunta; en las actuales condiciones en que se\nencuentra;\n Apertura de Sobres 28/12/2026 a las 10:00 hs, en el Edificio Municipal.\n  El pliego será Gratuito. El mismo se encontrará para su consulta y entrega en Área de Suministro del Municipio,\ny también se podrá descargar en el Sitio Oficial Digital Municipal https://www.segui.gob.ar.\n Edgardo Muller Presidente Municipal.-",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": [
         {
           "titulo": "Boletín complementario",
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/10-12-26.pdf"
+        },
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf"
         }
       ]
     },
@@ -1872,13 +1935,17 @@
       "id": "32cf07faecfdd5aca9af3c25d11a2d310e22138a08324af6278ca621646ec17d",
       "organismo": "ENERSA (Energía de Entre Ríos S.A.)",
       "numero_procedimiento": "2026-1829",
-      "objeto": "                                              Licitación Nº 2026-1829\n                         \"Adquisición de transformadores de potencia 132/34,5/13,86 kV”\n  ENERSA convoca a la Licitación N.º 2026-1829 con el objeto de la adquisición de dos transformadores de\n132/34,5/13,86 kV y potencia de 40/40/40 MVA con conmutador bajo carga en el arrollamiento de 132 kV y\nconmutador sin tensión en el arrollamiento de 34,5 kV, que deberán cumplir con la Especificación Técnica Gl-200-\nC)01 de ENERSA, Planilla de Datos Técnicos adjunta y demás documentación complementaria.\n  Los interesados en participar podrán acceder y descargar gratuitamente el Pliego de Bases y Condiciones y la\ndocumentación complementaria desde la página web oficial de ENERSA. Todo el material estará disponible de\nmanera pública y permanente.\n  La presentación de ofertas podrá realizarse hasta el 29 de diciembre de 2026 a las 10:00 horas, en Buenos\nAires 87, ciudad de Paraná, Provincia de Entre Ríos, Mesa de Entradas.\n  Para consultar las condiciones completas y demás requisitos, dirigirse a: www.enersa.com.ar\n  licitaciones@enersa.com.ar\n  Energía de Entre Ríos S.A. - Sede Social: Buenos Aires 87 (E3100 BQA) Paraná - Entre Ríos Inscripción: Reg.\nPco. Com. - DIPJ E.R. Nro. 1858 Secc. Legajo Social\n  Rubén D. Clivio Coordinador de Compras ENERSA.-",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf",
+      "objeto": "                                              Licitación N.º 2026-1829\n                         \"Adquisición de transformadores de potencia 132/34,5/13,86 kV”\n  ENERSA convoca a la Licitación N.º 2026-1829 con el objeto de la adquisición de dos transformadores de\n132/34,5/13,86 kV y potencia de 40/40/40 MVA con conmutador bajo carga en el arrollamiento de 132 kV y\nconmutador sin tensión en el arrollamiento de 34,5 kV, que deberán cumplir con la Especificación Técnica Gl-200-\nC)01 de ENERSA, Planilla de Datos Técnicos adjunta y demás documentación complementaria.\n  Los interesados en participar podrán acceder y descargar gratuitamente el Pliego de Bases y Condiciones y la\ndocumentación complementaria desde la página web oficial de ENERSA. Todo el material estará disponible de\nmanera pública y permanente.\n  La presentación de ofertas podrá realizarse hasta el 29 de diciembre de 2026 a las 10:00 horas, en Buenos\nAires 87, ciudad de Paraná, Provincia de Entre Ríos, Mesa de Entradas.\n  Para consultar las condiciones completas y demás requisitos, dirigirse a: www.enersa.com.ar\n  licitaciones@enersa.com.ar\n  Energía de Entre Ríos S.A. - Sede Social: Buenos Aires 87 (E3100 BQA) Paraná - Entre Ríos Inscripción: Reg.\nPco. Com. - DIPJ E.R. Nro. 1858 Secc. Legajo Social\n  Rubén D. Clivio Coordinador de Compras ENERSA.-",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": [
         {
           "titulo": "Boletín complementario",
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf"
+        },
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf"
         }
       ]
     },
