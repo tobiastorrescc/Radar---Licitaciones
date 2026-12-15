@@ -1,12 +1,12 @@
 {
-  "fecha": "2026-12-12T01:07:23.500128-03:00",
+  "fecha": "2026-12-15T05:28:26.216942-03:00",
   "jurisdicciones": {
     "Santa Fe": {
       "nuevas_confirmadas": 0,
-      "primeras_detecciones_no_comprobadas": 26,
-      "abiertas_observadas": 77,
+      "primeras_detecciones_no_comprobadas": 35,
+      "abiertas_observadas": 90,
       "abiertas_solo_historial": 0,
-      "vigencia_pendiente": 911,
+      "vigencia_pendiente": 913,
       "pago_rapido_verificado_abiertas": 0,
       "pago_rapido_observadas": 0,
       "fuentes_consultadas": 49,
@@ -16,7 +16,67 @@
           "estado": "PARCIAL",
           "errores": [
             {
-              "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=1",
+              "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?recomendada=apertura&tipoRecomendada=1",
+              "tipo": "URLError",
+              "categoria": "RED",
+              "timeout": true,
+              "error": "<urlopen error timed out>",
+              "causa": "TIEMPO_ESPERA",
+              "restriccion_acceso_comprobada": false,
+              "permanencia": "TRANSITORIA_RECUPERADA",
+              "reintento_diferido": true,
+              "acceso_recuperado": true
+            },
+            {
+              "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?recomendada=apertura&tipoRecomendada=2",
+              "tipo": "URLError",
+              "categoria": "RED",
+              "timeout": true,
+              "error": "<urlopen error timed out>",
+              "causa": "TIEMPO_ESPERA",
+              "restriccion_acceso_comprobada": false,
+              "permanencia": "TRANSITORIA_RECUPERADA",
+              "reintento_diferido": true,
+              "acceso_recuperado": true
+            },
+            {
+              "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?recomendada=apertura&tipoRecomendada=5",
+              "tipo": "URLError",
+              "categoria": "RED",
+              "timeout": true,
+              "error": "<urlopen error timed out>",
+              "causa": "TIEMPO_ESPERA",
+              "restriccion_acceso_comprobada": false,
+              "permanencia": "TRANSITORIA_RECUPERADA",
+              "reintento_diferido": true,
+              "acceso_recuperado": true
+            },
+            {
+              "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=2",
+              "tipo": "URLError",
+              "categoria": "RED",
+              "timeout": true,
+              "error": "<urlopen error timed out>",
+              "causa": "TIEMPO_ESPERA",
+              "restriccion_acceso_comprobada": false,
+              "permanencia": "TRANSITORIA_RECUPERADA",
+              "reintento_diferido": true,
+              "acceso_recuperado": true
+            },
+            {
+              "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=5",
+              "tipo": "URLError",
+              "categoria": "RED",
+              "timeout": true,
+              "error": "<urlopen error timed out>",
+              "causa": "TIEMPO_ESPERA",
+              "restriccion_acceso_comprobada": false,
+              "permanencia": "TRANSITORIA_RECUPERADA",
+              "reintento_diferido": true,
+              "acceso_recuperado": true
+            },
+            {
+              "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=2",
               "tipo": "URLError",
               "categoria": "RED",
               "timeout": true,
@@ -27,7 +87,7 @@
               "reintento_diferido": true
             },
             {
-              "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=1",
+              "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=2",
               "tipo": "URLError",
               "categoria": "RED",
               "timeout": true,
@@ -37,7 +97,7 @@
               "permanencia": "NO_DETERMINADA"
             },
             {
-              "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=2",
+              "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5",
               "tipo": "URLError",
               "categoria": "RED",
               "timeout": true,
@@ -48,7 +108,7 @@
               "reintento_diferido": true
             },
             {
-              "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=2",
+              "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5",
               "tipo": "URLError",
               "categoria": "RED",
               "timeout": true,
@@ -58,7 +118,7 @@
               "permanencia": "NO_DETERMINADA"
             },
             {
-              "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5",
+              "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&situacionApertura=apertura&page=2",
               "tipo": "URLError",
               "categoria": "RED",
               "timeout": true,
@@ -69,7 +129,28 @@
               "reintento_diferido": true
             },
             {
-              "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5",
+              "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=8",
+              "tipo": "URLError",
+              "categoria": "RED",
+              "timeout": true,
+              "error": "<urlopen error timed out>",
+              "causa": "TIEMPO_ESPERA",
+              "restriccion_acceso_comprobada": false,
+              "permanencia": "NO_DETERMINADA",
+              "reintento_diferido": true
+            },
+            {
+              "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&situacionApertura=apertura&page=2",
+              "tipo": "URLError",
+              "categoria": "RED",
+              "timeout": true,
+              "error": "<urlopen error timed out>",
+              "causa": "TIEMPO_ESPERA",
+              "restriccion_acceso_comprobada": false,
+              "permanencia": "NO_DETERMINADA"
+            },
+            {
+              "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=8",
               "tipo": "URLError",
               "categoria": "RED",
               "timeout": true,
@@ -450,7 +531,7 @@
         },
         {
           "url": "https://perez.opendata.junar.com/home/",
-          "estado": "TIEMPO_FUENTE",
+          "estado": "PENDIENTE",
           "errores": [
             {
               "url": "https://perez.opendata.junar.com/datasets/199847-listados-de-licitaciones-publicas-2024.download/",
@@ -471,13 +552,6 @@
               "causa": "ERROR_EXTRACCION",
               "restriccion_acceso_comprobada": false,
               "permanencia": "NO_DETERMINADA"
-            },
-            {
-              "categoria": "RED",
-              "tipo": "TIEMPO_FUENTE",
-              "timeout": true,
-              "error": "Plazo agotado; se conserva lo extraído",
-              "fase": "DESCARGA"
             }
           ],
           "limites": []
@@ -573,6 +647,26 @@
           "estado": "BLOQUEADA",
           "errores": [
             {
+              "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-15licitaciones.html",
+              "tipo": "URLError",
+              "categoria": "RED",
+              "timeout": true,
+              "error": "<urlopen error timed out>",
+              "causa": "TIEMPO_ESPERA",
+              "restriccion_acceso_comprobada": false,
+              "permanencia": "NO_DETERMINADA"
+            },
+            {
+              "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-14licitaciones.html",
+              "tipo": "URLError",
+              "categoria": "RED",
+              "timeout": true,
+              "error": "<urlopen error timed out>",
+              "causa": "TIEMPO_ESPERA",
+              "restriccion_acceso_comprobada": false,
+              "permanencia": "NO_DETERMINADA"
+            },
+            {
               "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-11licitaciones.html",
               "tipo": "URLError",
               "categoria": "RED",
@@ -593,26 +687,6 @@
               "permanencia": "NO_DETERMINADA"
             },
             {
-              "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-09licitaciones.html",
-              "tipo": "URLError",
-              "categoria": "RED",
-              "timeout": true,
-              "error": "<urlopen error timed out>",
-              "causa": "TIEMPO_ESPERA",
-              "restriccion_acceso_comprobada": false,
-              "permanencia": "NO_DETERMINADA"
-            },
-            {
-              "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-08licitaciones.html",
-              "tipo": "URLError",
-              "categoria": "RED",
-              "timeout": true,
-              "error": "<urlopen error timed out>",
-              "causa": "TIEMPO_ESPERA",
-              "restriccion_acceso_comprobada": false,
-              "permanencia": "NO_DETERMINADA"
-            },
-            {
               "url": "https://www.santafe.gov.ar/boletinoficial/",
               "tipo": "URLError",
               "categoria": "RED",
@@ -623,7 +697,7 @@
               "permanencia": "NO_DETERMINADA"
             },
             {
-              "url": "https://www.santafe.gov.ar/boletinoficial/recursos/boletines/pdf/2026/12/BO11122026.pdf",
+              "url": "https://www.santafe.gov.ar/boletinoficial/recursos/boletines/pdf/2026/12/BO15122026.pdf",
               "tipo": "URLError",
               "categoria": "RED",
               "timeout": true,
@@ -656,6 +730,20 @@
         },
         {
           "url": "https://www.timbues.gob.ar/index.php?pagina=lista&sec=210",
+          "estado": "TIEMPO_FUENTE",
+          "errores": [
+            {
+              "categoria": "RED",
+              "tipo": "TIEMPO_FUENTE",
+              "timeout": true,
+              "error": "Plazo agotado; se conserva lo extraído",
+              "fase": "DESCARGA"
+            }
+          ],
+          "limites": []
+        },
+        {
+          "url": "https://unr.edu.ar/obras-publicas/",
           "estado": "TIEMPO_FUENTE",
           "errores": [
             {
@@ -794,11 +882,11 @@
       "omitidas_muestra": 2
     },
     "Entre Ríos": {
-      "nuevas_confirmadas": 0,
-      "primeras_detecciones_no_comprobadas": 12,
-      "abiertas_observadas": 63,
+      "nuevas_confirmadas": 1,
+      "primeras_detecciones_no_comprobadas": 3,
+      "abiertas_observadas": 60,
       "abiertas_solo_historial": 2,
-      "vigencia_pendiente": 2198,
+      "vigencia_pendiente": 2199,
       "pago_rapido_verificado_abiertas": 0,
       "pago_rapido_observadas": 0,
       "fuentes_consultadas": 41,
@@ -1738,18 +1826,14 @@
         },
         {
           "url": "https://www.junin.gob.ar/servicio/licitaciones-y-concursos",
-          "estado": "BLOQUEADA",
+          "estado": "TIEMPO_FUENTE",
           "errores": [
             {
-              "url": "https://www.junin.gob.ar/servicio/licitaciones-y-concursos",
-              "tipo": "HTTPError",
               "categoria": "RED",
-              "timeout": false,
-              "error": "HTTP Error 500: Service unavailable (with message)",
-              "http_status": 500,
-              "causa": "ERROR_SERVIDOR_TEMPORAL",
-              "restriccion_acceso_comprobada": false,
-              "permanencia": "NO_DETERMINADA"
+              "tipo": "TIEMPO_FUENTE",
+              "timeout": true,
+              "error": "Plazo agotado; se conserva lo extraído",
+              "fase": "DESCARGA"
             }
           ],
           "limites": []
@@ -1801,25 +1885,10 @@
       "omitidas_muestra": 0
     }
   },
-  "total_nuevas_confirmadas": 0,
+  "total_nuevas_confirmadas": 1,
   "meta_promedio_diario": 20,
   "meta_alcance": "Conjunto de Santa Fe, Entre Ríos y Buenos Aires dentro del alcance de Rosario; condicionado al volumen real. Sin límite de resultados.",
   "serie_7_dias": [
-    {
-      "fecha": "2026-12-06",
-      "nuevas_confirmadas": 0,
-      "ejecucion_disponible": true
-    },
-    {
-      "fecha": "2026-12-07",
-      "nuevas_confirmadas": 0,
-      "ejecucion_disponible": true
-    },
-    {
-      "fecha": "2026-12-08",
-      "nuevas_confirmadas": 0,
-      "ejecucion_disponible": true
-    },
     {
       "fecha": "2026-12-09",
       "nuevas_confirmadas": 0,
@@ -1839,10 +1908,25 @@
       "fecha": "2026-12-12",
       "nuevas_confirmadas": 0,
       "ejecucion_disponible": true
+    },
+    {
+      "fecha": "2026-12-13",
+      "nuevas_confirmadas": 0,
+      "ejecucion_disponible": false
+    },
+    {
+      "fecha": "2026-12-14",
+      "nuevas_confirmadas": 0,
+      "ejecucion_disponible": false
+    },
+    {
+      "fecha": "2026-12-15",
+      "nuevas_confirmadas": 1,
+      "ejecucion_disponible": true
     }
   ],
-  "dias_con_ejecucion": 6,
-  "promedio_dias_observados": 0.0,
+  "dias_con_ejecucion": 4,
+  "promedio_dias_observados": 0.25,
   "promedio_7_dias": null,
   "criterio": "Sólo NUEVO_CONFIRMADO con fecha publicada comprobada en la ventana reciente de72horas por día disponible (sin inventar hora). Históricas, duplicados, primeras detecciones sin fecha y modificaciones no integran la meta. Días sin ejecución no se imputan como cero. Abierta observada no acredita exhaustividad de la fuente.",
   "auditoria_manual": {

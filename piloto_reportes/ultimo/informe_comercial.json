@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-12T01:07:23.500128-03:00",
-  "total": 20,
+  "fecha": "2026-12-15T05:28:26.216942-03:00",
+  "total": 16,
   "oportunidades": [
     {
       "detalle_completo": true,
@@ -101,7 +101,7 @@
       ],
       "id": "9be9d2e091c47261b34e4ce1e3420ff94d05df345af5aedc3a0dc89755f38f14",
       "primera_deteccion": "2026-11-27T16:59:41.068239-03:00",
-      "ultima_deteccion": "2026-12-12T01:07:23.500128-03:00",
+      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "9be9d2e091c47261b34e4ce1e3420ff94d05df345af5aedc3a0dc89755f38f14"
@@ -352,7 +352,7 @@
       ],
       "id": "34d565f0222b37d67653f09c8db30b5945b36b2027ec19a665bd9d9bc76acfba",
       "primera_deteccion": "2026-11-24T18:10:31.411068-03:00",
-      "ultima_deteccion": "2026-12-12T01:07:23.500128-03:00",
+      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "34d565f0222b37d67653f09c8db30b5945b36b2027ec19a665bd9d9bc76acfba"
@@ -597,7 +597,7 @@
       ],
       "id": "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a",
       "primera_deteccion": "2026-12-02T05:42:56.711983-03:00",
-      "ultima_deteccion": "2026-12-12T01:07:23.500128-03:00",
+      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a"
@@ -620,157 +620,6 @@
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
       "limite_presentacion_comprobado": "2027-01-15"
-    },
-    {
-      "detalle_completo": true,
-      "documentos": [
-        {
-          "titulo": "Descargar",
-          "url": "https://alvear.gob.ar/archivos/503_1795627608_PLIEGOBASESYCONDICIONESESPECIFICASLIC8-2026.pdf"
-        },
-        {
-          "titulo": "Descargar",
-          "url": "https://alvear.gob.ar/archivos/503_1795627656_PLIEGODEESPECIFICACIONESTECNICASCONPLANOSLIC8-2026_comprimido.pdf"
-        }
-      ],
-      "enlace_pliego": "https://alvear.gob.ar/archivos/503_1795627608_PLIEGOBASESYCONDICIONESESPECIFICASLIC8-2026.pdf",
-      "evento_publicado": null,
-      "evidencia_url": "https://alvear.gob.ar/index.php?pagina=licitaciones&id=503",
-      "evidencias_campos": {
-        "fecha_apertura": {
-          "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&id=503",
-          "texto": "lunes 14 de diciembre de 2026 a las 9:00 hs. en sede municipal en calle buenos aires 1877"
-        },
-        "fecha_limite_presentacion": {
-          "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&id=503",
-          "texto": "14/12/2026 en sobre cerrado entregar personalmente en mesa de entrada en calle pellegrini"
-        },
-        "modalidad_presentacion": {
-          "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&id=503",
-          "texto": "Volver al listado LICITACIÓN PÚBLICA N° 08/2026 25/11/2026 LICITACIÓN PÚBLICA N° 08/2026 OBRA: “EJECUCIÓN DE BAÑOS, DEPÓSITO Y OFICINAS EN PUERTO CULTURAL” PRESUPUESTO OFICIAL: $ 198.669.424,36 Valor del pliego: $ 70.200 Garantía de la oferta: $ 1.986.694,24 Recepción de sobres: 14/12/2026 En sobre cerrado entregar personalmente en Mesa de Entrada en calle Pellegrini 2064 hasta las 8:30 hs. Del día 14 de diciembre de 2026. Apertura de ofertas: Lunes 14 de diciembre de 2026 a las 9:00 hs. En sede Municipal en calle Buenos Aires 1877 Alvear. Informes: Secretaría de Planificación Urbana Por Correo: • planeamiento@alvear.gob.ar Por Teléfono: • 341 -3177621 - Sec. de Planificación Urbana • 3413 581298 - Área de Compras • 341-4922109 - Conmutador Archivos PLIEGO DE BASES Y CONDICIONES LIC 8-2026 PDF Ver Descargar PLIEGO ESPECIFICACIONES TECNICAS - LIC 8-2026 PDF Ver Descargar"
-        },
-        "numero_procedimiento": {
-          "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&id=503",
-          "texto": "licitacion publica 8/2026"
-        },
-        "presupuesto": {
-          "texto": "presupuesto oficial: $ 198.669.424,36",
-          "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&id=503"
-        },
-        "tipo_procedimiento": {
-          "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&id=503",
-          "texto": "licitacion publica 8/2026"
-        }
-      },
-      "fecha_apertura": "2026-12-14",
-      "fecha_apertura_texto": null,
-      "fecha_limite_presentacion": "2026-12-14",
-      "fecha_publicacion": null,
-      "fecha_publicacion_texto": null,
-      "fuente": "https://alvear.gob.ar/index.php?anio=2025&pagina=licitaciones",
-      "fuentes_observadas": [
-        "https://alvear.gob.ar/index.php?anio=2025&pagina=licitaciones"
-      ],
-      "hora_apertura": "09:00",
-      "hora_limite_presentacion": null,
-      "localidad": "Alvear",
-      "modalidad_presentacion": [
-        "PRESENCIAL"
-      ],
-      "numero_procedimiento": "8/2026",
-      "objeto": "Volver al listado LICITACIÓN PÚBLICA N° 08/2026 25/11/2026 LICITACIÓN PÚBLICA N° 08/2026 OBRA: “EJECUCIÓN DE BAÑOS, DEPÓSITO Y OFICINAS EN PUERTO CULTURAL” PRESUPUESTO OFICIAL: $ 198.669.424,36 Valor del pliego: $ 70.200 Garantía de la oferta: $ 1.986.694,24 Recepción de sobres: 14/12/2026 En sobre cerrado entregar personalmente en Mesa de Entrada en calle Pellegrini 2064 hasta las 8:30 hs. Del día 14 de diciembre de 2026. Apertura de ofertas: Lunes 14 de diciembre de 2026 a las 9:00 hs. En sede Municipal en calle Buenos Aires 1877 Alvear. Informes: Secretaría de Planificación Urbana Por Correo: • planeamiento@alvear.gob.ar Por Teléfono: • 341 -3177621 - Sec. de Planificación Urbana • 3413 581298 - Área de Compras • 341-4922109 - Conmutador Archivos PLIEGO DE BASES Y CONDICIONES LIC 8-2026 PDF Ver Descargar PLIEGO ESPECIFICACIONES TECNICAS - LIC 8-2026 PDF Ver Descargar",
-      "organismo": "Municipalidad de Alvear",
-      "pago_evidencias": [],
-      "presupuesto": {
-        "importe": "198669424.36",
-        "moneda": null
-      },
-      "procedimiento": "licitacion publica 8/2026",
-      "provincia": "Santa Fe",
-      "rango_evidencia": 1,
-      "registro_estructurado": false,
-      "requiere_revalidacion": false,
-      "situacion_publicada": null,
-      "tipo_procedimiento": "licitacion publica",
-      "titulo": "Volver al listado LICITACIÓN PÚBLICA N° 08/2026 25/11/2026 LICITACIÓN PÚBLICA N° 08/2026 OBRA: “EJECUCIÓN DE BAÑOS, DEPÓSITO Y OFICINAS EN PUERTO CULTURAL” PRESUPUESTO OFICIAL: $ 198.669.424,36 Valor del pliego: $ 70.200 Garantía de la oferta: $ 1.986.694,24 Recepción de sobres: 14/12/2026 En sobre cerrado entregar personalmente en Mesa de Entrada en calle Pellegrini 2064 hasta las 8:30 hs. Del día 14 de diciembre de 2026. Apertura de ofertas: Lunes 14 de diciembre de 2026 a las 9:00 hs. En sede Municipal en calle Buenos Aires 1877 Alvear. Informes: Secretaría de Planificación Urbana Por Correo: • planeamiento@alvear.gob.ar Por Teléfono: • 341 -3177621 - Sec. de Planificación Urbana • 3413 581298 - Área de Compras • 341-4922109 - Conmutador Archivos PLIEGO DE BASES Y CONDICIONES LIC 8-2026 PDF Ver Descargar PLIEGO ESPECIFICACIONES TECNICAS - LIC 8-2026 PDF Ver Descargar",
-      "url": "https://alvear.gob.ar/archivos/503_1795627608_PLIEGOBASESYCONDICIONESESPECIFICASLIC8-2026.pdf",
-      "urls_publicacion": [
-        "https://alvear.gob.ar/archivos/503_1795627608_PLIEGOBASESYCONDICIONESESPECIFICASLIC8-2026.pdf",
-        "https://alvear.gob.ar/index.php?pagina=licitaciones",
-        "https://alvear.gob.ar/index.php?pagina=licitaciones&anio=2026",
-        "https://alvear.gob.ar/index.php?pagina=licitaciones&id=503",
-        "https://alvear.gob.ar/index.php?pagina=licitaciones&pag=0",
-        "https://alvear.gob.ar/index.php?pagina=licitaciones&pag=1"
-      ],
-      "pago": {
-        "estado": "PENDIENTE",
-        "clasificacion": "NO_INFORMADO",
-        "etiqueta": "Pendiente de verificar",
-        "plazos_dias": [],
-        "hitos_inicio": [],
-        "documento_respaldo": null,
-        "documentos_respaldo": [],
-        "evidencias": [],
-        "prioritario": false,
-        "motivo": "SIN_CLAUSULA_COMPROBADA"
-      },
-      "condiciones_pago": "Pendiente de verificar",
-      "enlace_condiciones_pago": null,
-      "pago_prioritario": false,
-      "desierta": false,
-      "fracasada": false,
-      "segundo_llamado": false,
-      "reapertura": false,
-      "llamado_especial": false,
-      "procedimiento_canonico": "licitacion publica 8/2026",
-      "convocatoria": "1",
-      "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": "2026-12-14T09:00:00-03:00",
-      "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": null,
-      "fecha_referencia_vencimiento": "2026-12-14",
-      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
-      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
-      "antiguedad_publicacion": "DESCONOCIDA",
-      "estimacion_comercial": null,
-      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
-      "campos_desconocidos": [
-        "fecha_publicacion"
-      ],
-      "id": "97b4e17a4ac179140d8f640ec62524b7070763a3a6f7a0cf62143502ef74c738",
-      "primera_deteccion": "2026-11-25T17:33:59.808815-03:00",
-      "ultima_deteccion": "2026-12-12T01:07:23.500128-03:00",
-      "observada_esta_corrida": true,
-      "ids_historial": [
-        "97b4e17a4ac179140d8f640ec62524b7070763a3a6f7a0cf62143502ef74c738"
-      ],
-      "variantes_historial": [
-        {
-          "id": "97b4e17a4ac179140d8f640ec62524b7070763a3a6f7a0cf62143502ef74c738",
-          "numero_procedimiento": "8/2026",
-          "objeto": "Volver al listado LICITACIÓN PÚBLICA N° 08/2026 25/11/2026 LICITACIÓN PÚBLICA N° 08/2026 OBRA: “EJECUCIÓN DE BAÑOS, DEPÓSITO Y OFICINAS EN PUERTO CULTURAL” PRESUPUESTO OFICIAL: $ 198.669.424,36 Valor del pliego: $ 70.200 Garantía de la oferta: $ 1.986.694,24 Recepción de sobres: 14/12/2026 En sobre cerrado entregar personalmente en Mesa de Entrada en calle Pellegrini 2064 hasta las 8:30 hs. Del día 14 de diciembre de 2026. Apertura de ofertas: Lunes 14 de diciembre de 2026 a las 9:00 hs. En sede Municipal en calle Buenos Aires 1877 Alvear. Informes: Secretaría de Planificación Urbana Por Correo: • planeamiento@alvear.gob.ar Por Teléfono: • 341 -3177621 - Sec. de Planificación Urbana • 3413 581298 - Área de Compras • 341-4922109 - Conmutador Archivos PLIEGO DE BASES Y CONDICIONES LIC 8-2026 PDF Ver Descargar PLIEGO ESPECIFICACIONES TECNICAS - LIC 8-2026 PDF Ver Descargar",
-          "fecha_apertura": "2026-12-14",
-          "fecha_limite_presentacion": "2026-12-14",
-          "evento_publicado": null,
-          "numero_convocatoria": null,
-          "url": "https://alvear.gob.ar/archivos/503_1795627608_PLIEGOBASESYCONDICIONESESPECIFICASLIC8-2026.pdf",
-          "documentos": [
-            {
-              "titulo": "Descargar",
-              "url": "https://alvear.gob.ar/archivos/503_1795627608_PLIEGOBASESYCONDICIONESESPECIFICASLIC8-2026.pdf"
-            },
-            {
-              "titulo": "Descargar",
-              "url": "https://alvear.gob.ar/archivos/503_1795627656_PLIEGODEESPECIFICACIONESTECNICASCONPLANOSLIC8-2026_comprimido.pdf"
-            }
-          ]
-        }
-      ],
-      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "estado_comercial": "VIGENTE_VERIFICADA",
-      "presentacion_verificada": true,
-      "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-14"
     },
     {
       "detalle_completo": true,
@@ -878,7 +727,7 @@
       ],
       "id": "031257c14339cc5b4949d4865aff6ac597bf5647bb6eba0b38dea299134ca495",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-12T01:07:23.500128-03:00",
+      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "031257c14339cc5b4949d4865aff6ac597bf5647bb6eba0b38dea299134ca495"
@@ -913,30 +762,34 @@
         {
           "titulo": "Boletín complementario",
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf"
+        },
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf"
         }
       ],
       "enlace_pliego": null,
       "evento_publicado": null,
-      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf",
+      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf",
       "evidencias_campos": {
         "fecha_apertura": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf",
           "texto": "23/12/2026"
         },
         "fecha_limite_presentacion": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf",
           "texto": "22/12/2026- 12 hs fecha de "
         },
         "numero_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf",
           "texto": "licitacion publica 4/2026"
         },
         "presupuesto": {
           "texto": "presupuesto oficial $ 40.000.000,00",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf"
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf"
         },
         "tipo_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf",
           "texto": "licitacion publica 4/2026"
         }
       },
@@ -945,13 +798,17 @@
       "fecha_limite_presentacion": "2026-12-22",
       "fecha_publicacion": null,
       "fuente": "https://www.entrerios.gov.ar/boletin/",
+      "fuentes_observadas": [
+        "https://www.entrerios.gov.ar/boletin/"
+      ],
       "hora_apertura": null,
       "hora_limite_presentacion": null,
       "localidad": "El Pingo",
       "modalidad_presentacion": [],
+      "numero_convocatoria": "1",
       "numero_oficial_sin_interpretar": "4/2026",
       "numero_procedimiento": "4/2026",
-      "objeto": "-- -- --\n                                           MUNICIPIO DE EL PINGO\n                               Primer Llamado a Licitación Pública Nº 04/2026\n                                     Decreto de Llamado Nº 079/2026\n PLIEGO DE BASES Y CONDICIONES PARA LA CONTRATACIÓN DE SISTEMA DE SONIDO, ILUMINACIÓN,\nPANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A REALIZARSE LOS DÍAS\n12 Y 13 DE FEBRERO DE 2027.-\n  FECHA LÍMITE DE RECEPCIÓN DE OFERTAS: 22/12/2026- 12 HS\n  FECHA DE APERTURA DE OFERTA: 23/12/2026- 10 HS\n  LUGAR DE APERTURA DE OFERTAS: – Oficina de Compras, Edificio Municipal, calle Juan D. Perón 232\n  PRESUPUESTO OFICIAL: $ 40.000.000,00 (Pesos CUARENTA MILLONES CON 00/100) IVA INCLUIDO.\n  VALOR DEL PLIEGO: SIN COSTO\n  ARTÍCULO 1º: El presente llamado a Licitación Pública tiene por objeto la CONTRATACIÓN DE SISTEMA DE\nSONIDO, ILUMINACIÓN, PANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A\nREALIZARSE LOS DÍAS 12 Y 13 DE FEBRERO DE 2027.-\n  ARTÍCULO 2º: CANTIDADES Y CARACTERÍSTICAS\n\n\n   OBJETO DE LA CONTRATACIÓN La presente gestión tiene por objeto la contratación del servicio de sonido,\niluminación, pantallas LED y escenario para la “6° Fiesta Provincial del Guiso”, a realizarse los días 12 y 13 de\nfebrero de 2027 en nuestra localidad.",
+      "objeto": "-- -- --\n                                            MUNICIPIO DE EL PINGO\n                                 Prim er Llam ado a Licitaci ón Pública Nº 04/ 2026\n                                         Decreto de Llamado Nº 079/2026\n  PLIEGO DE BASES Y CONDICIONES PARA LA CONTRATACIÓN DE SISTEMA DE SONIDO, ILUMINACIÓN,\nPANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A REALIZARSE LOS DÍAS\n12 Y 13 DE FEBRERO DE 2027.-\n   FECHA LÍMITE DE RECEPCIÓN DE OFERTAS: 22/12/2026- 12 HS\n   FECHA DE APERTURA DE OFERTA: 23/12/2026- 10 HS\n   LUGAR DE APERTURA DE OFERTAS: – Oficina de Compras, Edificio Municipal, calle Juan D. Perón 232\n   PRESUPUESTO OFICIAL: $ 40.000.000,00 (Pesos CUARENTA MILLONES CON 00/100) IVA INCLUIDO.\n   VALOR DEL PLIEGO: SIN COSTO\n   ARTÍCULO 1º: El presente llamado a Licitación Pública tiene por objeto la CONTRATACIÓN DE SISTEMA DE\nSONIDO, ILUMINACIÓN, PANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A\nREALIZARSE LOS DÍAS 12 Y 13 DE FEBRERO DE 2027.-\n   ARTÍCULO 2º: CANTIDADES Y CARACTERÍSTICAS\n   OBJETO DE LA CONTRATACIÓN La presente gestión tiene por objeto la contratación del servicio de sonido,\niluminación, pantallas LED y escenario para la “6° Fiesta Provincial del Guiso”, a realizarse los días 12 y 13 de\nfebrero de 2027 en nuestra localidad.",
       "organismo": "Municipalidad de El Pingo",
       "pago_evidencias": [],
       "presupuesto": {
@@ -964,8 +821,12 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "licitacion publica 4/2026 -- -- --\n                                           MUNICIPIO DE EL PINGO\n                               Primer Llamado a Licitación Pública Nº 04/2026\n                                     Decreto de Llamado Nº 079/2026\n PLIEGO DE BASES Y CONDICIONES PARA LA CONTRATACIÓN DE SISTEMA DE SONIDO, ILUMINACIÓN,\nPANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A REALIZARSE LOS DÍAS\n12 Y 13 DE FEBRERO DE 2027.-\n  FECHA LÍMITE DE RECEPCIÓN DE OFERTAS: 22/12/2026- 12 HS\n  FECHA DE APERTURA DE OFERTA: 23/12/2026- 10 HS\n  LUGAR DE APERTURA DE OFERTAS: – Oficina de Compras, Edificio Municipal, calle Juan D. Perón 232\n  PRESUPUESTO OFICIAL: $ 40.000.000,00 (Pesos CUARENTA MILLONES CON 00/100) IVA INCLUIDO.\n  VALOR DEL PLIEGO: SIN COSTO\n  ARTÍCULO 1º: El presente llamado a Licitación Pública tiene por objeto la CONTRATACIÓN DE SISTEMA DE\nSONIDO, ILUMINACIÓN, PANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A\nREALIZARSE LOS DÍAS 12 Y 13 DE FEBRERO DE 2027.-\n  ARTÍCULO 2º: CANTIDADES Y CARACTERÍSTICAS\n\n\n   OBJETO DE LA CONTRATACIÓN La presente gestión tiene por objeto la contratación del servicio de sonido,\niluminación, pantallas LED y escenario para la “6° Fiesta Provincial del Guiso”, a realizarse los días 12 y 13 de\nfebrero de 2027 en nuestra localidad.",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf",
+      "titulo": "licitacion publica 4/2026 -- -- --\n                                            MUNICIPIO DE EL PINGO\n                                 Prim er Llam ado a Licitaci ón Pública Nº 04/ 2026\n                                         Decreto de Llamado Nº 079/2026\n  PLIEGO DE BASES Y CONDICIONES PARA LA CONTRATACIÓN DE SISTEMA DE SONIDO, ILUMINACIÓN,\nPANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A REALIZARSE LOS DÍAS\n12 Y 13 DE FEBRERO DE 2027.-\n   FECHA LÍMITE DE RECEPCIÓN DE OFERTAS: 22/12/2026- 12 HS\n   FECHA DE APERTURA DE OFERTA: 23/12/2026- 10 HS\n   LUGAR DE APERTURA DE OFERTAS: – Oficina de Compras, Edificio Municipal, calle Juan D. Perón 232\n   PRESUPUESTO OFICIAL: $ 40.000.000,00 (Pesos CUARENTA MILLONES CON 00/100) IVA INCLUIDO.\n   VALOR DEL PLIEGO: SIN COSTO\n   ARTÍCULO 1º: El presente llamado a Licitación Pública tiene por objeto la CONTRATACIÓN DE SISTEMA DE\nSONIDO, ILUMINACIÓN, PANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A\nREALIZARSE LOS DÍAS 12 Y 13 DE FEBRERO DE 2027.-\n   ARTÍCULO 2º: CANTIDADES Y CARACTERÍSTICAS\n   OBJETO DE LA CONTRATACIÓN La presente gestión tiene por objeto la contratación del servicio de sonido,\niluminación, pantallas LED y escenario para la “6° Fiesta Provincial del Guiso”, a realizarse los días 12 y 13 de\nfebrero de 2027 en nuestra localidad.",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf",
+      "urls_publicacion": [
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf",
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf"
+      ],
       "pago": {
         "estado": "PENDIENTE",
         "clasificacion": "NO_INFORMADO",
@@ -1004,7 +865,7 @@
       ],
       "id": "b3b2499425003b3b685b57fc1405f41ac32f8836142ba860f304540deda4dac6",
       "primera_deteccion": "2026-12-12T01:07:23.500128-03:00",
-      "ultima_deteccion": "2026-12-12T01:07:23.500128-03:00",
+      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "b3b2499425003b3b685b57fc1405f41ac32f8836142ba860f304540deda4dac6"
@@ -1013,22 +874,26 @@
         {
           "id": "b3b2499425003b3b685b57fc1405f41ac32f8836142ba860f304540deda4dac6",
           "numero_procedimiento": "4/2026",
-          "objeto": "-- -- --\n                                           MUNICIPIO DE EL PINGO\n                               Primer Llamado a Licitación Pública Nº 04/2026\n                                     Decreto de Llamado Nº 079/2026\n PLIEGO DE BASES Y CONDICIONES PARA LA CONTRATACIÓN DE SISTEMA DE SONIDO, ILUMINACIÓN,\nPANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A REALIZARSE LOS DÍAS\n12 Y 13 DE FEBRERO DE 2027.-\n  FECHA LÍMITE DE RECEPCIÓN DE OFERTAS: 22/12/2026- 12 HS\n  FECHA DE APERTURA DE OFERTA: 23/12/2026- 10 HS\n  LUGAR DE APERTURA DE OFERTAS: – Oficina de Compras, Edificio Municipal, calle Juan D. Perón 232\n  PRESUPUESTO OFICIAL: $ 40.000.000,00 (Pesos CUARENTA MILLONES CON 00/100) IVA INCLUIDO.\n  VALOR DEL PLIEGO: SIN COSTO\n  ARTÍCULO 1º: El presente llamado a Licitación Pública tiene por objeto la CONTRATACIÓN DE SISTEMA DE\nSONIDO, ILUMINACIÓN, PANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A\nREALIZARSE LOS DÍAS 12 Y 13 DE FEBRERO DE 2027.-\n  ARTÍCULO 2º: CANTIDADES Y CARACTERÍSTICAS\n\n\n   OBJETO DE LA CONTRATACIÓN La presente gestión tiene por objeto la contratación del servicio de sonido,\niluminación, pantallas LED y escenario para la “6° Fiesta Provincial del Guiso”, a realizarse los días 12 y 13 de\nfebrero de 2027 en nuestra localidad.",
+          "objeto": "-- -- --\n                                            MUNICIPIO DE EL PINGO\n                                 Prim er Llam ado a Licitaci ón Pública Nº 04/ 2026\n                                         Decreto de Llamado Nº 079/2026\n  PLIEGO DE BASES Y CONDICIONES PARA LA CONTRATACIÓN DE SISTEMA DE SONIDO, ILUMINACIÓN,\nPANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A REALIZARSE LOS DÍAS\n12 Y 13 DE FEBRERO DE 2027.-\n   FECHA LÍMITE DE RECEPCIÓN DE OFERTAS: 22/12/2026- 12 HS\n   FECHA DE APERTURA DE OFERTA: 23/12/2026- 10 HS\n   LUGAR DE APERTURA DE OFERTAS: – Oficina de Compras, Edificio Municipal, calle Juan D. Perón 232\n   PRESUPUESTO OFICIAL: $ 40.000.000,00 (Pesos CUARENTA MILLONES CON 00/100) IVA INCLUIDO.\n   VALOR DEL PLIEGO: SIN COSTO\n   ARTÍCULO 1º: El presente llamado a Licitación Pública tiene por objeto la CONTRATACIÓN DE SISTEMA DE\nSONIDO, ILUMINACIÓN, PANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A\nREALIZARSE LOS DÍAS 12 Y 13 DE FEBRERO DE 2027.-\n   ARTÍCULO 2º: CANTIDADES Y CARACTERÍSTICAS\n   OBJETO DE LA CONTRATACIÓN La presente gestión tiene por objeto la contratación del servicio de sonido,\niluminación, pantallas LED y escenario para la “6° Fiesta Provincial del Guiso”, a realizarse los días 12 y 13 de\nfebrero de 2027 en nuestra localidad.",
           "fecha_apertura": "2026-12-23",
           "fecha_limite_presentacion": "2026-12-22",
           "evento_publicado": null,
-          "numero_convocatoria": null,
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf",
+          "numero_convocatoria": "1",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf",
           "documentos": [
             {
               "titulo": "Boletín complementario",
               "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf"
+            },
+            {
+              "titulo": "Boletín complementario",
+              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf"
             }
           ]
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
+      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -1154,7 +1019,7 @@
       ],
       "id": "b29aab0135e86eaa750337167cac966f3c1f3935936d2961d9a98ecb17395d59",
       "primera_deteccion": "2026-11-06T08:52:44.049074-03:00",
-      "ultima_deteccion": "2026-12-12T01:07:23.500128-03:00",
+      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "b29aab0135e86eaa750337167cac966f3c1f3935936d2961d9a98ecb17395d59"
@@ -1194,617 +1059,6 @@
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
       "limite_presentacion_comprobado": "2026-12-18T10:59:00-03:00"
-    },
-    {
-      "detalle_completo": true,
-      "documentos": [
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/03-12-26.pdf"
-        },
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf"
-        }
-      ],
-      "enlace_pliego": null,
-      "evento_publicado": null,
-      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf",
-      "evidencias_campos": {
-        "fecha_apertura": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf",
-          "texto": "a partir de las 10:00 horas del dia lunes 14 de diciembre de 2026, en el edificio municipa"
-        },
-        "fecha_limite_presentacion": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf",
-          "texto": "2026-12-14t09:30:00-03:00"
-        },
-        "numero_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf",
-          "texto": "licitacion privada 1/2026"
-        },
-        "presupuesto": {
-          "texto": "presupuesto oficial ARS 25.000.000",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf"
-        },
-        "tipo_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf",
-          "texto": "licitacion privada 1/2026"
-        }
-      },
-      "fecha_apertura": "2026-12-14",
-      "fecha_apertura_texto": null,
-      "fecha_limite_presentacion": "2026-12-14",
-      "fecha_limite_presentacion_texto": "2026-12-14T09:30:00-03:00",
-      "fecha_publicacion": null,
-      "fuente": "https://www.entrerios.gov.ar/boletin/",
-      "fuentes_observadas": [
-        "https://www.entrerios.gov.ar/boletin/"
-      ],
-      "hora_apertura": "10:00",
-      "hora_limite_presentacion": "09:30",
-      "localidad": "Enrique Carbó",
-      "modalidad_presentacion": [],
-      "numero_convocatoria": "1",
-      "numero_oficial_sin_interpretar": "1/2026",
-      "numero_procedimiento": "1/2026",
-      "objeto": "GUALEGUAYCHU\n\n                                        MUNICIPALIDAD DE ENRIQUE CARBÓ\n                                             Licitación Privada Nº 01/2026\n                                                Decreto Nº 1372/2026\n  Objeto: adquirir 90 palets de 905 unidades cada uno, de “adoquín” Holanda gris de 8 CM de alto x 10 de ancho x\n20 de largo, a los fines de construir pavimento articulado intertrabado en calles de la localidad. Puestos en obra\n(flete incluido).\n  Recepción de Ofertas: Hasta las 09:30 horas del día 14 de Diciembre de 2026 en el Edificio Municipal sito en San\nMartin S/Nº, Enrique Carbó – Entre Ríos.\n  Apertura de Sobres: A partir de las 10:00 horas del día lunes 14 de Diciembre de 2026, en el Edificio Municipal\nsito en San Martin S/Nº, Enrique Carbó – Entre Ríos.\n  Presupuesto Oficial: Pesos veinticinco millones ($ 25.000.000).\n  Pliegos       (sin    cargo):      descargar       de      página      web     en       el     siguiente     link:\nhttps://www.municipioecarbo.gob.ar/transparencia.asp?sid=6          o bien solicitar copia al correo oficial:\nmuniecarbo@entrerios.gov.ar y/o retirar por mesa de entradas.\n  Garantía oferta: 1% del Presupuesto Oficial.\n  Dr. Rodolfo Romero, Presidente Municipal.- Lucas G. Caffarena, Secretario de Gobierno.-",
-      "organismo": "Municipalidad de Enrique Carbó",
-      "pago_evidencias": [],
-      "presupuesto": {
-        "importe": "25000000",
-        "moneda": "ARS"
-      },
-      "procedimiento": "licitacion privada 1/2026",
-      "provincia": "Entre Ríos",
-      "registro_estructurado": true,
-      "requiere_revalidacion": false,
-      "situacion_publicada": null,
-      "tipo_procedimiento": "licitacion privada",
-      "titulo": "licitacion privada 1/2026 GUALEGUAYCHU\n\n                                        MUNICIPALIDAD DE ENRIQUE CARBÓ\n                                             Licitación Privada Nº 01/2026\n                                                Decreto Nº 1372/2026\n  Objeto: adquirir 90 palets de 905 unidades cada uno, de “adoquín” Holanda gris de 8 CM de alto x 10 de ancho x\n20 de largo, a los fines de construir pavimento articulado intertrabado en calles de la localidad. Puestos en obra\n(flete incluido).\n  Recepción de Ofertas: Hasta las 09:30 horas del día 14 de Diciembre de 2026 en el Edificio Municipal sito en San\nMartin S/Nº, Enrique Carbó – Entre Ríos.\n  Apertura de Sobres: A partir de las 10:00 horas del día lunes 14 de Diciembre de 2026, en el Edificio Municipal\nsito en San Martin S/Nº, Enrique Carbó – Entre Ríos.\n  Presupuesto Oficial: Pesos veinticinco millones ($ 25.000.000).\n  Pliegos       (sin    cargo):      descargar       de      página      web     en       el     siguiente     link:\nhttps://www.municipioecarbo.gob.ar/transparencia.asp?sid=6          o bien solicitar copia al correo oficial:\nmuniecarbo@entrerios.gov.ar y/o retirar por mesa de entradas.\n  Garantía oferta: 1% del Presupuesto Oficial.\n  Dr. Rodolfo Romero, Presidente Municipal.- Lucas G. Caffarena, Secretario de Gobierno.-",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf",
-      "urls_publicacion": [
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/03-12-26.pdf",
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf"
-      ],
-      "pago": {
-        "estado": "PENDIENTE",
-        "clasificacion": "NO_INFORMADO",
-        "etiqueta": "Pendiente de verificar",
-        "plazos_dias": [],
-        "hitos_inicio": [],
-        "documento_respaldo": null,
-        "documentos_respaldo": [],
-        "evidencias": [],
-        "prioritario": false,
-        "motivo": "SIN_CLAUSULA_COMPROBADA"
-      },
-      "condiciones_pago": "Pendiente de verificar",
-      "enlace_condiciones_pago": null,
-      "pago_prioritario": false,
-      "desierta": false,
-      "fracasada": false,
-      "segundo_llamado": false,
-      "reapertura": false,
-      "llamado_especial": false,
-      "procedimiento_canonico": "licitacion privada 1/2026",
-      "convocatoria": "1",
-      "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": "2026-12-14T10:00:00-03:00",
-      "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": "2026-12-14T09:30:00-03:00",
-      "fecha_referencia_vencimiento": "2026-12-14",
-      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
-      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
-      "antiguedad_publicacion": "DESCONOCIDA",
-      "estimacion_comercial": null,
-      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
-      "campos_desconocidos": [
-        "fecha_publicacion",
-        "enlace_pliego"
-      ],
-      "id": "e0ee645ebace22dd961ff70d888999e6aa6675f48c60a0ee2fdcd211034a40ac",
-      "primera_deteccion": "2026-12-04T16:48:01.815010-03:00",
-      "ultima_deteccion": "2026-12-12T01:07:23.500128-03:00",
-      "observada_esta_corrida": true,
-      "ids_historial": [
-        "e0ee645ebace22dd961ff70d888999e6aa6675f48c60a0ee2fdcd211034a40ac"
-      ],
-      "variantes_historial": [
-        {
-          "id": "e0ee645ebace22dd961ff70d888999e6aa6675f48c60a0ee2fdcd211034a40ac",
-          "numero_procedimiento": "1/2026",
-          "objeto": "GUALEGUAYCHU\n\n                                        MUNICIPALIDAD DE ENRIQUE CARBÓ\n                                             Licitación Privada Nº 01/2026\n                                                Decreto Nº 1372/2026\n  Objeto: adquirir 90 palets de 905 unidades cada uno, de “adoquín” Holanda gris de 8 CM de alto x 10 de ancho x\n20 de largo, a los fines de construir pavimento articulado intertrabado en calles de la localidad. Puestos en obra\n(flete incluido).\n  Recepción de Ofertas: Hasta las 09:30 horas del día 14 de Diciembre de 2026 en el Edificio Municipal sito en San\nMartin S/Nº, Enrique Carbó – Entre Ríos.\n  Apertura de Sobres: A partir de las 10:00 horas del día lunes 14 de Diciembre de 2026, en el Edificio Municipal\nsito en San Martin S/Nº, Enrique Carbó – Entre Ríos.\n  Presupuesto Oficial: Pesos veinticinco millones ($ 25.000.000).\n  Pliegos       (sin    cargo):      descargar       de      página      web     en       el     siguiente     link:\nhttps://www.municipioecarbo.gob.ar/transparencia.asp?sid=6          o bien solicitar copia al correo oficial:\nmuniecarbo@entrerios.gov.ar y/o retirar por mesa de entradas.\n  Garantía oferta: 1% del Presupuesto Oficial.\n  Dr. Rodolfo Romero, Presidente Municipal.- Lucas G. Caffarena, Secretario de Gobierno.-",
-          "fecha_apertura": "2026-12-14",
-          "fecha_limite_presentacion": "2026-12-14",
-          "evento_publicado": null,
-          "numero_convocatoria": "1",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf",
-          "documentos": [
-            {
-              "titulo": "Boletín complementario",
-              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/03-12-26.pdf"
-            },
-            {
-              "titulo": "Boletín complementario",
-              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf"
-            }
-          ]
-        }
-      ],
-      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "estado_comercial": "VIGENTE_VERIFICADA",
-      "presentacion_verificada": true,
-      "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-14T09:30:00-03:00"
-    },
-    {
-      "detalle_completo": true,
-      "documentos": [
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/03-12-26.pdf"
-        }
-      ],
-      "enlace_pliego": null,
-      "evento_publicado": null,
-      "evidencia_url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
-      "evidencias_campos": {
-        "fecha_apertura": {
-          "texto": "el dia 14 de diciembre del ano 2026 a las 11:00 horas. ",
-          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones"
-        },
-        "fecha_limite_presentacion": {
-          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
-          "texto": "2026-12-14t10:00:00-03:00"
-        },
-        "numero_procedimiento": {
-          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
-          "texto": "licitacion publica 26/2026"
-        },
-        "tipo_procedimiento": {
-          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
-          "texto": "licitacion publica 26/2026"
-        }
-      },
-      "fecha_apertura": "2026-12-14",
-      "fecha_apertura_texto": null,
-      "fecha_limite_presentacion": "2026-12-14",
-      "fecha_limite_presentacion_texto": "2026-12-14T10:00:00-03:00",
-      "fecha_publicacion": null,
-      "fecha_publicacion_texto": null,
-      "fuente": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
-      "fuentes_observadas": [
-        "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
-        "https://www.entrerios.gov.ar/boletin/"
-      ],
-      "hora_apertura": "11:00",
-      "hora_limite_presentacion": "10:00",
-      "localidad": "Gualeguaychú",
-      "modalidad_presentacion": [],
-      "numero_convocatoria": "1",
-      "numero_oficial_sin_interpretar": "26/2026",
-      "numero_procedimiento": "26/2026",
-      "objeto": "LICITACIÓN PÚBLICA Nº 26/2026 SUBSECRETARÍA DE OBRAS PÚBLICAS ADQUISICIÓN de SESENTA (60) TONELADAS de CEMENTO ASFÁLTICO del TIPO CA30, destinados a los trabajos de pavimentación de mantenimiento de calles por parte de la Subsecretaría de Obras Públicas... pdf",
-      "organismo": "Municipalidad de Gualeguaychú",
-      "pago_evidencias": [],
-      "presupuesto": null,
-      "procedimiento": "licitacion publica 26/2026",
-      "provincia": "Entre Ríos",
-      "rango_evidencia": 1,
-      "registro_estructurado": false,
-      "requiere_revalidacion": false,
-      "situacion_publicada": null,
-      "tipo_procedimiento": "licitacion publica",
-      "titulo": "LICITACIÓN PÚBLICA Nº 26/2026 SUBSECRETARÍA DE OBRAS PÚBLICAS ADQUISICIÓN de SESENTA (60) TONELADAS de CEMENTO ASFÁLTICO del TIPO CA30, destinados a los trabajos de pavimentación de mantenimiento de calles por parte de la Subsecretaría de Obras Públicas... pdf",
-      "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-26-2026",
-      "urls_publicacion": [
-        "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-26-2026",
-        "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
-        "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones&page=1",
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/03-12-26.pdf"
-      ],
-      "pago": {
-        "estado": "PENDIENTE",
-        "clasificacion": "NO_INFORMADO",
-        "etiqueta": "Pendiente de verificar",
-        "plazos_dias": [],
-        "hitos_inicio": [],
-        "documento_respaldo": null,
-        "documentos_respaldo": [],
-        "evidencias": [],
-        "prioritario": false,
-        "motivo": "SIN_CLAUSULA_COMPROBADA"
-      },
-      "condiciones_pago": "Pendiente de verificar",
-      "enlace_condiciones_pago": null,
-      "pago_prioritario": false,
-      "desierta": false,
-      "fracasada": false,
-      "segundo_llamado": false,
-      "reapertura": false,
-      "llamado_especial": false,
-      "procedimiento_canonico": "licitacion publica 26/2026",
-      "convocatoria": "1",
-      "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": "2026-12-14T11:00:00-03:00",
-      "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": "2026-12-14T10:00:00-03:00",
-      "fecha_referencia_vencimiento": "2026-12-14",
-      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
-      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
-      "antiguedad_publicacion": "DESCONOCIDA",
-      "estimacion_comercial": null,
-      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
-      "campos_desconocidos": [
-        "presupuesto",
-        "fecha_publicacion",
-        "enlace_pliego"
-      ],
-      "id": "17699861cc158aafa85472d09b949707140b80a82924b3e17129628f13e9acaa",
-      "primera_deteccion": "2026-12-03T10:16:26.414581-03:00",
-      "ultima_deteccion": "2026-12-12T01:07:23.500128-03:00",
-      "observada_esta_corrida": true,
-      "ids_historial": [
-        "17699861cc158aafa85472d09b949707140b80a82924b3e17129628f13e9acaa"
-      ],
-      "variantes_historial": [
-        {
-          "id": "17699861cc158aafa85472d09b949707140b80a82924b3e17129628f13e9acaa",
-          "numero_procedimiento": "26/2026",
-          "objeto": "LICITACIÓN PÚBLICA Nº 26/2026 SUBSECRETARÍA DE OBRAS PÚBLICAS ADQUISICIÓN de SESENTA (60) TONELADAS de CEMENTO ASFÁLTICO del TIPO CA30, destinados a los trabajos de pavimentación de mantenimiento de calles por parte de la Subsecretaría de Obras Públicas... pdf",
-          "fecha_apertura": "2026-12-14",
-          "fecha_limite_presentacion": "2026-12-14",
-          "evento_publicado": null,
-          "numero_convocatoria": "1",
-          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-26-2026",
-          "documentos": [
-            {
-              "titulo": "Boletín complementario",
-              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/03-12-26.pdf"
-            }
-          ]
-        }
-      ],
-      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "estado_comercial": "VIGENTE_VERIFICADA",
-      "presentacion_verificada": true,
-      "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-14T10:00:00-03:00"
-    },
-    {
-      "campos_oficiales": {
-        "actas": [],
-        "aperturasSobre": [
-          {
-            "contactoEntrega": null,
-            "fechaApertura": "2026-12-14T13:00:00Z",
-            "noEsSede": false,
-            "numeroSobre": 1,
-            "oficina": {
-              "direccion": null,
-              "nombreOficina": "Dpto. Licitaciones Públicas",
-              "uuid": "545fb4a2c1574bac821dacec6f5cd1e5"
-            },
-            "uuid": "5d28a0b84df94b1991a1236b08a4ed46"
-          }
-        ],
-        "categoria": {
-          "nombreCategoria": "Bienes",
-          "uuid": "801b7a815bdb4b458d71352f08d507f5"
-        },
-        "circulares": [
-          {
-            "adjuntos": [
-              {
-                "nombre": "1. Circular Aclaratoria Nº 1 - Sin Consulta.pdf",
-                "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/a3cbcebb-8e53-4055-9c2c-4cb63542415f.pdf"
-              }
-            ],
-            "descripcion": "Circular Aclaratoria N° 1 - Sin consulta. ",
-            "documentoAdjuntoUrl": null,
-            "estado": "ESTADO_APROBADA",
-            "fechaCircular": "2026-12-01T00:00:00Z",
-            "uuid": "6090e3e784cb45aeb3281ec48f84a0d6"
-          }
-        ],
-        "consideracionesGenerales": null,
-        "contactosAdministrativos": [
-          {
-            "apellido": "DOMINGUEZ",
-            "email": "maria.dominguez@aguassantafesinas.com.ar",
-            "nombre": "MARIA JIMENA",
-            "sector": "",
-            "telefono": "342-4504594",
-            "uuid": "547af7d7f33d4299993e16b6d1c8bd4a"
-          }
-        ],
-        "contactosEntrega": [],
-        "contactosTecnicos": [
-          {
-            "apellido": "PALADINI",
-            "email": "carlos.paladini@aguassantafesinas.com.ar ",
-            "nombre": "CARLOS ANDRES CEFERINO",
-            "sector": null,
-            "sede": "Rosario - Bv. Avellaneda 650 b",
-            "telefono": "3414378579",
-            "uuid": "05edda2c9423448c995d88fabd9972c8"
-          },
-          {
-            "apellido": "PALADINI",
-            "email": "carlos.paladini@aguassantafesinas.com.ar ",
-            "nombre": "CARLOS ANDRES CEFERINO",
-            "sector": null,
-            "sede": "Rosario - Bv. Avellaneda 650 b",
-            "telefono": "3414378579",
-            "uuid": "983a5c800c9b4731b0e5158c7fca2f85"
-          }
-        ],
-        "documentosAdjuntos": [
-          {
-            "generico": false,
-            "mostrarPublico": false,
-            "nombreDocumento": "ANEXOS",
-            "tipoDocumento": "",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/5ee476f4-98b8-4b45-b18d-00b06a4f676f.pdf",
-            "uuid": "508592fa44e5437eb8adda69e3ec04f0"
-          },
-          {
-            "generico": false,
-            "mostrarPublico": false,
-            "nombreDocumento": "EETT",
-            "tipoDocumento": "",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/6a00662b-1709-4f39-9fe9-4510593ed372.pdf",
-            "uuid": "6cb47f92eb464020a6cc3b1c93439ec7"
-          },
-          {
-            "generico": false,
-            "mostrarPublico": false,
-            "nombreDocumento": "Pliego Particular Licitación Pública N° 1734",
-            "tipoDocumento": "",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/a4c95f97-a4f7-4b8b-a7c3-81b37569bb35.pdf",
-            "uuid": "e1a6b54304e342b9a10d684ab9272481"
-          }
-        ],
-        "documentosGenericos": [
-          {
-            "generico": true,
-            "mostrarPublico": true,
-            "nombreDocumento": "Condiciones Generales de Compra",
-            "tipoDocumento": "Legal",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/82520124-e264-447b-a5cc-3d3a01249b4d.pdf",
-            "uuid": "c482d8baa472432697c452a35513da7f"
-          },
-          {
-            "generico": true,
-            "mostrarPublico": true,
-            "nombreDocumento": "LEY COMPRE SANTAFESINO",
-            "tipoDocumento": "Legal",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/2339de25-7826-4855-a013-79d1f9bdfd22.pdf",
-            "uuid": "8e4adb5e52f4425fac32828607b38485"
-          }
-        ],
-        "estado": "ESTADO_APROBADO",
-        "fecha": "2026-11-26T03:00:00Z",
-        "fechaLimiteEntregaOfertasDesde": "2026-11-26T18:00:00Z",
-        "fechaLimiteEntregaOfertasHasta": "2026-12-14T13:00:00Z",
-        "fechaLimiteOferta": "2026-12-14T13:00:00Z",
-        "fechaSugeridaPublicacion": "2026-11-27T03:00:00Z",
-        "informacionGarantia": "",
-        "informacionPresupuestaria": "64056160",
-        "localidades": [
-          {
-            "descripcion": "Rosario",
-            "uuid": "a4ade3c5e3b9449e8a286f280584ca73"
-          },
-          {
-            "descripcion": "Santa Fe",
-            "uuid": "cf58f5b948e14d8fb32e7e07461621dc"
-          }
-        ],
-        "mediosComunicacion": [
-          {
-            "descripcion": "Boletin Oficial",
-            "uuid": "674e3cb5eec643ea8a75d9bab7de7328"
-          },
-          {
-            "descripcion": "El Ciudadano (Rosario)",
-            "uuid": "b33da770-c5ac-496e-b877-a0fc4af0ac16"
-          },
-          {
-            "descripcion": "El Litoral (Sta Fe)",
-            "uuid": "9fdb6c62-85bf-4f1d-8b20-40fef03805d6"
-          }
-        ],
-        "numeroPliego": "1734",
-        "numeroSolicitud": "10028813",
-        "objetoLicitacion": "<p>ADQUISICIÓN DE CAÑOS PE ALTA Y BAJA DENSIDAD PARA AGUAS SANTAFESINAS S.A.</p>",
-        "otrasPresentaciones": null,
-        "rubros": [
-          {
-            "nombre": "Bienes",
-            "uuid": "1a3f4ba2-ad92-4b3b-85f7-fce1e20380ba"
-          }
-        ],
-        "soloPaginaWeb": true,
-        "subrubros": [
-          {
-            "nombreSubrubro": "Materiales de linea",
-            "uuid": "2808a1df4b5648bfb464ff4eceefc61d"
-          }
-        ],
-        "tipoPliego": {
-          "nombreTipo": "Licitación pública",
-          "uuid": "17ab2090bc784629ac594a81cb65349e"
-        },
-        "titulo": "ADQUISICIÓN DE CAÑOS PE ALTA Y BAJA DENSIDAD PARA AGUAS SANTAFESINAS S.A.",
-        "usuarioModificador": null,
-        "uuid": "56f366c6798e4eac8513e592737399b5"
-      },
-      "detalle_completo": true,
-      "documentos": [
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/5ee476f4-98b8-4b45-b18d-00b06a4f676f.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/6a00662b-1709-4f39-9fe9-4510593ed372.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/a4c95f97-a4f7-4b8b-a7c3-81b37569bb35.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/82520124-e264-447b-a5cc-3d3a01249b4d.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/2339de25-7826-4855-a013-79d1f9bdfd22.pdf"
-        }
-      ],
-      "enlace_pliego": null,
-      "evento_publicado": null,
-      "evidencia_url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/56f366c6798e4eac8513e592737399b5",
-      "evidencias_campos": {
-        "fecha_apertura": {
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/56f366c6798e4eac8513e592737399b5",
-          "texto": "2026-12-14 10:00"
-        },
-        "fecha_limite_presentacion": {
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/56f366c6798e4eac8513e592737399b5",
-          "texto": "2026-12-14 10:00"
-        },
-        "localidad": {
-          "texto": "API: localidades=[]; localidad del procedimiento desconocida",
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/56f366c6798e4eac8513e592737399b5"
-        },
-        "numero_procedimiento": {
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/56f366c6798e4eac8513e592737399b5",
-          "texto": "licitacion publica no 1734"
-        },
-        "tipo_procedimiento": {
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/56f366c6798e4eac8513e592737399b5",
-          "texto": "licitacion publica no 1734"
-        }
-      },
-      "fecha_apertura": "2026-12-14",
-      "fecha_apertura_texto": "2026-12-14 10:00",
-      "fecha_limite_presentacion": "2026-12-14",
-      "fecha_limite_presentacion_texto": "2026-12-14 10:00",
-      "fecha_publicacion": null,
-      "fuente": "https://www.aguassantafesinas.com.ar/portal/licitaciones",
-      "fuentes_observadas": [
-        "https://www.aguassantafesinas.com.ar/portal/licitaciones"
-      ],
-      "hora_apertura": "10:00",
-      "hora_limite_presentacion": "10:00",
-      "id_origen": "56f366c6798e4eac8513e592737399b5",
-      "identidad_ambito": "56f366c6798e4eac8513e592737399b5",
-      "localidad": "Rosario",
-      "modalidad_presentacion": [],
-      "numero_oficial_sin_interpretar": "1734",
-      "numero_procedimiento": "1734",
-      "objeto": "ADQUISICIÓN DE CAÑOS PE ALTA Y BAJA DENSIDAD PARA AGUAS SANTAFESINAS S.A.",
-      "organismo": "ASSA",
-      "pago_evidencias": [],
-      "presupuesto": null,
-      "procedimiento": "licitacion publica no 1734",
-      "provincia": "Santa Fe",
-      "rango_evidencia": 3,
-      "registro_estructurado": true,
-      "requiere_revalidacion": false,
-      "situacion_publicada": null,
-      "tipo_procedimiento": "licitacion publica",
-      "titulo": "Licitación pública Nº 1734 — ADQUISICIÓN DE CAÑOS PE ALTA Y BAJA DENSIDAD PARA AGUAS SANTAFESINAS S.A.",
-      "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/56f366c6798e4eac8513e592737399b5",
-      "urls_publicacion": [
-        "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/56f366c6798e4eac8513e592737399b5"
-      ],
-      "pago": {
-        "estado": "PENDIENTE",
-        "clasificacion": "NO_INFORMADO",
-        "etiqueta": "Pendiente de verificar",
-        "plazos_dias": [],
-        "hitos_inicio": [],
-        "documento_respaldo": null,
-        "documentos_respaldo": [],
-        "evidencias": [],
-        "prioritario": false,
-        "motivo": "SIN_CLAUSULA_COMPROBADA"
-      },
-      "condiciones_pago": "Pendiente de verificar",
-      "enlace_condiciones_pago": null,
-      "pago_prioritario": false,
-      "desierta": false,
-      "fracasada": false,
-      "segundo_llamado": false,
-      "reapertura": false,
-      "llamado_especial": false,
-      "procedimiento_canonico": "licitacion publica ASSA-1734",
-      "convocatoria": "1",
-      "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": "2026-12-14T10:00:00-03:00",
-      "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": "2026-12-14T10:00:00-03:00",
-      "fecha_referencia_vencimiento": "2026-12-14",
-      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
-      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
-      "antiguedad_publicacion": "DESCONOCIDA",
-      "estimacion_comercial": null,
-      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
-      "campos_desconocidos": [
-        "presupuesto",
-        "fecha_publicacion",
-        "enlace_pliego"
-      ],
-      "id": "053677e4c64ac385df8057411117ede6e9d84417cab1b21bc28e0a575b777dee",
-      "primera_deteccion": "2026-11-26T17:09:15.119437-03:00",
-      "ultima_deteccion": "2026-12-12T01:07:23.500128-03:00",
-      "observada_esta_corrida": true,
-      "ids_historial": [
-        "053677e4c64ac385df8057411117ede6e9d84417cab1b21bc28e0a575b777dee"
-      ],
-      "variantes_historial": [
-        {
-          "id": "053677e4c64ac385df8057411117ede6e9d84417cab1b21bc28e0a575b777dee",
-          "numero_procedimiento": "1734",
-          "objeto": "ADQUISICIÓN DE CAÑOS PE ALTA Y BAJA DENSIDAD PARA AGUAS SANTAFESINAS S.A.",
-          "fecha_apertura": "2026-12-14",
-          "fecha_limite_presentacion": "2026-12-14",
-          "evento_publicado": null,
-          "numero_convocatoria": null,
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/56f366c6798e4eac8513e592737399b5",
-          "documentos": [
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/5ee476f4-98b8-4b45-b18d-00b06a4f676f.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/6a00662b-1709-4f39-9fe9-4510593ed372.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/a4c95f97-a4f7-4b8b-a7c3-81b37569bb35.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/82520124-e264-447b-a5cc-3d3a01249b4d.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/2339de25-7826-4855-a013-79d1f9bdfd22.pdf"
-            }
-          ]
-        }
-      ],
-      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "estado_comercial": "VIGENTE_VERIFICADA",
-      "presentacion_verificada": true,
-      "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-14T10:00:00-03:00"
     },
     {
       "detalle_completo": true,
@@ -1910,7 +1164,7 @@
       ],
       "id": "a5709677e0bd2260029ae6a8fad95ccfd6b3675e75418cd32c90b0fcb4debf7b",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-12T01:07:23.500128-03:00",
+      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "a5709677e0bd2260029ae6a8fad95ccfd6b3675e75418cd32c90b0fcb4debf7b"
@@ -2052,7 +1306,7 @@
       ],
       "id": "0099dd82326ff35af76a79fd7b3b3c6add4ec3358add6b10e390abb82eaadc4d",
       "primera_deteccion": "2026-11-20T08:59:50.283797-03:00",
-      "ultima_deteccion": "2026-12-12T01:07:23.500128-03:00",
+      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "0099dd82326ff35af76a79fd7b3b3c6add4ec3358add6b10e390abb82eaadc4d"
@@ -2201,7 +1455,7 @@
       ],
       "id": "bc7c5a2c536a9e1d2c4d3e9faa3af456ded2d26eece6a46072cef31e92a4d221",
       "primera_deteccion": "2026-11-26T17:09:15.119437-03:00",
-      "ultima_deteccion": "2026-12-12T01:07:23.500128-03:00",
+      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "bc7c5a2c536a9e1d2c4d3e9faa3af456ded2d26eece6a46072cef31e92a4d221"
@@ -2248,6 +1502,10 @@
         {
           "titulo": "Boletín complementario",
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf"
+        },
+        {
+          "titulo": "Decreto de llamado",
+          "url": "https://drive.google.com/file/d/103e2F80A_WanqPnTKbnVh36Kdf5doLwD/view?usp=drive_link"
         }
       ],
       "enlace_pliego": "https://drive.google.com/file/d/1S4zwD2QQafumfVVL-8sZvMkM8OhJXCCb/view?usp=drive_link",
@@ -2295,7 +1553,7 @@
       "numero_convocatoria": "1",
       "numero_oficial_sin_interpretar": "6/2026",
       "numero_procedimiento": "6/2026",
-      "objeto": "Selección de concesionario para instalación y explotacion comercial de un (1) parque de juegos mecanicos Fiesta Provincial del Campamentista 2027. Pliego",
+      "objeto": "Selección de concesionario para instalación y explotacion comercial de un (1) parque de juegos mecanicos Fiesta Provincial del Campamentista 2027. Pliego Decreto de llamado",
       "organismo": "Municipalidad de San José",
       "presupuesto": null,
       "procedimiento": "licitacion publica 6/2026",
@@ -2305,7 +1563,7 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "Pública Nº 06/2026 Objeto: Selección de concesionario para instalación y explotacion comercial de un (1) parque de juegos mecanicos Fiesta Provincial del Campamentista 2027. Pliego",
+      "titulo": "Pública Nº 06/2026 Objeto: Selección de concesionario para instalación y explotacion comercial de un (1) parque de juegos mecanicos Fiesta Provincial del Campamentista 2027. Pliego Decreto de llamado",
       "url": "https://drive.google.com/file/d/1S4zwD2QQafumfVVL-8sZvMkM8OhJXCCb/view?usp=drive_link",
       "urls_publicacion": [
         "https://drive.google.com/file/d/1S4zwD2QQafumfVVL-8sZvMkM8OhJXCCb/view?usp=drive_link",
@@ -2350,7 +1608,7 @@
       ],
       "id": "c5c88ac32e74d3dd565449a620b1d30541537a4cbbd85f2e015d95dc425fa4ec",
       "primera_deteccion": "2026-12-03T10:16:26.414581-03:00",
-      "ultima_deteccion": "2026-12-12T01:07:23.500128-03:00",
+      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "c5c88ac32e74d3dd565449a620b1d30541537a4cbbd85f2e015d95dc425fa4ec"
@@ -2359,7 +1617,7 @@
         {
           "id": "c5c88ac32e74d3dd565449a620b1d30541537a4cbbd85f2e015d95dc425fa4ec",
           "numero_procedimiento": "6/2026",
-          "objeto": "Selección de concesionario para instalación y explotacion comercial de un (1) parque de juegos mecanicos Fiesta Provincial del Campamentista 2027. Pliego",
+          "objeto": "Selección de concesionario para instalación y explotacion comercial de un (1) parque de juegos mecanicos Fiesta Provincial del Campamentista 2027. Pliego Decreto de llamado",
           "fecha_apertura": "2026-12-17",
           "fecha_limite_presentacion": "2026-12-16",
           "evento_publicado": null,
@@ -2373,11 +1631,16 @@
             {
               "titulo": "Boletín complementario",
               "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf"
+            },
+            {
+              "titulo": "Decreto de llamado",
+              "url": "https://drive.google.com/file/d/103e2F80A_WanqPnTKbnVh36Kdf5doLwD/view?usp=drive_link"
             }
           ]
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -2646,7 +1909,7 @@
       ],
       "id": "71301981e086044d5497dc8677dc97302ea0c0dce2e0be3e8afc27a14c048453",
       "primera_deteccion": "2026-11-26T17:09:15.119437-03:00",
-      "ultima_deteccion": "2026-12-12T01:07:23.500128-03:00",
+      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "71301981e086044d5497dc8677dc97302ea0c0dce2e0be3e8afc27a14c048453"
@@ -2805,7 +2068,7 @@
       ],
       "id": "2fcbac38cc133d1bbe6c26435e5198aa63a5e1bda92e143629a3e4ae8cd6bdf7",
       "primera_deteccion": "2026-12-03T10:16:26.414581-03:00",
-      "ultima_deteccion": "2026-12-12T01:07:23.500128-03:00",
+      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "2fcbac38cc133d1bbe6c26435e5198aa63a5e1bda92e143629a3e4ae8cd6bdf7"
@@ -2863,7 +2126,21 @@
           "nombreCategoria": "Bienes",
           "uuid": "801b7a815bdb4b458d71352f08d507f5"
         },
-        "circulares": [],
+        "circulares": [
+          {
+            "adjuntos": [
+              {
+                "nombre": "Circular Sin Consulta Nº 1  Lic. Pública Nº 1735.pdf",
+                "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/0160ebec-eb84-41cf-a2bb-3ae53c406fb9.pdf"
+              }
+            ],
+            "descripcion": "",
+            "documentoAdjuntoUrl": null,
+            "estado": "ESTADO_APROBADA",
+            "fechaCircular": "2026-12-14T00:00:00Z",
+            "uuid": "9f85017f4d53445fabf0a57be924aeb6"
+          }
+        ],
         "consideracionesGenerales": null,
         "contactosAdministrativos": [
           {
@@ -3141,7 +2418,7 @@
       ],
       "id": "d4c629cd32c0f3cf9814b1ec7e5a34aa94120303baa1a163cc2ea9e803a2fcdb",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-12T01:07:23.500128-03:00",
+      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "d4c629cd32c0f3cf9814b1ec7e5a34aa94120303baa1a163cc2ea9e803a2fcdb"
@@ -3215,7 +2492,34 @@
           "nombreCategoria": "Bienes",
           "uuid": "801b7a815bdb4b458d71352f08d507f5"
         },
-        "circulares": [],
+        "circulares": [
+          {
+            "adjuntos": [
+              {
+                "nombre": "Circular Sin Consulta Nº 1  Lic. Pública Nº 1736.pdf",
+                "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/062e85a7-5dcc-4c66-94eb-60d8f5d72ca9.pdf"
+              }
+            ],
+            "descripcion": "",
+            "documentoAdjuntoUrl": null,
+            "estado": "ESTADO_APROBADA",
+            "fechaCircular": "2026-12-14T00:00:00Z",
+            "uuid": "96f1567ee8c74f15a4a2d1b5ca21a0ac"
+          },
+          {
+            "adjuntos": [
+              {
+                "nombre": "Circular Con Consulta Nº 2  Lic. Pública Nº 1736.pdf",
+                "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/df37a466-e7e4-41ac-ade6-f8e728cd852a.pdf"
+              }
+            ],
+            "descripcion": "",
+            "documentoAdjuntoUrl": null,
+            "estado": "ESTADO_APROBADA",
+            "fechaCircular": "2026-12-14T00:00:00Z",
+            "uuid": "da91ab9c8fc1406bbfe1ae35d05f2efc"
+          }
+        ],
         "consideracionesGenerales": null,
         "contactosAdministrativos": [
           {
@@ -3505,7 +2809,7 @@
       ],
       "id": "d014db93230c56f3060f107841d4fd988519ca553821563eddcff0c830a0fdfc",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-12T01:07:23.500128-03:00",
+      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "d014db93230c56f3060f107841d4fd988519ca553821563eddcff0c830a0fdfc"
@@ -3663,7 +2967,7 @@
       ],
       "id": "32cf07faecfdd5aca9af3c25d11a2d310e22138a08324af6278ca621646ec17d",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-12T01:07:23.500128-03:00",
+      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "32cf07faecfdd5aca9af3c25d11a2d310e22138a08324af6278ca621646ec17d"
@@ -3691,7 +2995,6 @@
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -3754,7 +3057,7 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Pliego de concesión Mangrullo • 523 kB • 364 click 19 octubre, 2026 ANEXO I • 2 MB • 213 click 19 octubre, 2026 Anexo II • 112 kB • 173 click 19 octubre, 2026 Anexo III • 174 kB • 203 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 189 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 188 click 19 octubre, 2026",
+      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Pliego de concesión Mangrullo • 523 kB • 380 click 19 octubre, 2026 ANEXO I • 2 MB • 223 click 19 octubre, 2026 Anexo II • 112 kB • 183 click 19 octubre, 2026 Anexo III • 174 kB • 219 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 200 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 199 click 19 octubre, 2026",
       "url": "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
       "urls_publicacion": [
         "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
@@ -3799,7 +3102,7 @@
       ],
       "id": "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99",
       "primera_deteccion": "2026-10-28T09:35:53.101913-03:00",
-      "ultima_deteccion": "2026-12-12T01:07:23.500128-03:00",
+      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99"
