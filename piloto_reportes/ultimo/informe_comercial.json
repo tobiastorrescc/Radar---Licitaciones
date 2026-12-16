@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-15T05:28:26.216942-03:00",
-  "total": 16,
+  "fecha": "2026-12-16T02:08:30.882351-03:00",
+  "total": 17,
   "oportunidades": [
     {
       "detalle_completo": true,
@@ -101,7 +101,7 @@
       ],
       "id": "9be9d2e091c47261b34e4ce1e3420ff94d05df345af5aedc3a0dc89755f38f14",
       "primera_deteccion": "2026-11-27T16:59:41.068239-03:00",
-      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
+      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "9be9d2e091c47261b34e4ce1e3420ff94d05df345af5aedc3a0dc89755f38f14"
@@ -248,6 +248,10 @@
         {
           "titulo": "Enmienda N° 1",
           "url": "https://sunchales.gob.ar/wp-content/uploads/2026/12/Enmienda-N%C2%B0-1-1.pdf"
+        },
+        {
+          "titulo": "Enmienda N° 2.",
+          "url": "https://sunchales.gob.ar/wp-content/uploads/2026/12/Enmienda-N%C2%B0-2.pdf"
         }
       ],
       "enlace_pliego": "https://sunchales.gob.ar/wp-content/uploads/2026/11/Pliego-de-Especificaciones-tecnicas-particulares_REHABILITACION-DEL-PREDIO-FERROVIARIO-DE-LA-CIUDAD.pdf",
@@ -263,7 +267,7 @@
           "texto": "el dia lunes 21 de diciembre de 2026, a las 10:30 hs., en la mesa de entradas de la sede a"
         },
         "modalidad_presentacion": {
-          "texto": "Licitación Pública N° 04/2026 DECRETO N° 3666/2026 Objeto : Ejecución de la obra “REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD – MUNICIPALIDAD DE SUNCHALES – DEPARTAMENTO CASTELLANOS”; en un todo conforme con el Pliego de Bases y Condiciones, el Pliego de Especificaciones Técnicas Generales, el Pliego de Especificaciones Técnicas Particulares y los Planos Anexos.- Presupuesto Oficial : $806.500.000,00 (pesos ochocientos seis millones quinientos mil) finales, IVA incluido, a valor histórico de junio del año 2025.- Plazo recepción de ofertas : hasta el día lunes 21 de diciembre de 2026, a las 10:30 hs., en la Mesa de Entradas de la sede administrativa de la Municipalidad de Sunchales, Avda. Belgrano N° 103.- Fecha de apertura de ofertas : lunes 21 de diciembre de 2026, a las 11:00 hs., en la sede administrativa de la Municipalidad de Sunchales, Avda. Belgrano N° 103.- Valor del Pliego : 300.000,00.- Consultas : en la Subsecretaría de Obras y Servicios Públicos de la Municipalidad de Sunchales: gestion@sunchales.gov.ar, en Avda. Belgrano N° 103, Sunchales, hasta el 21/12/26 a las 09:00 hs.- Sunchales, 02 de Octubre de 2026. Decreto N° 3666-2026 Pliego de Especificaciones técnicas particulares_REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD Pliego de Especificaciones técnicas generales_REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD Pliego de Bases y Condiciones_REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD Enmienda N° 1 . 01_BR_ARQ_RE_PL_PLANTA EXISTENTE 02_BR_ARQ_RE_PL_PLANTA GENERAL 03_BR_ARQ_RE_PL_PLAZA SECA 04_BR_ARQ_RE_AX_PLAZA SECA 05_BR_ARQ_RE_PL_DEMOLICION 06_BR_ARQ_RE_PL_DEMOLICION 07_BR_ARQ_RE_PL_MOV.DE SUELOS 08_BR_ARQ_RE_PL_ENTUBADO 09_BR_ARQ_RE_PL_BICISENDA 10_BR_ARQ_RE_DET_BICISENDA 11_BR_ARQ_RE_AX_BICISENDA 12_BR_ARQ_RE_PL_GALPON NORTE 13_BR_ARQ_RE_CO_GALPON NORTE 14_BR_ARQ_RE_VI_GALPON NORTE 15_BR_ARQ_RE_VI_GALPON NORTE 16_BR_ARQ_RE_PL_GALPON SUR 17_BR_EQ_RE_PL_EQUIPAMIENTO URBANO GENERAL 18_BR_EQ_RE_PL_EQUIPAMIENTO URBANO SECTOR 19_BR_EQ_RE_PL_LETRAS CORPOREAS 20_BR_IE_RE_PL_ELECTRICA GENERAL 21_BR_IE_RE_PL_ELECTRICA LUMINARIAS 22_BR_IE_RE_PL_ELECTRICA SECTOR PLAZA SECA 23_BR_IS_RE_PL_SANITARIAS SECTOR PLAZA SECA REHABILITACIÓN DEL PREDIO FERROVIARIO-PLANILLA VACIA",
+          "texto": "Licitación Pública N° 04/2026 DECRETO N° 3666/2026 Objeto : Ejecución de la obra “REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD – MUNICIPALIDAD DE SUNCHALES – DEPARTAMENTO CASTELLANOS”; en un todo conforme con el Pliego de Bases y Condiciones, el Pliego de Especificaciones Técnicas Generales, el Pliego de Especificaciones Técnicas Particulares y los Planos Anexos.- Presupuesto Oficial : $806.500.000,00 (pesos ochocientos seis millones quinientos mil) finales, IVA incluido, a valor histórico de junio del año 2025.- Plazo recepción de ofertas : hasta el día lunes 21 de diciembre de 2026, a las 10:30 hs., en la Mesa de Entradas de la sede administrativa de la Municipalidad de Sunchales, Avda. Belgrano N° 103.- Fecha de apertura de ofertas : lunes 21 de diciembre de 2026, a las 11:00 hs., en la sede administrativa de la Municipalidad de Sunchales, Avda. Belgrano N° 103.- Valor del Pliego : 300.000,00.- Consultas : en la Subsecretaría de Obras y Servicios Públicos de la Municipalidad de Sunchales: gestion@sunchales.gov.ar, en Avda. Belgrano N° 103, Sunchales, hasta el 21/12/26 a las 09:00 hs.- Sunchales, 02 de Octubre de 2026. Decreto N° 3666-2026 Pliego de Especificaciones técnicas particulares_REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD Pliego de Especificaciones técnicas generales_REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD Pliego de Bases y Condiciones_REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD Enmienda N° 1 . Enmienda N° 2. 01_BR_ARQ_RE_PL_PLANTA EXISTENTE 02_BR_ARQ_RE_PL_PLANTA GENERAL 03_BR_ARQ_RE_PL_PLAZA SECA 04_BR_ARQ_RE_AX_PLAZA SECA 05_BR_ARQ_RE_PL_DEMOLICION 06_BR_ARQ_RE_PL_DEMOLICION 07_BR_ARQ_RE_PL_MOV.DE SUELOS 08_BR_ARQ_RE_PL_ENTUBADO 09_BR_ARQ_RE_PL_BICISENDA 10_BR_ARQ_RE_DET_BICISENDA 11_BR_ARQ_RE_AX_BICISENDA 12_BR_ARQ_RE_PL_GALPON NORTE 13_BR_ARQ_RE_CO_GALPON NORTE 14_BR_ARQ_RE_VI_GALPON NORTE 15_BR_ARQ_RE_VI_GALPON NORTE 16_BR_ARQ_RE_PL_GALPON SUR 17_BR_EQ_RE_PL_EQUIPAMIENTO URBANO GENERAL 18_BR_EQ_RE_PL_EQUIPAMIENTO URBANO SECTOR 19_BR_EQ_RE_PL_LETRAS CORPOREAS 20_BR_IE_RE_PL_ELECTRICA GENERAL 21_BR_IE_RE_PL_ELECTRICA LUMINARIAS 22_BR_IE_RE_PL_ELECTRICA SECTOR PLAZA SECA 23_BR_IS_RE_PL_SANITARIAS SECTOR PLAZA SECA REHABILITACIÓN DEL PREDIO FERROVIARIO-PLANILLA VACIA",
           "url": "https://sunchales.gob.ar/gestion/sunchales-impulsa/municipio-transparente/licitaciones-y-contrataciones/"
         },
         "numero_procedimiento": {
@@ -309,7 +313,7 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "Licitación Pública N° 04/2026 DECRETO N° 3666/2026 Objeto : Ejecución de la obra “REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD – MUNICIPALIDAD DE SUNCHALES – DEPARTAMENTO CASTELLANOS”; en un todo conforme con el Pliego de Bases y Condiciones, el Pliego de Especificaciones Técnicas Generales, el Pliego de Especificaciones Técnicas Particulares y los Planos Anexos.- Presupuesto Oficial : $806.500.000,00 (pesos ochocientos seis millones quinientos mil) finales, IVA incluido, a valor histórico de junio del año 2025.- Plazo recepción de ofertas : hasta el día lunes 21 de diciembre de 2026, a las 10:30 hs., en la Mesa de Entradas de la sede administrativa de la Municipalidad de Sunchales, Avda. Belgrano N° 103.- Fecha de apertura de ofertas : lunes 21 de diciembre de 2026, a las 11:00 hs., en la sede administrativa de la Municipalidad de Sunchales, Avda. Belgrano N° 103.- Valor del Pliego : 300.000,00.- Consultas : en la Subsecretaría de Obras y Servicios Públicos de la Municipalidad de Sunchales: gestion@sunchales.gov.ar, en Avda. Belgrano N° 103, Sunchales, hasta el 21/12/26 a las 09:00 hs.- Sunchales, 02 de Octubre de 2026. Decreto N° 3666-2026 Pliego de Especificaciones técnicas particulares_REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD Pliego de Especificaciones técnicas generales_REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD Pliego de Bases y Condiciones_REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD Enmienda N° 1 . 01_BR_ARQ_RE_PL_PLANTA EXISTENTE 02_BR_ARQ_RE_PL_PLANTA GENERAL 03_BR_ARQ_RE_PL_PLAZA SECA 04_BR_ARQ_RE_AX_PLAZA SECA 05_BR_ARQ_RE_PL_DEMOLICION 06_BR_ARQ_RE_PL_DEMOLICION 07_BR_ARQ_RE_PL_MOV.DE SUELOS 08_BR_ARQ_RE_PL_ENTUBADO 09_BR_ARQ_RE_PL_BICISENDA 10_BR_ARQ_RE_DET_BICISENDA 11_BR_ARQ_RE_AX_BICISENDA 12_BR_ARQ_RE_PL_GALPON NORTE 13_BR_ARQ_RE_CO_GALPON NORTE 14_BR_ARQ_RE_VI_GALPON NORTE 15_BR_ARQ_RE_VI_GALPON NORTE 16_BR_ARQ_RE_PL_GALPON SUR 17_BR_EQ_RE_PL_EQUIPAMIENTO URBANO GENERAL 18_BR_EQ_RE_PL_EQUIPAMIENTO URBANO SECTOR 19_BR_EQ_RE_PL_LETRAS CORPOREAS 20_BR_IE_RE_PL_ELECTRICA GENERAL 21_BR_IE_RE_PL_ELECTRICA LUMINARIAS 22_BR_IE_RE_PL_ELECTRICA SECTOR PLAZA SECA 23_BR_IS_RE_PL_SANITARIAS SECTOR PLAZA SECA REHABILITACIÓN DEL PREDIO FERROVIARIO-PLANILLA VACIA",
+      "titulo": "Licitación Pública N° 04/2026 DECRETO N° 3666/2026 Objeto : Ejecución de la obra “REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD – MUNICIPALIDAD DE SUNCHALES – DEPARTAMENTO CASTELLANOS”; en un todo conforme con el Pliego de Bases y Condiciones, el Pliego de Especificaciones Técnicas Generales, el Pliego de Especificaciones Técnicas Particulares y los Planos Anexos.- Presupuesto Oficial : $806.500.000,00 (pesos ochocientos seis millones quinientos mil) finales, IVA incluido, a valor histórico de junio del año 2025.- Plazo recepción de ofertas : hasta el día lunes 21 de diciembre de 2026, a las 10:30 hs., en la Mesa de Entradas de la sede administrativa de la Municipalidad de Sunchales, Avda. Belgrano N° 103.- Fecha de apertura de ofertas : lunes 21 de diciembre de 2026, a las 11:00 hs., en la sede administrativa de la Municipalidad de Sunchales, Avda. Belgrano N° 103.- Valor del Pliego : 300.000,00.- Consultas : en la Subsecretaría de Obras y Servicios Públicos de la Municipalidad de Sunchales: gestion@sunchales.gov.ar, en Avda. Belgrano N° 103, Sunchales, hasta el 21/12/26 a las 09:00 hs.- Sunchales, 02 de Octubre de 2026. Decreto N° 3666-2026 Pliego de Especificaciones técnicas particulares_REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD Pliego de Especificaciones técnicas generales_REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD Pliego de Bases y Condiciones_REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD Enmienda N° 1 . Enmienda N° 2. 01_BR_ARQ_RE_PL_PLANTA EXISTENTE 02_BR_ARQ_RE_PL_PLANTA GENERAL 03_BR_ARQ_RE_PL_PLAZA SECA 04_BR_ARQ_RE_AX_PLAZA SECA 05_BR_ARQ_RE_PL_DEMOLICION 06_BR_ARQ_RE_PL_DEMOLICION 07_BR_ARQ_RE_PL_MOV.DE SUELOS 08_BR_ARQ_RE_PL_ENTUBADO 09_BR_ARQ_RE_PL_BICISENDA 10_BR_ARQ_RE_DET_BICISENDA 11_BR_ARQ_RE_AX_BICISENDA 12_BR_ARQ_RE_PL_GALPON NORTE 13_BR_ARQ_RE_CO_GALPON NORTE 14_BR_ARQ_RE_VI_GALPON NORTE 15_BR_ARQ_RE_VI_GALPON NORTE 16_BR_ARQ_RE_PL_GALPON SUR 17_BR_EQ_RE_PL_EQUIPAMIENTO URBANO GENERAL 18_BR_EQ_RE_PL_EQUIPAMIENTO URBANO SECTOR 19_BR_EQ_RE_PL_LETRAS CORPOREAS 20_BR_IE_RE_PL_ELECTRICA GENERAL 21_BR_IE_RE_PL_ELECTRICA LUMINARIAS 22_BR_IE_RE_PL_ELECTRICA SECTOR PLAZA SECA 23_BR_IS_RE_PL_SANITARIAS SECTOR PLAZA SECA REHABILITACIÓN DEL PREDIO FERROVIARIO-PLANILLA VACIA",
       "url": "https://sunchales.gob.ar/wp-content/uploads/2026/11/Decreto-N%C2%B0-3666-2026.pdf",
       "urls_publicacion": [
         "https://sunchales.gob.ar/gestion/sunchales-impulsa/municipio-transparente/licitaciones-y-contrataciones/",
@@ -352,7 +356,7 @@
       ],
       "id": "34d565f0222b37d67653f09c8db30b5945b36b2027ec19a665bd9d9bc76acfba",
       "primera_deteccion": "2026-11-24T18:10:31.411068-03:00",
-      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
+      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "34d565f0222b37d67653f09c8db30b5945b36b2027ec19a665bd9d9bc76acfba"
@@ -483,11 +487,16 @@
             {
               "titulo": "Enmienda N° 1",
               "url": "https://sunchales.gob.ar/wp-content/uploads/2026/12/Enmienda-N%C2%B0-1-1.pdf"
+            },
+            {
+              "titulo": "Enmienda N° 2.",
+              "url": "https://sunchales.gob.ar/wp-content/uploads/2026/12/Enmienda-N%C2%B0-2.pdf"
             }
           ]
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -597,7 +606,7 @@
       ],
       "id": "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a",
       "primera_deteccion": "2026-12-02T05:42:56.711983-03:00",
-      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
+      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a"
@@ -727,7 +736,7 @@
       ],
       "id": "031257c14339cc5b4949d4865aff6ac597bf5647bb6eba0b38dea299134ca495",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
+      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "031257c14339cc5b4949d4865aff6ac597bf5647bb6eba0b38dea299134ca495"
@@ -766,30 +775,34 @@
         {
           "titulo": "Boletín complementario",
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf"
+        },
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf"
         }
       ],
       "enlace_pliego": null,
       "evento_publicado": null,
-      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf",
+      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
       "evidencias_campos": {
         "fecha_apertura": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
           "texto": "23/12/2026"
         },
         "fecha_limite_presentacion": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
           "texto": "22/12/2026- 12 hs fecha de "
         },
         "numero_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
           "texto": "licitacion publica 4/2026"
         },
         "presupuesto": {
           "texto": "presupuesto oficial $ 40.000.000,00",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf"
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf"
         },
         "tipo_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
           "texto": "licitacion publica 4/2026"
         }
       },
@@ -808,7 +821,7 @@
       "numero_convocatoria": "1",
       "numero_oficial_sin_interpretar": "4/2026",
       "numero_procedimiento": "4/2026",
-      "objeto": "-- -- --\n                                            MUNICIPIO DE EL PINGO\n                                 Prim er Llam ado a Licitaci ón Pública Nº 04/ 2026\n                                         Decreto de Llamado Nº 079/2026\n  PLIEGO DE BASES Y CONDICIONES PARA LA CONTRATACIÓN DE SISTEMA DE SONIDO, ILUMINACIÓN,\nPANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A REALIZARSE LOS DÍAS\n12 Y 13 DE FEBRERO DE 2027.-\n   FECHA LÍMITE DE RECEPCIÓN DE OFERTAS: 22/12/2026- 12 HS\n   FECHA DE APERTURA DE OFERTA: 23/12/2026- 10 HS\n   LUGAR DE APERTURA DE OFERTAS: – Oficina de Compras, Edificio Municipal, calle Juan D. Perón 232\n   PRESUPUESTO OFICIAL: $ 40.000.000,00 (Pesos CUARENTA MILLONES CON 00/100) IVA INCLUIDO.\n   VALOR DEL PLIEGO: SIN COSTO\n   ARTÍCULO 1º: El presente llamado a Licitación Pública tiene por objeto la CONTRATACIÓN DE SISTEMA DE\nSONIDO, ILUMINACIÓN, PANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A\nREALIZARSE LOS DÍAS 12 Y 13 DE FEBRERO DE 2027.-\n   ARTÍCULO 2º: CANTIDADES Y CARACTERÍSTICAS\n   OBJETO DE LA CONTRATACIÓN La presente gestión tiene por objeto la contratación del servicio de sonido,\niluminación, pantallas LED y escenario para la “6° Fiesta Provincial del Guiso”, a realizarse los días 12 y 13 de\nfebrero de 2027 en nuestra localidad.",
+      "objeto": "PARANA\n\n                                           MUNICIPIO DE EL PINGO\n                               Primer Llamado a Licitación Pública Nº 04/2026\n                                     Decreto de Llamado Nº 079/2026\n PLIEGO DE BASES Y CONDICIONES PARA LA CONTRATACIÓN DE SISTEMA DE SONIDO, ILUMINACIÓN,\nPANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A REALIZARSE LOS DÍAS\n12 Y 13 DE FEBRERO DE 2027.-\n  FECHA LÍMITE DE RECEPCIÓN DE OFERTAS: 22/12/2026- 12 HS\n  FECHA DE APERTURA DE OFERTA: 23/12/2026- 10 HS\n  LUGAR DE APERTURA DE OFERTAS: – Oficina de Compras, Edificio Municipal, calle Juan D. Perón 232\n  PRESUPUESTO OFICIAL: $ 40.000.000,00 (Pesos CUARENTA MILLONES CON 00/100) IVA INCLUIDO.\n  VALOR DEL PLIEGO: SIN COSTO\n  ARTÍCULO 1º: El presente llamado a Licitación Pública tiene por objeto la CONTRATACIÓN DE SISTEMA DE\nSONIDO, ILUMINACIÓN, PANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A\nREALIZARSE LOS DÍAS 12 Y 13 DE FEBRERO DE 2027.-\n  ARTÍCULO 2º: CANTIDADES Y CARACTERÍSTICAS\n\n\n\n   OBJETO DE LA CONTRATACIÓN La presente gestión tiene por objeto la contratación del servicio de sonido,\niluminación, pantallas LED y escenario para la “6° Fiesta Provincial del Guiso”, a realizarse los días 12 y 13 de\nfebrero de 2027 en nuestra localidad.",
       "organismo": "Municipalidad de El Pingo",
       "pago_evidencias": [],
       "presupuesto": {
@@ -821,11 +834,12 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "licitacion publica 4/2026 -- -- --\n                                            MUNICIPIO DE EL PINGO\n                                 Prim er Llam ado a Licitaci ón Pública Nº 04/ 2026\n                                         Decreto de Llamado Nº 079/2026\n  PLIEGO DE BASES Y CONDICIONES PARA LA CONTRATACIÓN DE SISTEMA DE SONIDO, ILUMINACIÓN,\nPANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A REALIZARSE LOS DÍAS\n12 Y 13 DE FEBRERO DE 2027.-\n   FECHA LÍMITE DE RECEPCIÓN DE OFERTAS: 22/12/2026- 12 HS\n   FECHA DE APERTURA DE OFERTA: 23/12/2026- 10 HS\n   LUGAR DE APERTURA DE OFERTAS: – Oficina de Compras, Edificio Municipal, calle Juan D. Perón 232\n   PRESUPUESTO OFICIAL: $ 40.000.000,00 (Pesos CUARENTA MILLONES CON 00/100) IVA INCLUIDO.\n   VALOR DEL PLIEGO: SIN COSTO\n   ARTÍCULO 1º: El presente llamado a Licitación Pública tiene por objeto la CONTRATACIÓN DE SISTEMA DE\nSONIDO, ILUMINACIÓN, PANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A\nREALIZARSE LOS DÍAS 12 Y 13 DE FEBRERO DE 2027.-\n   ARTÍCULO 2º: CANTIDADES Y CARACTERÍSTICAS\n   OBJETO DE LA CONTRATACIÓN La presente gestión tiene por objeto la contratación del servicio de sonido,\niluminación, pantallas LED y escenario para la “6° Fiesta Provincial del Guiso”, a realizarse los días 12 y 13 de\nfebrero de 2027 en nuestra localidad.",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf",
+      "titulo": "licitacion publica 4/2026 PARANA\n\n                                           MUNICIPIO DE EL PINGO\n                               Primer Llamado a Licitación Pública Nº 04/2026\n                                     Decreto de Llamado Nº 079/2026\n PLIEGO DE BASES Y CONDICIONES PARA LA CONTRATACIÓN DE SISTEMA DE SONIDO, ILUMINACIÓN,\nPANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A REALIZARSE LOS DÍAS\n12 Y 13 DE FEBRERO DE 2027.-\n  FECHA LÍMITE DE RECEPCIÓN DE OFERTAS: 22/12/2026- 12 HS\n  FECHA DE APERTURA DE OFERTA: 23/12/2026- 10 HS\n  LUGAR DE APERTURA DE OFERTAS: – Oficina de Compras, Edificio Municipal, calle Juan D. Perón 232\n  PRESUPUESTO OFICIAL: $ 40.000.000,00 (Pesos CUARENTA MILLONES CON 00/100) IVA INCLUIDO.\n  VALOR DEL PLIEGO: SIN COSTO\n  ARTÍCULO 1º: El presente llamado a Licitación Pública tiene por objeto la CONTRATACIÓN DE SISTEMA DE\nSONIDO, ILUMINACIÓN, PANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A\nREALIZARSE LOS DÍAS 12 Y 13 DE FEBRERO DE 2027.-\n  ARTÍCULO 2º: CANTIDADES Y CARACTERÍSTICAS\n\n\n\n   OBJETO DE LA CONTRATACIÓN La presente gestión tiene por objeto la contratación del servicio de sonido,\niluminación, pantallas LED y escenario para la “6° Fiesta Provincial del Guiso”, a realizarse los días 12 y 13 de\nfebrero de 2027 en nuestra localidad.",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
       "urls_publicacion": [
         "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf",
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf"
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf",
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf"
       ],
       "pago": {
         "estado": "PENDIENTE",
@@ -865,7 +879,7 @@
       ],
       "id": "b3b2499425003b3b685b57fc1405f41ac32f8836142ba860f304540deda4dac6",
       "primera_deteccion": "2026-12-12T01:07:23.500128-03:00",
-      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
+      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "b3b2499425003b3b685b57fc1405f41ac32f8836142ba860f304540deda4dac6"
@@ -874,12 +888,12 @@
         {
           "id": "b3b2499425003b3b685b57fc1405f41ac32f8836142ba860f304540deda4dac6",
           "numero_procedimiento": "4/2026",
-          "objeto": "-- -- --\n                                            MUNICIPIO DE EL PINGO\n                                 Prim er Llam ado a Licitaci ón Pública Nº 04/ 2026\n                                         Decreto de Llamado Nº 079/2026\n  PLIEGO DE BASES Y CONDICIONES PARA LA CONTRATACIÓN DE SISTEMA DE SONIDO, ILUMINACIÓN,\nPANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A REALIZARSE LOS DÍAS\n12 Y 13 DE FEBRERO DE 2027.-\n   FECHA LÍMITE DE RECEPCIÓN DE OFERTAS: 22/12/2026- 12 HS\n   FECHA DE APERTURA DE OFERTA: 23/12/2026- 10 HS\n   LUGAR DE APERTURA DE OFERTAS: – Oficina de Compras, Edificio Municipal, calle Juan D. Perón 232\n   PRESUPUESTO OFICIAL: $ 40.000.000,00 (Pesos CUARENTA MILLONES CON 00/100) IVA INCLUIDO.\n   VALOR DEL PLIEGO: SIN COSTO\n   ARTÍCULO 1º: El presente llamado a Licitación Pública tiene por objeto la CONTRATACIÓN DE SISTEMA DE\nSONIDO, ILUMINACIÓN, PANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A\nREALIZARSE LOS DÍAS 12 Y 13 DE FEBRERO DE 2027.-\n   ARTÍCULO 2º: CANTIDADES Y CARACTERÍSTICAS\n   OBJETO DE LA CONTRATACIÓN La presente gestión tiene por objeto la contratación del servicio de sonido,\niluminación, pantallas LED y escenario para la “6° Fiesta Provincial del Guiso”, a realizarse los días 12 y 13 de\nfebrero de 2027 en nuestra localidad.",
+          "objeto": "PARANA\n\n                                           MUNICIPIO DE EL PINGO\n                               Primer Llamado a Licitación Pública Nº 04/2026\n                                     Decreto de Llamado Nº 079/2026\n PLIEGO DE BASES Y CONDICIONES PARA LA CONTRATACIÓN DE SISTEMA DE SONIDO, ILUMINACIÓN,\nPANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A REALIZARSE LOS DÍAS\n12 Y 13 DE FEBRERO DE 2027.-\n  FECHA LÍMITE DE RECEPCIÓN DE OFERTAS: 22/12/2026- 12 HS\n  FECHA DE APERTURA DE OFERTA: 23/12/2026- 10 HS\n  LUGAR DE APERTURA DE OFERTAS: – Oficina de Compras, Edificio Municipal, calle Juan D. Perón 232\n  PRESUPUESTO OFICIAL: $ 40.000.000,00 (Pesos CUARENTA MILLONES CON 00/100) IVA INCLUIDO.\n  VALOR DEL PLIEGO: SIN COSTO\n  ARTÍCULO 1º: El presente llamado a Licitación Pública tiene por objeto la CONTRATACIÓN DE SISTEMA DE\nSONIDO, ILUMINACIÓN, PANTALLAS LED Y ESCENARIO PARA LA “6° FIESTA PROVINCIAL DEL GUISO”, A\nREALIZARSE LOS DÍAS 12 Y 13 DE FEBRERO DE 2027.-\n  ARTÍCULO 2º: CANTIDADES Y CARACTERÍSTICAS\n\n\n\n   OBJETO DE LA CONTRATACIÓN La presente gestión tiene por objeto la contratación del servicio de sonido,\niluminación, pantallas LED y escenario para la “6° Fiesta Provincial del Guiso”, a realizarse los días 12 y 13 de\nfebrero de 2027 en nuestra localidad.",
           "fecha_apertura": "2026-12-23",
           "fecha_limite_presentacion": "2026-12-22",
           "evento_publicado": null,
           "numero_convocatoria": "1",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
           "documentos": [
             {
               "titulo": "Boletín complementario",
@@ -888,6 +902,10 @@
             {
               "titulo": "Boletín complementario",
               "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf"
+            },
+            {
+              "titulo": "Boletín complementario",
+              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf"
             }
           ]
         }
@@ -1019,7 +1037,7 @@
       ],
       "id": "b29aab0135e86eaa750337167cac966f3c1f3935936d2961d9a98ecb17395d59",
       "primera_deteccion": "2026-11-06T08:52:44.049074-03:00",
-      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
+      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "b29aab0135e86eaa750337167cac966f3c1f3935936d2961d9a98ecb17395d59"
@@ -1065,66 +1083,67 @@
       "documentos": [
         {
           "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf"
-        },
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/10-12-26.pdf"
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf"
         }
       ],
       "enlace_pliego": null,
       "evento_publicado": null,
-      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/10-12-26.pdf",
+      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
       "evidencias_campos": {
         "fecha_apertura": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/10-12-26.pdf",
-          "texto": "de los sobres: martes 15 de diciembre de 2026 – 10:00 horas. lugar: municipalidad de gener"
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
+          "texto": "el dia 2 de febrero de 2027, a las 10:00 horas, en la sala de reuniones de la municipalida"
         },
         "fecha_limite_presentacion": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/10-12-26.pdf",
-          "texto": "2026-12-15t09:00:00-03:00"
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
+          "texto": "2027-02-02t10:00:00-03:00"
+        },
+        "modalidad_presentacion": {
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
+          "texto": "ISLAS DEL IBICUY\n\n                                            MUNICIPALIDAD DE IBICUY\n                                           Licitación Pública Nº 04/2026\n Ibicuy, Entre Ríos, 10 de diciembre de 2026.-\n Por Decreto Nº 264/2026, de fecha 10 de diciembre de 2026, la Municipalidad de Ibicuy llama a Licitación Pública\nNº 04/2026 para la adquisición de una (1) motoniveladora nueva, 0 km, sin uso, destinada al fortalecimiento del\nparque de maquinaria vial municipal y al mejoramiento de calles y caminos.\n Presupuesto Oficial: Pesos Doscientos Ochenta Millones ($ 280.000.000,00).\n Garantía de Oferta: Uno por ciento (1%) del Presupuesto Oficial ($ 2.800.000,00).\n Mantenimiento de Oferta: Treinta (30) días hábiles.\n\n\n Retiro de Pliegos: Sin cargo, en Mesa de Entradas de la Municipalidad de Ibicuy, sita en Belgrano N.º 846, Ibicuy,\nEntre Ríos, de lunes a viernes de 07:00 a 13:00 horas, o mediante solicitud al correo electrónico\nareadecomprasibicuy@hotmail.com.\n Presentación de Ofertas: Hasta las 10:00 horas del día 2 de febrero de 2027, en sobre cerrado, en Mesa de\nEntradas de la Municipalidad de Ibicuy, Belgrano N.º 846, Ibicuy, Entre Ríos.\n Apertura de Sobres: El día 2 de febrero de 2027, a las 10:00 horas, en la Sala de Reuniones de la Municipalidad\nde Ibicuy, Belgrano Nº 846, Ibicuy, Entre Ríos.\n Consultas: Tel. (03446) 251069. Correo electrónico: areadecomprasibicuy@hotmail.com.\n PUBLICACIÓN POR DOS (2) DÍAS CONSECUTIVOS.\n Ezequiel Martin Maneiro – Presidente Municipal Daiana Bernarda Villarroel – Secretaria de Gobierno y\nHacienda.-"
         },
         "numero_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/10-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
           "texto": "licitacion publica 4/2026"
         },
+        "presupuesto": {
+          "texto": "presupuesto oficial ARS 280.000.000,00",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf"
+        },
         "tipo_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/10-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
           "texto": "licitacion publica 4/2026"
         }
       },
-      "fecha_apertura": "2026-12-15",
+      "fecha_apertura": "2027-02-02",
       "fecha_apertura_texto": null,
-      "fecha_limite_presentacion": "2026-12-15",
-      "fecha_limite_presentacion_texto": "2026-12-15T09:00:00-03:00",
+      "fecha_limite_presentacion": "2027-02-02",
+      "fecha_limite_presentacion_texto": "2027-02-02T10:00:00-03:00",
       "fecha_publicacion": null,
       "fuente": "https://www.entrerios.gov.ar/boletin/",
-      "fuentes_observadas": [
-        "https://www.entrerios.gov.ar/boletin/"
-      ],
       "hora_apertura": "10:00",
-      "hora_limite_presentacion": "09:00",
-      "localidad": "General Campos",
-      "modalidad_presentacion": [],
-      "numero_convocatoria": "1",
+      "hora_limite_presentacion": "10:00",
+      "localidad": "Ibicuy",
+      "modalidad_presentacion": [
+        "PRESENCIAL"
+      ],
       "numero_oficial_sin_interpretar": "4/2026",
       "numero_procedimiento": "4/2026",
-      "objeto": "SAN SALVADOR\n\n                                      MUNICIPALIDAD DE GENERAL CAMPOS\n                                             Licitación Pública N° 04/2026\n                                             Decreto Municipal Nº 2451/26\n   OBJETO: Concesión para Explotación Comercial del Kiosco, Boletería y Salón Comedor de la Terminal de\nÓmnibus de General Campos – Entre Ríos, por el plazo de seis (6) meses. Sujeto a especificaciones,\nrequerimientos y disposiciones del Pliego de Condiciones Generales y del Pliego de Condiciones Particulares\naprobados por el Decreto Municipal Nº 2451/26.\n   CANON: El importe ofrecido como canon mensual no deberá ser inferior a PESOS OCHENTA MIL CON 00/100\n($ 80.000.-).\n   La presentación de las propuestas se podrá realizar hasta el día 15 DE DICIEMBRE DE 2026 A LAS 09:00 HS,\nen la Oficina de Compras y Suministros de la Municipalidad de General Campos, Departamento San Salvador,\nProvincia de Entre Ríos.\n   FECHA Y HORA DE APERTURA DE LOS SOBRES: MARTES 15 DE DICIEMBRE DE 2026 – 10:00 HORAS.\n   LUGAR: Municipalidad de General Campos, sito en calle J. J. de Urquiza N° 424 de General Campos, Entre\nRíos.\n   VALOR DEL PLIEGO Y FORMA DE ADQUISICIÓN: El costo del pliego es de PESOS CINCO MIL CON 00/100\n($ 5.000.-) y deberá retirarse de la Oficina de Compras y Suministros los días hábiles de 07:00 hs a 12:00 hs. Su\npago puede realizarse en efectivo en Tesorería Municipal o mediante depósito en la cuenta N° 050000000722 de\ntitularidad de la Municipalidad de General Campos CUIT 30-99915915-6 o mediante transferencia bancaria, CBU\n3860050801000000007224.\n  El interesado deberá constituir domicilio en la ciudad de General Campos, Entre Ríos e informar una dirección de\ncorreo electrónico, a efectos de recibir todas las comunicaciones referentes al acto licitatorio.\n   INFORMES:        Despacho        Administrativo,      Cel.:   345      4700632        –       correo electrónico:\ndespacho.generalcampos@gmail.com – Oficina de Compras y Suministros, Cel.: 345 5461309 – correo\nelectrónico: compras. generalcampos@gmail.com\n   CULPIAN CAMILO MARTIN - Secretario de Gobierno, Hacienda y Medioambiente . MENDELOVICH JAVIER\nPresidente Municipal .-",
-      "organismo": "Municipalidad de General Campos",
+      "objeto": "ISLAS DEL IBICUY\n\n                                            MUNICIPALIDAD DE IBICUY\n                                           Licitación Pública Nº 04/2026\n Ibicuy, Entre Ríos, 10 de diciembre de 2026.-\n Por Decreto Nº 264/2026, de fecha 10 de diciembre de 2026, la Municipalidad de Ibicuy llama a Licitación Pública\nNº 04/2026 para la adquisición de una (1) motoniveladora nueva, 0 km, sin uso, destinada al fortalecimiento del\nparque de maquinaria vial municipal y al mejoramiento de calles y caminos.\n Presupuesto Oficial: Pesos Doscientos Ochenta Millones ($ 280.000.000,00).\n Garantía de Oferta: Uno por ciento (1%) del Presupuesto Oficial ($ 2.800.000,00).\n Mantenimiento de Oferta: Treinta (30) días hábiles.\n\n\n Retiro de Pliegos: Sin cargo, en Mesa de Entradas de la Municipalidad de Ibicuy, sita en Belgrano N.º 846, Ibicuy,\nEntre Ríos, de lunes a viernes de 07:00 a 13:00 horas, o mediante solicitud al correo electrónico\nareadecomprasibicuy@hotmail.com.\n Presentación de Ofertas: Hasta las 10:00 horas del día 2 de febrero de 2027, en sobre cerrado, en Mesa de\nEntradas de la Municipalidad de Ibicuy, Belgrano N.º 846, Ibicuy, Entre Ríos.\n Apertura de Sobres: El día 2 de febrero de 2027, a las 10:00 horas, en la Sala de Reuniones de la Municipalidad\nde Ibicuy, Belgrano Nº 846, Ibicuy, Entre Ríos.\n Consultas: Tel. (03446) 251069. Correo electrónico: areadecomprasibicuy@hotmail.com.\n PUBLICACIÓN POR DOS (2) DÍAS CONSECUTIVOS.\n Ezequiel Martin Maneiro – Presidente Municipal Daiana Bernarda Villarroel – Secretaria de Gobierno y\nHacienda.-",
+      "organismo": "Municipalidad de Ibicuy",
       "pago_evidencias": [],
-      "presupuesto": null,
+      "presupuesto": {
+        "importe": "280000000.00",
+        "moneda": "ARS"
+      },
       "procedimiento": "licitacion publica 4/2026",
       "provincia": "Entre Ríos",
       "registro_estructurado": true,
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "licitacion publica 4/2026 SAN SALVADOR\n\n                                      MUNICIPALIDAD DE GENERAL CAMPOS\n                                             Licitación Pública N° 04/2026\n                                             Decreto Municipal Nº 2451/26\n   OBJETO: Concesión para Explotación Comercial del Kiosco, Boletería y Salón Comedor de la Terminal de\nÓmnibus de General Campos – Entre Ríos, por el plazo de seis (6) meses. Sujeto a especificaciones,\nrequerimientos y disposiciones del Pliego de Condiciones Generales y del Pliego de Condiciones Particulares\naprobados por el Decreto Municipal Nº 2451/26.\n   CANON: El importe ofrecido como canon mensual no deberá ser inferior a PESOS OCHENTA MIL CON 00/100\n($ 80.000.-).\n   La presentación de las propuestas se podrá realizar hasta el día 15 DE DICIEMBRE DE 2026 A LAS 09:00 HS,\nen la Oficina de Compras y Suministros de la Municipalidad de General Campos, Departamento San Salvador,\nProvincia de Entre Ríos.\n   FECHA Y HORA DE APERTURA DE LOS SOBRES: MARTES 15 DE DICIEMBRE DE 2026 – 10:00 HORAS.\n   LUGAR: Municipalidad de General Campos, sito en calle J. J. de Urquiza N° 424 de General Campos, Entre\nRíos.\n   VALOR DEL PLIEGO Y FORMA DE ADQUISICIÓN: El costo del pliego es de PESOS CINCO MIL CON 00/100\n($ 5.000.-) y deberá retirarse de la Oficina de Compras y Suministros los días hábiles de 07:00 hs a 12:00 hs. Su\npago puede realizarse en efectivo en Tesorería Municipal o mediante depósito en la cuenta N° 050000000722 de\ntitularidad de la Municipalidad de General Campos CUIT 30-99915915-6 o mediante transferencia bancaria, CBU\n3860050801000000007224.\n  El interesado deberá constituir domicilio en la ciudad de General Campos, Entre Ríos e informar una dirección de\ncorreo electrónico, a efectos de recibir todas las comunicaciones referentes al acto licitatorio.\n   INFORMES:        Despacho        Administrativo,      Cel.:   345      4700632        –       correo electrónico:\ndespacho.generalcampos@gmail.com – Oficina de Compras y Suministros, Cel.: 345 5461309 – correo\nelectrónico: compras. generalcampos@gmail.com\n   CULPIAN CAMILO MARTIN - Secretario de Gobierno, Hacienda y Medioambiente . MENDELOVICH JAVIER\nPresidente Municipal .-",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/10-12-26.pdf",
-      "urls_publicacion": [
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf",
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/10-12-26.pdf"
-      ],
+      "titulo": "licitacion publica 4/2026 ISLAS DEL IBICUY\n\n                                            MUNICIPALIDAD DE IBICUY\n                                           Licitación Pública Nº 04/2026\n Ibicuy, Entre Ríos, 10 de diciembre de 2026.-\n Por Decreto Nº 264/2026, de fecha 10 de diciembre de 2026, la Municipalidad de Ibicuy llama a Licitación Pública\nNº 04/2026 para la adquisición de una (1) motoniveladora nueva, 0 km, sin uso, destinada al fortalecimiento del\nparque de maquinaria vial municipal y al mejoramiento de calles y caminos.\n Presupuesto Oficial: Pesos Doscientos Ochenta Millones ($ 280.000.000,00).\n Garantía de Oferta: Uno por ciento (1%) del Presupuesto Oficial ($ 2.800.000,00).\n Mantenimiento de Oferta: Treinta (30) días hábiles.\n\n\n Retiro de Pliegos: Sin cargo, en Mesa de Entradas de la Municipalidad de Ibicuy, sita en Belgrano N.º 846, Ibicuy,\nEntre Ríos, de lunes a viernes de 07:00 a 13:00 horas, o mediante solicitud al correo electrónico\nareadecomprasibicuy@hotmail.com.\n Presentación de Ofertas: Hasta las 10:00 horas del día 2 de febrero de 2027, en sobre cerrado, en Mesa de\nEntradas de la Municipalidad de Ibicuy, Belgrano N.º 846, Ibicuy, Entre Ríos.\n Apertura de Sobres: El día 2 de febrero de 2027, a las 10:00 horas, en la Sala de Reuniones de la Municipalidad\nde Ibicuy, Belgrano Nº 846, Ibicuy, Entre Ríos.\n Consultas: Tel. (03446) 251069. Correo electrónico: areadecomprasibicuy@hotmail.com.\n PUBLICACIÓN POR DOS (2) DÍAS CONSECUTIVOS.\n Ezequiel Martin Maneiro – Presidente Municipal Daiana Bernarda Villarroel – Secretaria de Gobierno y\nHacienda.-",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
       "pago": {
         "estado": "PENDIENTE",
         "clasificacion": "NO_INFORMADO",
@@ -1148,125 +1167,110 @@
       "procedimiento_canonico": "licitacion publica 4/2026",
       "convocatoria": "1",
       "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": "2026-12-15T10:00:00-03:00",
+      "fecha_hora_apertura": "2027-02-02T10:00:00-03:00",
       "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": "2026-12-15T09:00:00-03:00",
-      "fecha_referencia_vencimiento": "2026-12-15",
+      "fecha_hora_limite_presentacion": "2027-02-02T10:00:00-03:00",
+      "fecha_referencia_vencimiento": "2027-02-02",
       "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
       "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
       "antiguedad_publicacion": "DESCONOCIDA",
       "estimacion_comercial": null,
       "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
       "campos_desconocidos": [
-        "presupuesto",
         "fecha_publicacion",
         "enlace_pliego"
       ],
-      "id": "a5709677e0bd2260029ae6a8fad95ccfd6b3675e75418cd32c90b0fcb4debf7b",
-      "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
+      "id": "e54a631375bb6be76b343f61fddc7f3028a8ec7b15b29c3ad4d4cb263f06baab",
+      "primera_deteccion": "2026-12-16T02:08:30.882351-03:00",
+      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
-        "a5709677e0bd2260029ae6a8fad95ccfd6b3675e75418cd32c90b0fcb4debf7b"
+        "e54a631375bb6be76b343f61fddc7f3028a8ec7b15b29c3ad4d4cb263f06baab"
       ],
       "variantes_historial": [
         {
-          "id": "a5709677e0bd2260029ae6a8fad95ccfd6b3675e75418cd32c90b0fcb4debf7b",
+          "id": "e54a631375bb6be76b343f61fddc7f3028a8ec7b15b29c3ad4d4cb263f06baab",
           "numero_procedimiento": "4/2026",
-          "objeto": "SAN SALVADOR\n\n                                      MUNICIPALIDAD DE GENERAL CAMPOS\n                                             Licitación Pública N° 04/2026\n                                             Decreto Municipal Nº 2451/26\n   OBJETO: Concesión para Explotación Comercial del Kiosco, Boletería y Salón Comedor de la Terminal de\nÓmnibus de General Campos – Entre Ríos, por el plazo de seis (6) meses. Sujeto a especificaciones,\nrequerimientos y disposiciones del Pliego de Condiciones Generales y del Pliego de Condiciones Particulares\naprobados por el Decreto Municipal Nº 2451/26.\n   CANON: El importe ofrecido como canon mensual no deberá ser inferior a PESOS OCHENTA MIL CON 00/100\n($ 80.000.-).\n   La presentación de las propuestas se podrá realizar hasta el día 15 DE DICIEMBRE DE 2026 A LAS 09:00 HS,\nen la Oficina de Compras y Suministros de la Municipalidad de General Campos, Departamento San Salvador,\nProvincia de Entre Ríos.\n   FECHA Y HORA DE APERTURA DE LOS SOBRES: MARTES 15 DE DICIEMBRE DE 2026 – 10:00 HORAS.\n   LUGAR: Municipalidad de General Campos, sito en calle J. J. de Urquiza N° 424 de General Campos, Entre\nRíos.\n   VALOR DEL PLIEGO Y FORMA DE ADQUISICIÓN: El costo del pliego es de PESOS CINCO MIL CON 00/100\n($ 5.000.-) y deberá retirarse de la Oficina de Compras y Suministros los días hábiles de 07:00 hs a 12:00 hs. Su\npago puede realizarse en efectivo en Tesorería Municipal o mediante depósito en la cuenta N° 050000000722 de\ntitularidad de la Municipalidad de General Campos CUIT 30-99915915-6 o mediante transferencia bancaria, CBU\n3860050801000000007224.\n  El interesado deberá constituir domicilio en la ciudad de General Campos, Entre Ríos e informar una dirección de\ncorreo electrónico, a efectos de recibir todas las comunicaciones referentes al acto licitatorio.\n   INFORMES:        Despacho        Administrativo,      Cel.:   345      4700632        –       correo electrónico:\ndespacho.generalcampos@gmail.com – Oficina de Compras y Suministros, Cel.: 345 5461309 – correo\nelectrónico: compras. generalcampos@gmail.com\n   CULPIAN CAMILO MARTIN - Secretario de Gobierno, Hacienda y Medioambiente . MENDELOVICH JAVIER\nPresidente Municipal .-",
-          "fecha_apertura": "2026-12-15",
-          "fecha_limite_presentacion": "2026-12-15",
+          "objeto": "ISLAS DEL IBICUY\n\n                                            MUNICIPALIDAD DE IBICUY\n                                           Licitación Pública Nº 04/2026\n Ibicuy, Entre Ríos, 10 de diciembre de 2026.-\n Por Decreto Nº 264/2026, de fecha 10 de diciembre de 2026, la Municipalidad de Ibicuy llama a Licitación Pública\nNº 04/2026 para la adquisición de una (1) motoniveladora nueva, 0 km, sin uso, destinada al fortalecimiento del\nparque de maquinaria vial municipal y al mejoramiento de calles y caminos.\n Presupuesto Oficial: Pesos Doscientos Ochenta Millones ($ 280.000.000,00).\n Garantía de Oferta: Uno por ciento (1%) del Presupuesto Oficial ($ 2.800.000,00).\n Mantenimiento de Oferta: Treinta (30) días hábiles.\n\n\n Retiro de Pliegos: Sin cargo, en Mesa de Entradas de la Municipalidad de Ibicuy, sita en Belgrano N.º 846, Ibicuy,\nEntre Ríos, de lunes a viernes de 07:00 a 13:00 horas, o mediante solicitud al correo electrónico\nareadecomprasibicuy@hotmail.com.\n Presentación de Ofertas: Hasta las 10:00 horas del día 2 de febrero de 2027, en sobre cerrado, en Mesa de\nEntradas de la Municipalidad de Ibicuy, Belgrano N.º 846, Ibicuy, Entre Ríos.\n Apertura de Sobres: El día 2 de febrero de 2027, a las 10:00 horas, en la Sala de Reuniones de la Municipalidad\nde Ibicuy, Belgrano Nº 846, Ibicuy, Entre Ríos.\n Consultas: Tel. (03446) 251069. Correo electrónico: areadecomprasibicuy@hotmail.com.\n PUBLICACIÓN POR DOS (2) DÍAS CONSECUTIVOS.\n Ezequiel Martin Maneiro – Presidente Municipal Daiana Bernarda Villarroel – Secretaria de Gobierno y\nHacienda.-",
+          "fecha_apertura": "2027-02-02",
+          "fecha_limite_presentacion": "2027-02-02",
           "evento_publicado": null,
-          "numero_convocatoria": "1",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/10-12-26.pdf",
+          "numero_convocatoria": null,
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
           "documentos": [
             {
               "titulo": "Boletín complementario",
-              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf"
-            },
-            {
-              "titulo": "Boletín complementario",
-              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/10-12-26.pdf"
+              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf"
             }
           ]
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-15T09:00:00-03:00"
+      "limite_presentacion_comprobado": "2027-02-02T10:00:00-03:00"
     },
     {
       "detalle_completo": true,
       "documentos": [
         {
           "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/20-11-26.pdf"
-        },
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/24-11-26.pdf"
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf"
         }
       ],
       "enlace_pliego": null,
       "evento_publicado": null,
-      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/24-11-26.pdf",
+      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
       "evidencias_campos": {
         "fecha_apertura": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/24-11-26.pdf",
-          "texto": "de propuestas: 16 de diciembre de 2026 a las 11:00 horas en el edificio comunal, sito en z"
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
+          "texto": "08/01/2027"
         },
         "fecha_limite_presentacion": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/24-11-26.pdf",
-          "texto": "de propuestas: 15 de diciembre de 2026 a las 12:00 horas. fecha y hora de "
-        },
-        "modalidad_presentacion": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/24-11-26.pdf",
-          "texto": "NOGOYA\n\n                                       COMUNA DE JUSTO JOSÉ DE URQUI ZA\n                                            Licitación Pública N° 01-2026\n OBJETO: LLAMADO A LICITACIÓN PÚBLICA Nº 01-2026 COMUNA DE JUSTO JOSE DE URQUIZA\nAUTORIZADA POR LA ORDENANZA Nº 012-2026 DEL CONSEJO COMUNAL Y DECRETO N° 055-2026 DEL\nDEPARTAMENTO EJECUTIVO. ADQUISICIÓN DE UNA (1) RETROEXCAVADORA NUEVA SEGÚN PLIEGO DE\nBASES Y CONDICIONES GENERALES, PARTICULARES Y ANEXO DE ESPECIFICACIONES TÉCNICAS\nPARTICULARES\n PRESUPUESTO OFICIAL: Pesos Ciento Sesenta y Siete Millones Setecientos Siete Mil Seis Cientos Cuarenta\ncon 05/100 Centavos ($ 167.707.640,05).\n PLIEGO: El Pliego de Bases y Condiciones Generales, el Pliego de Bases y Condiciones Particulares, y el Anexo\nde Especificaciones Técnicas Particulares puede adquirirse en la Comuna de Justo José de Urquiza o solicitarse\nen el siguiente correo: comunajjurquiza7ma@gmail.com\n VALOR DEL PLIEGO: SIN COSTO.\n LUGAR DE PRESENTACIÓN: Mesa de Entradas del Edificio Comunal, sito en zona rural de Justo José de\nUrquiza, Departamento Nogoyá, Entre Ríos.\n FECHA Y HORA LIMITE DE PRESENTACIÓN DE PROPUESTAS: 15 de diciembre de 2026 a las 12:00 horas.\n FECHA Y HORA DE APERTURA DE PROPUESTAS: 16 de diciembre de 2026 a las 11:00 horas en el Edificio\nComunal, sito en zona rural de Justo José de Urquiza, Departamento Nogoyá, Entre Ríos.\n CONSULTAS Y CONTACTO: Todo oferente que requiera evacuar consultas podrá hacerlo mediante email a la\ncasilla oficial del correo de la Comuna de Justo José de Urquiza, sito en comunajjurquiza7ma@gmail.com"
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
+          "texto": "10:50 horas (08/01/2027) - "
         },
         "numero_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/24-11-26.pdf",
-          "texto": "licitacion publica 1-2026"
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
+          "texto": "licitacion publica 4/2026"
+        },
+        "presupuesto": {
+          "texto": "presupuesto oficial ARS 22.500.000,00",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf"
         },
         "tipo_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/24-11-26.pdf",
-          "texto": "licitacion publica 1-2026"
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
+          "texto": "licitacion publica 4/2026"
         }
       },
-      "fecha_apertura": "2026-12-16",
-      "fecha_apertura_texto": null,
-      "fecha_limite_presentacion": "2026-12-15",
+      "fecha_apertura": "2027-01-08",
+      "fecha_apertura_texto": "08/01/2027",
+      "fecha_limite_presentacion": "2027-01-08",
       "fecha_publicacion": null,
       "fuente": "https://www.entrerios.gov.ar/boletin/",
-      "fuentes_observadas": [
-        "https://www.entrerios.gov.ar/boletin/"
-      ],
-      "hora_apertura": "11:00",
-      "hora_limite_presentacion": "12:00",
-      "localidad": "Justo José de Urquiza",
-      "modalidad_presentacion": [
-        "PRESENCIAL"
-      ],
-      "numero_convocatoria": "1",
-      "numero_oficial_sin_interpretar": "1-2026",
-      "numero_procedimiento": "1/2026",
-      "objeto": "NOGOYA\n\n                                       COMUNA DE JUSTO JOSÉ DE URQUI ZA\n                                            Licitación Pública N° 01-2026\n OBJETO: LLAMADO A LICITACIÓN PÚBLICA Nº 01-2026 COMUNA DE JUSTO JOSE DE URQUIZA\nAUTORIZADA POR LA ORDENANZA Nº 012-2026 DEL CONSEJO COMUNAL Y DECRETO N° 055-2026 DEL\nDEPARTAMENTO EJECUTIVO. ADQUISICIÓN DE UNA (1) RETROEXCAVADORA NUEVA SEGÚN PLIEGO DE\nBASES Y CONDICIONES GENERALES, PARTICULARES Y ANEXO DE ESPECIFICACIONES TÉCNICAS\nPARTICULARES\n PRESUPUESTO OFICIAL: Pesos Ciento Sesenta y Siete Millones Setecientos Siete Mil Seis Cientos Cuarenta\ncon 05/100 Centavos ($ 167.707.640,05).\n PLIEGO: El Pliego de Bases y Condiciones Generales, el Pliego de Bases y Condiciones Particulares, y el Anexo\nde Especificaciones Técnicas Particulares puede adquirirse en la Comuna de Justo José de Urquiza o solicitarse\nen el siguiente correo: comunajjurquiza7ma@gmail.com\n VALOR DEL PLIEGO: SIN COSTO.\n LUGAR DE PRESENTACIÓN: Mesa de Entradas del Edificio Comunal, sito en zona rural de Justo José de\nUrquiza, Departamento Nogoyá, Entre Ríos.\n FECHA Y HORA LIMITE DE PRESENTACIÓN DE PROPUESTAS: 15 de diciembre de 2026 a las 12:00 horas.\n FECHA Y HORA DE APERTURA DE PROPUESTAS: 16 de diciembre de 2026 a las 11:00 horas en el Edificio\nComunal, sito en zona rural de Justo José de Urquiza, Departamento Nogoyá, Entre Ríos.\n CONSULTAS Y CONTACTO: Todo oferente que requiera evacuar consultas podrá hacerlo mediante email a la\ncasilla oficial del correo de la Comuna de Justo José de Urquiza, sito en comunajjurquiza7ma@gmail.com",
-      "organismo": "Comuna de Justo José de Urquiza",
+      "hora_apertura": null,
+      "hora_limite_presentacion": "10:50",
+      "localidad": "COLONIA TUNAS -",
+      "modalidad_presentacion": [],
+      "numero_oficial_sin_interpretar": "4/2026",
+      "numero_procedimiento": "4/2026",
+      "objeto": "FEDERACION\n\n                                     COMUNA DE COLONIA TUNAS - (E.R.)\n                                          Licitación Pública N° 04/2026\n                                           Decreto Nº 15/2026 - D.E.\n  - OBJETO: “TRANSPORTE DE 1000 M3 DE RIPIO ARCILLOSO CARGADO EN CANTERA\n - COMUNA COLONIA TUNAS - DPTO. FEDERACIÓN - PROV. DE ENTRE RÍOS”-\n - APERTURA: Fecha – Hora: 8 de enero de 2027 - Hora 11:00\n - Lugar: Sede Comunal – Av. Corrientes S/N (Centro Cívico)\n - San Jaime de la Frontera, Departamento Federación, Provincia de Entre Ríos.\n - Recepción de Sobres: 10:50 horas (08/01/2027)\n - Presupuesto oficial estimado: PESOS VEINTIDÓS MILLONES QUINIENTOS MIL CON 00/100 ($\n22.500.000,00).\n -    INFORMES:      Contactos:    María   Julieta    Ornetti   -   Telefonía  móvil: 3456-461413 - E-\nmail:comunacoloniatuna@gmail.com.-",
+      "organismo": "Comuna de COLONIA TUNAS -",
       "pago_evidencias": [],
-      "presupuesto": null,
-      "procedimiento": "licitacion publica 1-2026",
+      "presupuesto": {
+        "importe": "22500000.00",
+        "moneda": "ARS"
+      },
+      "procedimiento": "licitacion publica 4/2026",
       "provincia": "Entre Ríos",
       "registro_estructurado": true,
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "licitacion publica 1-2026 NOGOYA\n\n                                       COMUNA DE JUSTO JOSÉ DE URQUI ZA\n                                            Licitación Pública N° 01-2026\n OBJETO: LLAMADO A LICITACIÓN PÚBLICA Nº 01-2026 COMUNA DE JUSTO JOSE DE URQUIZA\nAUTORIZADA POR LA ORDENANZA Nº 012-2026 DEL CONSEJO COMUNAL Y DECRETO N° 055-2026 DEL\nDEPARTAMENTO EJECUTIVO. ADQUISICIÓN DE UNA (1) RETROEXCAVADORA NUEVA SEGÚN PLIEGO DE\nBASES Y CONDICIONES GENERALES, PARTICULARES Y ANEXO DE ESPECIFICACIONES TÉCNICAS\nPARTICULARES\n PRESUPUESTO OFICIAL: Pesos Ciento Sesenta y Siete Millones Setecientos Siete Mil Seis Cientos Cuarenta\ncon 05/100 Centavos ($ 167.707.640,05).\n PLIEGO: El Pliego de Bases y Condiciones Generales, el Pliego de Bases y Condiciones Particulares, y el Anexo\nde Especificaciones Técnicas Particulares puede adquirirse en la Comuna de Justo José de Urquiza o solicitarse\nen el siguiente correo: comunajjurquiza7ma@gmail.com\n VALOR DEL PLIEGO: SIN COSTO.\n LUGAR DE PRESENTACIÓN: Mesa de Entradas del Edificio Comunal, sito en zona rural de Justo José de\nUrquiza, Departamento Nogoyá, Entre Ríos.\n FECHA Y HORA LIMITE DE PRESENTACIÓN DE PROPUESTAS: 15 de diciembre de 2026 a las 12:00 horas.\n FECHA Y HORA DE APERTURA DE PROPUESTAS: 16 de diciembre de 2026 a las 11:00 horas en el Edificio\nComunal, sito en zona rural de Justo José de Urquiza, Departamento Nogoyá, Entre Ríos.\n CONSULTAS Y CONTACTO: Todo oferente que requiera evacuar consultas podrá hacerlo mediante email a la\ncasilla oficial del correo de la Comuna de Justo José de Urquiza, sito en comunajjurquiza7ma@gmail.com",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/24-11-26.pdf",
-      "urls_publicacion": [
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/20-11-26.pdf",
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/24-11-26.pdf"
-      ],
+      "titulo": "licitacion publica 4/2026 FEDERACION\n\n                                     COMUNA DE COLONIA TUNAS - (E.R.)\n                                          Licitación Pública N° 04/2026\n                                           Decreto Nº 15/2026 - D.E.\n  - OBJETO: “TRANSPORTE DE 1000 M3 DE RIPIO ARCILLOSO CARGADO EN CANTERA\n - COMUNA COLONIA TUNAS - DPTO. FEDERACIÓN - PROV. DE ENTRE RÍOS”-\n - APERTURA: Fecha – Hora: 8 de enero de 2027 - Hora 11:00\n - Lugar: Sede Comunal – Av. Corrientes S/N (Centro Cívico)\n - San Jaime de la Frontera, Departamento Federación, Provincia de Entre Ríos.\n - Recepción de Sobres: 10:50 horas (08/01/2027)\n - Presupuesto oficial estimado: PESOS VEINTIDÓS MILLONES QUINIENTOS MIL CON 00/100 ($\n22.500.000,00).\n -    INFORMES:      Contactos:    María   Julieta    Ornetti   -   Telefonía  móvil: 3456-461413 - E-\nmail:comunacoloniatuna@gmail.com.-",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
       "pago": {
         "estado": "PENDIENTE",
         "clasificacion": "NO_INFORMADO",
@@ -1287,57 +1291,53 @@
       "segundo_llamado": false,
       "reapertura": false,
       "llamado_especial": false,
-      "procedimiento_canonico": "licitacion publica 1/2026",
+      "procedimiento_canonico": "licitacion publica 4/2026",
       "convocatoria": "1",
       "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": "2026-12-16T11:00:00-03:00",
+      "fecha_hora_apertura": null,
       "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": "2026-12-15T12:00:00-03:00",
-      "fecha_referencia_vencimiento": "2026-12-15",
+      "fecha_hora_limite_presentacion": "2027-01-08T10:50:00-03:00",
+      "fecha_referencia_vencimiento": "2027-01-08",
       "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
       "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
       "antiguedad_publicacion": "DESCONOCIDA",
       "estimacion_comercial": null,
       "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
       "campos_desconocidos": [
-        "presupuesto",
         "fecha_publicacion",
         "enlace_pliego"
       ],
-      "id": "0099dd82326ff35af76a79fd7b3b3c6add4ec3358add6b10e390abb82eaadc4d",
-      "primera_deteccion": "2026-11-20T08:59:50.283797-03:00",
-      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
+      "id": "21cab8eabb1f2f74c0af20a898d568ad0a0a23fcd45b77b89731e4b4db9e951b",
+      "primera_deteccion": "2026-12-16T02:08:30.882351-03:00",
+      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
-        "0099dd82326ff35af76a79fd7b3b3c6add4ec3358add6b10e390abb82eaadc4d"
+        "21cab8eabb1f2f74c0af20a898d568ad0a0a23fcd45b77b89731e4b4db9e951b"
       ],
       "variantes_historial": [
         {
-          "id": "0099dd82326ff35af76a79fd7b3b3c6add4ec3358add6b10e390abb82eaadc4d",
-          "numero_procedimiento": "1/2026",
-          "objeto": "NOGOYA\n\n                                       COMUNA DE JUSTO JOSÉ DE URQUI ZA\n                                            Licitación Pública N° 01-2026\n OBJETO: LLAMADO A LICITACIÓN PÚBLICA Nº 01-2026 COMUNA DE JUSTO JOSE DE URQUIZA\nAUTORIZADA POR LA ORDENANZA Nº 012-2026 DEL CONSEJO COMUNAL Y DECRETO N° 055-2026 DEL\nDEPARTAMENTO EJECUTIVO. ADQUISICIÓN DE UNA (1) RETROEXCAVADORA NUEVA SEGÚN PLIEGO DE\nBASES Y CONDICIONES GENERALES, PARTICULARES Y ANEXO DE ESPECIFICACIONES TÉCNICAS\nPARTICULARES\n PRESUPUESTO OFICIAL: Pesos Ciento Sesenta y Siete Millones Setecientos Siete Mil Seis Cientos Cuarenta\ncon 05/100 Centavos ($ 167.707.640,05).\n PLIEGO: El Pliego de Bases y Condiciones Generales, el Pliego de Bases y Condiciones Particulares, y el Anexo\nde Especificaciones Técnicas Particulares puede adquirirse en la Comuna de Justo José de Urquiza o solicitarse\nen el siguiente correo: comunajjurquiza7ma@gmail.com\n VALOR DEL PLIEGO: SIN COSTO.\n LUGAR DE PRESENTACIÓN: Mesa de Entradas del Edificio Comunal, sito en zona rural de Justo José de\nUrquiza, Departamento Nogoyá, Entre Ríos.\n FECHA Y HORA LIMITE DE PRESENTACIÓN DE PROPUESTAS: 15 de diciembre de 2026 a las 12:00 horas.\n FECHA Y HORA DE APERTURA DE PROPUESTAS: 16 de diciembre de 2026 a las 11:00 horas en el Edificio\nComunal, sito en zona rural de Justo José de Urquiza, Departamento Nogoyá, Entre Ríos.\n CONSULTAS Y CONTACTO: Todo oferente que requiera evacuar consultas podrá hacerlo mediante email a la\ncasilla oficial del correo de la Comuna de Justo José de Urquiza, sito en comunajjurquiza7ma@gmail.com",
-          "fecha_apertura": "2026-12-16",
-          "fecha_limite_presentacion": "2026-12-15",
+          "id": "21cab8eabb1f2f74c0af20a898d568ad0a0a23fcd45b77b89731e4b4db9e951b",
+          "numero_procedimiento": "4/2026",
+          "objeto": "FEDERACION\n\n                                     COMUNA DE COLONIA TUNAS - (E.R.)\n                                          Licitación Pública N° 04/2026\n                                           Decreto Nº 15/2026 - D.E.\n  - OBJETO: “TRANSPORTE DE 1000 M3 DE RIPIO ARCILLOSO CARGADO EN CANTERA\n - COMUNA COLONIA TUNAS - DPTO. FEDERACIÓN - PROV. DE ENTRE RÍOS”-\n - APERTURA: Fecha – Hora: 8 de enero de 2027 - Hora 11:00\n - Lugar: Sede Comunal – Av. Corrientes S/N (Centro Cívico)\n - San Jaime de la Frontera, Departamento Federación, Provincia de Entre Ríos.\n - Recepción de Sobres: 10:50 horas (08/01/2027)\n - Presupuesto oficial estimado: PESOS VEINTIDÓS MILLONES QUINIENTOS MIL CON 00/100 ($\n22.500.000,00).\n -    INFORMES:      Contactos:    María   Julieta    Ornetti   -   Telefonía  móvil: 3456-461413 - E-\nmail:comunacoloniatuna@gmail.com.-",
+          "fecha_apertura": "2027-01-08",
+          "fecha_limite_presentacion": "2027-01-08",
           "evento_publicado": null,
-          "numero_convocatoria": "1",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/24-11-26.pdf",
+          "numero_convocatoria": null,
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
           "documentos": [
             {
               "titulo": "Boletín complementario",
-              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/20-11-26.pdf"
-            },
-            {
-              "titulo": "Boletín complementario",
-              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/24-11-26.pdf"
+              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf"
             }
           ]
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-15T12:00:00-03:00"
+      "limite_presentacion_comprobado": "2027-01-08T10:50:00-03:00"
     },
     {
       "detalle_completo": true,
@@ -1455,7 +1455,7 @@
       ],
       "id": "bc7c5a2c536a9e1d2c4d3e9faa3af456ded2d26eece6a46072cef31e92a4d221",
       "primera_deteccion": "2026-11-26T17:09:15.119437-03:00",
-      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
+      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "bc7c5a2c536a9e1d2c4d3e9faa3af456ded2d26eece6a46072cef31e92a4d221"
@@ -1608,7 +1608,7 @@
       ],
       "id": "c5c88ac32e74d3dd565449a620b1d30541537a4cbbd85f2e015d95dc425fa4ec",
       "primera_deteccion": "2026-12-03T10:16:26.414581-03:00",
-      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
+      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "c5c88ac32e74d3dd565449a620b1d30541537a4cbbd85f2e015d95dc425fa4ec"
@@ -1640,7 +1640,6 @@
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -1909,7 +1908,7 @@
       ],
       "id": "71301981e086044d5497dc8677dc97302ea0c0dce2e0be3e8afc27a14c048453",
       "primera_deteccion": "2026-11-26T17:09:15.119437-03:00",
-      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
+      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "71301981e086044d5497dc8677dc97302ea0c0dce2e0be3e8afc27a14c048453"
@@ -2068,7 +2067,7 @@
       ],
       "id": "2fcbac38cc133d1bbe6c26435e5198aa63a5e1bda92e143629a3e4ae8cd6bdf7",
       "primera_deteccion": "2026-12-03T10:16:26.414581-03:00",
-      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
+      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "2fcbac38cc133d1bbe6c26435e5198aa63a5e1bda92e143629a3e4ae8cd6bdf7"
@@ -2104,6 +2103,140 @@
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
       "limite_presentacion_comprobado": "2026-12-21T09:30:00-03:00"
+    },
+    {
+      "detalle_completo": true,
+      "documentos": [
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf"
+        }
+      ],
+      "enlace_pliego": null,
+      "evento_publicado": null,
+      "evidencia_url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+      "evidencias_campos": {
+        "fecha_apertura": {
+          "texto": "el dia 21 de diciembre del ano 2026 a las 11:00 horas. ",
+          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones"
+        },
+        "fecha_limite_presentacion": {
+          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+          "texto": "2026-12-21t10:00:00-03:00"
+        },
+        "numero_procedimiento": {
+          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+          "texto": "licitacion publica 27/2026"
+        },
+        "tipo_procedimiento": {
+          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+          "texto": "licitacion publica 27/2026"
+        }
+      },
+      "fecha_apertura": "2026-12-21",
+      "fecha_apertura_texto": null,
+      "fecha_limite_presentacion": "2026-12-21",
+      "fecha_limite_presentacion_texto": "2026-12-21T10:00:00-03:00",
+      "fecha_publicacion": null,
+      "fecha_publicacion_texto": null,
+      "fuente": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+      "fuentes_observadas": [
+        "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+        "https://www.entrerios.gov.ar/boletin/"
+      ],
+      "hora_apertura": "11:00",
+      "hora_limite_presentacion": "10:00",
+      "localidad": "Gualeguaychú",
+      "modalidad_presentacion": [],
+      "numero_oficial_sin_interpretar": "27/2026",
+      "numero_procedimiento": "27/2026",
+      "objeto": "LICITACIÓN PÚBLICA Nº 27/2026 SECRETARÍA DE DESARROLLO HUMANO ADQUISICIÓN de CÁMARAS de SEGURIDAD y ACCESORIOS para su colocación en distintos puntos de esta ciudad, en el marco del Presupuesto Participativo, debiendo ajustarse a los Pliegos de Condiciones... pdf",
+      "organismo": "Municipalidad de Gualeguaychú",
+      "pago_evidencias": [],
+      "presupuesto": null,
+      "procedimiento": "licitacion publica 27/2026",
+      "provincia": "Entre Ríos",
+      "rango_evidencia": 1,
+      "registro_estructurado": false,
+      "requiere_revalidacion": false,
+      "situacion_publicada": null,
+      "tipo_procedimiento": "licitacion publica",
+      "titulo": "LICITACIÓN PÚBLICA Nº 27/2026 SECRETARÍA DE DESARROLLO HUMANO ADQUISICIÓN de CÁMARAS de SEGURIDAD y ACCESORIOS para su colocación en distintos puntos de esta ciudad, en el marco del Presupuesto Participativo, debiendo ajustarse a los Pliegos de Condiciones... pdf",
+      "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-27-2026",
+      "urls_publicacion": [
+        "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-27-2026",
+        "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+        "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones&page=1",
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf"
+      ],
+      "pago": {
+        "estado": "PENDIENTE",
+        "clasificacion": "NO_INFORMADO",
+        "etiqueta": "Pendiente de verificar",
+        "plazos_dias": [],
+        "hitos_inicio": [],
+        "documento_respaldo": null,
+        "documentos_respaldo": [],
+        "evidencias": [],
+        "prioritario": false,
+        "motivo": "SIN_CLAUSULA_COMPROBADA"
+      },
+      "condiciones_pago": "Pendiente de verificar",
+      "enlace_condiciones_pago": null,
+      "pago_prioritario": false,
+      "desierta": false,
+      "fracasada": false,
+      "segundo_llamado": false,
+      "reapertura": false,
+      "llamado_especial": false,
+      "procedimiento_canonico": "licitacion publica 27/2026",
+      "convocatoria": "1",
+      "clasificacion_registro": "PROCEDIMIENTO",
+      "fecha_hora_apertura": "2026-12-21T11:00:00-03:00",
+      "vigencia": "ABIERTA",
+      "fecha_hora_limite_presentacion": "2026-12-21T10:00:00-03:00",
+      "fecha_referencia_vencimiento": "2026-12-21",
+      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
+      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
+      "antiguedad_publicacion": "DESCONOCIDA",
+      "estimacion_comercial": null,
+      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
+      "campos_desconocidos": [
+        "presupuesto",
+        "fecha_publicacion",
+        "enlace_pliego"
+      ],
+      "id": "75d9f84bbfa4b280532e0607be1587a9d46854a8e36e6a16f4e625ffeac39ac6",
+      "primera_deteccion": "2026-12-11T01:20:23.481636-03:00",
+      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
+      "observada_esta_corrida": true,
+      "ids_historial": [
+        "75d9f84bbfa4b280532e0607be1587a9d46854a8e36e6a16f4e625ffeac39ac6"
+      ],
+      "variantes_historial": [
+        {
+          "id": "75d9f84bbfa4b280532e0607be1587a9d46854a8e36e6a16f4e625ffeac39ac6",
+          "numero_procedimiento": "27/2026",
+          "objeto": "LICITACIÓN PÚBLICA Nº 27/2026 SECRETARÍA DE DESARROLLO HUMANO ADQUISICIÓN de CÁMARAS de SEGURIDAD y ACCESORIOS para su colocación en distintos puntos de esta ciudad, en el marco del Presupuesto Participativo, debiendo ajustarse a los Pliegos de Condiciones... pdf",
+          "fecha_apertura": "2026-12-21",
+          "fecha_limite_presentacion": "2026-12-21",
+          "evento_publicado": null,
+          "numero_convocatoria": null,
+          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-27-2026",
+          "documentos": [
+            {
+              "titulo": "Boletín complementario",
+              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf"
+            }
+          ]
+        }
+      ],
+      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "DATOS_COMPLETADOS",
+      "estado_comercial": "VIGENTE_VERIFICADA",
+      "presentacion_verificada": true,
+      "motivo_comercial": "Plazo de presentación explícito y no vencido",
+      "limite_presentacion_comprobado": "2026-12-21T10:00:00-03:00"
     },
     {
       "campos_oficiales": {
@@ -2418,7 +2551,7 @@
       ],
       "id": "d4c629cd32c0f3cf9814b1ec7e5a34aa94120303baa1a163cc2ea9e803a2fcdb",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
+      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "d4c629cd32c0f3cf9814b1ec7e5a34aa94120303baa1a163cc2ea9e803a2fcdb"
@@ -2809,7 +2942,7 @@
       ],
       "id": "d014db93230c56f3060f107841d4fd988519ca553821563eddcff0c830a0fdfc",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
+      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "d014db93230c56f3060f107841d4fd988519ca553821563eddcff0c830a0fdfc"
@@ -2967,7 +3100,7 @@
       ],
       "id": "32cf07faecfdd5aca9af3c25d11a2d310e22138a08324af6278ca621646ec17d",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
+      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "32cf07faecfdd5aca9af3c25d11a2d310e22138a08324af6278ca621646ec17d"
@@ -3057,7 +3190,7 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Pliego de concesión Mangrullo • 523 kB • 380 click 19 octubre, 2026 ANEXO I • 2 MB • 223 click 19 octubre, 2026 Anexo II • 112 kB • 183 click 19 octubre, 2026 Anexo III • 174 kB • 219 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 200 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 199 click 19 octubre, 2026",
+      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Pliego de concesión Mangrullo • 523 kB • 387 click 19 octubre, 2026 ANEXO I • 2 MB • 226 click 19 octubre, 2026 Anexo II • 112 kB • 187 click 19 octubre, 2026 Anexo III • 174 kB • 222 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 204 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 200 click 19 octubre, 2026",
       "url": "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
       "urls_publicacion": [
         "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
@@ -3102,7 +3235,7 @@
       ],
       "id": "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99",
       "primera_deteccion": "2026-10-28T09:35:53.101913-03:00",
-      "ultima_deteccion": "2026-12-15T05:28:26.216942-03:00",
+      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99"
