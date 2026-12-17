@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-16T02:08:30.882351-03:00",
-  "total": 17,
+  "fecha": "2026-12-17T14:15:49.128509-03:00",
+  "total": 18,
   "oportunidades": [
     {
       "detalle_completo": true,
@@ -101,7 +101,7 @@
       ],
       "id": "9be9d2e091c47261b34e4ce1e3420ff94d05df345af5aedc3a0dc89755f38f14",
       "primera_deteccion": "2026-11-27T16:59:41.068239-03:00",
-      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
+      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "9be9d2e091c47261b34e4ce1e3420ff94d05df345af5aedc3a0dc89755f38f14"
@@ -129,6 +129,262 @@
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
       "limite_presentacion_comprobado": "2026-12-18T10:59:00-03:00"
+    },
+    {
+      "detalle_completo": true,
+      "documentos": [
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf"
+        }
+      ],
+      "enlace_pliego": null,
+      "evento_publicado": "segundo llamado",
+      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
+      "evidencias_campos": {
+        "fecha_apertura": {
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
+          "texto": "se realizara el dia 23 de diciembre de 2026 a las 08:00 horas, en el salon de la democraci"
+        },
+        "fecha_limite_presentacion": {
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
+          "texto": "2026-12-23t07:30:00-03:00"
+        },
+        "modalidad_presentacion": {
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
+          "texto": "-- -- --\n                                  MUNICIPALIDAD DE FEDERACIÓN -ENTRE RÍOS\n                                      DEPARTAMENTO EJECUTIVO MUNICIPAL\n                                            Licitación Pública N° 12/2026 –\n                                             Decreto Nº 1043/26 - D.E.-\n                       (Segundo Llamado – Con Reducción de Plazos por Urgencia Estival)\n  OBJETO: Llámase a Licitación Pública Nº 12/2026 para la “Concesión de la explotación del Parador Playa\nGrande y mantenimiento del sector de playas contiguo, delimitado por los desagües pluviales existentes en la\nintersección de Av. Las Hortensias y Av. De Los Pinos, y la intersección de calle Pío XII y calle Las Rosas de la\nciudad de Federación”, conforme al Pliego de Bases y Condiciones Generales y Particulares obrante en el\nExpediente Nº 349.314 - Folio Nº 135 - Libro 24 - M.F.-\n  VALOR DEL PLIEGO: Pesos Quince Mil con 00/100 ($ 15.000,00).-\n  CONSULTA Y ADQUISICIÓN DE PLIEGOS: Los interesados podrán consultar y adquirir el Pliego de Bases y\nCondiciones en la Tesorería Municipal (sita en Av. San Martín y Las Hortensias, Federación, Entre Ríos), en días\nhábiles administrativos en el horario de 08:00 a 12:00 horas, y hasta una (1) hora antes de la fijada para el acto de\napertura de sobres.-\n\n\n\n PRESENTACIÓN DE OFERTAS: Por Mesa de Entradas de la Municipalidad de Federación o ante la Secretaría\nde Gobierno y Hacienda / Oficina de Compras y Suministros, hasta el día 23 de diciembre de 2026 a las 07:30\nhoras.-\n APERTURA DE SOBRES: Se realizará el día 23 de diciembre de 2026 a las 08:00 horas, en el Salon de la\nDemocracia de la Municipalidad de Federación, en presencia de los funcionarios integrantes de la Comisión\nMunicipal de Compras y de los oferentes e interesados que deseen concurrir.-\n Federación, Entre Ríos, 15 de diciembre de 2026.-"
+        },
+        "numero_procedimiento": {
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
+          "texto": "licitacion publica 12/2026"
+        },
+        "tipo_procedimiento": {
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
+          "texto": "licitacion publica 12/2026"
+        }
+      },
+      "fecha_apertura": "2026-12-23",
+      "fecha_apertura_texto": null,
+      "fecha_limite_presentacion": "2026-12-23",
+      "fecha_limite_presentacion_texto": "2026-12-23T07:30:00-03:00",
+      "fecha_publicacion": null,
+      "fuente": "https://www.entrerios.gov.ar/boletin/",
+      "hora_apertura": "08:00",
+      "hora_limite_presentacion": "07:30",
+      "localidad": "Federación",
+      "modalidad_presentacion": [
+        "PRESENCIAL"
+      ],
+      "numero_oficial_sin_interpretar": "12/2026",
+      "numero_procedimiento": "12/2026",
+      "objeto": "-- -- --\n                                  MUNICIPALIDAD DE FEDERACIÓN -ENTRE RÍOS\n                                      DEPARTAMENTO EJECUTIVO MUNICIPAL\n                                            Licitación Pública N° 12/2026 –\n                                             Decreto Nº 1043/26 - D.E.-\n                       (Segundo Llamado – Con Reducción de Plazos por Urgencia Estival)\n  OBJETO: Llámase a Licitación Pública Nº 12/2026 para la “Concesión de la explotación del Parador Playa\nGrande y mantenimiento del sector de playas contiguo, delimitado por los desagües pluviales existentes en la\nintersección de Av. Las Hortensias y Av. De Los Pinos, y la intersección de calle Pío XII y calle Las Rosas de la\nciudad de Federación”, conforme al Pliego de Bases y Condiciones Generales y Particulares obrante en el\nExpediente Nº 349.314 - Folio Nº 135 - Libro 24 - M.F.-\n  VALOR DEL PLIEGO: Pesos Quince Mil con 00/100 ($ 15.000,00).-\n  CONSULTA Y ADQUISICIÓN DE PLIEGOS: Los interesados podrán consultar y adquirir el Pliego de Bases y\nCondiciones en la Tesorería Municipal (sita en Av. San Martín y Las Hortensias, Federación, Entre Ríos), en días\nhábiles administrativos en el horario de 08:00 a 12:00 horas, y hasta una (1) hora antes de la fijada para el acto de\napertura de sobres.-\n\n\n\n PRESENTACIÓN DE OFERTAS: Por Mesa de Entradas de la Municipalidad de Federación o ante la Secretaría\nde Gobierno y Hacienda / Oficina de Compras y Suministros, hasta el día 23 de diciembre de 2026 a las 07:30\nhoras.-\n APERTURA DE SOBRES: Se realizará el día 23 de diciembre de 2026 a las 08:00 horas, en el Salon de la\nDemocracia de la Municipalidad de Federación, en presencia de los funcionarios integrantes de la Comisión\nMunicipal de Compras y de los oferentes e interesados que deseen concurrir.-\n Federación, Entre Ríos, 15 de diciembre de 2026.-",
+      "organismo": "Municipalidad de Federación",
+      "pago_evidencias": [],
+      "presupuesto": null,
+      "procedimiento": "licitacion publica 12/2026",
+      "provincia": "Entre Ríos",
+      "registro_estructurado": true,
+      "requiere_revalidacion": false,
+      "situacion_publicada": null,
+      "tipo_procedimiento": "licitacion publica",
+      "titulo": "licitacion publica 12/2026 -- -- --\n                                  MUNICIPALIDAD DE FEDERACIÓN -ENTRE RÍOS\n                                      DEPARTAMENTO EJECUTIVO MUNICIPAL\n                                            Licitación Pública N° 12/2026 –\n                                             Decreto Nº 1043/26 - D.E.-\n                       (Segundo Llamado – Con Reducción de Plazos por Urgencia Estival)\n  OBJETO: Llámase a Licitación Pública Nº 12/2026 para la “Concesión de la explotación del Parador Playa\nGrande y mantenimiento del sector de playas contiguo, delimitado por los desagües pluviales existentes en la\nintersección de Av. Las Hortensias y Av. De Los Pinos, y la intersección de calle Pío XII y calle Las Rosas de la\nciudad de Federación”, conforme al Pliego de Bases y Condiciones Generales y Particulares obrante en el\nExpediente Nº 349.314 - Folio Nº 135 - Libro 24 - M.F.-\n  VALOR DEL PLIEGO: Pesos Quince Mil con 00/100 ($ 15.000,00).-\n  CONSULTA Y ADQUISICIÓN DE PLIEGOS: Los interesados podrán consultar y adquirir el Pliego de Bases y\nCondiciones en la Tesorería Municipal (sita en Av. San Martín y Las Hortensias, Federación, Entre Ríos), en días\nhábiles administrativos en el horario de 08:00 a 12:00 horas, y hasta una (1) hora antes de la fijada para el acto de\napertura de sobres.-\n\n\n\n PRESENTACIÓN DE OFERTAS: Por Mesa de Entradas de la Municipalidad de Federación o ante la Secretaría\nde Gobierno y Hacienda / Oficina de Compras y Suministros, hasta el día 23 de diciembre de 2026 a las 07:30\nhoras.-\n APERTURA DE SOBRES: Se realizará el día 23 de diciembre de 2026 a las 08:00 horas, en el Salon de la\nDemocracia de la Municipalidad de Federación, en presencia de los funcionarios integrantes de la Comisión\nMunicipal de Compras y de los oferentes e interesados que deseen concurrir.-\n Federación, Entre Ríos, 15 de diciembre de 2026.-",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
+      "pago": {
+        "estado": "PENDIENTE",
+        "clasificacion": "NO_INFORMADO",
+        "etiqueta": "Pendiente de verificar",
+        "plazos_dias": [],
+        "hitos_inicio": [],
+        "documento_respaldo": null,
+        "documentos_respaldo": [],
+        "evidencias": [],
+        "prioritario": false,
+        "motivo": "SIN_CLAUSULA_COMPROBADA"
+      },
+      "condiciones_pago": "Pendiente de verificar",
+      "enlace_condiciones_pago": null,
+      "pago_prioritario": false,
+      "desierta": false,
+      "fracasada": false,
+      "segundo_llamado": true,
+      "reapertura": false,
+      "llamado_especial": true,
+      "procedimiento_canonico": "licitacion publica 12/2026",
+      "convocatoria": "2",
+      "clasificacion_registro": "PROCEDIMIENTO",
+      "fecha_hora_apertura": "2026-12-23T08:00:00-03:00",
+      "vigencia": "ABIERTA",
+      "fecha_hora_limite_presentacion": "2026-12-23T07:30:00-03:00",
+      "fecha_referencia_vencimiento": "2026-12-23",
+      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
+      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
+      "antiguedad_publicacion": "DESCONOCIDA",
+      "estimacion_comercial": null,
+      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
+      "campos_desconocidos": [
+        "presupuesto",
+        "fecha_publicacion",
+        "enlace_pliego"
+      ],
+      "id": "28d21acabf479e8b2f6da72d7c3567c27cc9226559835b457699329ba6a482d6",
+      "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "observada_esta_corrida": true,
+      "ids_historial": [
+        "28d21acabf479e8b2f6da72d7c3567c27cc9226559835b457699329ba6a482d6"
+      ],
+      "variantes_historial": [
+        {
+          "id": "28d21acabf479e8b2f6da72d7c3567c27cc9226559835b457699329ba6a482d6",
+          "numero_procedimiento": "12/2026",
+          "objeto": "-- -- --\n                                  MUNICIPALIDAD DE FEDERACIÓN -ENTRE RÍOS\n                                      DEPARTAMENTO EJECUTIVO MUNICIPAL\n                                            Licitación Pública N° 12/2026 –\n                                             Decreto Nº 1043/26 - D.E.-\n                       (Segundo Llamado – Con Reducción de Plazos por Urgencia Estival)\n  OBJETO: Llámase a Licitación Pública Nº 12/2026 para la “Concesión de la explotación del Parador Playa\nGrande y mantenimiento del sector de playas contiguo, delimitado por los desagües pluviales existentes en la\nintersección de Av. Las Hortensias y Av. De Los Pinos, y la intersección de calle Pío XII y calle Las Rosas de la\nciudad de Federación”, conforme al Pliego de Bases y Condiciones Generales y Particulares obrante en el\nExpediente Nº 349.314 - Folio Nº 135 - Libro 24 - M.F.-\n  VALOR DEL PLIEGO: Pesos Quince Mil con 00/100 ($ 15.000,00).-\n  CONSULTA Y ADQUISICIÓN DE PLIEGOS: Los interesados podrán consultar y adquirir el Pliego de Bases y\nCondiciones en la Tesorería Municipal (sita en Av. San Martín y Las Hortensias, Federación, Entre Ríos), en días\nhábiles administrativos en el horario de 08:00 a 12:00 horas, y hasta una (1) hora antes de la fijada para el acto de\napertura de sobres.-\n\n\n\n PRESENTACIÓN DE OFERTAS: Por Mesa de Entradas de la Municipalidad de Federación o ante la Secretaría\nde Gobierno y Hacienda / Oficina de Compras y Suministros, hasta el día 23 de diciembre de 2026 a las 07:30\nhoras.-\n APERTURA DE SOBRES: Se realizará el día 23 de diciembre de 2026 a las 08:00 horas, en el Salon de la\nDemocracia de la Municipalidad de Federación, en presencia de los funcionarios integrantes de la Comisión\nMunicipal de Compras y de los oferentes e interesados que deseen concurrir.-\n Federación, Entre Ríos, 15 de diciembre de 2026.-",
+          "fecha_apertura": "2026-12-23",
+          "fecha_limite_presentacion": "2026-12-23",
+          "evento_publicado": "segundo llamado",
+          "numero_convocatoria": null,
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
+          "documentos": [
+            {
+              "titulo": "Boletín complementario",
+              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf"
+            }
+          ]
+        }
+      ],
+      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
+      "estado_comercial": "VIGENTE_VERIFICADA",
+      "presentacion_verificada": true,
+      "motivo_comercial": "Plazo de presentación explícito y no vencido",
+      "limite_presentacion_comprobado": "2026-12-23T07:30:00-03:00"
+    },
+    {
+      "detalle_completo": true,
+      "documentos": [
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf"
+        }
+      ],
+      "enlace_pliego": null,
+      "evento_publicado": "segundo llamado",
+      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
+      "evidencias_campos": {
+        "fecha_apertura": {
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
+          "texto": "el dia 23 de diciembre de 2026 a las 10:00 hs., en salon de la democracia de la municipali"
+        },
+        "fecha_limite_presentacion": {
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
+          "texto": "2026-12-23t08:00:00-03:00"
+        },
+        "modalidad_presentacion": {
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
+          "texto": "FEDERACION\n\n                                        MUNICIPALIDAD DE FEDERACIÓN\n                                            Licitación Pública Nº 13/2026.\n                         (Segundo Llamado – Con Abreviación De Plazos Por Urgencia)\n Llámase a Licitación Pública N.º 13/2026 (Segundo Llamado con abreviación de plazos por razones de urgencia),\nautorizada mediante Decreto N.º 1044/26 del Departamento Ejecutivo Municipal, con el objeto de adjudicar la\nconcesión de uso y explotación comercial de `PARADOR BAHIA CASINO` ubicado en el sector denominado\nBahía Casino de la ciudad de Federación, Entre Ríos, conforme al Pliego de Bases y Condiciones Generales y\nParticulares.\n OBJETO: Concesión de uso y explotación comercial de PARADOR BAHI CASINO – Sector Bahía Casino,\nFederación, Entre Ríos.\n VALOR DEL PLIEGO: Pesos Quince Mil ($ 15.000,00).\n CONSULTA Y VENTA DE PLIEGOS: En Tesorería Municipal, sita en calle Las Hortensias y Av. San Martín de la\nciudad de Federación, en días hábiles administrativos en el horario de 08:00 a 12:00 hs.\n RECEPCIÓN DE OFERTAS: En sobre cerrado en Mesa de Entradas de la Municipalidad de Federación, hasta el\ndía 23 de diciembre de 2026 a las 08:00 hs.\n APERTURA DE SOBRES: El día 23 de diciembre de 2026 a las 10:00 hs., en Salón de La Democracia de la\nMunicipalidad de Federación.\n Federación, Entre Ríos, 15 de diciembre de 2026.- MUNICIPALIDAD DE FEDERACIÓN.-"
+        },
+        "numero_procedimiento": {
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
+          "texto": "licitacion publica 13/2026"
+        },
+        "tipo_procedimiento": {
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
+          "texto": "licitacion publica 13/2026"
+        }
+      },
+      "fecha_apertura": "2026-12-23",
+      "fecha_apertura_texto": null,
+      "fecha_limite_presentacion": "2026-12-23",
+      "fecha_limite_presentacion_texto": "2026-12-23T08:00:00-03:00",
+      "fecha_publicacion": null,
+      "fuente": "https://www.entrerios.gov.ar/boletin/",
+      "hora_apertura": "10:00",
+      "hora_limite_presentacion": "08:00",
+      "localidad": "Federación",
+      "modalidad_presentacion": [
+        "PRESENCIAL"
+      ],
+      "numero_oficial_sin_interpretar": "13/2026",
+      "numero_procedimiento": "13/2026",
+      "objeto": "FEDERACION\n\n                                        MUNICIPALIDAD DE FEDERACIÓN\n                                            Licitación Pública Nº 13/2026.\n                         (Segundo Llamado – Con Abreviación De Plazos Por Urgencia)\n Llámase a Licitación Pública N.º 13/2026 (Segundo Llamado con abreviación de plazos por razones de urgencia),\nautorizada mediante Decreto N.º 1044/26 del Departamento Ejecutivo Municipal, con el objeto de adjudicar la\nconcesión de uso y explotación comercial de `PARADOR BAHIA CASINO` ubicado en el sector denominado\nBahía Casino de la ciudad de Federación, Entre Ríos, conforme al Pliego de Bases y Condiciones Generales y\nParticulares.\n OBJETO: Concesión de uso y explotación comercial de PARADOR BAHI CASINO – Sector Bahía Casino,\nFederación, Entre Ríos.\n VALOR DEL PLIEGO: Pesos Quince Mil ($ 15.000,00).\n CONSULTA Y VENTA DE PLIEGOS: En Tesorería Municipal, sita en calle Las Hortensias y Av. San Martín de la\nciudad de Federación, en días hábiles administrativos en el horario de 08:00 a 12:00 hs.\n RECEPCIÓN DE OFERTAS: En sobre cerrado en Mesa de Entradas de la Municipalidad de Federación, hasta el\ndía 23 de diciembre de 2026 a las 08:00 hs.\n APERTURA DE SOBRES: El día 23 de diciembre de 2026 a las 10:00 hs., en Salón de La Democracia de la\nMunicipalidad de Federación.\n Federación, Entre Ríos, 15 de diciembre de 2026.- MUNICIPALIDAD DE FEDERACIÓN.-",
+      "organismo": "Municipalidad de Federación",
+      "pago_evidencias": [],
+      "presupuesto": null,
+      "procedimiento": "licitacion publica 13/2026",
+      "provincia": "Entre Ríos",
+      "registro_estructurado": true,
+      "requiere_revalidacion": false,
+      "situacion_publicada": null,
+      "tipo_procedimiento": "licitacion publica",
+      "titulo": "licitacion publica 13/2026 FEDERACION\n\n                                        MUNICIPALIDAD DE FEDERACIÓN\n                                            Licitación Pública Nº 13/2026.\n                         (Segundo Llamado – Con Abreviación De Plazos Por Urgencia)\n Llámase a Licitación Pública N.º 13/2026 (Segundo Llamado con abreviación de plazos por razones de urgencia),\nautorizada mediante Decreto N.º 1044/26 del Departamento Ejecutivo Municipal, con el objeto de adjudicar la\nconcesión de uso y explotación comercial de `PARADOR BAHIA CASINO` ubicado en el sector denominado\nBahía Casino de la ciudad de Federación, Entre Ríos, conforme al Pliego de Bases y Condiciones Generales y\nParticulares.\n OBJETO: Concesión de uso y explotación comercial de PARADOR BAHI CASINO – Sector Bahía Casino,\nFederación, Entre Ríos.\n VALOR DEL PLIEGO: Pesos Quince Mil ($ 15.000,00).\n CONSULTA Y VENTA DE PLIEGOS: En Tesorería Municipal, sita en calle Las Hortensias y Av. San Martín de la\nciudad de Federación, en días hábiles administrativos en el horario de 08:00 a 12:00 hs.\n RECEPCIÓN DE OFERTAS: En sobre cerrado en Mesa de Entradas de la Municipalidad de Federación, hasta el\ndía 23 de diciembre de 2026 a las 08:00 hs.\n APERTURA DE SOBRES: El día 23 de diciembre de 2026 a las 10:00 hs., en Salón de La Democracia de la\nMunicipalidad de Federación.\n Federación, Entre Ríos, 15 de diciembre de 2026.- MUNICIPALIDAD DE FEDERACIÓN.-",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
+      "pago": {
+        "estado": "PENDIENTE",
+        "clasificacion": "NO_INFORMADO",
+        "etiqueta": "Pendiente de verificar",
+        "plazos_dias": [],
+        "hitos_inicio": [],
+        "documento_respaldo": null,
+        "documentos_respaldo": [],
+        "evidencias": [],
+        "prioritario": false,
+        "motivo": "SIN_CLAUSULA_COMPROBADA"
+      },
+      "condiciones_pago": "Pendiente de verificar",
+      "enlace_condiciones_pago": null,
+      "pago_prioritario": false,
+      "desierta": false,
+      "fracasada": false,
+      "segundo_llamado": true,
+      "reapertura": false,
+      "llamado_especial": true,
+      "procedimiento_canonico": "licitacion publica 13/2026",
+      "convocatoria": "2",
+      "clasificacion_registro": "PROCEDIMIENTO",
+      "fecha_hora_apertura": "2026-12-23T10:00:00-03:00",
+      "vigencia": "ABIERTA",
+      "fecha_hora_limite_presentacion": "2026-12-23T08:00:00-03:00",
+      "fecha_referencia_vencimiento": "2026-12-23",
+      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
+      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
+      "antiguedad_publicacion": "DESCONOCIDA",
+      "estimacion_comercial": null,
+      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
+      "campos_desconocidos": [
+        "presupuesto",
+        "fecha_publicacion",
+        "enlace_pliego"
+      ],
+      "id": "f15fcde5ca99bcc2677281ad2e7be225b31dd41788cec9998bc88189d176fd17",
+      "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "observada_esta_corrida": true,
+      "ids_historial": [
+        "f15fcde5ca99bcc2677281ad2e7be225b31dd41788cec9998bc88189d176fd17"
+      ],
+      "variantes_historial": [
+        {
+          "id": "f15fcde5ca99bcc2677281ad2e7be225b31dd41788cec9998bc88189d176fd17",
+          "numero_procedimiento": "13/2026",
+          "objeto": "FEDERACION\n\n                                        MUNICIPALIDAD DE FEDERACIÓN\n                                            Licitación Pública Nº 13/2026.\n                         (Segundo Llamado – Con Abreviación De Plazos Por Urgencia)\n Llámase a Licitación Pública N.º 13/2026 (Segundo Llamado con abreviación de plazos por razones de urgencia),\nautorizada mediante Decreto N.º 1044/26 del Departamento Ejecutivo Municipal, con el objeto de adjudicar la\nconcesión de uso y explotación comercial de `PARADOR BAHIA CASINO` ubicado en el sector denominado\nBahía Casino de la ciudad de Federación, Entre Ríos, conforme al Pliego de Bases y Condiciones Generales y\nParticulares.\n OBJETO: Concesión de uso y explotación comercial de PARADOR BAHI CASINO – Sector Bahía Casino,\nFederación, Entre Ríos.\n VALOR DEL PLIEGO: Pesos Quince Mil ($ 15.000,00).\n CONSULTA Y VENTA DE PLIEGOS: En Tesorería Municipal, sita en calle Las Hortensias y Av. San Martín de la\nciudad de Federación, en días hábiles administrativos en el horario de 08:00 a 12:00 hs.\n RECEPCIÓN DE OFERTAS: En sobre cerrado en Mesa de Entradas de la Municipalidad de Federación, hasta el\ndía 23 de diciembre de 2026 a las 08:00 hs.\n APERTURA DE SOBRES: El día 23 de diciembre de 2026 a las 10:00 hs., en Salón de La Democracia de la\nMunicipalidad de Federación.\n Federación, Entre Ríos, 15 de diciembre de 2026.- MUNICIPALIDAD DE FEDERACIÓN.-",
+          "fecha_apertura": "2026-12-23",
+          "fecha_limite_presentacion": "2026-12-23",
+          "evento_publicado": "segundo llamado",
+          "numero_convocatoria": null,
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
+          "documentos": [
+            {
+              "titulo": "Boletín complementario",
+              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf"
+            }
+          ]
+        }
+      ],
+      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
+      "estado_comercial": "VIGENTE_VERIFICADA",
+      "presentacion_verificada": true,
+      "motivo_comercial": "Plazo de presentación explícito y no vencido",
+      "limite_presentacion_comprobado": "2026-12-23T08:00:00-03:00"
     },
     {
       "detalle_completo": true,
@@ -252,6 +508,14 @@
         {
           "titulo": "Enmienda N° 2.",
           "url": "https://sunchales.gob.ar/wp-content/uploads/2026/12/Enmienda-N%C2%B0-2.pdf"
+        },
+        {
+          "titulo": "Enmienda N° 3.",
+          "url": "https://sunchales.gob.ar/wp-content/uploads/2026/12/Enmienda-N%C2%B0-3.pdf"
+        },
+        {
+          "titulo": "Aclaración sin consulta.",
+          "url": "https://sunchales.gob.ar/wp-content/uploads/2026/12/Aclaracion-Sin-Consulta.pdf"
         }
       ],
       "enlace_pliego": "https://sunchales.gob.ar/wp-content/uploads/2026/11/Pliego-de-Especificaciones-tecnicas-particulares_REHABILITACION-DEL-PREDIO-FERROVIARIO-DE-LA-CIUDAD.pdf",
@@ -267,7 +531,7 @@
           "texto": "el dia lunes 21 de diciembre de 2026, a las 10:30 hs., en la mesa de entradas de la sede a"
         },
         "modalidad_presentacion": {
-          "texto": "Licitación Pública N° 04/2026 DECRETO N° 3666/2026 Objeto : Ejecución de la obra “REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD – MUNICIPALIDAD DE SUNCHALES – DEPARTAMENTO CASTELLANOS”; en un todo conforme con el Pliego de Bases y Condiciones, el Pliego de Especificaciones Técnicas Generales, el Pliego de Especificaciones Técnicas Particulares y los Planos Anexos.- Presupuesto Oficial : $806.500.000,00 (pesos ochocientos seis millones quinientos mil) finales, IVA incluido, a valor histórico de junio del año 2025.- Plazo recepción de ofertas : hasta el día lunes 21 de diciembre de 2026, a las 10:30 hs., en la Mesa de Entradas de la sede administrativa de la Municipalidad de Sunchales, Avda. Belgrano N° 103.- Fecha de apertura de ofertas : lunes 21 de diciembre de 2026, a las 11:00 hs., en la sede administrativa de la Municipalidad de Sunchales, Avda. Belgrano N° 103.- Valor del Pliego : 300.000,00.- Consultas : en la Subsecretaría de Obras y Servicios Públicos de la Municipalidad de Sunchales: gestion@sunchales.gov.ar, en Avda. Belgrano N° 103, Sunchales, hasta el 21/12/26 a las 09:00 hs.- Sunchales, 02 de Octubre de 2026. Decreto N° 3666-2026 Pliego de Especificaciones técnicas particulares_REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD Pliego de Especificaciones técnicas generales_REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD Pliego de Bases y Condiciones_REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD Enmienda N° 1 . Enmienda N° 2. 01_BR_ARQ_RE_PL_PLANTA EXISTENTE 02_BR_ARQ_RE_PL_PLANTA GENERAL 03_BR_ARQ_RE_PL_PLAZA SECA 04_BR_ARQ_RE_AX_PLAZA SECA 05_BR_ARQ_RE_PL_DEMOLICION 06_BR_ARQ_RE_PL_DEMOLICION 07_BR_ARQ_RE_PL_MOV.DE SUELOS 08_BR_ARQ_RE_PL_ENTUBADO 09_BR_ARQ_RE_PL_BICISENDA 10_BR_ARQ_RE_DET_BICISENDA 11_BR_ARQ_RE_AX_BICISENDA 12_BR_ARQ_RE_PL_GALPON NORTE 13_BR_ARQ_RE_CO_GALPON NORTE 14_BR_ARQ_RE_VI_GALPON NORTE 15_BR_ARQ_RE_VI_GALPON NORTE 16_BR_ARQ_RE_PL_GALPON SUR 17_BR_EQ_RE_PL_EQUIPAMIENTO URBANO GENERAL 18_BR_EQ_RE_PL_EQUIPAMIENTO URBANO SECTOR 19_BR_EQ_RE_PL_LETRAS CORPOREAS 20_BR_IE_RE_PL_ELECTRICA GENERAL 21_BR_IE_RE_PL_ELECTRICA LUMINARIAS 22_BR_IE_RE_PL_ELECTRICA SECTOR PLAZA SECA 23_BR_IS_RE_PL_SANITARIAS SECTOR PLAZA SECA REHABILITACIÓN DEL PREDIO FERROVIARIO-PLANILLA VACIA",
+          "texto": "Licitación Pública N° 04/2026 DECRETO N° 3666/2026 Objeto : Ejecución de la obra “REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD – MUNICIPALIDAD DE SUNCHALES – DEPARTAMENTO CASTELLANOS”; en un todo conforme con el Pliego de Bases y Condiciones, el Pliego de Especificaciones Técnicas Generales, el Pliego de Especificaciones Técnicas Particulares y los Planos Anexos.- Presupuesto Oficial : $806.500.000,00 (pesos ochocientos seis millones quinientos mil) finales, IVA incluido, a valor histórico de junio del año 2025.- Plazo recepción de ofertas : hasta el día lunes 21 de diciembre de 2026, a las 10:30 hs., en la Mesa de Entradas de la sede administrativa de la Municipalidad de Sunchales, Avda. Belgrano N° 103.- Fecha de apertura de ofertas : lunes 21 de diciembre de 2026, a las 11:00 hs., en la sede administrativa de la Municipalidad de Sunchales, Avda. Belgrano N° 103.- Valor del Pliego : 300.000,00.- Consultas : en la Subsecretaría de Obras y Servicios Públicos de la Municipalidad de Sunchales: gestion@sunchales.gov.ar, en Avda. Belgrano N° 103, Sunchales, hasta el 21/12/26 a las 09:00 hs.- Sunchales, 02 de Octubre de 2026. Decreto N° 3666-2026 Pliego de Especificaciones técnicas particulares_REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD Pliego de Especificaciones técnicas generales_REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD Pliego de Bases y Condiciones_REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD Enmienda N° 1 . Enmienda N° 2. Enmienda N° 3. Aclaración sin consulta. 01_BR_ARQ_RE_PL_PLANTA EXISTENTE 02_BR_ARQ_RE_PL_PLANTA GENERAL 03_BR_ARQ_RE_PL_PLAZA SECA 04_BR_ARQ_RE_AX_PLAZA SECA 05_BR_ARQ_RE_PL_DEMOLICION 06_BR_ARQ_RE_PL_DEMOLICION 07_BR_ARQ_RE_PL_MOV.DE SUELOS 08_BR_ARQ_RE_PL_ENTUBADO 09_BR_ARQ_RE_PL_BICISENDA 10_BR_ARQ_RE_DET_BICISENDA 11_BR_ARQ_RE_AX_BICISENDA 12_BR_ARQ_RE_PL_GALPON NORTE 13_BR_ARQ_RE_CO_GALPON NORTE 14_BR_ARQ_RE_VI_GALPON NORTE 15_BR_ARQ_RE_VI_GALPON NORTE 16_BR_ARQ_RE_PL_GALPON SUR 17_BR_EQ_RE_PL_EQUIPAMIENTO URBANO GENERAL 18_BR_EQ_RE_PL_EQUIPAMIENTO URBANO SECTOR 19_BR_EQ_RE_PL_LETRAS CORPOREAS 20_BR_IE_RE_PL_ELECTRICA GENERAL 21_BR_IE_RE_PL_ELECTRICA LUMINARIAS 22_BR_IE_RE_PL_ELECTRICA SECTOR PLAZA SECA 23_BR_IS_RE_PL_SANITARIAS SECTOR PLAZA SECA REHABILITACIÓN DEL PREDIO FERROVIARIO-PLANILLA VACIA",
           "url": "https://sunchales.gob.ar/gestion/sunchales-impulsa/municipio-transparente/licitaciones-y-contrataciones/"
         },
         "numero_procedimiento": {
@@ -313,7 +577,7 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "Licitación Pública N° 04/2026 DECRETO N° 3666/2026 Objeto : Ejecución de la obra “REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD – MUNICIPALIDAD DE SUNCHALES – DEPARTAMENTO CASTELLANOS”; en un todo conforme con el Pliego de Bases y Condiciones, el Pliego de Especificaciones Técnicas Generales, el Pliego de Especificaciones Técnicas Particulares y los Planos Anexos.- Presupuesto Oficial : $806.500.000,00 (pesos ochocientos seis millones quinientos mil) finales, IVA incluido, a valor histórico de junio del año 2025.- Plazo recepción de ofertas : hasta el día lunes 21 de diciembre de 2026, a las 10:30 hs., en la Mesa de Entradas de la sede administrativa de la Municipalidad de Sunchales, Avda. Belgrano N° 103.- Fecha de apertura de ofertas : lunes 21 de diciembre de 2026, a las 11:00 hs., en la sede administrativa de la Municipalidad de Sunchales, Avda. Belgrano N° 103.- Valor del Pliego : 300.000,00.- Consultas : en la Subsecretaría de Obras y Servicios Públicos de la Municipalidad de Sunchales: gestion@sunchales.gov.ar, en Avda. Belgrano N° 103, Sunchales, hasta el 21/12/26 a las 09:00 hs.- Sunchales, 02 de Octubre de 2026. Decreto N° 3666-2026 Pliego de Especificaciones técnicas particulares_REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD Pliego de Especificaciones técnicas generales_REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD Pliego de Bases y Condiciones_REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD Enmienda N° 1 . Enmienda N° 2. 01_BR_ARQ_RE_PL_PLANTA EXISTENTE 02_BR_ARQ_RE_PL_PLANTA GENERAL 03_BR_ARQ_RE_PL_PLAZA SECA 04_BR_ARQ_RE_AX_PLAZA SECA 05_BR_ARQ_RE_PL_DEMOLICION 06_BR_ARQ_RE_PL_DEMOLICION 07_BR_ARQ_RE_PL_MOV.DE SUELOS 08_BR_ARQ_RE_PL_ENTUBADO 09_BR_ARQ_RE_PL_BICISENDA 10_BR_ARQ_RE_DET_BICISENDA 11_BR_ARQ_RE_AX_BICISENDA 12_BR_ARQ_RE_PL_GALPON NORTE 13_BR_ARQ_RE_CO_GALPON NORTE 14_BR_ARQ_RE_VI_GALPON NORTE 15_BR_ARQ_RE_VI_GALPON NORTE 16_BR_ARQ_RE_PL_GALPON SUR 17_BR_EQ_RE_PL_EQUIPAMIENTO URBANO GENERAL 18_BR_EQ_RE_PL_EQUIPAMIENTO URBANO SECTOR 19_BR_EQ_RE_PL_LETRAS CORPOREAS 20_BR_IE_RE_PL_ELECTRICA GENERAL 21_BR_IE_RE_PL_ELECTRICA LUMINARIAS 22_BR_IE_RE_PL_ELECTRICA SECTOR PLAZA SECA 23_BR_IS_RE_PL_SANITARIAS SECTOR PLAZA SECA REHABILITACIÓN DEL PREDIO FERROVIARIO-PLANILLA VACIA",
+      "titulo": "Licitación Pública N° 04/2026 DECRETO N° 3666/2026 Objeto : Ejecución de la obra “REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD – MUNICIPALIDAD DE SUNCHALES – DEPARTAMENTO CASTELLANOS”; en un todo conforme con el Pliego de Bases y Condiciones, el Pliego de Especificaciones Técnicas Generales, el Pliego de Especificaciones Técnicas Particulares y los Planos Anexos.- Presupuesto Oficial : $806.500.000,00 (pesos ochocientos seis millones quinientos mil) finales, IVA incluido, a valor histórico de junio del año 2025.- Plazo recepción de ofertas : hasta el día lunes 21 de diciembre de 2026, a las 10:30 hs., en la Mesa de Entradas de la sede administrativa de la Municipalidad de Sunchales, Avda. Belgrano N° 103.- Fecha de apertura de ofertas : lunes 21 de diciembre de 2026, a las 11:00 hs., en la sede administrativa de la Municipalidad de Sunchales, Avda. Belgrano N° 103.- Valor del Pliego : 300.000,00.- Consultas : en la Subsecretaría de Obras y Servicios Públicos de la Municipalidad de Sunchales: gestion@sunchales.gov.ar, en Avda. Belgrano N° 103, Sunchales, hasta el 21/12/26 a las 09:00 hs.- Sunchales, 02 de Octubre de 2026. Decreto N° 3666-2026 Pliego de Especificaciones técnicas particulares_REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD Pliego de Especificaciones técnicas generales_REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD Pliego de Bases y Condiciones_REHABILITACIÓN DEL PREDIO FERROVIARIO DE LA CIUDAD Enmienda N° 1 . Enmienda N° 2. Enmienda N° 3. Aclaración sin consulta. 01_BR_ARQ_RE_PL_PLANTA EXISTENTE 02_BR_ARQ_RE_PL_PLANTA GENERAL 03_BR_ARQ_RE_PL_PLAZA SECA 04_BR_ARQ_RE_AX_PLAZA SECA 05_BR_ARQ_RE_PL_DEMOLICION 06_BR_ARQ_RE_PL_DEMOLICION 07_BR_ARQ_RE_PL_MOV.DE SUELOS 08_BR_ARQ_RE_PL_ENTUBADO 09_BR_ARQ_RE_PL_BICISENDA 10_BR_ARQ_RE_DET_BICISENDA 11_BR_ARQ_RE_AX_BICISENDA 12_BR_ARQ_RE_PL_GALPON NORTE 13_BR_ARQ_RE_CO_GALPON NORTE 14_BR_ARQ_RE_VI_GALPON NORTE 15_BR_ARQ_RE_VI_GALPON NORTE 16_BR_ARQ_RE_PL_GALPON SUR 17_BR_EQ_RE_PL_EQUIPAMIENTO URBANO GENERAL 18_BR_EQ_RE_PL_EQUIPAMIENTO URBANO SECTOR 19_BR_EQ_RE_PL_LETRAS CORPOREAS 20_BR_IE_RE_PL_ELECTRICA GENERAL 21_BR_IE_RE_PL_ELECTRICA LUMINARIAS 22_BR_IE_RE_PL_ELECTRICA SECTOR PLAZA SECA 23_BR_IS_RE_PL_SANITARIAS SECTOR PLAZA SECA REHABILITACIÓN DEL PREDIO FERROVIARIO-PLANILLA VACIA",
       "url": "https://sunchales.gob.ar/wp-content/uploads/2026/11/Decreto-N%C2%B0-3666-2026.pdf",
       "urls_publicacion": [
         "https://sunchales.gob.ar/gestion/sunchales-impulsa/municipio-transparente/licitaciones-y-contrataciones/",
@@ -356,7 +620,7 @@
       ],
       "id": "34d565f0222b37d67653f09c8db30b5945b36b2027ec19a665bd9d9bc76acfba",
       "primera_deteccion": "2026-11-24T18:10:31.411068-03:00",
-      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
+      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "34d565f0222b37d67653f09c8db30b5945b36b2027ec19a665bd9d9bc76acfba"
@@ -491,6 +755,14 @@
             {
               "titulo": "Enmienda N° 2.",
               "url": "https://sunchales.gob.ar/wp-content/uploads/2026/12/Enmienda-N%C2%B0-2.pdf"
+            },
+            {
+              "titulo": "Enmienda N° 3.",
+              "url": "https://sunchales.gob.ar/wp-content/uploads/2026/12/Enmienda-N%C2%B0-3.pdf"
+            },
+            {
+              "titulo": "Aclaración sin consulta.",
+              "url": "https://sunchales.gob.ar/wp-content/uploads/2026/12/Aclaracion-Sin-Consulta.pdf"
             }
           ]
         }
@@ -549,7 +821,7 @@
       "localidad": "Rosario",
       "modalidad_presentacion": [],
       "numero_procedimiento": "6/2026",
-      "objeto": "1 diciembre, 2026 Obra Pública Plaza de la Memoria – Facultad de Psicología – Área CUR. La Universidad Nacional de Rosario convoca a participar de la Licitación Pública N.º 6/2026, destinada a la ejecución de la obra “Plaza de la Memoria – Facultad de Psicología – Área CUR.”, en el marco de las acciones orientadas al fortalecimiento de la infraestructura universitaria y a la mejora de las condiciones de estudio y permanencia de la comunidad estudiantil. A continuación, se detallan las condiciones y especificaciones del llamado, así como los plazos, requisitos y procedimientos para la presentación de ofertas: PRESUPUESTO OFICIAL: $ 351.683.231,71 GARANTIA DE OFERTA: $ 3.516.832,32 PRINCIPALES REQUISITOS CALIFICATORIOS: Capacidad Requerida en el Registro de Constructores y Firmas Consultoras de Obras Consultoras: $ 527.524.847,57 PRESENTACIÓN DE OFERTAS: 15/01/2027 11 hs. Oficina 248 Maipú 1065 Rosario, Santa Fe. En el sobre deberá figurar número de expediente, tipo y numero de contratación, así como también fecha y horario de apertura. Las mismas serán recibidas hasta la hora fijada para la apertura. El oferente deberá remitir la póliza original de mantenimiento de oferta en formato digital, con firma certificada, dentro de las dos (2) horas contadas desde la presentación de ofertas, conforme lo dispuesto en el artículo 6°. FECHA APERTURA: 15/01/2027 – 11hs. ACTO DE APERTURA: Maipú 1065 – Rosario, Santa Fe. RETIRO DE PLIEGO: https://compras.unr.edu.ar/aplicacion.php?ah=st6b0ef58f21c040.56359701&ai=diaguita%7C%7C110000003&v=19322 Cualquier persona podrá tomar vista del la documentación en el Portal de Publicaciones de la UNR (https://compras.unr.edu.ar/). En oportunidad de descargar los pliegos en el mencionado portal, será obligación y responsabilidad pura del interesado, notificar a la Dirección de Contrataciones, vía mail obrapublica-dgc@unr.edu.ar, su nombre o razón social y dirección de correo electrónico en los que serán validas las comunicaciones que deban cursarse hasta el día de apertura de las ofertas. No será requisito para presentar ofertas, ni para la admisibilidad de las mismas, ni para contratar, haber recibido invitación directa a participar del procedimiento. No obstante, quienes los hubiesen retirado, descargado, comprado u obtenido de cualquier otro medio, no podrán alegar desconocimiento de las actuaciones que se hubieran producido hasta el día de la apertura de ofertas, quedando bajo su responsabilidad llevar adelante las gestiones necesarias para tomar conocimiento de aquellas. CONSULTAS SOBRE PLIEGO: obrapublica-dgc@unr.edu.ar / Teléfono: 4201200 interno 9248, en el horario de 9 a 15.00 horas de Lunes a Viernes. Solicitamos que cualquier consulta realizada sobre la presente en el asunto del mail se detalle número de expediente, tipo y número de contratación. La presentación de la oferta significará de parte del oferente el pleno conocimiento y aceptación de las normas y cláusulas que rijan el procedimiento de selección al que se presente, por lo que no será necesaria la presentación de pliegos firmados junto con la oferta económica. VISITA DE OBRA: Primera visita: 15/12/2026, a las 08:30 hs. Segunda visita: 22/12/2026, a las 08:30 hs. Lugar de encuentro: ingreso Facultad de Psicología. Riobamba 250 bis. Personal a cargo de la UNR: Arq. Maximiliano Sala. Pueden solicitar teléfono de contacto vía correo electrónico a la Dirección de Contrataciones. Los interesados deberán concurrir a, por lo menos, una de las visitas programadas, oportunidad en la cual se les extenderá el correspondiente Certificado de Visita de Obra, que deberá integrar la documentación de la oferta, conforme a lo establecido en el artículo 7° del presente pliego. Atento a la programación de las actividades de la Universidad Nacional de Rosario durante el período de receso de verano, las fechas y horarios establecidos para las visitas de obra tendrán carácter improrrogable, no previéndose la realización de visitas adicionales, salvo circunstancias excepcionales debidamente justificadas por la Universidad. Compartir Contenido Share this content Opens in a new window Opens in a new window Opens in a new window Opens in a new window",
+      "objeto": "1 diciembre, 2026 Obra Pública Plaza de la Memoria – Facultad de Psicología – Área CUR. La Universidad Nacional de Rosario convoca a participar de la Licitación Pública N.º 6/2026, destinada a la ejecución de la obra “Plaza de la Memoria – Facultad de Psicología – Área CUR.”, en el marco de las acciones orientadas al fortalecimiento de la infraestructura universitaria y a la mejora de las condiciones de estudio y permanencia de la comunidad estudiantil. A continuación, se detallan las condiciones y especificaciones del llamado, así como los plazos, requisitos y procedimientos para la presentación de ofertas: PRESUPUESTO OFICIAL: $ 351.683.231,71 GARANTIA DE OFERTA: $ 3.516.832,32 PRINCIPALES REQUISITOS CALIFICATORIOS: Capacidad Requerida en el Registro de Constructores y Firmas Consultoras de Obras Consultoras: $ 527.524.847,57 PRESENTACIÓN DE OFERTAS: 15/01/2027 11 hs. Oficina 248 Maipú 1065 Rosario, Santa Fe. En el sobre deberá figurar número de expediente, tipo y numero de contratación, así como también fecha y horario de apertura. Las mismas serán recibidas hasta la hora fijada para la apertura. El oferente deberá remitir la póliza original de mantenimiento de oferta en formato digital, con firma certificada, dentro de las dos (2) horas contadas desde la presentación de ofertas, conforme lo dispuesto en el artículo 6°. FECHA APERTURA: 15/01/2027 – 11hs. ACTO DE APERTURA: Maipú 1065 – Rosario, Santa Fe. RETIRO DE PLIEGO: https://compras.unr.edu.ar/aplicacion.php?ah=st6b0ef58f21c040.56359701&ai=diaguita%7C%7C110000003&v=19322 Cualquier persona podrá tomar vista del la documentación en el Portal de Publicaciones de la UNR (https://compras.unr.edu.ar/). En oportunidad de descargar los pliegos en el mencionado portal, será obligación y responsabilidad pura del interesado, notificar a la Dirección de Contrataciones, vía mail obrapublica-dgc@unr.edu.ar, su nombre o razón social y dirección de correo electrónico en los que serán validas las comunicaciones que deban cursarse hasta el día de apertura de las ofertas. No será requisito para presentar ofertas, ni para la admisibilidad de las mismas, ni para contratar, haber recibido invitación directa a participar del procedimiento. No obstante, quienes los hubiesen retirado, descargado, comprado u obtenido de cualquier otro medio, no podrán alegar desconocimiento de las actuaciones que se hubieran producido hasta el día de la apertura de ofertas, quedando bajo su responsabilidad llevar adelante las gestiones necesarias para tomar conocimiento de aquellas. CONSULTAS SOBRE PLIEGO: obrapublica-dgc@unr.edu.ar / Teléfono: 4201200 interno 9248, en el horario de 9 a 15.00 horas de Lunes a Viernes. Solicitamos que cualquier consulta realizada sobre la presente en el asunto del mail se detalle número de expediente, tipo y número de contratación. La presentación de la oferta significará de parte del oferente el pleno conocimiento y aceptación de las normas y cláusulas que rijan el procedimiento de selección al que se presente, por lo que no será necesaria la presentación de pliegos firmados junto con la oferta económica. VISITA DE OBRA: Primera visita: 15/12/2026, a las 08:30 hs. Segunda visita: 22/12/2026, a las 08:30 hs. Lugar de encuentro: ingreso Facultad de Psicología. Riobamba 250 bis. Personal a cargo de la UNR: Arq. Maximiliano Sala. Pueden solicitar teléfono de contacto vía correo electrónico a la Dirección de Contrataciones. Los interesados deberán concurrir a, por lo menos, una de las visitas programadas, oportunidad en la cual se les extenderá el correspondiente Certificado de Visita de Obra, que deberá integrar la documentación de la oferta, conforme a lo establecido en el artículo 7° del presente pliego. Atento a la programación de las actividades de la Universidad Nacional de Rosario durante el período de receso de verano, las fechas y horarios establecidos para las visitas de obra tendrán carácter improrrogable, no previéndose la realización de visitas adicionales, salvo circunstancias excepcionales debidamente justificadas por la Universidad. Compartir Contenido Share on X (Opens in a new window) Share on Facebook (Opens in a new window) Share on LinkedIn (Opens in a new window) Share on WhatsApp (Opens in a new window)",
       "organismo": "Universidad Nacional de Rosario",
       "pago_evidencias": [],
       "presupuesto": {
@@ -563,7 +835,7 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "1 diciembre, 2026 Obra Pública Plaza de la Memoria – Facultad de Psicología – Área CUR. La Universidad Nacional de Rosario convoca a participar de la Licitación Pública N.º 6/2026, destinada a la ejecución de la obra “Plaza de la Memoria – Facultad de Psicología – Área CUR.”, en el marco de las acciones orientadas al fortalecimiento de la infraestructura universitaria y a la mejora de las condiciones de estudio y permanencia de la comunidad estudiantil. A continuación, se detallan las condiciones y especificaciones del llamado, así como los plazos, requisitos y procedimientos para la presentación de ofertas: PRESUPUESTO OFICIAL: $ 351.683.231,71 GARANTIA DE OFERTA: $ 3.516.832,32 PRINCIPALES REQUISITOS CALIFICATORIOS: Capacidad Requerida en el Registro de Constructores y Firmas Consultoras de Obras Consultoras: $ 527.524.847,57 PRESENTACIÓN DE OFERTAS: 15/01/2027 11 hs. Oficina 248 Maipú 1065 Rosario, Santa Fe. En el sobre deberá figurar número de expediente, tipo y numero de contratación, así como también fecha y horario de apertura. Las mismas serán recibidas hasta la hora fijada para la apertura. El oferente deberá remitir la póliza original de mantenimiento de oferta en formato digital, con firma certificada, dentro de las dos (2) horas contadas desde la presentación de ofertas, conforme lo dispuesto en el artículo 6°. FECHA APERTURA: 15/01/2027 – 11hs. ACTO DE APERTURA: Maipú 1065 – Rosario, Santa Fe. RETIRO DE PLIEGO: https://compras.unr.edu.ar/aplicacion.php?ah=st6b0ef58f21c040.56359701&ai=diaguita%7C%7C110000003&v=19322 Cualquier persona podrá tomar vista del la documentación en el Portal de Publicaciones de la UNR (https://compras.unr.edu.ar/). En oportunidad de descargar los pliegos en el mencionado portal, será obligación y responsabilidad pura del interesado, notificar a la Dirección de Contrataciones, vía mail obrapublica-dgc@unr.edu.ar, su nombre o razón social y dirección de correo electrónico en los que serán validas las comunicaciones que deban cursarse hasta el día de apertura de las ofertas. No será requisito para presentar ofertas, ni para la admisibilidad de las mismas, ni para contratar, haber recibido invitación directa a participar del procedimiento. No obstante, quienes los hubiesen retirado, descargado, comprado u obtenido de cualquier otro medio, no podrán alegar desconocimiento de las actuaciones que se hubieran producido hasta el día de la apertura de ofertas, quedando bajo su responsabilidad llevar adelante las gestiones necesarias para tomar conocimiento de aquellas. CONSULTAS SOBRE PLIEGO: obrapublica-dgc@unr.edu.ar / Teléfono: 4201200 interno 9248, en el horario de 9 a 15.00 horas de Lunes a Viernes. Solicitamos que cualquier consulta realizada sobre la presente en el asunto del mail se detalle número de expediente, tipo y número de contratación. La presentación de la oferta significará de parte del oferente el pleno conocimiento y aceptación de las normas y cláusulas que rijan el procedimiento de selección al que se presente, por lo que no será necesaria la presentación de pliegos firmados junto con la oferta económica. VISITA DE OBRA: Primera visita: 15/12/2026, a las 08:30 hs. Segunda visita: 22/12/2026, a las 08:30 hs. Lugar de encuentro: ingreso Facultad de Psicología. Riobamba 250 bis. Personal a cargo de la UNR: Arq. Maximiliano Sala. Pueden solicitar teléfono de contacto vía correo electrónico a la Dirección de Contrataciones. Los interesados deberán concurrir a, por lo menos, una de las visitas programadas, oportunidad en la cual se les extenderá el correspondiente Certificado de Visita de Obra, que deberá integrar la documentación de la oferta, conforme a lo establecido en el artículo 7° del presente pliego. Atento a la programación de las actividades de la Universidad Nacional de Rosario durante el período de receso de verano, las fechas y horarios establecidos para las visitas de obra tendrán carácter improrrogable, no previéndose la realización de visitas adicionales, salvo circunstancias excepcionales debidamente justificadas por la Universidad. Compartir Contenido Share this content Opens in a new window Opens in a new window Opens in a new window Opens in a new window",
+      "titulo": "1 diciembre, 2026 Obra Pública Plaza de la Memoria – Facultad de Psicología – Área CUR. La Universidad Nacional de Rosario convoca a participar de la Licitación Pública N.º 6/2026, destinada a la ejecución de la obra “Plaza de la Memoria – Facultad de Psicología – Área CUR.”, en el marco de las acciones orientadas al fortalecimiento de la infraestructura universitaria y a la mejora de las condiciones de estudio y permanencia de la comunidad estudiantil. A continuación, se detallan las condiciones y especificaciones del llamado, así como los plazos, requisitos y procedimientos para la presentación de ofertas: PRESUPUESTO OFICIAL: $ 351.683.231,71 GARANTIA DE OFERTA: $ 3.516.832,32 PRINCIPALES REQUISITOS CALIFICATORIOS: Capacidad Requerida en el Registro de Constructores y Firmas Consultoras de Obras Consultoras: $ 527.524.847,57 PRESENTACIÓN DE OFERTAS: 15/01/2027 11 hs. Oficina 248 Maipú 1065 Rosario, Santa Fe. En el sobre deberá figurar número de expediente, tipo y numero de contratación, así como también fecha y horario de apertura. Las mismas serán recibidas hasta la hora fijada para la apertura. El oferente deberá remitir la póliza original de mantenimiento de oferta en formato digital, con firma certificada, dentro de las dos (2) horas contadas desde la presentación de ofertas, conforme lo dispuesto en el artículo 6°. FECHA APERTURA: 15/01/2027 – 11hs. ACTO DE APERTURA: Maipú 1065 – Rosario, Santa Fe. RETIRO DE PLIEGO: https://compras.unr.edu.ar/aplicacion.php?ah=st6b0ef58f21c040.56359701&ai=diaguita%7C%7C110000003&v=19322 Cualquier persona podrá tomar vista del la documentación en el Portal de Publicaciones de la UNR (https://compras.unr.edu.ar/). En oportunidad de descargar los pliegos en el mencionado portal, será obligación y responsabilidad pura del interesado, notificar a la Dirección de Contrataciones, vía mail obrapublica-dgc@unr.edu.ar, su nombre o razón social y dirección de correo electrónico en los que serán validas las comunicaciones que deban cursarse hasta el día de apertura de las ofertas. No será requisito para presentar ofertas, ni para la admisibilidad de las mismas, ni para contratar, haber recibido invitación directa a participar del procedimiento. No obstante, quienes los hubiesen retirado, descargado, comprado u obtenido de cualquier otro medio, no podrán alegar desconocimiento de las actuaciones que se hubieran producido hasta el día de la apertura de ofertas, quedando bajo su responsabilidad llevar adelante las gestiones necesarias para tomar conocimiento de aquellas. CONSULTAS SOBRE PLIEGO: obrapublica-dgc@unr.edu.ar / Teléfono: 4201200 interno 9248, en el horario de 9 a 15.00 horas de Lunes a Viernes. Solicitamos que cualquier consulta realizada sobre la presente en el asunto del mail se detalle número de expediente, tipo y número de contratación. La presentación de la oferta significará de parte del oferente el pleno conocimiento y aceptación de las normas y cláusulas que rijan el procedimiento de selección al que se presente, por lo que no será necesaria la presentación de pliegos firmados junto con la oferta económica. VISITA DE OBRA: Primera visita: 15/12/2026, a las 08:30 hs. Segunda visita: 22/12/2026, a las 08:30 hs. Lugar de encuentro: ingreso Facultad de Psicología. Riobamba 250 bis. Personal a cargo de la UNR: Arq. Maximiliano Sala. Pueden solicitar teléfono de contacto vía correo electrónico a la Dirección de Contrataciones. Los interesados deberán concurrir a, por lo menos, una de las visitas programadas, oportunidad en la cual se les extenderá el correspondiente Certificado de Visita de Obra, que deberá integrar la documentación de la oferta, conforme a lo establecido en el artículo 7° del presente pliego. Atento a la programación de las actividades de la Universidad Nacional de Rosario durante el período de receso de verano, las fechas y horarios establecidos para las visitas de obra tendrán carácter improrrogable, no previéndose la realización de visitas adicionales, salvo circunstancias excepcionales debidamente justificadas por la Universidad. Compartir Contenido Share on X (Opens in a new window) Share on Facebook (Opens in a new window) Share on LinkedIn (Opens in a new window) Share on WhatsApp (Opens in a new window)",
       "url": "https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/",
       "urls_publicacion": [
         "https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/",
@@ -606,7 +878,7 @@
       ],
       "id": "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a",
       "primera_deteccion": "2026-12-02T05:42:56.711983-03:00",
-      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
+      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a"
@@ -615,7 +887,7 @@
         {
           "id": "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a",
           "numero_procedimiento": "6/2026",
-          "objeto": "1 diciembre, 2026 Obra Pública Plaza de la Memoria – Facultad de Psicología – Área CUR. La Universidad Nacional de Rosario convoca a participar de la Licitación Pública N.º 6/2026, destinada a la ejecución de la obra “Plaza de la Memoria – Facultad de Psicología – Área CUR.”, en el marco de las acciones orientadas al fortalecimiento de la infraestructura universitaria y a la mejora de las condiciones de estudio y permanencia de la comunidad estudiantil. A continuación, se detallan las condiciones y especificaciones del llamado, así como los plazos, requisitos y procedimientos para la presentación de ofertas: PRESUPUESTO OFICIAL: $ 351.683.231,71 GARANTIA DE OFERTA: $ 3.516.832,32 PRINCIPALES REQUISITOS CALIFICATORIOS: Capacidad Requerida en el Registro de Constructores y Firmas Consultoras de Obras Consultoras: $ 527.524.847,57 PRESENTACIÓN DE OFERTAS: 15/01/2027 11 hs. Oficina 248 Maipú 1065 Rosario, Santa Fe. En el sobre deberá figurar número de expediente, tipo y numero de contratación, así como también fecha y horario de apertura. Las mismas serán recibidas hasta la hora fijada para la apertura. El oferente deberá remitir la póliza original de mantenimiento de oferta en formato digital, con firma certificada, dentro de las dos (2) horas contadas desde la presentación de ofertas, conforme lo dispuesto en el artículo 6°. FECHA APERTURA: 15/01/2027 – 11hs. ACTO DE APERTURA: Maipú 1065 – Rosario, Santa Fe. RETIRO DE PLIEGO: https://compras.unr.edu.ar/aplicacion.php?ah=st6b0ef58f21c040.56359701&ai=diaguita%7C%7C110000003&v=19322 Cualquier persona podrá tomar vista del la documentación en el Portal de Publicaciones de la UNR (https://compras.unr.edu.ar/). En oportunidad de descargar los pliegos en el mencionado portal, será obligación y responsabilidad pura del interesado, notificar a la Dirección de Contrataciones, vía mail obrapublica-dgc@unr.edu.ar, su nombre o razón social y dirección de correo electrónico en los que serán validas las comunicaciones que deban cursarse hasta el día de apertura de las ofertas. No será requisito para presentar ofertas, ni para la admisibilidad de las mismas, ni para contratar, haber recibido invitación directa a participar del procedimiento. No obstante, quienes los hubiesen retirado, descargado, comprado u obtenido de cualquier otro medio, no podrán alegar desconocimiento de las actuaciones que se hubieran producido hasta el día de la apertura de ofertas, quedando bajo su responsabilidad llevar adelante las gestiones necesarias para tomar conocimiento de aquellas. CONSULTAS SOBRE PLIEGO: obrapublica-dgc@unr.edu.ar / Teléfono: 4201200 interno 9248, en el horario de 9 a 15.00 horas de Lunes a Viernes. Solicitamos que cualquier consulta realizada sobre la presente en el asunto del mail se detalle número de expediente, tipo y número de contratación. La presentación de la oferta significará de parte del oferente el pleno conocimiento y aceptación de las normas y cláusulas que rijan el procedimiento de selección al que se presente, por lo que no será necesaria la presentación de pliegos firmados junto con la oferta económica. VISITA DE OBRA: Primera visita: 15/12/2026, a las 08:30 hs. Segunda visita: 22/12/2026, a las 08:30 hs. Lugar de encuentro: ingreso Facultad de Psicología. Riobamba 250 bis. Personal a cargo de la UNR: Arq. Maximiliano Sala. Pueden solicitar teléfono de contacto vía correo electrónico a la Dirección de Contrataciones. Los interesados deberán concurrir a, por lo menos, una de las visitas programadas, oportunidad en la cual se les extenderá el correspondiente Certificado de Visita de Obra, que deberá integrar la documentación de la oferta, conforme a lo establecido en el artículo 7° del presente pliego. Atento a la programación de las actividades de la Universidad Nacional de Rosario durante el período de receso de verano, las fechas y horarios establecidos para las visitas de obra tendrán carácter improrrogable, no previéndose la realización de visitas adicionales, salvo circunstancias excepcionales debidamente justificadas por la Universidad. Compartir Contenido Share this content Opens in a new window Opens in a new window Opens in a new window Opens in a new window",
+          "objeto": "1 diciembre, 2026 Obra Pública Plaza de la Memoria – Facultad de Psicología – Área CUR. La Universidad Nacional de Rosario convoca a participar de la Licitación Pública N.º 6/2026, destinada a la ejecución de la obra “Plaza de la Memoria – Facultad de Psicología – Área CUR.”, en el marco de las acciones orientadas al fortalecimiento de la infraestructura universitaria y a la mejora de las condiciones de estudio y permanencia de la comunidad estudiantil. A continuación, se detallan las condiciones y especificaciones del llamado, así como los plazos, requisitos y procedimientos para la presentación de ofertas: PRESUPUESTO OFICIAL: $ 351.683.231,71 GARANTIA DE OFERTA: $ 3.516.832,32 PRINCIPALES REQUISITOS CALIFICATORIOS: Capacidad Requerida en el Registro de Constructores y Firmas Consultoras de Obras Consultoras: $ 527.524.847,57 PRESENTACIÓN DE OFERTAS: 15/01/2027 11 hs. Oficina 248 Maipú 1065 Rosario, Santa Fe. En el sobre deberá figurar número de expediente, tipo y numero de contratación, así como también fecha y horario de apertura. Las mismas serán recibidas hasta la hora fijada para la apertura. El oferente deberá remitir la póliza original de mantenimiento de oferta en formato digital, con firma certificada, dentro de las dos (2) horas contadas desde la presentación de ofertas, conforme lo dispuesto en el artículo 6°. FECHA APERTURA: 15/01/2027 – 11hs. ACTO DE APERTURA: Maipú 1065 – Rosario, Santa Fe. RETIRO DE PLIEGO: https://compras.unr.edu.ar/aplicacion.php?ah=st6b0ef58f21c040.56359701&ai=diaguita%7C%7C110000003&v=19322 Cualquier persona podrá tomar vista del la documentación en el Portal de Publicaciones de la UNR (https://compras.unr.edu.ar/). En oportunidad de descargar los pliegos en el mencionado portal, será obligación y responsabilidad pura del interesado, notificar a la Dirección de Contrataciones, vía mail obrapublica-dgc@unr.edu.ar, su nombre o razón social y dirección de correo electrónico en los que serán validas las comunicaciones que deban cursarse hasta el día de apertura de las ofertas. No será requisito para presentar ofertas, ni para la admisibilidad de las mismas, ni para contratar, haber recibido invitación directa a participar del procedimiento. No obstante, quienes los hubiesen retirado, descargado, comprado u obtenido de cualquier otro medio, no podrán alegar desconocimiento de las actuaciones que se hubieran producido hasta el día de la apertura de ofertas, quedando bajo su responsabilidad llevar adelante las gestiones necesarias para tomar conocimiento de aquellas. CONSULTAS SOBRE PLIEGO: obrapublica-dgc@unr.edu.ar / Teléfono: 4201200 interno 9248, en el horario de 9 a 15.00 horas de Lunes a Viernes. Solicitamos que cualquier consulta realizada sobre la presente en el asunto del mail se detalle número de expediente, tipo y número de contratación. La presentación de la oferta significará de parte del oferente el pleno conocimiento y aceptación de las normas y cláusulas que rijan el procedimiento de selección al que se presente, por lo que no será necesaria la presentación de pliegos firmados junto con la oferta económica. VISITA DE OBRA: Primera visita: 15/12/2026, a las 08:30 hs. Segunda visita: 22/12/2026, a las 08:30 hs. Lugar de encuentro: ingreso Facultad de Psicología. Riobamba 250 bis. Personal a cargo de la UNR: Arq. Maximiliano Sala. Pueden solicitar teléfono de contacto vía correo electrónico a la Dirección de Contrataciones. Los interesados deberán concurrir a, por lo menos, una de las visitas programadas, oportunidad en la cual se les extenderá el correspondiente Certificado de Visita de Obra, que deberá integrar la documentación de la oferta, conforme a lo establecido en el artículo 7° del presente pliego. Atento a la programación de las actividades de la Universidad Nacional de Rosario durante el período de receso de verano, las fechas y horarios establecidos para las visitas de obra tendrán carácter improrrogable, no previéndose la realización de visitas adicionales, salvo circunstancias excepcionales debidamente justificadas por la Universidad. Compartir Contenido Share on X (Opens in a new window) Share on Facebook (Opens in a new window) Share on LinkedIn (Opens in a new window) Share on WhatsApp (Opens in a new window)",
           "fecha_apertura": "2027-01-15",
           "fecha_limite_presentacion": "2027-01-15",
           "evento_publicado": null,
@@ -625,6 +897,7 @@
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -736,7 +1009,7 @@
       ],
       "id": "031257c14339cc5b4949d4865aff6ac597bf5647bb6eba0b38dea299134ca495",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
+      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "031257c14339cc5b4949d4865aff6ac597bf5647bb6eba0b38dea299134ca495"
@@ -879,7 +1152,7 @@
       ],
       "id": "b3b2499425003b3b685b57fc1405f41ac32f8836142ba860f304540deda4dac6",
       "primera_deteccion": "2026-12-12T01:07:23.500128-03:00",
-      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
+      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "b3b2499425003b3b685b57fc1405f41ac32f8836142ba860f304540deda4dac6"
@@ -911,7 +1184,6 @@
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -1037,7 +1309,7 @@
       ],
       "id": "b29aab0135e86eaa750337167cac966f3c1f3935936d2961d9a98ecb17395d59",
       "primera_deteccion": "2026-11-06T08:52:44.049074-03:00",
-      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
+      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "b29aab0135e86eaa750337167cac966f3c1f3935936d2961d9a98ecb17395d59"
@@ -1082,36 +1354,164 @@
       "detalle_completo": true,
       "documentos": [
         {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf"
+          "titulo": "Concurso de Precios N⁰002.2026 _Adquisición de un Tractor_",
+          "url": "https://www.roldan.gov.ar/wp/wp-content/uploads/2026/12/Concurso-de-Precios-N%E2%81%B0002.2026-_Adquisicion-de-un-Tractor_.pdf"
         }
       ],
       "enlace_pliego": null,
       "evento_publicado": null,
-      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
+      "evidencia_url": "https://www.roldan.gov.ar/wp/documents/concurso-de-precios-n-002-2026/",
+      "evidencias_campos": {
+        "fecha_limite_presentacion": {
+          "url": "https://www.roldan.gov.ar/wp/documents/concurso-de-precios-n-002-2026/",
+          "texto": "9 horas del dia 29/12/2026 garantia de la oferta: 1% del "
+        },
+        "numero_procedimiento": {
+          "url": "https://www.roldan.gov.ar/wp/documents/concurso-de-precios-n-002-2026/",
+          "texto": "concurso de precios 2"
+        },
+        "presupuesto": {
+          "texto": "presupuesto oficial: $19.300.000",
+          "url": "https://www.roldan.gov.ar/wp/documents/concurso-de-precios-n-002-2026/"
+        },
+        "tipo_procedimiento": {
+          "url": "https://www.roldan.gov.ar/wp/documents/concurso-de-precios-n-002-2026/",
+          "texto": "concurso de precios 2"
+        }
+      },
+      "fecha_apertura": null,
+      "fecha_apertura_texto": null,
+      "fecha_limite_presentacion": "2026-12-29",
+      "fecha_publicacion": null,
+      "fecha_publicacion_texto": null,
+      "fuente": "https://www.roldan.gov.ar/wp/documents/licitaciones-y-contrataciones/",
+      "hora_apertura": null,
+      "hora_limite_presentacion": null,
+      "localidad": "Roldán",
+      "modalidad_presentacion": [],
+      "numero_procedimiento": "2",
+      "objeto": "“ADQUISICIÓN DE UN TRACTOR” Presupuesto Oficial: $19.300.000 (pesos diecinueve millones trescientos mil) Lugar: Municipalidad de Roldán – Sargento Cabral N° 048 Consultas: Secretaría Legal y Técnica – lyt@roldan.gov.ar Fecha y hora de apertura: 29/12/2026a las 10 horas Recepción de Ofertas: 9 horas del día 29/12/2026 Garantía de la Oferta: 1% del presupuesto Oficial Archivos adjuntos Concurso de Precios N⁰002.2026 _Adquisición de un Tractor_ File extension: pdf File size: 7 MB",
+      "organismo": "Municipalidad de Roldán",
+      "presupuesto": {
+        "importe": "19300000",
+        "moneda": null
+      },
+      "procedimiento": "concurso de precios 2",
+      "provincia": "Santa Fe",
+      "rango_evidencia": 1,
+      "registro_estructurado": false,
+      "requiere_revalidacion": false,
+      "situacion_publicada": null,
+      "tipo_procedimiento": "concurso de precios",
+      "titulo": "“ADQUISICIÓN DE UN TRACTOR” Presupuesto Oficial: $19.300.000 (pesos diecinueve millones trescientos mil) Lugar: Municipalidad de Roldán – Sargento Cabral N° 048 Consultas: Secretaría Legal y Técnica – lyt@roldan.gov.ar Fecha y hora de apertura: 29/12/2026a las 10 horas Recepción de Ofertas: 9 horas del día 29/12/2026 Garantía de la Oferta: 1% del presupuesto Oficial Archivos adjuntos Concurso de Precios N⁰002.2026 _Adquisición de un Tractor_ File extension: pdf File size: 7 MB",
+      "url": "https://www.roldan.gov.ar/wp/wp-content/uploads/2026/12/Concurso-de-Precios-N%E2%81%B0002.2026-_Adquisicion-de-un-Tractor_.pdf",
+      "pago": {
+        "estado": "PENDIENTE",
+        "clasificacion": "NO_INFORMADO",
+        "etiqueta": "Pendiente de verificar",
+        "plazos_dias": [],
+        "hitos_inicio": [],
+        "documento_respaldo": null,
+        "documentos_respaldo": [],
+        "evidencias": [],
+        "prioritario": false,
+        "motivo": "SIN_CLAUSULA_COMPROBADA"
+      },
+      "condiciones_pago": "Pendiente de verificar",
+      "enlace_condiciones_pago": null,
+      "pago_prioritario": false,
+      "desierta": false,
+      "fracasada": false,
+      "segundo_llamado": false,
+      "reapertura": false,
+      "llamado_especial": false,
+      "procedimiento_canonico": null,
+      "convocatoria": "1",
+      "clasificacion_registro": "PROCEDIMIENTO",
+      "fecha_hora_apertura": null,
+      "vigencia": "ABIERTA",
+      "fecha_hora_limite_presentacion": null,
+      "fecha_referencia_vencimiento": "2026-12-29",
+      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
+      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
+      "antiguedad_publicacion": "DESCONOCIDA",
+      "estimacion_comercial": null,
+      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
+      "campos_desconocidos": [
+        "fecha_apertura",
+        "fecha_publicacion",
+        "enlace_pliego"
+      ],
+      "id": "74e84ad78b1aff708a51b45e8aa88e76f39be81c5ac19276e3cf92ee2968394d",
+      "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "observada_esta_corrida": true,
+      "ids_historial": [
+        "74e84ad78b1aff708a51b45e8aa88e76f39be81c5ac19276e3cf92ee2968394d"
+      ],
+      "variantes_historial": [
+        {
+          "id": "74e84ad78b1aff708a51b45e8aa88e76f39be81c5ac19276e3cf92ee2968394d",
+          "numero_procedimiento": "2",
+          "objeto": "“ADQUISICIÓN DE UN TRACTOR” Presupuesto Oficial: $19.300.000 (pesos diecinueve millones trescientos mil) Lugar: Municipalidad de Roldán – Sargento Cabral N° 048 Consultas: Secretaría Legal y Técnica – lyt@roldan.gov.ar Fecha y hora de apertura: 29/12/2026a las 10 horas Recepción de Ofertas: 9 horas del día 29/12/2026 Garantía de la Oferta: 1% del presupuesto Oficial Archivos adjuntos Concurso de Precios N⁰002.2026 _Adquisición de un Tractor_ File extension: pdf File size: 7 MB",
+          "fecha_apertura": null,
+          "fecha_limite_presentacion": "2026-12-29",
+          "evento_publicado": null,
+          "numero_convocatoria": null,
+          "url": "https://www.roldan.gov.ar/wp/wp-content/uploads/2026/12/Concurso-de-Precios-N%E2%81%B0002.2026-_Adquisicion-de-un-Tractor_.pdf",
+          "documentos": [
+            {
+              "titulo": "Concurso de Precios N⁰002.2026 _Adquisición de un Tractor_",
+              "url": "https://www.roldan.gov.ar/wp/wp-content/uploads/2026/12/Concurso-de-Precios-N%E2%81%B0002.2026-_Adquisicion-de-un-Tractor_.pdf"
+            }
+          ]
+        }
+      ],
+      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
+      "estado_comercial": "VIGENTE_VERIFICADA",
+      "presentacion_verificada": true,
+      "motivo_comercial": "Plazo de presentación explícito y no vencido",
+      "limite_presentacion_comprobado": "2026-12-29"
+    },
+    {
+      "detalle_completo": true,
+      "documentos": [
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf"
+        },
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf"
+        }
+      ],
+      "enlace_pliego": null,
+      "evento_publicado": null,
+      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf",
       "evidencias_campos": {
         "fecha_apertura": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf",
           "texto": "el dia 2 de febrero de 2027, a las 10:00 horas, en la sala de reuniones de la municipalida"
         },
         "fecha_limite_presentacion": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf",
           "texto": "2027-02-02t10:00:00-03:00"
         },
         "modalidad_presentacion": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
-          "texto": "ISLAS DEL IBICUY\n\n                                            MUNICIPALIDAD DE IBICUY\n                                           Licitación Pública Nº 04/2026\n Ibicuy, Entre Ríos, 10 de diciembre de 2026.-\n Por Decreto Nº 264/2026, de fecha 10 de diciembre de 2026, la Municipalidad de Ibicuy llama a Licitación Pública\nNº 04/2026 para la adquisición de una (1) motoniveladora nueva, 0 km, sin uso, destinada al fortalecimiento del\nparque de maquinaria vial municipal y al mejoramiento de calles y caminos.\n Presupuesto Oficial: Pesos Doscientos Ochenta Millones ($ 280.000.000,00).\n Garantía de Oferta: Uno por ciento (1%) del Presupuesto Oficial ($ 2.800.000,00).\n Mantenimiento de Oferta: Treinta (30) días hábiles.\n\n\n Retiro de Pliegos: Sin cargo, en Mesa de Entradas de la Municipalidad de Ibicuy, sita en Belgrano N.º 846, Ibicuy,\nEntre Ríos, de lunes a viernes de 07:00 a 13:00 horas, o mediante solicitud al correo electrónico\nareadecomprasibicuy@hotmail.com.\n Presentación de Ofertas: Hasta las 10:00 horas del día 2 de febrero de 2027, en sobre cerrado, en Mesa de\nEntradas de la Municipalidad de Ibicuy, Belgrano N.º 846, Ibicuy, Entre Ríos.\n Apertura de Sobres: El día 2 de febrero de 2027, a las 10:00 horas, en la Sala de Reuniones de la Municipalidad\nde Ibicuy, Belgrano Nº 846, Ibicuy, Entre Ríos.\n Consultas: Tel. (03446) 251069. Correo electrónico: areadecomprasibicuy@hotmail.com.\n PUBLICACIÓN POR DOS (2) DÍAS CONSECUTIVOS.\n Ezequiel Martin Maneiro – Presidente Municipal Daiana Bernarda Villarroel – Secretaria de Gobierno y\nHacienda.-"
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf",
+          "texto": "ISLAS DEL IBICUY\n\n                                                 MUNICIPALIDAD DE IBICUY\n                                                 Licitación Pública Nº 04/2026\n Ibicuy, Entre Ríos, 10 de diciembre de 2026.-\n Por Decreto Nº 264/2026, de fecha 10 de diciembre de 2026, la Municipalidad de Ibicuy llama a Licitación Pública Nº 04/2026\npara la adquisición de una (1) motoniveladora nueva, 0 km, sin uso, destinada al fortalecimiento del parque de maquinaria vial\nmunicipal y al mejoramiento de calles y caminos.\n Presupuesto Oficial: Pesos Doscientos Ochenta Millones ($ 280.000.000,00).\n Garantía de Oferta: Uno por ciento (1%) del Presupuesto Oficial ($ 2.800.000,00).\n Mantenimiento de Oferta: Treinta (30) días hábiles.\n Retiro de Pliegos: Sin cargo, en Mesa de Entradas de la Municipalidad de Ibicuy, sita en Belgrano N.º 846, Ibicuy, Entre Ríos,\nde lunes a viernes de 07:00 a 13:00 horas, o mediante solicitud al correo electrónico areadecomprasibicuy@hotmail.com.\n Presentación de Ofertas: Hasta las 10:00 horas del día 2 de febrero de 2027, en sobre cerrado, en Mesa de Entradas de la\nMunicipalidad de Ibicuy, Belgrano N.º 846, Ibicuy, Entre Ríos.\n Apertura de Sobres: El día 2 de febrero de 2027, a las 10:00 horas, en la Sala de Reuniones de la Municipalidad de Ibicuy,\nBelgrano Nº 846, Ibicuy, Entre Ríos.\n Consultas: Tel. (03446) 251069. Correo electrónico: areadecomprasibicuy@hotmail.com.\n PUBLICACIÓN POR DOS (2) DÍAS CONSECUTIVOS.\n Ezequiel Martin Maneiro – Presidente Municipal, Daiana Bernarda Villarroel – Secretaria de Gobierno y Hacienda.-"
         },
         "numero_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf",
           "texto": "licitacion publica 4/2026"
         },
         "presupuesto": {
           "texto": "presupuesto oficial ARS 280.000.000,00",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf"
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf"
         },
         "tipo_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf",
           "texto": "licitacion publica 4/2026"
         }
       },
@@ -1121,15 +1521,19 @@
       "fecha_limite_presentacion_texto": "2027-02-02T10:00:00-03:00",
       "fecha_publicacion": null,
       "fuente": "https://www.entrerios.gov.ar/boletin/",
+      "fuentes_observadas": [
+        "https://www.entrerios.gov.ar/boletin/"
+      ],
       "hora_apertura": "10:00",
       "hora_limite_presentacion": "10:00",
       "localidad": "Ibicuy",
       "modalidad_presentacion": [
         "PRESENCIAL"
       ],
+      "numero_convocatoria": "1",
       "numero_oficial_sin_interpretar": "4/2026",
       "numero_procedimiento": "4/2026",
-      "objeto": "ISLAS DEL IBICUY\n\n                                            MUNICIPALIDAD DE IBICUY\n                                           Licitación Pública Nº 04/2026\n Ibicuy, Entre Ríos, 10 de diciembre de 2026.-\n Por Decreto Nº 264/2026, de fecha 10 de diciembre de 2026, la Municipalidad de Ibicuy llama a Licitación Pública\nNº 04/2026 para la adquisición de una (1) motoniveladora nueva, 0 km, sin uso, destinada al fortalecimiento del\nparque de maquinaria vial municipal y al mejoramiento de calles y caminos.\n Presupuesto Oficial: Pesos Doscientos Ochenta Millones ($ 280.000.000,00).\n Garantía de Oferta: Uno por ciento (1%) del Presupuesto Oficial ($ 2.800.000,00).\n Mantenimiento de Oferta: Treinta (30) días hábiles.\n\n\n Retiro de Pliegos: Sin cargo, en Mesa de Entradas de la Municipalidad de Ibicuy, sita en Belgrano N.º 846, Ibicuy,\nEntre Ríos, de lunes a viernes de 07:00 a 13:00 horas, o mediante solicitud al correo electrónico\nareadecomprasibicuy@hotmail.com.\n Presentación de Ofertas: Hasta las 10:00 horas del día 2 de febrero de 2027, en sobre cerrado, en Mesa de\nEntradas de la Municipalidad de Ibicuy, Belgrano N.º 846, Ibicuy, Entre Ríos.\n Apertura de Sobres: El día 2 de febrero de 2027, a las 10:00 horas, en la Sala de Reuniones de la Municipalidad\nde Ibicuy, Belgrano Nº 846, Ibicuy, Entre Ríos.\n Consultas: Tel. (03446) 251069. Correo electrónico: areadecomprasibicuy@hotmail.com.\n PUBLICACIÓN POR DOS (2) DÍAS CONSECUTIVOS.\n Ezequiel Martin Maneiro – Presidente Municipal Daiana Bernarda Villarroel – Secretaria de Gobierno y\nHacienda.-",
+      "objeto": "ISLAS DEL IBICUY\n\n                                                 MUNICIPALIDAD DE IBICUY\n                                                 Licitación Pública Nº 04/2026\n Ibicuy, Entre Ríos, 10 de diciembre de 2026.-\n Por Decreto Nº 264/2026, de fecha 10 de diciembre de 2026, la Municipalidad de Ibicuy llama a Licitación Pública Nº 04/2026\npara la adquisición de una (1) motoniveladora nueva, 0 km, sin uso, destinada al fortalecimiento del parque de maquinaria vial\nmunicipal y al mejoramiento de calles y caminos.\n Presupuesto Oficial: Pesos Doscientos Ochenta Millones ($ 280.000.000,00).\n Garantía de Oferta: Uno por ciento (1%) del Presupuesto Oficial ($ 2.800.000,00).\n Mantenimiento de Oferta: Treinta (30) días hábiles.\n Retiro de Pliegos: Sin cargo, en Mesa de Entradas de la Municipalidad de Ibicuy, sita en Belgrano N.º 846, Ibicuy, Entre Ríos,\nde lunes a viernes de 07:00 a 13:00 horas, o mediante solicitud al correo electrónico areadecomprasibicuy@hotmail.com.\n Presentación de Ofertas: Hasta las 10:00 horas del día 2 de febrero de 2027, en sobre cerrado, en Mesa de Entradas de la\nMunicipalidad de Ibicuy, Belgrano N.º 846, Ibicuy, Entre Ríos.\n Apertura de Sobres: El día 2 de febrero de 2027, a las 10:00 horas, en la Sala de Reuniones de la Municipalidad de Ibicuy,\nBelgrano Nº 846, Ibicuy, Entre Ríos.\n Consultas: Tel. (03446) 251069. Correo electrónico: areadecomprasibicuy@hotmail.com.\n PUBLICACIÓN POR DOS (2) DÍAS CONSECUTIVOS.\n Ezequiel Martin Maneiro – Presidente Municipal, Daiana Bernarda Villarroel – Secretaria de Gobierno y Hacienda.-",
       "organismo": "Municipalidad de Ibicuy",
       "pago_evidencias": [],
       "presupuesto": {
@@ -1142,8 +1546,12 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "licitacion publica 4/2026 ISLAS DEL IBICUY\n\n                                            MUNICIPALIDAD DE IBICUY\n                                           Licitación Pública Nº 04/2026\n Ibicuy, Entre Ríos, 10 de diciembre de 2026.-\n Por Decreto Nº 264/2026, de fecha 10 de diciembre de 2026, la Municipalidad de Ibicuy llama a Licitación Pública\nNº 04/2026 para la adquisición de una (1) motoniveladora nueva, 0 km, sin uso, destinada al fortalecimiento del\nparque de maquinaria vial municipal y al mejoramiento de calles y caminos.\n Presupuesto Oficial: Pesos Doscientos Ochenta Millones ($ 280.000.000,00).\n Garantía de Oferta: Uno por ciento (1%) del Presupuesto Oficial ($ 2.800.000,00).\n Mantenimiento de Oferta: Treinta (30) días hábiles.\n\n\n Retiro de Pliegos: Sin cargo, en Mesa de Entradas de la Municipalidad de Ibicuy, sita en Belgrano N.º 846, Ibicuy,\nEntre Ríos, de lunes a viernes de 07:00 a 13:00 horas, o mediante solicitud al correo electrónico\nareadecomprasibicuy@hotmail.com.\n Presentación de Ofertas: Hasta las 10:00 horas del día 2 de febrero de 2027, en sobre cerrado, en Mesa de\nEntradas de la Municipalidad de Ibicuy, Belgrano N.º 846, Ibicuy, Entre Ríos.\n Apertura de Sobres: El día 2 de febrero de 2027, a las 10:00 horas, en la Sala de Reuniones de la Municipalidad\nde Ibicuy, Belgrano Nº 846, Ibicuy, Entre Ríos.\n Consultas: Tel. (03446) 251069. Correo electrónico: areadecomprasibicuy@hotmail.com.\n PUBLICACIÓN POR DOS (2) DÍAS CONSECUTIVOS.\n Ezequiel Martin Maneiro – Presidente Municipal Daiana Bernarda Villarroel – Secretaria de Gobierno y\nHacienda.-",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
+      "titulo": "licitacion publica 4/2026 ISLAS DEL IBICUY\n\n                                                 MUNICIPALIDAD DE IBICUY\n                                                 Licitación Pública Nº 04/2026\n Ibicuy, Entre Ríos, 10 de diciembre de 2026.-\n Por Decreto Nº 264/2026, de fecha 10 de diciembre de 2026, la Municipalidad de Ibicuy llama a Licitación Pública Nº 04/2026\npara la adquisición de una (1) motoniveladora nueva, 0 km, sin uso, destinada al fortalecimiento del parque de maquinaria vial\nmunicipal y al mejoramiento de calles y caminos.\n Presupuesto Oficial: Pesos Doscientos Ochenta Millones ($ 280.000.000,00).\n Garantía de Oferta: Uno por ciento (1%) del Presupuesto Oficial ($ 2.800.000,00).\n Mantenimiento de Oferta: Treinta (30) días hábiles.\n Retiro de Pliegos: Sin cargo, en Mesa de Entradas de la Municipalidad de Ibicuy, sita en Belgrano N.º 846, Ibicuy, Entre Ríos,\nde lunes a viernes de 07:00 a 13:00 horas, o mediante solicitud al correo electrónico areadecomprasibicuy@hotmail.com.\n Presentación de Ofertas: Hasta las 10:00 horas del día 2 de febrero de 2027, en sobre cerrado, en Mesa de Entradas de la\nMunicipalidad de Ibicuy, Belgrano N.º 846, Ibicuy, Entre Ríos.\n Apertura de Sobres: El día 2 de febrero de 2027, a las 10:00 horas, en la Sala de Reuniones de la Municipalidad de Ibicuy,\nBelgrano Nº 846, Ibicuy, Entre Ríos.\n Consultas: Tel. (03446) 251069. Correo electrónico: areadecomprasibicuy@hotmail.com.\n PUBLICACIÓN POR DOS (2) DÍAS CONSECUTIVOS.\n Ezequiel Martin Maneiro – Presidente Municipal, Daiana Bernarda Villarroel – Secretaria de Gobierno y Hacienda.-",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf",
+      "urls_publicacion": [
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf"
+      ],
       "pago": {
         "estado": "PENDIENTE",
         "clasificacion": "NO_INFORMADO",
@@ -1182,7 +1590,7 @@
       ],
       "id": "e54a631375bb6be76b343f61fddc7f3028a8ec7b15b29c3ad4d4cb263f06baab",
       "primera_deteccion": "2026-12-16T02:08:30.882351-03:00",
-      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
+      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "e54a631375bb6be76b343f61fddc7f3028a8ec7b15b29c3ad4d4cb263f06baab"
@@ -1191,22 +1599,26 @@
         {
           "id": "e54a631375bb6be76b343f61fddc7f3028a8ec7b15b29c3ad4d4cb263f06baab",
           "numero_procedimiento": "4/2026",
-          "objeto": "ISLAS DEL IBICUY\n\n                                            MUNICIPALIDAD DE IBICUY\n                                           Licitación Pública Nº 04/2026\n Ibicuy, Entre Ríos, 10 de diciembre de 2026.-\n Por Decreto Nº 264/2026, de fecha 10 de diciembre de 2026, la Municipalidad de Ibicuy llama a Licitación Pública\nNº 04/2026 para la adquisición de una (1) motoniveladora nueva, 0 km, sin uso, destinada al fortalecimiento del\nparque de maquinaria vial municipal y al mejoramiento de calles y caminos.\n Presupuesto Oficial: Pesos Doscientos Ochenta Millones ($ 280.000.000,00).\n Garantía de Oferta: Uno por ciento (1%) del Presupuesto Oficial ($ 2.800.000,00).\n Mantenimiento de Oferta: Treinta (30) días hábiles.\n\n\n Retiro de Pliegos: Sin cargo, en Mesa de Entradas de la Municipalidad de Ibicuy, sita en Belgrano N.º 846, Ibicuy,\nEntre Ríos, de lunes a viernes de 07:00 a 13:00 horas, o mediante solicitud al correo electrónico\nareadecomprasibicuy@hotmail.com.\n Presentación de Ofertas: Hasta las 10:00 horas del día 2 de febrero de 2027, en sobre cerrado, en Mesa de\nEntradas de la Municipalidad de Ibicuy, Belgrano N.º 846, Ibicuy, Entre Ríos.\n Apertura de Sobres: El día 2 de febrero de 2027, a las 10:00 horas, en la Sala de Reuniones de la Municipalidad\nde Ibicuy, Belgrano Nº 846, Ibicuy, Entre Ríos.\n Consultas: Tel. (03446) 251069. Correo electrónico: areadecomprasibicuy@hotmail.com.\n PUBLICACIÓN POR DOS (2) DÍAS CONSECUTIVOS.\n Ezequiel Martin Maneiro – Presidente Municipal Daiana Bernarda Villarroel – Secretaria de Gobierno y\nHacienda.-",
+          "objeto": "ISLAS DEL IBICUY\n\n                                                 MUNICIPALIDAD DE IBICUY\n                                                 Licitación Pública Nº 04/2026\n Ibicuy, Entre Ríos, 10 de diciembre de 2026.-\n Por Decreto Nº 264/2026, de fecha 10 de diciembre de 2026, la Municipalidad de Ibicuy llama a Licitación Pública Nº 04/2026\npara la adquisición de una (1) motoniveladora nueva, 0 km, sin uso, destinada al fortalecimiento del parque de maquinaria vial\nmunicipal y al mejoramiento de calles y caminos.\n Presupuesto Oficial: Pesos Doscientos Ochenta Millones ($ 280.000.000,00).\n Garantía de Oferta: Uno por ciento (1%) del Presupuesto Oficial ($ 2.800.000,00).\n Mantenimiento de Oferta: Treinta (30) días hábiles.\n Retiro de Pliegos: Sin cargo, en Mesa de Entradas de la Municipalidad de Ibicuy, sita en Belgrano N.º 846, Ibicuy, Entre Ríos,\nde lunes a viernes de 07:00 a 13:00 horas, o mediante solicitud al correo electrónico areadecomprasibicuy@hotmail.com.\n Presentación de Ofertas: Hasta las 10:00 horas del día 2 de febrero de 2027, en sobre cerrado, en Mesa de Entradas de la\nMunicipalidad de Ibicuy, Belgrano N.º 846, Ibicuy, Entre Ríos.\n Apertura de Sobres: El día 2 de febrero de 2027, a las 10:00 horas, en la Sala de Reuniones de la Municipalidad de Ibicuy,\nBelgrano Nº 846, Ibicuy, Entre Ríos.\n Consultas: Tel. (03446) 251069. Correo electrónico: areadecomprasibicuy@hotmail.com.\n PUBLICACIÓN POR DOS (2) DÍAS CONSECUTIVOS.\n Ezequiel Martin Maneiro – Presidente Municipal, Daiana Bernarda Villarroel – Secretaria de Gobierno y Hacienda.-",
           "fecha_apertura": "2027-02-02",
           "fecha_limite_presentacion": "2027-02-02",
           "evento_publicado": null,
-          "numero_convocatoria": null,
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
+          "numero_convocatoria": "1",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf",
           "documentos": [
             {
               "titulo": "Boletín complementario",
               "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf"
+            },
+            {
+              "titulo": "Boletín complementario",
+              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf"
             }
           ]
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
+      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -1218,30 +1630,34 @@
         {
           "titulo": "Boletín complementario",
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf"
+        },
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf"
         }
       ],
       "enlace_pliego": null,
       "evento_publicado": null,
-      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
+      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf",
       "evidencias_campos": {
         "fecha_apertura": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf",
           "texto": "08/01/2027"
         },
         "fecha_limite_presentacion": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf",
           "texto": "10:50 horas (08/01/2027) - "
         },
         "numero_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf",
           "texto": "licitacion publica 4/2026"
         },
         "presupuesto": {
           "texto": "presupuesto oficial ARS 22.500.000,00",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf"
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf"
         },
         "tipo_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf",
           "texto": "licitacion publica 4/2026"
         }
       },
@@ -1250,13 +1666,17 @@
       "fecha_limite_presentacion": "2027-01-08",
       "fecha_publicacion": null,
       "fuente": "https://www.entrerios.gov.ar/boletin/",
+      "fuentes_observadas": [
+        "https://www.entrerios.gov.ar/boletin/"
+      ],
       "hora_apertura": null,
       "hora_limite_presentacion": "10:50",
       "localidad": "COLONIA TUNAS -",
       "modalidad_presentacion": [],
+      "numero_convocatoria": "1",
       "numero_oficial_sin_interpretar": "4/2026",
       "numero_procedimiento": "4/2026",
-      "objeto": "FEDERACION\n\n                                     COMUNA DE COLONIA TUNAS - (E.R.)\n                                          Licitación Pública N° 04/2026\n                                           Decreto Nº 15/2026 - D.E.\n  - OBJETO: “TRANSPORTE DE 1000 M3 DE RIPIO ARCILLOSO CARGADO EN CANTERA\n - COMUNA COLONIA TUNAS - DPTO. FEDERACIÓN - PROV. DE ENTRE RÍOS”-\n - APERTURA: Fecha – Hora: 8 de enero de 2027 - Hora 11:00\n - Lugar: Sede Comunal – Av. Corrientes S/N (Centro Cívico)\n - San Jaime de la Frontera, Departamento Federación, Provincia de Entre Ríos.\n - Recepción de Sobres: 10:50 horas (08/01/2027)\n - Presupuesto oficial estimado: PESOS VEINTIDÓS MILLONES QUINIENTOS MIL CON 00/100 ($\n22.500.000,00).\n -    INFORMES:      Contactos:    María   Julieta    Ornetti   -   Telefonía  móvil: 3456-461413 - E-\nmail:comunacoloniatuna@gmail.com.-",
+      "objeto": "FEDERACION\n\n                                            COMUNA DE COLONIA TUNAS - (E.R.)\n                                                 Licitación Pública N° 04/2026\n                                                   Decreto Nº 15/2026 - D.E.\n  - OBJETO: “TRANSPORTE DE 1000 M3 DE RIPIO ARCILLOSO CARGADO EN CANTERA\n - COMUNA COLONIA TUNAS - DPTO. FEDERACIÓN - PROV. DE ENTRE RÍOS”-\n - APERTURA: Fecha – Hora: 8 de enero de 2027 - Hora 11:00\n - Lugar: Sede Comunal – Av. Corrientes S/N (Centro Cívico) - San Jaime de la Frontera, Departamento Federación, Provincia\nde Entre Ríos.\n - Recepción de Sobres: 10:50 horas (08/01/2027)\n - Presupuesto oficial estimado: PESOS VEINTIDÓS MILLONES QUINIENTOS MIL CON 00/100 ($ 22.500.000,00).\n - INFORMES: Contactos: María Julieta Ornetti - Telefonía móvil: 3456-461413 - E-mail:comunacoloniatuna@gmail.com.-",
       "organismo": "Comuna de COLONIA TUNAS -",
       "pago_evidencias": [],
       "presupuesto": {
@@ -1269,8 +1689,12 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "licitacion publica 4/2026 FEDERACION\n\n                                     COMUNA DE COLONIA TUNAS - (E.R.)\n                                          Licitación Pública N° 04/2026\n                                           Decreto Nº 15/2026 - D.E.\n  - OBJETO: “TRANSPORTE DE 1000 M3 DE RIPIO ARCILLOSO CARGADO EN CANTERA\n - COMUNA COLONIA TUNAS - DPTO. FEDERACIÓN - PROV. DE ENTRE RÍOS”-\n - APERTURA: Fecha – Hora: 8 de enero de 2027 - Hora 11:00\n - Lugar: Sede Comunal – Av. Corrientes S/N (Centro Cívico)\n - San Jaime de la Frontera, Departamento Federación, Provincia de Entre Ríos.\n - Recepción de Sobres: 10:50 horas (08/01/2027)\n - Presupuesto oficial estimado: PESOS VEINTIDÓS MILLONES QUINIENTOS MIL CON 00/100 ($\n22.500.000,00).\n -    INFORMES:      Contactos:    María   Julieta    Ornetti   -   Telefonía  móvil: 3456-461413 - E-\nmail:comunacoloniatuna@gmail.com.-",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
+      "titulo": "licitacion publica 4/2026 FEDERACION\n\n                                            COMUNA DE COLONIA TUNAS - (E.R.)\n                                                 Licitación Pública N° 04/2026\n                                                   Decreto Nº 15/2026 - D.E.\n  - OBJETO: “TRANSPORTE DE 1000 M3 DE RIPIO ARCILLOSO CARGADO EN CANTERA\n - COMUNA COLONIA TUNAS - DPTO. FEDERACIÓN - PROV. DE ENTRE RÍOS”-\n - APERTURA: Fecha – Hora: 8 de enero de 2027 - Hora 11:00\n - Lugar: Sede Comunal – Av. Corrientes S/N (Centro Cívico) - San Jaime de la Frontera, Departamento Federación, Provincia\nde Entre Ríos.\n - Recepción de Sobres: 10:50 horas (08/01/2027)\n - Presupuesto oficial estimado: PESOS VEINTIDÓS MILLONES QUINIENTOS MIL CON 00/100 ($ 22.500.000,00).\n - INFORMES: Contactos: María Julieta Ornetti - Telefonía móvil: 3456-461413 - E-mail:comunacoloniatuna@gmail.com.-",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf",
+      "urls_publicacion": [
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf"
+      ],
       "pago": {
         "estado": "PENDIENTE",
         "clasificacion": "NO_INFORMADO",
@@ -1309,7 +1733,7 @@
       ],
       "id": "21cab8eabb1f2f74c0af20a898d568ad0a0a23fcd45b77b89731e4b4db9e951b",
       "primera_deteccion": "2026-12-16T02:08:30.882351-03:00",
-      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
+      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "21cab8eabb1f2f74c0af20a898d568ad0a0a23fcd45b77b89731e4b4db9e951b"
@@ -1318,636 +1742,30 @@
         {
           "id": "21cab8eabb1f2f74c0af20a898d568ad0a0a23fcd45b77b89731e4b4db9e951b",
           "numero_procedimiento": "4/2026",
-          "objeto": "FEDERACION\n\n                                     COMUNA DE COLONIA TUNAS - (E.R.)\n                                          Licitación Pública N° 04/2026\n                                           Decreto Nº 15/2026 - D.E.\n  - OBJETO: “TRANSPORTE DE 1000 M3 DE RIPIO ARCILLOSO CARGADO EN CANTERA\n - COMUNA COLONIA TUNAS - DPTO. FEDERACIÓN - PROV. DE ENTRE RÍOS”-\n - APERTURA: Fecha – Hora: 8 de enero de 2027 - Hora 11:00\n - Lugar: Sede Comunal – Av. Corrientes S/N (Centro Cívico)\n - San Jaime de la Frontera, Departamento Federación, Provincia de Entre Ríos.\n - Recepción de Sobres: 10:50 horas (08/01/2027)\n - Presupuesto oficial estimado: PESOS VEINTIDÓS MILLONES QUINIENTOS MIL CON 00/100 ($\n22.500.000,00).\n -    INFORMES:      Contactos:    María   Julieta    Ornetti   -   Telefonía  móvil: 3456-461413 - E-\nmail:comunacoloniatuna@gmail.com.-",
+          "objeto": "FEDERACION\n\n                                            COMUNA DE COLONIA TUNAS - (E.R.)\n                                                 Licitación Pública N° 04/2026\n                                                   Decreto Nº 15/2026 - D.E.\n  - OBJETO: “TRANSPORTE DE 1000 M3 DE RIPIO ARCILLOSO CARGADO EN CANTERA\n - COMUNA COLONIA TUNAS - DPTO. FEDERACIÓN - PROV. DE ENTRE RÍOS”-\n - APERTURA: Fecha – Hora: 8 de enero de 2027 - Hora 11:00\n - Lugar: Sede Comunal – Av. Corrientes S/N (Centro Cívico) - San Jaime de la Frontera, Departamento Federación, Provincia\nde Entre Ríos.\n - Recepción de Sobres: 10:50 horas (08/01/2027)\n - Presupuesto oficial estimado: PESOS VEINTIDÓS MILLONES QUINIENTOS MIL CON 00/100 ($ 22.500.000,00).\n - INFORMES: Contactos: María Julieta Ornetti - Telefonía móvil: 3456-461413 - E-mail:comunacoloniatuna@gmail.com.-",
           "fecha_apertura": "2027-01-08",
           "fecha_limite_presentacion": "2027-01-08",
           "evento_publicado": null,
-          "numero_convocatoria": null,
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf",
+          "numero_convocatoria": "1",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf",
           "documentos": [
             {
               "titulo": "Boletín complementario",
               "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/15-12-26.pdf"
+            },
+            {
+              "titulo": "Boletín complementario",
+              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf"
             }
           ]
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
+      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
       "limite_presentacion_comprobado": "2027-01-08T10:50:00-03:00"
-    },
-    {
-      "detalle_completo": true,
-      "documentos": [
-        {
-          "titulo": "Pliego",
-          "url": "https://drive.google.com/file/d/1T9WXbJgjS626zV7xPln1hL4UaTHlhflF/view?usp=drive_link"
-        },
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/30-11-26.pdf"
-        },
-        {
-          "titulo": "Decreto de llamado",
-          "url": "https://drive.google.com/file/d/1EG_2hCaPEQ_KD9euC0biaASmBs30HMaS/view?usp=drive_link"
-        }
-      ],
-      "enlace_pliego": "https://drive.google.com/file/d/1T9WXbJgjS626zV7xPln1hL4UaTHlhflF/view?usp=drive_link",
-      "evento_publicado": null,
-      "evidencia_url": "https://sanjose.gob.ar/concursos-licitaciones/",
-      "evidencias_campos": {
-        "fecha_apertura": {
-          "texto": "17 de diciembre de 2026 a las 09:00 hs. ",
-          "url": "https://sanjose.gob.ar/concursos-licitaciones/"
-        },
-        "fecha_limite_presentacion": {
-          "url": "https://sanjose.gob.ar/concursos-licitaciones/",
-          "texto": "2026-12-16t09:00:00-03:00"
-        },
-        "modalidad_presentacion": {
-          "texto": "licitacion publica 5/2026 -- -- --\n                                            MUNICIPALIDAD DE SAN JOSÉ\n                                              Licitación Pública N° 05/2026\n                                                  Decreto Nº 228/2026\n Objeto: Selección de proveedor para el servicio de escenario, iluminación, sonido, vallas de seguridad, video y\npantallas para la realización de la Fiesta del Campamentista 2027.\n Fecha de apertura: 17 de diciembre de 2026 a las 09:00 hs.\n RECEPCIÓN DE PROPUESTAS: Mesa de Entradas de la Municipalidad de San José – Centenario Nº 1098 –\nEntre Ríos, hasta el día 16 de diciembre de 2026 a las 09:00 hs.\n LUGAR DE APERTURA: Instalaciones de la Municipalidad de la Ciudad de San José.\n PRESUPUESTO OFICIAL: la base de la presente licitación se fija en PESOS TREINTA Y CUATRO MILLONES\nOCHENTA Y CINCO MIL CON 00/100 ($ 34.085.000,00.-).-\n PLIEGO LICITATORIO: disponible en la página web del Municipio o en las oficinas de Suministro.\n GARANTÍA DE OFERTA: 1% del valor total del presupuesto oficial.\n En caso que la fecha de apertura resultare feriada o no laborable, la misma se efectuará el día hábil siguiente.\n  CONSULTAS DE PLIEGO: www.sanjose.gob.ar - suministros@sanjose.gob.ar – Centenario Nº 1098. - Tel.\n03447-470017/470178\n GUSTAVO JAVIER BASTIAN - INTENDENTE. MUNICIPALIDAD DE SAN JOSE ENTRE RIOS.-",
-          "url": "https://sanjose.gob.ar/concursos-licitaciones/"
-        },
-        "numero_procedimiento": {
-          "url": "https://sanjose.gob.ar/concursos-licitaciones/",
-          "texto": "licitacion publica 5/2026"
-        },
-        "tipo_procedimiento": {
-          "url": "https://sanjose.gob.ar/concursos-licitaciones/",
-          "texto": "licitacion publica 5/2026"
-        }
-      },
-      "fecha_apertura": "2026-12-17",
-      "fecha_apertura_texto": null,
-      "fecha_limite_presentacion": "2026-12-16",
-      "fecha_limite_presentacion_texto": "2026-12-16T09:00:00-03:00",
-      "fecha_publicacion": null,
-      "fecha_publicacion_texto": null,
-      "fuente": "https://sanjose.gob.ar/concursos-licitaciones/",
-      "fuentes_observadas": [
-        "https://sanjose.gob.ar/concursos-licitaciones/",
-        "https://www.entrerios.gov.ar/boletin/"
-      ],
-      "hora_apertura": "09:00",
-      "hora_limite_presentacion": "09:00",
-      "localidad": "San José",
-      "modalidad_presentacion": [
-        "PRESENCIAL"
-      ],
-      "numero_convocatoria": "1",
-      "numero_oficial_sin_interpretar": "5/2026",
-      "numero_procedimiento": "5/2026",
-      "objeto": "Selección de proveedor para el servicio de escenario, iluminación, sonido, vallas de seguridad, video y pantallas para la realización de la Fiesta del Campamentista 2027. Pliego Decreto de llamado",
-      "organismo": "Municipalidad de San José",
-      "presupuesto": null,
-      "procedimiento": "licitacion publica 5/2026",
-      "provincia": "Entre Ríos",
-      "rango_evidencia": 1,
-      "registro_estructurado": false,
-      "requiere_revalidacion": false,
-      "situacion_publicada": null,
-      "tipo_procedimiento": "licitacion publica",
-      "titulo": "Pública Nº 05/2026 Objeto: Selección de proveedor para el servicio de escenario, iluminación, sonido, vallas de seguridad, video y pantallas para la realización de la Fiesta del Campamentista 2027. Pliego Decreto de llamado",
-      "url": "https://drive.google.com/file/d/1T9WXbJgjS626zV7xPln1hL4UaTHlhflF/view?usp=drive_link",
-      "urls_publicacion": [
-        "https://drive.google.com/file/d/1T9WXbJgjS626zV7xPln1hL4UaTHlhflF/view?usp=drive_link",
-        "https://sanjose.gob.ar/concursos-licitaciones/",
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/30-11-26.pdf"
-      ],
-      "pago": {
-        "estado": "PENDIENTE",
-        "clasificacion": "NO_INFORMADO",
-        "etiqueta": "Pendiente de verificar",
-        "plazos_dias": [],
-        "hitos_inicio": [],
-        "documento_respaldo": null,
-        "documentos_respaldo": [],
-        "evidencias": [],
-        "prioritario": false,
-        "motivo": "SIN_CLAUSULA_COMPROBADA"
-      },
-      "condiciones_pago": "Pendiente de verificar",
-      "enlace_condiciones_pago": null,
-      "pago_prioritario": false,
-      "desierta": false,
-      "fracasada": false,
-      "segundo_llamado": false,
-      "reapertura": false,
-      "llamado_especial": false,
-      "procedimiento_canonico": "licitacion publica 5/2026",
-      "convocatoria": "1",
-      "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": "2026-12-17T09:00:00-03:00",
-      "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": "2026-12-16T09:00:00-03:00",
-      "fecha_referencia_vencimiento": "2026-12-16",
-      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
-      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
-      "antiguedad_publicacion": "DESCONOCIDA",
-      "estimacion_comercial": null,
-      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
-      "campos_desconocidos": [
-        "presupuesto",
-        "fecha_publicacion"
-      ],
-      "id": "bc7c5a2c536a9e1d2c4d3e9faa3af456ded2d26eece6a46072cef31e92a4d221",
-      "primera_deteccion": "2026-11-26T17:09:15.119437-03:00",
-      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
-      "observada_esta_corrida": true,
-      "ids_historial": [
-        "bc7c5a2c536a9e1d2c4d3e9faa3af456ded2d26eece6a46072cef31e92a4d221"
-      ],
-      "variantes_historial": [
-        {
-          "id": "bc7c5a2c536a9e1d2c4d3e9faa3af456ded2d26eece6a46072cef31e92a4d221",
-          "numero_procedimiento": "5/2026",
-          "objeto": "Selección de proveedor para el servicio de escenario, iluminación, sonido, vallas de seguridad, video y pantallas para la realización de la Fiesta del Campamentista 2027. Pliego Decreto de llamado",
-          "fecha_apertura": "2026-12-17",
-          "fecha_limite_presentacion": "2026-12-16",
-          "evento_publicado": null,
-          "numero_convocatoria": "1",
-          "url": "https://drive.google.com/file/d/1T9WXbJgjS626zV7xPln1hL4UaTHlhflF/view?usp=drive_link",
-          "documentos": [
-            {
-              "titulo": "Pliego",
-              "url": "https://drive.google.com/file/d/1T9WXbJgjS626zV7xPln1hL4UaTHlhflF/view?usp=drive_link"
-            },
-            {
-              "titulo": "Boletín complementario",
-              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/30-11-26.pdf"
-            },
-            {
-              "titulo": "Decreto de llamado",
-              "url": "https://drive.google.com/file/d/1EG_2hCaPEQ_KD9euC0biaASmBs30HMaS/view?usp=drive_link"
-            }
-          ]
-        }
-      ],
-      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "estado_comercial": "VIGENTE_VERIFICADA",
-      "presentacion_verificada": true,
-      "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-16T09:00:00-03:00"
-    },
-    {
-      "detalle_completo": true,
-      "documentos": [
-        {
-          "titulo": "Pliego",
-          "url": "https://drive.google.com/file/d/1S4zwD2QQafumfVVL-8sZvMkM8OhJXCCb/view?usp=drive_link"
-        },
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf"
-        },
-        {
-          "titulo": "Decreto de llamado",
-          "url": "https://drive.google.com/file/d/103e2F80A_WanqPnTKbnVh36Kdf5doLwD/view?usp=drive_link"
-        }
-      ],
-      "enlace_pliego": "https://drive.google.com/file/d/1S4zwD2QQafumfVVL-8sZvMkM8OhJXCCb/view?usp=drive_link",
-      "evento_publicado": null,
-      "evidencia_url": "https://sanjose.gob.ar/concursos-licitaciones/",
-      "evidencias_campos": {
-        "fecha_apertura": {
-          "texto": "17 de diciembre de 2026 a las 10:00 hs. ",
-          "url": "https://sanjose.gob.ar/concursos-licitaciones/"
-        },
-        "fecha_limite_presentacion": {
-          "url": "https://sanjose.gob.ar/concursos-licitaciones/",
-          "texto": "2026-12-16t10:00:00-03:00"
-        },
-        "modalidad_presentacion": {
-          "texto": "licitacion publica 6/2026 MUNICIPALIDAD DE SAN JOSE\n                                            Licitación Pública N° 06/2026\n                                                Decreto Nº 236/2026\n Objeto: Selección de concesionario para instalación y explotación comercial de un (1) parque de juegos\nmecánicos en la Fiesta Provincial del Campamentista 2027.-\n Fecha de apertura: 17 de diciembre de 2026 a las 10:00 hs.\n RECEPCIÓN DE PROPUESTAS: Mesa de Entradas de la Municipalidad de San José – Centenario Nº 1098 –\nEntre Ríos, hasta el día 16 de diciembre de 2026 a las 10:00 hs.\n LUGAR DE APERTURA: Instalaciones de la Municipalidad de la Ciudad de San José.\n CANON: la base de la presente licitación se fija en PESOS UN MILLÓN QUINIENTOS MIL CON 00/100 ($\n1.500.000,00).-\n PLIEGO LICITATORIO: disponible en la página web del Municipio o en las oficinas de Suministro.\n GARANTÍA DE OFERTA: 1% del valor total del canon.\n En caso que la fecha de apertura resultare feriada o no laborable, la misma se efectuará el día hábil siguiente.\n  CONSULTAS DE PLIEGO: www.sanjose.gob.ar - suministros@sanjose.gob.ar – Centenario Nº 1098. - Tel.\n03447-470017/470178\n JACINTO ALBERTO TOTORICA, SECRETARIO DE GOBIERNO Y HACIENDA A CARGO PRESIDENCIA\nMUNICIPAL.-",
-          "url": "https://sanjose.gob.ar/concursos-licitaciones/"
-        },
-        "numero_procedimiento": {
-          "url": "https://sanjose.gob.ar/concursos-licitaciones/",
-          "texto": "licitacion publica 6/2026"
-        },
-        "tipo_procedimiento": {
-          "url": "https://sanjose.gob.ar/concursos-licitaciones/",
-          "texto": "licitacion publica 6/2026"
-        }
-      },
-      "fecha_apertura": "2026-12-17",
-      "fecha_apertura_texto": null,
-      "fecha_limite_presentacion": "2026-12-16",
-      "fecha_limite_presentacion_texto": "2026-12-16T10:00:00-03:00",
-      "fecha_publicacion": null,
-      "fecha_publicacion_texto": null,
-      "fuente": "https://sanjose.gob.ar/concursos-licitaciones/",
-      "fuentes_observadas": [
-        "https://sanjose.gob.ar/concursos-licitaciones/",
-        "https://www.entrerios.gov.ar/boletin/"
-      ],
-      "hora_apertura": "10:00",
-      "hora_limite_presentacion": "10:00",
-      "localidad": "San José",
-      "modalidad_presentacion": [
-        "PRESENCIAL"
-      ],
-      "numero_convocatoria": "1",
-      "numero_oficial_sin_interpretar": "6/2026",
-      "numero_procedimiento": "6/2026",
-      "objeto": "Selección de concesionario para instalación y explotacion comercial de un (1) parque de juegos mecanicos Fiesta Provincial del Campamentista 2027. Pliego Decreto de llamado",
-      "organismo": "Municipalidad de San José",
-      "presupuesto": null,
-      "procedimiento": "licitacion publica 6/2026",
-      "provincia": "Entre Ríos",
-      "rango_evidencia": 1,
-      "registro_estructurado": false,
-      "requiere_revalidacion": false,
-      "situacion_publicada": null,
-      "tipo_procedimiento": "licitacion publica",
-      "titulo": "Pública Nº 06/2026 Objeto: Selección de concesionario para instalación y explotacion comercial de un (1) parque de juegos mecanicos Fiesta Provincial del Campamentista 2027. Pliego Decreto de llamado",
-      "url": "https://drive.google.com/file/d/1S4zwD2QQafumfVVL-8sZvMkM8OhJXCCb/view?usp=drive_link",
-      "urls_publicacion": [
-        "https://drive.google.com/file/d/1S4zwD2QQafumfVVL-8sZvMkM8OhJXCCb/view?usp=drive_link",
-        "https://sanjose.gob.ar/concursos-licitaciones/",
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf"
-      ],
-      "pago": {
-        "estado": "PENDIENTE",
-        "clasificacion": "NO_INFORMADO",
-        "etiqueta": "Pendiente de verificar",
-        "plazos_dias": [],
-        "hitos_inicio": [],
-        "documento_respaldo": null,
-        "documentos_respaldo": [],
-        "evidencias": [],
-        "prioritario": false,
-        "motivo": "SIN_CLAUSULA_COMPROBADA"
-      },
-      "condiciones_pago": "Pendiente de verificar",
-      "enlace_condiciones_pago": null,
-      "pago_prioritario": false,
-      "desierta": false,
-      "fracasada": false,
-      "segundo_llamado": false,
-      "reapertura": false,
-      "llamado_especial": false,
-      "procedimiento_canonico": "licitacion publica 6/2026",
-      "convocatoria": "1",
-      "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": "2026-12-17T10:00:00-03:00",
-      "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": "2026-12-16T10:00:00-03:00",
-      "fecha_referencia_vencimiento": "2026-12-16",
-      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
-      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
-      "antiguedad_publicacion": "DESCONOCIDA",
-      "estimacion_comercial": null,
-      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
-      "campos_desconocidos": [
-        "presupuesto",
-        "fecha_publicacion"
-      ],
-      "id": "c5c88ac32e74d3dd565449a620b1d30541537a4cbbd85f2e015d95dc425fa4ec",
-      "primera_deteccion": "2026-12-03T10:16:26.414581-03:00",
-      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
-      "observada_esta_corrida": true,
-      "ids_historial": [
-        "c5c88ac32e74d3dd565449a620b1d30541537a4cbbd85f2e015d95dc425fa4ec"
-      ],
-      "variantes_historial": [
-        {
-          "id": "c5c88ac32e74d3dd565449a620b1d30541537a4cbbd85f2e015d95dc425fa4ec",
-          "numero_procedimiento": "6/2026",
-          "objeto": "Selección de concesionario para instalación y explotacion comercial de un (1) parque de juegos mecanicos Fiesta Provincial del Campamentista 2027. Pliego Decreto de llamado",
-          "fecha_apertura": "2026-12-17",
-          "fecha_limite_presentacion": "2026-12-16",
-          "evento_publicado": null,
-          "numero_convocatoria": "1",
-          "url": "https://drive.google.com/file/d/1S4zwD2QQafumfVVL-8sZvMkM8OhJXCCb/view?usp=drive_link",
-          "documentos": [
-            {
-              "titulo": "Pliego",
-              "url": "https://drive.google.com/file/d/1S4zwD2QQafumfVVL-8sZvMkM8OhJXCCb/view?usp=drive_link"
-            },
-            {
-              "titulo": "Boletín complementario",
-              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf"
-            },
-            {
-              "titulo": "Decreto de llamado",
-              "url": "https://drive.google.com/file/d/103e2F80A_WanqPnTKbnVh36Kdf5doLwD/view?usp=drive_link"
-            }
-          ]
-        }
-      ],
-      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "estado_comercial": "VIGENTE_VERIFICADA",
-      "presentacion_verificada": true,
-      "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-16T10:00:00-03:00"
-    },
-    {
-      "campos_oficiales": {
-        "actas": [],
-        "aperturasSobre": [
-          {
-            "contactoEntrega": null,
-            "fechaApertura": "2026-12-17T14:30:00Z",
-            "noEsSede": false,
-            "numeroSobre": 1,
-            "oficina": {
-              "direccion": null,
-              "nombreOficina": "SALA DE REUNIONES - ITUZAINGO 1501 - CIUDAD DE SANTA FE",
-              "uuid": "56af77d4c94d4d929da03de2f0769ab5"
-            },
-            "uuid": "ec41d6bcd7f24880a784faa7198b9ed2"
-          }
-        ],
-        "categoria": {
-          "nombreCategoria": "Obras",
-          "uuid": "d3e6ccb9656c4c6cbaad2a0ad32ca380"
-        },
-        "circulares": [
-          {
-            "adjuntos": [
-              {
-                "nombre": "1.0 Circular Aclaratoria Nº1 - SIN CONSULTA.pdf",
-                "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/5bd263ef-f8c2-4c81-b42a-2eb10b148fde.pdf"
-              }
-            ],
-            "descripcion": "CIRCULAR ACLARATORIA N°1-SIN CONSULTA",
-            "documentoAdjuntoUrl": null,
-            "estado": "ESTADO_APROBADA",
-            "fechaCircular": "2026-11-26T00:00:00Z",
-            "uuid": "e79eb34425ba4f29944be69b46a74071"
-          },
-          {
-            "adjuntos": [
-              {
-                "nombre": "2.0 Circular Aclaratoria Nº2 - SIN CONSULTA.pdf",
-                "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/6738ff3c-4fff-4272-a796-4d23c38fb6dd.pdf"
-              }
-            ],
-            "descripcion": "Circular Aclaratoria N° 2 - Sin Consulta",
-            "documentoAdjuntoUrl": null,
-            "estado": "ESTADO_APROBADA",
-            "fechaCircular": "2026-11-30T00:00:00Z",
-            "uuid": "b27fc35a846943899de5bec170decc4e"
-          }
-        ],
-        "consideracionesGenerales": null,
-        "contactosAdministrativos": [],
-        "contactosEntrega": [],
-        "contactosTecnicos": [
-          {
-            "apellido": "FERNANDEZ",
-            "email": "ernesto.fernandez@aguassantafesinas.com.ar",
-            "nombre": "ERNESTO",
-            "sector": null,
-            "sede": "Santa Fe - Ituzaingo 1501     ",
-            "telefono": "",
-            "uuid": "3d9df618adec444296d59a328a2ff0da"
-          }
-        ],
-        "documentosAdjuntos": [
-          {
-            "generico": false,
-            "mostrarPublico": false,
-            "nombreDocumento": "1.0 Descargar PCC _ Pres Oficial_Planilla Cotiz_PETP",
-            "tipoDocumento": "",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/a1a01cb1-c736-4531-9f22-039ad4756e2a.pdf",
-            "uuid": "180c6e8a42794a60adfd70bbaeb5b3c9"
-          },
-          {
-            "generico": false,
-            "mostrarPublico": false,
-            "nombreDocumento": "2.0 Descargar Planos",
-            "tipoDocumento": "",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/e7fabd38-bdf7-416d-99ff-cfa1639523a1.pdf",
-            "uuid": "ea7c9c4fe33c40fd8acdfda15899b5a7"
-          },
-          {
-            "generico": false,
-            "mostrarPublico": false,
-            "nombreDocumento": "3.0 Descargar Anexos",
-            "tipoDocumento": "",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/8921f8ae-1609-4ca1-921c-f622c01c14ed.pdf",
-            "uuid": "2b704d84229541509a44b358c3d36b6e"
-          },
-          {
-            "generico": false,
-            "mostrarPublico": false,
-            "nombreDocumento": "4.0 Descargar Pliegos General Obras",
-            "tipoDocumento": "",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/f465ef68-b16d-4849-ab7f-a3eef508bf8f.pdf",
-            "uuid": "8c4063bb2c254328be95237e494b0a1f"
-          }
-        ],
-        "documentosGenericos": [],
-        "estado": "ESTADO_APROBADO",
-        "fecha": "2026-11-26T03:00:00Z",
-        "fechaLimiteEntregaOfertasDesde": "2026-11-26T19:00:00Z",
-        "fechaLimiteEntregaOfertasHasta": "2026-12-17T14:30:00Z",
-        "fechaLimiteOferta": "2026-12-17T14:30:00Z",
-        "fechaSugeridaPublicacion": "2026-11-27T03:00:00Z",
-        "informacionGarantia": "8228973",
-        "informacionPresupuestaria": "822897252.1",
-        "localidades": [
-          {
-            "descripcion": "Santa Fe",
-            "uuid": "cf58f5b948e14d8fb32e7e07461621dc"
-          }
-        ],
-        "mediosComunicacion": [
-          {
-            "descripcion": "El Ciudadano (Rosario)",
-            "uuid": "b33da770-c5ac-496e-b877-a0fc4af0ac16"
-          },
-          {
-            "descripcion": "El Litoral (Sta Fe)",
-            "uuid": "9fdb6c62-85bf-4f1d-8b20-40fef03805d6"
-          }
-        ],
-        "numeroPliego": "1722",
-        "numeroSolicitud": "10028086",
-        "objetoLicitacion": "<p><span style=\"font-family: Inter;\">El objeto de la presente licitación es la contratación de una obra que contempla la ejecución de la rehabilitación del acueducto principal de cañería de hierro fundido DN500mm, instalada con anterioridad a la expansión de la Av. 27 de Febrero y su continuidad con Av. Alem en la ciudad de Santa Fe. Se trata de un acueducto de salida directa de planta, que opera con presiones del orden de 28 m.c.a., cuya eventual falla comprometería el abastecimiento de gran parte de la zona sur de la ciudad. Ésta intervención permitirá garantizar su integridad estructural y operativa, con mínima afectación del entorno.</span></p><p style=\"text-align: justify;\"><span style=\"font-family: Inter;\">&nbsp;</span></p><p style=\"text-align: justify;\"><span style=\"font-family: Inter;\">El procedimiento de la rehabilitación se ejecutará mediante la instalación de aproximadamente 130 metros de una manga continua, apta para agua potable, de PRFV-UV DN550 curada con rayos de luz ultra violeta, utilizando un método trenchless (sin zanja), tendiente a incrementar la resistencia estructural de la cañería, mejorar su comportamiento hidráulico y reducir los plazos de ejecución.</span></p><p style=\"text-align: justify;\"><span style=\"font-family: Inter;\">&nbsp;</span></p><p style=\"text-align: justify;\"><span style=\"font-family: Inter;\">El proyecto además comprende trabajos previos y complementarios, destacándose, entre otros :&nbsp;- localización y cateo de interferencias, - ejecución de pozos de ataque, los cuales se transformarán en cámaras con válvulas mariposas - ejecución by pass del tramo desafectado, - limpieza y desincrustación del conducto existente, - video inspección, - provisión y colocación de piezas especiales, - controles de calidad y prueba hidráulica final, desinfección y lavado y - rotura y reparación de pavimento de hormigón y veredas.</span></p><p style=\"text-align: justify;\"><span style=\"font-family: Inter;\">&nbsp;</span></p><p style=\"text-align: justify;\"><span style=\"font-family: Inter;\">El Sistema de Contratación es por Unidad de Medida.</span></p>",
-        "otrasPresentaciones": null,
-        "rubros": [
-          {
-            "nombre": "Obras",
-            "uuid": "b4527091ef154b3b9fe893596c33c390"
-          }
-        ],
-        "soloPaginaWeb": true,
-        "subrubros": [
-          {
-            "nombreSubrubro": "Saneamiento",
-            "uuid": "d5049ab4153541dda78665dd4a2bfa32"
-          }
-        ],
-        "tipoPliego": {
-          "nombreTipo": "Licitación pública",
-          "uuid": "17ab2090bc784629ac594a81cb65349e"
-        },
-        "titulo": "2do. LLAMADO SANEAMIENTO CIUDAD DE SANTA FE - AGUA POTABLE - CONFIABILIZACIÓN ACUEDUCTO PRINCIPAL",
-        "usuarioModificador": null,
-        "uuid": "ec250b6a6f7b4377a7e4506338b1ead3"
-      },
-      "detalle_completo": true,
-      "documentos": [
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/a1a01cb1-c736-4531-9f22-039ad4756e2a.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/e7fabd38-bdf7-416d-99ff-cfa1639523a1.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/8921f8ae-1609-4ca1-921c-f622c01c14ed.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/f465ef68-b16d-4849-ab7f-a3eef508bf8f.pdf"
-        }
-      ],
-      "enlace_pliego": null,
-      "evento_publicado": null,
-      "evidencia_url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/ec250b6a6f7b4377a7e4506338b1ead3",
-      "evidencias_campos": {
-        "fecha_apertura": {
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/ec250b6a6f7b4377a7e4506338b1ead3",
-          "texto": "2026-12-17 11:30"
-        },
-        "fecha_limite_presentacion": {
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/ec250b6a6f7b4377a7e4506338b1ead3",
-          "texto": "2026-12-17 11:30"
-        },
-        "localidad": {
-          "texto": "API: localidades=[]; localidad del procedimiento desconocida",
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/ec250b6a6f7b4377a7e4506338b1ead3"
-        },
-        "numero_procedimiento": {
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/ec250b6a6f7b4377a7e4506338b1ead3",
-          "texto": "licitacion publica no 1722"
-        },
-        "tipo_procedimiento": {
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/ec250b6a6f7b4377a7e4506338b1ead3",
-          "texto": "licitacion publica no 1722"
-        }
-      },
-      "fecha_apertura": "2026-12-17",
-      "fecha_apertura_texto": "2026-12-17 11:30",
-      "fecha_limite_presentacion": "2026-12-17",
-      "fecha_limite_presentacion_texto": "2026-12-17 11:30",
-      "fecha_publicacion": null,
-      "fuente": "https://www.aguassantafesinas.com.ar/portal/licitaciones",
-      "fuentes_observadas": [
-        "https://www.aguassantafesinas.com.ar/portal/licitaciones"
-      ],
-      "hora_apertura": "11:30",
-      "hora_limite_presentacion": "11:30",
-      "id_origen": "ec250b6a6f7b4377a7e4506338b1ead3",
-      "identidad_ambito": "ec250b6a6f7b4377a7e4506338b1ead3",
-      "localidad": "Rosario",
-      "modalidad_presentacion": [],
-      "numero_oficial_sin_interpretar": "1722",
-      "numero_procedimiento": "1722",
-      "objeto": "El objeto de la presente licitación es la contratación de una obra que contempla la ejecución de la rehabilitación del acueducto principal de cañería de hierro fundido DN500mm, instalada con anterioridad a la expansión de la Av. 27 de Febrero y su continuidad con Av. Alem en la ciudad de Santa Fe. Se trata de un acueducto de salida directa de planta, que opera con presiones del orden de 28 m.c.a., cuya eventual falla comprometería el abastecimiento de gran parte de la zona sur de la ciudad. Ésta intervención permitirá garantizar su integridad estructural y operativa, con mínima afectación del entorno. El procedimiento de la rehabilitación se ejecutará mediante la instalación de aproximadamente 130 metros de una manga continua, apta para agua potable, de PRFV-UV DN550 curada con rayos de luz ultra violeta, utilizando un método trenchless (sin zanja), tendiente a incrementar la resistencia estructural de la cañería, mejorar su comportamiento hidráulico y reducir los plazos de ejecución. El proyecto además comprende trabajos previos y complementarios, destacándose, entre otros : - localización y cateo de interferencias, - ejecución de pozos de ataque, los cuales se transformarán en cámaras con válvulas mariposas - ejecución by pass del tramo desafectado, - limpieza y desincrustación del conducto existente, - video inspección, - provisión y colocación de piezas especiales, - controles de calidad y prueba hidráulica final, desinfección y lavado y - rotura y reparación de pavimento de hormigón y veredas. El Sistema de Contratación es por Unidad de Medida.",
-      "organismo": "ASSA",
-      "pago_evidencias": [],
-      "presupuesto": null,
-      "procedimiento": "licitacion publica no 1722",
-      "provincia": "Santa Fe",
-      "rango_evidencia": 3,
-      "registro_estructurado": true,
-      "requiere_revalidacion": false,
-      "situacion_publicada": null,
-      "tipo_procedimiento": "licitacion publica",
-      "titulo": "Licitación pública Nº 1722 — 2do. LLAMADO SANEAMIENTO CIUDAD DE SANTA FE - AGUA POTABLE - CONFIABILIZACIÓN ACUEDUCTO PRINCIPAL",
-      "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/ec250b6a6f7b4377a7e4506338b1ead3",
-      "urls_publicacion": [
-        "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/ec250b6a6f7b4377a7e4506338b1ead3"
-      ],
-      "pago": {
-        "estado": "PENDIENTE",
-        "clasificacion": "NO_INFORMADO",
-        "etiqueta": "Pendiente de verificar",
-        "plazos_dias": [],
-        "hitos_inicio": [],
-        "documento_respaldo": null,
-        "documentos_respaldo": [],
-        "evidencias": [],
-        "prioritario": false,
-        "motivo": "SIN_CLAUSULA_COMPROBADA"
-      },
-      "condiciones_pago": "Pendiente de verificar",
-      "enlace_condiciones_pago": null,
-      "pago_prioritario": false,
-      "desierta": false,
-      "fracasada": false,
-      "segundo_llamado": false,
-      "reapertura": false,
-      "llamado_especial": false,
-      "procedimiento_canonico": "licitacion publica ASSA-1722",
-      "convocatoria": "1",
-      "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": "2026-12-17T11:30:00-03:00",
-      "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": "2026-12-17T11:30:00-03:00",
-      "fecha_referencia_vencimiento": "2026-12-17",
-      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
-      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
-      "antiguedad_publicacion": "DESCONOCIDA",
-      "estimacion_comercial": null,
-      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
-      "campos_desconocidos": [
-        "presupuesto",
-        "fecha_publicacion",
-        "enlace_pliego"
-      ],
-      "id": "71301981e086044d5497dc8677dc97302ea0c0dce2e0be3e8afc27a14c048453",
-      "primera_deteccion": "2026-11-26T17:09:15.119437-03:00",
-      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
-      "observada_esta_corrida": true,
-      "ids_historial": [
-        "71301981e086044d5497dc8677dc97302ea0c0dce2e0be3e8afc27a14c048453"
-      ],
-      "variantes_historial": [
-        {
-          "id": "71301981e086044d5497dc8677dc97302ea0c0dce2e0be3e8afc27a14c048453",
-          "numero_procedimiento": "1722",
-          "objeto": "El objeto de la presente licitación es la contratación de una obra que contempla la ejecución de la rehabilitación del acueducto principal de cañería de hierro fundido DN500mm, instalada con anterioridad a la expansión de la Av. 27 de Febrero y su continuidad con Av. Alem en la ciudad de Santa Fe. Se trata de un acueducto de salida directa de planta, que opera con presiones del orden de 28 m.c.a., cuya eventual falla comprometería el abastecimiento de gran parte de la zona sur de la ciudad. Ésta intervención permitirá garantizar su integridad estructural y operativa, con mínima afectación del entorno. El procedimiento de la rehabilitación se ejecutará mediante la instalación de aproximadamente 130 metros de una manga continua, apta para agua potable, de PRFV-UV DN550 curada con rayos de luz ultra violeta, utilizando un método trenchless (sin zanja), tendiente a incrementar la resistencia estructural de la cañería, mejorar su comportamiento hidráulico y reducir los plazos de ejecución. El proyecto además comprende trabajos previos y complementarios, destacándose, entre otros : - localización y cateo de interferencias, - ejecución de pozos de ataque, los cuales se transformarán en cámaras con válvulas mariposas - ejecución by pass del tramo desafectado, - limpieza y desincrustación del conducto existente, - video inspección, - provisión y colocación de piezas especiales, - controles de calidad y prueba hidráulica final, desinfección y lavado y - rotura y reparación de pavimento de hormigón y veredas. El Sistema de Contratación es por Unidad de Medida.",
-          "fecha_apertura": "2026-12-17",
-          "fecha_limite_presentacion": "2026-12-17",
-          "evento_publicado": null,
-          "numero_convocatoria": null,
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/ec250b6a6f7b4377a7e4506338b1ead3",
-          "documentos": [
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/a1a01cb1-c736-4531-9f22-039ad4756e2a.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/e7fabd38-bdf7-416d-99ff-cfa1639523a1.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/8921f8ae-1609-4ca1-921c-f622c01c14ed.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/f465ef68-b16d-4849-ab7f-a3eef508bf8f.pdf"
-            }
-          ]
-        }
-      ],
-      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "estado_comercial": "VIGENTE_VERIFICADA",
-      "presentacion_verificada": true,
-      "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-17T11:30:00-03:00"
     },
     {
       "detalle_completo": true,
@@ -2067,7 +1885,7 @@
       ],
       "id": "2fcbac38cc133d1bbe6c26435e5198aa63a5e1bda92e143629a3e4ae8cd6bdf7",
       "primera_deteccion": "2026-12-03T10:16:26.414581-03:00",
-      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
+      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "2fcbac38cc133d1bbe6c26435e5198aa63a5e1bda92e143629a3e4ae8cd6bdf7"
@@ -2148,6 +1966,7 @@
       "hora_limite_presentacion": "10:00",
       "localidad": "Gualeguaychú",
       "modalidad_presentacion": [],
+      "numero_convocatoria": "1",
       "numero_oficial_sin_interpretar": "27/2026",
       "numero_procedimiento": "27/2026",
       "objeto": "LICITACIÓN PÚBLICA Nº 27/2026 SECRETARÍA DE DESARROLLO HUMANO ADQUISICIÓN de CÁMARAS de SEGURIDAD y ACCESORIOS para su colocación en distintos puntos de esta ciudad, en el marco del Presupuesto Participativo, debiendo ajustarse a los Pliegos de Condiciones... pdf",
@@ -2208,7 +2027,7 @@
       ],
       "id": "75d9f84bbfa4b280532e0607be1587a9d46854a8e36e6a16f4e625ffeac39ac6",
       "primera_deteccion": "2026-12-11T01:20:23.481636-03:00",
-      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
+      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "75d9f84bbfa4b280532e0607be1587a9d46854a8e36e6a16f4e625ffeac39ac6"
@@ -2221,7 +2040,7 @@
           "fecha_apertura": "2026-12-21",
           "fecha_limite_presentacion": "2026-12-21",
           "evento_publicado": null,
-          "numero_convocatoria": null,
+          "numero_convocatoria": "1",
           "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-27-2026",
           "documentos": [
             {
@@ -2232,7 +2051,6 @@
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "DATOS_COMPLETADOS",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -2551,7 +2369,7 @@
       ],
       "id": "d4c629cd32c0f3cf9814b1ec7e5a34aa94120303baa1a163cc2ea9e803a2fcdb",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
+      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "d4c629cd32c0f3cf9814b1ec7e5a34aa94120303baa1a163cc2ea9e803a2fcdb"
@@ -2942,7 +2760,7 @@
       ],
       "id": "d014db93230c56f3060f107841d4fd988519ca553821563eddcff0c830a0fdfc",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
+      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "d014db93230c56f3060f107841d4fd988519ca553821563eddcff0c830a0fdfc"
@@ -3100,7 +2918,7 @@
       ],
       "id": "32cf07faecfdd5aca9af3c25d11a2d310e22138a08324af6278ca621646ec17d",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
+      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "32cf07faecfdd5aca9af3c25d11a2d310e22138a08324af6278ca621646ec17d"
@@ -3132,6 +2950,319 @@
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
       "limite_presentacion_comprobado": "2026-12-29T10:00:00-03:00"
+    },
+    {
+      "campos_oficiales": {
+        "actas": [],
+        "aperturasSobre": [
+          {
+            "contactoEntrega": null,
+            "fechaApertura": "2027-01-05T13:00:00Z",
+            "noEsSede": false,
+            "numeroSobre": 1,
+            "oficina": {
+              "direccion": null,
+              "nombreOficina": "Departamento Licitaciones y Compras Centralizadas.",
+              "uuid": "4afe58c593f74e7a93c35556c6ae3b13"
+            },
+            "uuid": "e7f610ad9a2541189d72fcc701e5b9b7"
+          }
+        ],
+        "categoria": {
+          "nombreCategoria": "Bienes",
+          "uuid": "801b7a815bdb4b458d71352f08d507f5"
+        },
+        "circulares": [],
+        "consideracionesGenerales": null,
+        "contactosAdministrativos": [
+          {
+            "apellido": "DOMINGUEZ",
+            "email": "maria.dominguez@aguassantafesinas.com.ar",
+            "nombre": "MARIA JIMENA",
+            "sector": "",
+            "telefono": "342-4504594",
+            "uuid": "547af7d7f33d4299993e16b6d1c8bd4a"
+          }
+        ],
+        "contactosEntrega": [],
+        "contactosTecnicos": [
+          {
+            "apellido": "PALADINI",
+            "email": "carlos.paladini@aguassantafesinas.com.ar ",
+            "nombre": "CARLOS ANDRES CEFERINO",
+            "sector": null,
+            "sede": "Rosario - Bv. Avellaneda 650 b",
+            "telefono": "3414378579",
+            "uuid": "05edda2c9423448c995d88fabd9972c8"
+          },
+          {
+            "apellido": "PALADINI",
+            "email": "carlos.paladini@aguassantafesinas.com.ar ",
+            "nombre": "CARLOS ANDRES CEFERINO",
+            "sector": null,
+            "sede": "Rosario - Bv. Avellaneda 650 b",
+            "telefono": "3414378579",
+            "uuid": "983a5c800c9b4731b0e5158c7fca2f85"
+          }
+        ],
+        "documentosAdjuntos": [
+          {
+            "generico": false,
+            "mostrarPublico": false,
+            "nombreDocumento": "ANEXOS",
+            "tipoDocumento": "",
+            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/4455a4ac-e7bd-4557-92e1-6f3d6504f700.pdf",
+            "uuid": "82e74d21b9004355aa7c093f9b7470c0"
+          },
+          {
+            "generico": false,
+            "mostrarPublico": false,
+            "nombreDocumento": "EETT",
+            "tipoDocumento": "",
+            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/51be6f9b-8b78-4f53-9552-43c728b68cfe.pdf",
+            "uuid": "02e29f835ac04aeb8282324c42d5921d"
+          },
+          {
+            "generico": false,
+            "mostrarPublico": false,
+            "nombreDocumento": "Pliego Particular Licitación Privada Nº 1281",
+            "tipoDocumento": "",
+            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/06c87454-ac56-48c9-9c17-622a44209263.pdf",
+            "uuid": "dc4016ccdefd4f40adc89b76630ba95f"
+          }
+        ],
+        "documentosGenericos": [
+          {
+            "generico": true,
+            "mostrarPublico": true,
+            "nombreDocumento": "LEY COMPRE SANTAFESINO",
+            "tipoDocumento": "Legal",
+            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/2339de25-7826-4855-a013-79d1f9bdfd22.pdf",
+            "uuid": "8e4adb5e52f4425fac32828607b38485"
+          },
+          {
+            "generico": true,
+            "mostrarPublico": true,
+            "nombreDocumento": "Pliego Único de Bases y Condiciones Generales para la adquisición de bienes y contratación de Servicios",
+            "tipoDocumento": "Pliego General Bienes y Servicios",
+            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/764e3ab9-4e6e-4fd9-add9-63af11119baa.pdf",
+            "uuid": "a575c746c661471087e92ec82040d9fa"
+          }
+        ],
+        "estado": "ESTADO_APROBADO",
+        "fecha": "2026-12-16T03:00:00Z",
+        "fechaLimiteEntregaOfertasDesde": "2026-12-16T15:00:00Z",
+        "fechaLimiteEntregaOfertasHasta": "2027-01-05T13:00:00Z",
+        "fechaLimiteOferta": "2027-01-05T13:00:00Z",
+        "fechaSugeridaPublicacion": "2026-12-17T03:00:00Z",
+        "informacionGarantia": "",
+        "informacionPresupuestaria": "45949000",
+        "localidades": [
+          {
+            "descripcion": "Rosario",
+            "uuid": "a4ade3c5e3b9449e8a286f280584ca73"
+          },
+          {
+            "descripcion": "Santa Fe",
+            "uuid": "cf58f5b948e14d8fb32e7e07461621dc"
+          }
+        ],
+        "mediosComunicacion": [
+          {
+            "descripcion": "No Requiere Publicación",
+            "uuid": "06cba544-7c53-4f5a-a554-52f1fb729633"
+          }
+        ],
+        "numeroPliego": "1281",
+        "numeroSolicitud": "10028892",
+        "objetoLicitacion": "<p>ADQUISICIÓN DE CINCHAS PARA COLLAR DE VARIAS TOLERANCIAS PARA AGUAS SANTAFESINAS S.A.</p>",
+        "otrasPresentaciones": null,
+        "rubros": [
+          {
+            "nombre": "Bienes",
+            "uuid": "1a3f4ba2-ad92-4b3b-85f7-fce1e20380ba"
+          }
+        ],
+        "soloPaginaWeb": true,
+        "subrubros": [
+          {
+            "nombreSubrubro": "Materiales de linea",
+            "uuid": "2808a1df4b5648bfb464ff4eceefc61d"
+          }
+        ],
+        "tipoPliego": {
+          "nombreTipo": "Licitación privada",
+          "uuid": "0fcd338f25134c03b027dae67ba71a44"
+        },
+        "titulo": "ADQUISICIÓN DE CINCHAS PARA COLLAR DE VARIAS TOLERANCIAS PARA AGUAS SANTAFESINAS S.A.",
+        "usuarioModificador": null,
+        "uuid": "5a0728f3f75c4b819a30803e9d4f3704"
+      },
+      "detalle_completo": true,
+      "documentos": [
+        {
+          "titulo": "Adjunto oficial",
+          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/4455a4ac-e7bd-4557-92e1-6f3d6504f700.pdf"
+        },
+        {
+          "titulo": "Adjunto oficial",
+          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/51be6f9b-8b78-4f53-9552-43c728b68cfe.pdf"
+        },
+        {
+          "titulo": "Adjunto oficial",
+          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/06c87454-ac56-48c9-9c17-622a44209263.pdf"
+        },
+        {
+          "titulo": "Adjunto oficial",
+          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/2339de25-7826-4855-a013-79d1f9bdfd22.pdf"
+        },
+        {
+          "titulo": "Adjunto oficial",
+          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/764e3ab9-4e6e-4fd9-add9-63af11119baa.pdf"
+        }
+      ],
+      "enlace_pliego": null,
+      "evento_publicado": null,
+      "evidencia_url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/5a0728f3f75c4b819a30803e9d4f3704",
+      "evidencias_campos": {
+        "fecha_apertura": {
+          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/5a0728f3f75c4b819a30803e9d4f3704",
+          "texto": "2027-01-05 10:00"
+        },
+        "fecha_limite_presentacion": {
+          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/5a0728f3f75c4b819a30803e9d4f3704",
+          "texto": "2027-01-05 10:00"
+        },
+        "localidad": {
+          "texto": "API: localidades=[]; localidad del procedimiento desconocida",
+          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/5a0728f3f75c4b819a30803e9d4f3704"
+        },
+        "numero_procedimiento": {
+          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/5a0728f3f75c4b819a30803e9d4f3704",
+          "texto": "licitacion privada no 1281"
+        },
+        "tipo_procedimiento": {
+          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/5a0728f3f75c4b819a30803e9d4f3704",
+          "texto": "licitacion privada no 1281"
+        }
+      },
+      "fecha_apertura": "2027-01-05",
+      "fecha_apertura_texto": "2027-01-05 10:00",
+      "fecha_limite_presentacion": "2027-01-05",
+      "fecha_limite_presentacion_texto": "2027-01-05 10:00",
+      "fecha_publicacion": null,
+      "fuente": "https://www.aguassantafesinas.com.ar/portal/licitaciones",
+      "fuentes_observadas": [
+        "https://www.aguassantafesinas.com.ar/portal/licitaciones"
+      ],
+      "hora_apertura": "10:00",
+      "hora_limite_presentacion": "10:00",
+      "id_origen": "5a0728f3f75c4b819a30803e9d4f3704",
+      "identidad_ambito": "5a0728f3f75c4b819a30803e9d4f3704",
+      "localidad": "Rosario",
+      "modalidad_presentacion": [],
+      "numero_oficial_sin_interpretar": "1281",
+      "numero_procedimiento": "1281",
+      "objeto": "ADQUISICIÓN DE CINCHAS PARA COLLAR DE VARIAS TOLERANCIAS PARA AGUAS SANTAFESINAS S.A.",
+      "organismo": "ASSA",
+      "pago_evidencias": [],
+      "presupuesto": null,
+      "procedimiento": "licitacion privada no 1281",
+      "provincia": "Santa Fe",
+      "rango_evidencia": 3,
+      "registro_estructurado": true,
+      "requiere_revalidacion": false,
+      "situacion_publicada": null,
+      "tipo_procedimiento": "licitacion privada",
+      "titulo": "Licitación privada Nº 1281 — ADQUISICIÓN DE CINCHAS PARA COLLAR DE VARIAS TOLERANCIAS PARA AGUAS SANTAFESINAS S.A.",
+      "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/5a0728f3f75c4b819a30803e9d4f3704",
+      "urls_publicacion": [
+        "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/5a0728f3f75c4b819a30803e9d4f3704"
+      ],
+      "pago": {
+        "estado": "PENDIENTE",
+        "clasificacion": "NO_INFORMADO",
+        "etiqueta": "Pendiente de verificar",
+        "plazos_dias": [],
+        "hitos_inicio": [],
+        "documento_respaldo": null,
+        "documentos_respaldo": [],
+        "evidencias": [],
+        "prioritario": false,
+        "motivo": "SIN_CLAUSULA_COMPROBADA"
+      },
+      "condiciones_pago": "Pendiente de verificar",
+      "enlace_condiciones_pago": null,
+      "pago_prioritario": false,
+      "desierta": false,
+      "fracasada": false,
+      "segundo_llamado": false,
+      "reapertura": false,
+      "llamado_especial": false,
+      "procedimiento_canonico": "licitacion privada ASSA-1281",
+      "convocatoria": "1",
+      "clasificacion_registro": "PROCEDIMIENTO",
+      "fecha_hora_apertura": "2027-01-05T10:00:00-03:00",
+      "vigencia": "ABIERTA",
+      "fecha_hora_limite_presentacion": "2027-01-05T10:00:00-03:00",
+      "fecha_referencia_vencimiento": "2027-01-05",
+      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
+      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
+      "antiguedad_publicacion": "DESCONOCIDA",
+      "estimacion_comercial": null,
+      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
+      "campos_desconocidos": [
+        "presupuesto",
+        "fecha_publicacion",
+        "enlace_pliego"
+      ],
+      "id": "6a3a0a33cf7f7acad14b994b303019ca63f505fd445272b4f46dc8623981f3e5",
+      "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "observada_esta_corrida": true,
+      "ids_historial": [
+        "6a3a0a33cf7f7acad14b994b303019ca63f505fd445272b4f46dc8623981f3e5"
+      ],
+      "variantes_historial": [
+        {
+          "id": "6a3a0a33cf7f7acad14b994b303019ca63f505fd445272b4f46dc8623981f3e5",
+          "numero_procedimiento": "1281",
+          "objeto": "ADQUISICIÓN DE CINCHAS PARA COLLAR DE VARIAS TOLERANCIAS PARA AGUAS SANTAFESINAS S.A.",
+          "fecha_apertura": "2027-01-05",
+          "fecha_limite_presentacion": "2027-01-05",
+          "evento_publicado": null,
+          "numero_convocatoria": null,
+          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/5a0728f3f75c4b819a30803e9d4f3704",
+          "documentos": [
+            {
+              "titulo": "Adjunto oficial",
+              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/4455a4ac-e7bd-4557-92e1-6f3d6504f700.pdf"
+            },
+            {
+              "titulo": "Adjunto oficial",
+              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/51be6f9b-8b78-4f53-9552-43c728b68cfe.pdf"
+            },
+            {
+              "titulo": "Adjunto oficial",
+              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/06c87454-ac56-48c9-9c17-622a44209263.pdf"
+            },
+            {
+              "titulo": "Adjunto oficial",
+              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/2339de25-7826-4855-a013-79d1f9bdfd22.pdf"
+            },
+            {
+              "titulo": "Adjunto oficial",
+              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/764e3ab9-4e6e-4fd9-add9-63af11119baa.pdf"
+            }
+          ]
+        }
+      ],
+      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
+      "estado_comercial": "VIGENTE_VERIFICADA",
+      "presentacion_verificada": true,
+      "motivo_comercial": "Plazo de presentación explícito y no vencido",
+      "limite_presentacion_comprobado": "2027-01-05T10:00:00-03:00"
     },
     {
       "comprobacion_pliego": {
@@ -3190,7 +3321,7 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Pliego de concesión Mangrullo • 523 kB • 387 click 19 octubre, 2026 ANEXO I • 2 MB • 226 click 19 octubre, 2026 Anexo II • 112 kB • 187 click 19 octubre, 2026 Anexo III • 174 kB • 222 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 204 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 200 click 19 octubre, 2026",
+      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Pliego de concesión Mangrullo • 523 kB • 399 click 19 octubre, 2026 ANEXO I • 2 MB • 234 click 19 octubre, 2026 Anexo II • 112 kB • 190 click 19 octubre, 2026 Anexo III • 174 kB • 232 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 210 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 206 click 19 octubre, 2026",
       "url": "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
       "urls_publicacion": [
         "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
@@ -3235,7 +3366,7 @@
       ],
       "id": "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99",
       "primera_deteccion": "2026-10-28T09:35:53.101913-03:00",
-      "ultima_deteccion": "2026-12-16T02:08:30.882351-03:00",
+      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99"
