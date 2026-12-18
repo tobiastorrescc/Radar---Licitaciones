@@ -1,135 +1,7 @@
 {
-  "fecha": "2026-12-17T14:15:49.128509-03:00",
+  "fecha": "2026-12-18T13:49:02.171506-03:00",
   "total": 18,
   "oportunidades": [
-    {
-      "detalle_completo": true,
-      "documentos": [
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/27-11-26.pdf"
-        }
-      ],
-      "enlace_pliego": null,
-      "evento_publicado": "segundo llamado",
-      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/27-11-26.pdf",
-      "evidencias_campos": {
-        "fecha_apertura": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/27-11-26.pdf",
-          "texto": "18/12/2026 a las 11:00"
-        },
-        "fecha_limite_presentacion": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/27-11-26.pdf",
-          "texto": "2026-12-18t10:59:00-03:00"
-        },
-        "numero_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/27-11-26.pdf",
-          "texto": "licitacion publica 8/2026"
-        },
-        "presupuesto": {
-          "texto": "presupuesto oficial $ 25.470.000,",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/27-11-26.pdf"
-        },
-        "tipo_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/27-11-26.pdf",
-          "texto": "licitacion publica 8/2026"
-        }
-      },
-      "fecha_apertura": "2026-12-18",
-      "fecha_apertura_texto": "18/12/2026 a las 11:00",
-      "fecha_limite_presentacion": "2026-12-18",
-      "fecha_limite_presentacion_texto": "2026-12-18T10:59:00-03:00",
-      "fecha_publicacion": null,
-      "fuente": "https://www.entrerios.gov.ar/boletin/",
-      "hora_apertura": "11:00",
-      "hora_limite_presentacion": "10:59",
-      "localidad": "El Palenque",
-      "modalidad_presentacion": [],
-      "numero_convocatoria": "2",
-      "numero_oficial_sin_interpretar": "8/2026",
-      "numero_procedimiento": "8/2026",
-      "objeto": "Adquisición de inmueble urbano destinado a la construcción de una sala de velatorios.",
-      "organismo": "Comuna de El Palenque",
-      "pago_evidencias": [],
-      "presupuesto": {
-        "importe": "25470000",
-        "moneda": null
-      },
-      "procedimiento": "licitacion publica 8/2026",
-      "provincia": "Entre Ríos",
-      "registro_estructurado": true,
-      "requiere_revalidacion": false,
-      "situacion_publicada": null,
-      "tipo_procedimiento": "licitacion publica",
-      "titulo": "licitacion publica 8/2026 -- -- --\n                                             COMUNA DE EL PALENQUE\n                                   Licitación Pública Nº 08/26 (Segundo Llamado).\n OBJETO: Adquisición de inmueble urbano destinado a la construcción de una sala de velatorios.\n PRESUPUESTO OFICIAL: $ 25.470.000, 00 (pesos veinticinco millones cuatrocientos setenta mil).\n RECEPCIÓN DE PROPUESTAS: 18/12/2026 hasta las 10:59 hs. en la Sede Administrativa de El Palenque.\n APERTURA DE OFERTAS: 18/12/2026 a las 11:00 horas, Lugar: Sede Administrativa de la Comuna de El\nPalenque, sito en calle San Martín sin número, El Palenque (E. R.).\n VALOR DEL PLIEGO: pesos cero ($ 0,00).\n Por consulta de pliegos dirigirse a la Comuna de El Palenque en días hábiles administrativos, en horario de 8:30\na 13:00 horas, teléfono 0343-156115732, comunaelpalenque@gmail.com.\n Comuna de El Palenque, Grosso, Ricardo Rubén, Presidente Comunal.",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/27-11-26.pdf",
-      "pago": {
-        "estado": "PENDIENTE",
-        "clasificacion": "NO_INFORMADO",
-        "etiqueta": "Pendiente de verificar",
-        "plazos_dias": [],
-        "hitos_inicio": [],
-        "documento_respaldo": null,
-        "documentos_respaldo": [],
-        "evidencias": [],
-        "prioritario": false,
-        "motivo": "SIN_CLAUSULA_COMPROBADA"
-      },
-      "condiciones_pago": "Pendiente de verificar",
-      "enlace_condiciones_pago": null,
-      "pago_prioritario": false,
-      "desierta": false,
-      "fracasada": false,
-      "segundo_llamado": true,
-      "reapertura": false,
-      "llamado_especial": true,
-      "procedimiento_canonico": "licitacion publica 8/2026",
-      "convocatoria": "2",
-      "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": "2026-12-18T11:00:00-03:00",
-      "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": "2026-12-18T10:59:00-03:00",
-      "fecha_referencia_vencimiento": "2026-12-18",
-      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
-      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
-      "antiguedad_publicacion": "DESCONOCIDA",
-      "estimacion_comercial": null,
-      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
-      "campos_desconocidos": [
-        "fecha_publicacion",
-        "enlace_pliego"
-      ],
-      "id": "9be9d2e091c47261b34e4ce1e3420ff94d05df345af5aedc3a0dc89755f38f14",
-      "primera_deteccion": "2026-11-27T16:59:41.068239-03:00",
-      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "observada_esta_corrida": true,
-      "ids_historial": [
-        "9be9d2e091c47261b34e4ce1e3420ff94d05df345af5aedc3a0dc89755f38f14"
-      ],
-      "variantes_historial": [
-        {
-          "id": "9be9d2e091c47261b34e4ce1e3420ff94d05df345af5aedc3a0dc89755f38f14",
-          "numero_procedimiento": "8/2026",
-          "objeto": "Adquisición de inmueble urbano destinado a la construcción de una sala de velatorios.",
-          "fecha_apertura": "2026-12-18",
-          "fecha_limite_presentacion": "2026-12-18",
-          "evento_publicado": "segundo llamado",
-          "numero_convocatoria": "2",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/27-11-26.pdf",
-          "documentos": [
-            {
-              "titulo": "Boletín complementario",
-              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/27-11-26.pdf"
-            }
-          ]
-        }
-      ],
-      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "estado_comercial": "VIGENTE_VERIFICADA",
-      "presentacion_verificada": true,
-      "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-18T10:59:00-03:00"
-    },
     {
       "detalle_completo": true,
       "documentos": [
@@ -175,6 +47,7 @@
       "modalidad_presentacion": [
         "PRESENCIAL"
       ],
+      "numero_convocatoria": "2",
       "numero_oficial_sin_interpretar": "12/2026",
       "numero_procedimiento": "12/2026",
       "objeto": "-- -- --\n                                  MUNICIPALIDAD DE FEDERACIÓN -ENTRE RÍOS\n                                      DEPARTAMENTO EJECUTIVO MUNICIPAL\n                                            Licitación Pública N° 12/2026 –\n                                             Decreto Nº 1043/26 - D.E.-\n                       (Segundo Llamado – Con Reducción de Plazos por Urgencia Estival)\n  OBJETO: Llámase a Licitación Pública Nº 12/2026 para la “Concesión de la explotación del Parador Playa\nGrande y mantenimiento del sector de playas contiguo, delimitado por los desagües pluviales existentes en la\nintersección de Av. Las Hortensias y Av. De Los Pinos, y la intersección de calle Pío XII y calle Las Rosas de la\nciudad de Federación”, conforme al Pliego de Bases y Condiciones Generales y Particulares obrante en el\nExpediente Nº 349.314 - Folio Nº 135 - Libro 24 - M.F.-\n  VALOR DEL PLIEGO: Pesos Quince Mil con 00/100 ($ 15.000,00).-\n  CONSULTA Y ADQUISICIÓN DE PLIEGOS: Los interesados podrán consultar y adquirir el Pliego de Bases y\nCondiciones en la Tesorería Municipal (sita en Av. San Martín y Las Hortensias, Federación, Entre Ríos), en días\nhábiles administrativos en el horario de 08:00 a 12:00 horas, y hasta una (1) hora antes de la fijada para el acto de\napertura de sobres.-\n\n\n\n PRESENTACIÓN DE OFERTAS: Por Mesa de Entradas de la Municipalidad de Federación o ante la Secretaría\nde Gobierno y Hacienda / Oficina de Compras y Suministros, hasta el día 23 de diciembre de 2026 a las 07:30\nhoras.-\n APERTURA DE SOBRES: Se realizará el día 23 de diciembre de 2026 a las 08:00 horas, en el Salon de la\nDemocracia de la Municipalidad de Federación, en presencia de los funcionarios integrantes de la Comisión\nMunicipal de Compras y de los oferentes e interesados que deseen concurrir.-\n Federación, Entre Ríos, 15 de diciembre de 2026.-",
@@ -228,7 +101,7 @@
       ],
       "id": "28d21acabf479e8b2f6da72d7c3567c27cc9226559835b457699329ba6a482d6",
       "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "28d21acabf479e8b2f6da72d7c3567c27cc9226559835b457699329ba6a482d6"
@@ -241,7 +114,7 @@
           "fecha_apertura": "2026-12-23",
           "fecha_limite_presentacion": "2026-12-23",
           "evento_publicado": "segundo llamado",
-          "numero_convocatoria": null,
+          "numero_convocatoria": "2",
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
           "documentos": [
             {
@@ -252,7 +125,6 @@
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -264,30 +136,34 @@
         {
           "titulo": "Boletín complementario",
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf"
+        },
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf"
         }
       ],
       "enlace_pliego": null,
       "evento_publicado": "segundo llamado",
-      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
+      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf",
       "evidencias_campos": {
         "fecha_apertura": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf",
           "texto": "el dia 23 de diciembre de 2026 a las 10:00 hs., en salon de la democracia de la municipali"
         },
         "fecha_limite_presentacion": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf",
           "texto": "2026-12-23t08:00:00-03:00"
         },
         "modalidad_presentacion": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
-          "texto": "FEDERACION\n\n                                        MUNICIPALIDAD DE FEDERACIÓN\n                                            Licitación Pública Nº 13/2026.\n                         (Segundo Llamado – Con Abreviación De Plazos Por Urgencia)\n Llámase a Licitación Pública N.º 13/2026 (Segundo Llamado con abreviación de plazos por razones de urgencia),\nautorizada mediante Decreto N.º 1044/26 del Departamento Ejecutivo Municipal, con el objeto de adjudicar la\nconcesión de uso y explotación comercial de `PARADOR BAHIA CASINO` ubicado en el sector denominado\nBahía Casino de la ciudad de Federación, Entre Ríos, conforme al Pliego de Bases y Condiciones Generales y\nParticulares.\n OBJETO: Concesión de uso y explotación comercial de PARADOR BAHI CASINO – Sector Bahía Casino,\nFederación, Entre Ríos.\n VALOR DEL PLIEGO: Pesos Quince Mil ($ 15.000,00).\n CONSULTA Y VENTA DE PLIEGOS: En Tesorería Municipal, sita en calle Las Hortensias y Av. San Martín de la\nciudad de Federación, en días hábiles administrativos en el horario de 08:00 a 12:00 hs.\n RECEPCIÓN DE OFERTAS: En sobre cerrado en Mesa de Entradas de la Municipalidad de Federación, hasta el\ndía 23 de diciembre de 2026 a las 08:00 hs.\n APERTURA DE SOBRES: El día 23 de diciembre de 2026 a las 10:00 hs., en Salón de La Democracia de la\nMunicipalidad de Federación.\n Federación, Entre Ríos, 15 de diciembre de 2026.- MUNICIPALIDAD DE FEDERACIÓN.-"
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf",
+          "texto": "FEDERACION\n\n                                       MUNICIPALIDAD DE FEDERACIÓN\n                                          Li ci tación Públ ica Nº 13/2026.-\n                         (Segundo Llamado – Con Abreviación de Plazos por Urgencia)\n Llámase a Licitación Pública N.º 13/2026 (Segundo Llamado con abreviación de plazos por razones de urgencia),\nautorizada mediante Decreto N.º 1044/26 del Departamento Ejecutivo Municipal, con el objeto de adjudicar la\nconcesión de uso y explotación comercial de `PARADOR BAHIA CASINO` ubicado en el sector denominado\nBahía Casino de la ciudad de Federación, Entre Ríos, conforme al Pliego de Bases y Condiciones Generales y\nParticulares.\n OBJETO: Concesión de uso y explotación comercial de PARADOR BAHI CASINO – Sector Bahía Casino,\nFederación, Entre Ríos.\n VALOR DEL PLIEGO: Pesos Quince Mil ($ 15.000,00).\n CONSULTA Y VENTA DE PLIEGOS: En Tesorería Municipal, sita en calle Las Hortensias y Av. San Martín de la\nciudad de Federación, en días hábiles administrativos en el horario de 08:00 a 12:00 hs.\n RECEPCIÓN DE OFERTAS: En sobre cerrado en Mesa de Entradas de la Municipalidad de Federación, hasta el\ndía 23 de diciembre de 2026 a las 08:00 hs.\n APERTURA DE SOBRES: El día 23 de diciembre de 2026 a las 10:00 hs., en Salón de La Democracia de la\nMunicipalidad de Federación.\n Federación, Entre Ríos, 15 de diciembre de 2026.- MUNICIPALIDAD DE FEDERACIÓN.-"
         },
         "numero_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf",
           "texto": "licitacion publica 13/2026"
         },
         "tipo_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf",
           "texto": "licitacion publica 13/2026"
         }
       },
@@ -297,15 +173,19 @@
       "fecha_limite_presentacion_texto": "2026-12-23T08:00:00-03:00",
       "fecha_publicacion": null,
       "fuente": "https://www.entrerios.gov.ar/boletin/",
+      "fuentes_observadas": [
+        "https://www.entrerios.gov.ar/boletin/"
+      ],
       "hora_apertura": "10:00",
       "hora_limite_presentacion": "08:00",
       "localidad": "Federación",
       "modalidad_presentacion": [
         "PRESENCIAL"
       ],
+      "numero_convocatoria": "2",
       "numero_oficial_sin_interpretar": "13/2026",
       "numero_procedimiento": "13/2026",
-      "objeto": "FEDERACION\n\n                                        MUNICIPALIDAD DE FEDERACIÓN\n                                            Licitación Pública Nº 13/2026.\n                         (Segundo Llamado – Con Abreviación De Plazos Por Urgencia)\n Llámase a Licitación Pública N.º 13/2026 (Segundo Llamado con abreviación de plazos por razones de urgencia),\nautorizada mediante Decreto N.º 1044/26 del Departamento Ejecutivo Municipal, con el objeto de adjudicar la\nconcesión de uso y explotación comercial de `PARADOR BAHIA CASINO` ubicado en el sector denominado\nBahía Casino de la ciudad de Federación, Entre Ríos, conforme al Pliego de Bases y Condiciones Generales y\nParticulares.\n OBJETO: Concesión de uso y explotación comercial de PARADOR BAHI CASINO – Sector Bahía Casino,\nFederación, Entre Ríos.\n VALOR DEL PLIEGO: Pesos Quince Mil ($ 15.000,00).\n CONSULTA Y VENTA DE PLIEGOS: En Tesorería Municipal, sita en calle Las Hortensias y Av. San Martín de la\nciudad de Federación, en días hábiles administrativos en el horario de 08:00 a 12:00 hs.\n RECEPCIÓN DE OFERTAS: En sobre cerrado en Mesa de Entradas de la Municipalidad de Federación, hasta el\ndía 23 de diciembre de 2026 a las 08:00 hs.\n APERTURA DE SOBRES: El día 23 de diciembre de 2026 a las 10:00 hs., en Salón de La Democracia de la\nMunicipalidad de Federación.\n Federación, Entre Ríos, 15 de diciembre de 2026.- MUNICIPALIDAD DE FEDERACIÓN.-",
+      "objeto": "FEDERACION\n\n                                       MUNICIPALIDAD DE FEDERACIÓN\n                                          Li ci tación Públ ica Nº 13/2026.-\n                         (Segundo Llamado – Con Abreviación de Plazos por Urgencia)\n Llámase a Licitación Pública N.º 13/2026 (Segundo Llamado con abreviación de plazos por razones de urgencia),\nautorizada mediante Decreto N.º 1044/26 del Departamento Ejecutivo Municipal, con el objeto de adjudicar la\nconcesión de uso y explotación comercial de `PARADOR BAHIA CASINO` ubicado en el sector denominado\nBahía Casino de la ciudad de Federación, Entre Ríos, conforme al Pliego de Bases y Condiciones Generales y\nParticulares.\n OBJETO: Concesión de uso y explotación comercial de PARADOR BAHI CASINO – Sector Bahía Casino,\nFederación, Entre Ríos.\n VALOR DEL PLIEGO: Pesos Quince Mil ($ 15.000,00).\n CONSULTA Y VENTA DE PLIEGOS: En Tesorería Municipal, sita en calle Las Hortensias y Av. San Martín de la\nciudad de Federación, en días hábiles administrativos en el horario de 08:00 a 12:00 hs.\n RECEPCIÓN DE OFERTAS: En sobre cerrado en Mesa de Entradas de la Municipalidad de Federación, hasta el\ndía 23 de diciembre de 2026 a las 08:00 hs.\n APERTURA DE SOBRES: El día 23 de diciembre de 2026 a las 10:00 hs., en Salón de La Democracia de la\nMunicipalidad de Federación.\n Federación, Entre Ríos, 15 de diciembre de 2026.- MUNICIPALIDAD DE FEDERACIÓN.-",
       "organismo": "Municipalidad de Federación",
       "pago_evidencias": [],
       "presupuesto": null,
@@ -315,8 +195,12 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "licitacion publica 13/2026 FEDERACION\n\n                                        MUNICIPALIDAD DE FEDERACIÓN\n                                            Licitación Pública Nº 13/2026.\n                         (Segundo Llamado – Con Abreviación De Plazos Por Urgencia)\n Llámase a Licitación Pública N.º 13/2026 (Segundo Llamado con abreviación de plazos por razones de urgencia),\nautorizada mediante Decreto N.º 1044/26 del Departamento Ejecutivo Municipal, con el objeto de adjudicar la\nconcesión de uso y explotación comercial de `PARADOR BAHIA CASINO` ubicado en el sector denominado\nBahía Casino de la ciudad de Federación, Entre Ríos, conforme al Pliego de Bases y Condiciones Generales y\nParticulares.\n OBJETO: Concesión de uso y explotación comercial de PARADOR BAHI CASINO – Sector Bahía Casino,\nFederación, Entre Ríos.\n VALOR DEL PLIEGO: Pesos Quince Mil ($ 15.000,00).\n CONSULTA Y VENTA DE PLIEGOS: En Tesorería Municipal, sita en calle Las Hortensias y Av. San Martín de la\nciudad de Federación, en días hábiles administrativos en el horario de 08:00 a 12:00 hs.\n RECEPCIÓN DE OFERTAS: En sobre cerrado en Mesa de Entradas de la Municipalidad de Federación, hasta el\ndía 23 de diciembre de 2026 a las 08:00 hs.\n APERTURA DE SOBRES: El día 23 de diciembre de 2026 a las 10:00 hs., en Salón de La Democracia de la\nMunicipalidad de Federación.\n Federación, Entre Ríos, 15 de diciembre de 2026.- MUNICIPALIDAD DE FEDERACIÓN.-",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
+      "titulo": "licitacion publica 13/2026 FEDERACION\n\n                                       MUNICIPALIDAD DE FEDERACIÓN\n                                          Li ci tación Públ ica Nº 13/2026.-\n                         (Segundo Llamado – Con Abreviación de Plazos por Urgencia)\n Llámase a Licitación Pública N.º 13/2026 (Segundo Llamado con abreviación de plazos por razones de urgencia),\nautorizada mediante Decreto N.º 1044/26 del Departamento Ejecutivo Municipal, con el objeto de adjudicar la\nconcesión de uso y explotación comercial de `PARADOR BAHIA CASINO` ubicado en el sector denominado\nBahía Casino de la ciudad de Federación, Entre Ríos, conforme al Pliego de Bases y Condiciones Generales y\nParticulares.\n OBJETO: Concesión de uso y explotación comercial de PARADOR BAHI CASINO – Sector Bahía Casino,\nFederación, Entre Ríos.\n VALOR DEL PLIEGO: Pesos Quince Mil ($ 15.000,00).\n CONSULTA Y VENTA DE PLIEGOS: En Tesorería Municipal, sita en calle Las Hortensias y Av. San Martín de la\nciudad de Federación, en días hábiles administrativos en el horario de 08:00 a 12:00 hs.\n RECEPCIÓN DE OFERTAS: En sobre cerrado en Mesa de Entradas de la Municipalidad de Federación, hasta el\ndía 23 de diciembre de 2026 a las 08:00 hs.\n APERTURA DE SOBRES: El día 23 de diciembre de 2026 a las 10:00 hs., en Salón de La Democracia de la\nMunicipalidad de Federación.\n Federación, Entre Ríos, 15 de diciembre de 2026.- MUNICIPALIDAD DE FEDERACIÓN.-",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf",
+      "urls_publicacion": [
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf"
+      ],
       "pago": {
         "estado": "PENDIENTE",
         "clasificacion": "NO_INFORMADO",
@@ -356,7 +240,7 @@
       ],
       "id": "f15fcde5ca99bcc2677281ad2e7be225b31dd41788cec9998bc88189d176fd17",
       "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "f15fcde5ca99bcc2677281ad2e7be225b31dd41788cec9998bc88189d176fd17"
@@ -365,22 +249,26 @@
         {
           "id": "f15fcde5ca99bcc2677281ad2e7be225b31dd41788cec9998bc88189d176fd17",
           "numero_procedimiento": "13/2026",
-          "objeto": "FEDERACION\n\n                                        MUNICIPALIDAD DE FEDERACIÓN\n                                            Licitación Pública Nº 13/2026.\n                         (Segundo Llamado – Con Abreviación De Plazos Por Urgencia)\n Llámase a Licitación Pública N.º 13/2026 (Segundo Llamado con abreviación de plazos por razones de urgencia),\nautorizada mediante Decreto N.º 1044/26 del Departamento Ejecutivo Municipal, con el objeto de adjudicar la\nconcesión de uso y explotación comercial de `PARADOR BAHIA CASINO` ubicado en el sector denominado\nBahía Casino de la ciudad de Federación, Entre Ríos, conforme al Pliego de Bases y Condiciones Generales y\nParticulares.\n OBJETO: Concesión de uso y explotación comercial de PARADOR BAHI CASINO – Sector Bahía Casino,\nFederación, Entre Ríos.\n VALOR DEL PLIEGO: Pesos Quince Mil ($ 15.000,00).\n CONSULTA Y VENTA DE PLIEGOS: En Tesorería Municipal, sita en calle Las Hortensias y Av. San Martín de la\nciudad de Federación, en días hábiles administrativos en el horario de 08:00 a 12:00 hs.\n RECEPCIÓN DE OFERTAS: En sobre cerrado en Mesa de Entradas de la Municipalidad de Federación, hasta el\ndía 23 de diciembre de 2026 a las 08:00 hs.\n APERTURA DE SOBRES: El día 23 de diciembre de 2026 a las 10:00 hs., en Salón de La Democracia de la\nMunicipalidad de Federación.\n Federación, Entre Ríos, 15 de diciembre de 2026.- MUNICIPALIDAD DE FEDERACIÓN.-",
+          "objeto": "FEDERACION\n\n                                       MUNICIPALIDAD DE FEDERACIÓN\n                                          Li ci tación Públ ica Nº 13/2026.-\n                         (Segundo Llamado – Con Abreviación de Plazos por Urgencia)\n Llámase a Licitación Pública N.º 13/2026 (Segundo Llamado con abreviación de plazos por razones de urgencia),\nautorizada mediante Decreto N.º 1044/26 del Departamento Ejecutivo Municipal, con el objeto de adjudicar la\nconcesión de uso y explotación comercial de `PARADOR BAHIA CASINO` ubicado en el sector denominado\nBahía Casino de la ciudad de Federación, Entre Ríos, conforme al Pliego de Bases y Condiciones Generales y\nParticulares.\n OBJETO: Concesión de uso y explotación comercial de PARADOR BAHI CASINO – Sector Bahía Casino,\nFederación, Entre Ríos.\n VALOR DEL PLIEGO: Pesos Quince Mil ($ 15.000,00).\n CONSULTA Y VENTA DE PLIEGOS: En Tesorería Municipal, sita en calle Las Hortensias y Av. San Martín de la\nciudad de Federación, en días hábiles administrativos en el horario de 08:00 a 12:00 hs.\n RECEPCIÓN DE OFERTAS: En sobre cerrado en Mesa de Entradas de la Municipalidad de Federación, hasta el\ndía 23 de diciembre de 2026 a las 08:00 hs.\n APERTURA DE SOBRES: El día 23 de diciembre de 2026 a las 10:00 hs., en Salón de La Democracia de la\nMunicipalidad de Federación.\n Federación, Entre Ríos, 15 de diciembre de 2026.- MUNICIPALIDAD DE FEDERACIÓN.-",
           "fecha_apertura": "2026-12-23",
           "fecha_limite_presentacion": "2026-12-23",
           "evento_publicado": "segundo llamado",
-          "numero_convocatoria": null,
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
+          "numero_convocatoria": "2",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf",
           "documentos": [
             {
               "titulo": "Boletín complementario",
               "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf"
+            },
+            {
+              "titulo": "Boletín complementario",
+              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf"
             }
           ]
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
+      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -620,7 +508,7 @@
       ],
       "id": "34d565f0222b37d67653f09c8db30b5945b36b2027ec19a665bd9d9bc76acfba",
       "primera_deteccion": "2026-11-24T18:10:31.411068-03:00",
-      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "34d565f0222b37d67653f09c8db30b5945b36b2027ec19a665bd9d9bc76acfba"
@@ -768,7 +656,6 @@
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -878,7 +765,7 @@
       ],
       "id": "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a",
       "primera_deteccion": "2026-12-02T05:42:56.711983-03:00",
-      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a"
@@ -897,7 +784,6 @@
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -1009,7 +895,7 @@
       ],
       "id": "031257c14339cc5b4949d4865aff6ac597bf5647bb6eba0b38dea299134ca495",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "031257c14339cc5b4949d4865aff6ac597bf5647bb6eba0b38dea299134ca495"
@@ -1152,7 +1038,7 @@
       ],
       "id": "b3b2499425003b3b685b57fc1405f41ac32f8836142ba860f304540deda4dac6",
       "primera_deteccion": "2026-12-12T01:07:23.500128-03:00",
-      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "b3b2499425003b3b685b57fc1405f41ac32f8836142ba860f304540deda4dac6"
@@ -1188,167 +1074,6 @@
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
       "limite_presentacion_comprobado": "2026-12-22"
-    },
-    {
-      "detalle_completo": true,
-      "documentos": [
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/06-11-26.pdf"
-        },
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/05-11-26.pdf"
-        },
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/10-11-26.pdf"
-        },
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/26-11-26.pdf"
-        }
-      ],
-      "enlace_pliego": null,
-      "evento_publicado": null,
-      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/26-11-26.pdf",
-      "evidencias_campos": {
-        "fecha_apertura": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/26-11-26.pdf",
-          "texto": "18/12/2026 a las 11:00"
-        },
-        "fecha_limite_presentacion": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/26-11-26.pdf",
-          "texto": "2026-12-18t10:59:00-03:00"
-        },
-        "numero_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/26-11-26.pdf",
-          "texto": "licitacion publica 8/2026"
-        },
-        "presupuesto": {
-          "texto": "presupuesto oficial $ 25.470.000,",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/26-11-26.pdf"
-        },
-        "tipo_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/26-11-26.pdf",
-          "texto": "licitacion publica 8/2026"
-        }
-      },
-      "fecha_apertura": "2026-12-18",
-      "fecha_apertura_texto": "18/12/2026 a las 11:00",
-      "fecha_limite_presentacion": "2026-12-18",
-      "fecha_limite_presentacion_texto": "2026-12-18T10:59:00-03:00",
-      "fecha_publicacion": null,
-      "fuente": "https://www.entrerios.gov.ar/boletin/",
-      "fuentes_observadas": [
-        "https://www.entrerios.gov.ar/boletin/"
-      ],
-      "hora_apertura": "11:00",
-      "hora_limite_presentacion": "10:59",
-      "localidad": "El Palenque",
-      "modalidad_presentacion": [],
-      "numero_convocatoria": "1",
-      "numero_oficial_sin_interpretar": "8/2026",
-      "numero_procedimiento": "8/2026",
-      "objeto": "Adquisición de inmueble urbano destinado a la construcción de una sala de velatorios.",
-      "organismo": "Comuna de El Palenque",
-      "pago_evidencias": [],
-      "presupuesto": {
-        "importe": "25470000",
-        "moneda": null
-      },
-      "procedimiento": "licitacion publica 8/2026",
-      "provincia": "Entre Ríos",
-      "registro_estructurado": true,
-      "requiere_revalidacion": false,
-      "situacion_publicada": null,
-      "tipo_procedimiento": "licitacion publica",
-      "titulo": "licitacion publica 8/2026 -- -- --\n                                             COMUNA DE EL PALENQUE\n                                   Licitación Pública Nº 08/26 (Segundo Llam ado).\n OBJETO: Adquisición de inmueble urbano destinado a la construcción de una sala de velatorios.\n PRESUPUESTO OFICIAL: $ 25.470.000, 00 (pesos veinticinco millones cuatrocientos setenta mil).\n RECEPCIÓN DE PROPUESTAS: 18/12/2026 hasta las 10:59 hs. en la Sede Administrativa de El Palenque.\n APERTURA DE OFERTAS: 18/12/2026 a las 11:00 horas, Lugar: Sede Administrativa de la Comuna de El\nPalenque, sito en calle San Martín sin número, El Palenque (E. R.).\n VALOR DEL PLIEGO: pesos cero ($ 0,00).\n  Por consulta de pliegos dirigirse a la Comuna de El Palenque en días hábiles administrativos, en horario de 8:30\na 13:00 horas, teléfono 0343-156115732, comunaelpalenque@gmail.com.\n Comuna de El Palenque, Grosso, Ricardo Rubén, Presidente Comunal.",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/26-11-26.pdf",
-      "urls_publicacion": [
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/05-11-26.pdf",
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/06-11-26.pdf",
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/10-11-26.pdf",
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/26-11-26.pdf"
-      ],
-      "pago": {
-        "estado": "PENDIENTE",
-        "clasificacion": "NO_INFORMADO",
-        "etiqueta": "Pendiente de verificar",
-        "plazos_dias": [],
-        "hitos_inicio": [],
-        "documento_respaldo": null,
-        "documentos_respaldo": [],
-        "evidencias": [],
-        "prioritario": false,
-        "motivo": "SIN_CLAUSULA_COMPROBADA"
-      },
-      "condiciones_pago": "Pendiente de verificar",
-      "enlace_condiciones_pago": null,
-      "pago_prioritario": false,
-      "desierta": false,
-      "fracasada": false,
-      "segundo_llamado": false,
-      "reapertura": false,
-      "llamado_especial": false,
-      "procedimiento_canonico": "licitacion publica 8/2026",
-      "convocatoria": "1",
-      "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": "2026-12-18T11:00:00-03:00",
-      "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": "2026-12-18T10:59:00-03:00",
-      "fecha_referencia_vencimiento": "2026-12-18",
-      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
-      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
-      "antiguedad_publicacion": "DESCONOCIDA",
-      "estimacion_comercial": null,
-      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
-      "campos_desconocidos": [
-        "fecha_publicacion",
-        "enlace_pliego"
-      ],
-      "id": "b29aab0135e86eaa750337167cac966f3c1f3935936d2961d9a98ecb17395d59",
-      "primera_deteccion": "2026-11-06T08:52:44.049074-03:00",
-      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "observada_esta_corrida": true,
-      "ids_historial": [
-        "b29aab0135e86eaa750337167cac966f3c1f3935936d2961d9a98ecb17395d59"
-      ],
-      "variantes_historial": [
-        {
-          "id": "b29aab0135e86eaa750337167cac966f3c1f3935936d2961d9a98ecb17395d59",
-          "numero_procedimiento": "8/2026",
-          "objeto": "Adquisición de inmueble urbano destinado a la construcción de una sala de velatorios.",
-          "fecha_apertura": "2026-12-18",
-          "fecha_limite_presentacion": "2026-12-18",
-          "evento_publicado": null,
-          "numero_convocatoria": "1",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/26-11-26.pdf",
-          "documentos": [
-            {
-              "titulo": "Boletín complementario",
-              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/06-11-26.pdf"
-            },
-            {
-              "titulo": "Boletín complementario",
-              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/05-11-26.pdf"
-            },
-            {
-              "titulo": "Boletín complementario",
-              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/10-11-26.pdf"
-            },
-            {
-              "titulo": "Boletín complementario",
-              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Noviembre/26-11-26.pdf"
-            }
-          ]
-        }
-      ],
-      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "estado_comercial": "VIGENTE_VERIFICADA",
-      "presentacion_verificada": true,
-      "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-18T10:59:00-03:00"
     },
     {
       "detalle_completo": true,
@@ -1444,7 +1169,7 @@
       ],
       "id": "74e84ad78b1aff708a51b45e8aa88e76f39be81c5ac19276e3cf92ee2968394d",
       "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "74e84ad78b1aff708a51b45e8aa88e76f39be81c5ac19276e3cf92ee2968394d"
@@ -1468,7 +1193,6 @@
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -1590,7 +1314,7 @@
       ],
       "id": "e54a631375bb6be76b343f61fddc7f3028a8ec7b15b29c3ad4d4cb263f06baab",
       "primera_deteccion": "2026-12-16T02:08:30.882351-03:00",
-      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "e54a631375bb6be76b343f61fddc7f3028a8ec7b15b29c3ad4d4cb263f06baab"
@@ -1618,7 +1342,6 @@
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -1733,7 +1456,7 @@
       ],
       "id": "21cab8eabb1f2f74c0af20a898d568ad0a0a23fcd45b77b89731e4b4db9e951b",
       "primera_deteccion": "2026-12-16T02:08:30.882351-03:00",
-      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "21cab8eabb1f2f74c0af20a898d568ad0a0a23fcd45b77b89731e4b4db9e951b"
@@ -1761,7 +1484,6 @@
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -1885,7 +1607,7 @@
       ],
       "id": "2fcbac38cc133d1bbe6c26435e5198aa63a5e1bda92e143629a3e4ae8cd6bdf7",
       "primera_deteccion": "2026-12-03T10:16:26.414581-03:00",
-      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "2fcbac38cc133d1bbe6c26435e5198aa63a5e1bda92e143629a3e4ae8cd6bdf7"
@@ -2027,7 +1749,7 @@
       ],
       "id": "75d9f84bbfa4b280532e0607be1587a9d46854a8e36e6a16f4e625ffeac39ac6",
       "primera_deteccion": "2026-12-11T01:20:23.481636-03:00",
-      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "75d9f84bbfa4b280532e0607be1587a9d46854a8e36e6a16f4e625ffeac39ac6"
@@ -2369,7 +2091,7 @@
       ],
       "id": "d4c629cd32c0f3cf9814b1ec7e5a34aa94120303baa1a163cc2ea9e803a2fcdb",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "d4c629cd32c0f3cf9814b1ec7e5a34aa94120303baa1a163cc2ea9e803a2fcdb"
@@ -2421,6 +2143,274 @@
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
       "limite_presentacion_comprobado": "2026-12-23T10:00:00-03:00"
+    },
+    {
+      "detalle_completo": true,
+      "documentos": [
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf"
+        }
+      ],
+      "enlace_pliego": null,
+      "evento_publicado": null,
+      "evidencia_url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+      "evidencias_campos": {
+        "fecha_apertura": {
+          "texto": "el dia 28 de diciembre del ano 2026 a las 11:00 horas. ",
+          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones"
+        },
+        "fecha_limite_presentacion": {
+          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+          "texto": "2026-12-28t10:00:00-03:00"
+        },
+        "numero_procedimiento": {
+          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+          "texto": "licitacion publica 28/2026"
+        },
+        "tipo_procedimiento": {
+          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+          "texto": "licitacion publica 28/2026"
+        }
+      },
+      "fecha_apertura": "2026-12-28",
+      "fecha_apertura_texto": null,
+      "fecha_limite_presentacion": "2026-12-28",
+      "fecha_limite_presentacion_texto": "2026-12-28T10:00:00-03:00",
+      "fecha_publicacion": null,
+      "fecha_publicacion_texto": null,
+      "fuente": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+      "fuentes_observadas": [
+        "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+        "https://www.entrerios.gov.ar/boletin/"
+      ],
+      "hora_apertura": "11:00",
+      "hora_limite_presentacion": "10:00",
+      "localidad": "Gualeguaychú",
+      "modalidad_presentacion": [],
+      "numero_oficial_sin_interpretar": "28/2026",
+      "numero_procedimiento": "28/2026",
+      "objeto": "LICITACIÓN PÚBLICA Nº 28/2026 SECRETARÍA DE DESARROLLO HUMANO CONTRATACIÓN DEL SERVICIO de QUINIENTOS SESENTA Y UN (561) TRASLADOS EN TRANSPORTE -ida y vuelta- para las diferentes actividades organizadas por la Municipalidad de San José de Gualeguaychú... pdf",
+      "organismo": "Municipalidad de Gualeguaychú",
+      "pago_evidencias": [],
+      "presupuesto": null,
+      "procedimiento": "licitacion publica 28/2026",
+      "provincia": "Entre Ríos",
+      "rango_evidencia": 1,
+      "registro_estructurado": false,
+      "requiere_revalidacion": false,
+      "situacion_publicada": null,
+      "tipo_procedimiento": "licitacion publica",
+      "titulo": "LICITACIÓN PÚBLICA Nº 28/2026 SECRETARÍA DE DESARROLLO HUMANO CONTRATACIÓN DEL SERVICIO de QUINIENTOS SESENTA Y UN (561) TRASLADOS EN TRANSPORTE -ida y vuelta- para las diferentes actividades organizadas por la Municipalidad de San José de Gualeguaychú... pdf",
+      "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-28-2026",
+      "urls_publicacion": [
+        "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-28-2026",
+        "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+        "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones&page=1",
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf"
+      ],
+      "pago": {
+        "estado": "PENDIENTE",
+        "clasificacion": "NO_INFORMADO",
+        "etiqueta": "Pendiente de verificar",
+        "plazos_dias": [],
+        "hitos_inicio": [],
+        "documento_respaldo": null,
+        "documentos_respaldo": [],
+        "evidencias": [],
+        "prioritario": false,
+        "motivo": "SIN_CLAUSULA_COMPROBADA"
+      },
+      "condiciones_pago": "Pendiente de verificar",
+      "enlace_condiciones_pago": null,
+      "pago_prioritario": false,
+      "desierta": false,
+      "fracasada": false,
+      "segundo_llamado": false,
+      "reapertura": false,
+      "llamado_especial": false,
+      "procedimiento_canonico": "licitacion publica 28/2026",
+      "convocatoria": "1",
+      "clasificacion_registro": "PROCEDIMIENTO",
+      "fecha_hora_apertura": "2026-12-28T11:00:00-03:00",
+      "vigencia": "ABIERTA",
+      "fecha_hora_limite_presentacion": "2026-12-28T10:00:00-03:00",
+      "fecha_referencia_vencimiento": "2026-12-28",
+      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
+      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
+      "antiguedad_publicacion": "DESCONOCIDA",
+      "estimacion_comercial": null,
+      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
+      "campos_desconocidos": [
+        "presupuesto",
+        "fecha_publicacion",
+        "enlace_pliego"
+      ],
+      "id": "0395ffa7b69aa921dbf95096594a682dae963de413a98dc7352f8ec931d45b10",
+      "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
+      "observada_esta_corrida": true,
+      "ids_historial": [
+        "0395ffa7b69aa921dbf95096594a682dae963de413a98dc7352f8ec931d45b10"
+      ],
+      "variantes_historial": [
+        {
+          "id": "0395ffa7b69aa921dbf95096594a682dae963de413a98dc7352f8ec931d45b10",
+          "numero_procedimiento": "28/2026",
+          "objeto": "LICITACIÓN PÚBLICA Nº 28/2026 SECRETARÍA DE DESARROLLO HUMANO CONTRATACIÓN DEL SERVICIO de QUINIENTOS SESENTA Y UN (561) TRASLADOS EN TRANSPORTE -ida y vuelta- para las diferentes actividades organizadas por la Municipalidad de San José de Gualeguaychú... pdf",
+          "fecha_apertura": "2026-12-28",
+          "fecha_limite_presentacion": "2026-12-28",
+          "evento_publicado": null,
+          "numero_convocatoria": null,
+          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-28-2026",
+          "documentos": [
+            {
+              "titulo": "Boletín complementario",
+              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf"
+            }
+          ]
+        }
+      ],
+      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "DATOS_COMPLETADOS",
+      "estado_comercial": "VIGENTE_VERIFICADA",
+      "presentacion_verificada": true,
+      "motivo_comercial": "Plazo de presentación explícito y no vencido",
+      "limite_presentacion_comprobado": "2026-12-28T10:00:00-03:00"
+    },
+    {
+      "detalle_completo": true,
+      "documentos": [
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf"
+        }
+      ],
+      "enlace_pliego": null,
+      "evento_publicado": null,
+      "evidencia_url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+      "evidencias_campos": {
+        "fecha_apertura": {
+          "texto": "el dia 28 de diciembre del ano 2026 a las 11:00 horas. ",
+          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones"
+        },
+        "fecha_limite_presentacion": {
+          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+          "texto": "2026-12-28t10:00:00-03:00"
+        },
+        "numero_procedimiento": {
+          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+          "texto": "licitacion publica 29/2026"
+        },
+        "tipo_procedimiento": {
+          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+          "texto": "licitacion publica 29/2026"
+        }
+      },
+      "fecha_apertura": "2026-12-28",
+      "fecha_apertura_texto": null,
+      "fecha_limite_presentacion": "2026-12-28",
+      "fecha_limite_presentacion_texto": "2026-12-28T10:00:00-03:00",
+      "fecha_publicacion": null,
+      "fecha_publicacion_texto": null,
+      "fuente": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+      "fuentes_observadas": [
+        "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+        "https://www.entrerios.gov.ar/boletin/"
+      ],
+      "hora_apertura": "11:00",
+      "hora_limite_presentacion": "10:00",
+      "localidad": "Gualeguaychú",
+      "modalidad_presentacion": [],
+      "numero_oficial_sin_interpretar": "29/2026",
+      "numero_procedimiento": "29/2026",
+      "objeto": "LICITACIÓN PÚBLICA Nº 29/2026 SECRETARÍA DE DESARROLLO TERRITORIAL E INFRAESTRUCTURA ADQUISICIÓN de DOS (2) QUEMADORES, destinados a la prestación de servicio en las tareas de pavimentación que lleva adelante la Secretaría de Desarrollo Territorial e Infraestructura de la Municipalidad... pdf",
+      "organismo": "Municipalidad de Gualeguaychú",
+      "pago_evidencias": [],
+      "presupuesto": null,
+      "procedimiento": "licitacion publica 29/2026",
+      "provincia": "Entre Ríos",
+      "rango_evidencia": 1,
+      "registro_estructurado": false,
+      "requiere_revalidacion": false,
+      "situacion_publicada": null,
+      "tipo_procedimiento": "licitacion publica",
+      "titulo": "LICITACIÓN PÚBLICA Nº 29/2026 SECRETARÍA DE DESARROLLO TERRITORIAL E INFRAESTRUCTURA ADQUISICIÓN de DOS (2) QUEMADORES, destinados a la prestación de servicio en las tareas de pavimentación que lleva adelante la Secretaría de Desarrollo Territorial e Infraestructura de la Municipalidad... pdf",
+      "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-29-2026",
+      "urls_publicacion": [
+        "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-29-2026",
+        "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+        "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones&page=1",
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf"
+      ],
+      "pago": {
+        "estado": "PENDIENTE",
+        "clasificacion": "NO_INFORMADO",
+        "etiqueta": "Pendiente de verificar",
+        "plazos_dias": [],
+        "hitos_inicio": [],
+        "documento_respaldo": null,
+        "documentos_respaldo": [],
+        "evidencias": [],
+        "prioritario": false,
+        "motivo": "SIN_CLAUSULA_COMPROBADA"
+      },
+      "condiciones_pago": "Pendiente de verificar",
+      "enlace_condiciones_pago": null,
+      "pago_prioritario": false,
+      "desierta": false,
+      "fracasada": false,
+      "segundo_llamado": false,
+      "reapertura": false,
+      "llamado_especial": false,
+      "procedimiento_canonico": "licitacion publica 29/2026",
+      "convocatoria": "1",
+      "clasificacion_registro": "PROCEDIMIENTO",
+      "fecha_hora_apertura": "2026-12-28T11:00:00-03:00",
+      "vigencia": "ABIERTA",
+      "fecha_hora_limite_presentacion": "2026-12-28T10:00:00-03:00",
+      "fecha_referencia_vencimiento": "2026-12-28",
+      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
+      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
+      "antiguedad_publicacion": "DESCONOCIDA",
+      "estimacion_comercial": null,
+      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
+      "campos_desconocidos": [
+        "presupuesto",
+        "fecha_publicacion",
+        "enlace_pliego"
+      ],
+      "id": "23ae975fa24e620b911ddda15c9febd2c5c1692bd88bfe0effa5b016f9decd0e",
+      "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
+      "observada_esta_corrida": true,
+      "ids_historial": [
+        "23ae975fa24e620b911ddda15c9febd2c5c1692bd88bfe0effa5b016f9decd0e"
+      ],
+      "variantes_historial": [
+        {
+          "id": "23ae975fa24e620b911ddda15c9febd2c5c1692bd88bfe0effa5b016f9decd0e",
+          "numero_procedimiento": "29/2026",
+          "objeto": "LICITACIÓN PÚBLICA Nº 29/2026 SECRETARÍA DE DESARROLLO TERRITORIAL E INFRAESTRUCTURA ADQUISICIÓN de DOS (2) QUEMADORES, destinados a la prestación de servicio en las tareas de pavimentación que lleva adelante la Secretaría de Desarrollo Territorial e Infraestructura de la Municipalidad... pdf",
+          "fecha_apertura": "2026-12-28",
+          "fecha_limite_presentacion": "2026-12-28",
+          "evento_publicado": null,
+          "numero_convocatoria": null,
+          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-29-2026",
+          "documentos": [
+            {
+              "titulo": "Boletín complementario",
+              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf"
+            }
+          ]
+        }
+      ],
+      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "DATOS_COMPLETADOS",
+      "estado_comercial": "VIGENTE_VERIFICADA",
+      "presentacion_verificada": true,
+      "motivo_comercial": "Plazo de presentación explícito y no vencido",
+      "limite_presentacion_comprobado": "2026-12-28T10:00:00-03:00"
     },
     {
       "campos_oficiales": {
@@ -2760,7 +2750,7 @@
       ],
       "id": "d014db93230c56f3060f107841d4fd988519ca553821563eddcff0c830a0fdfc",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "d014db93230c56f3060f107841d4fd988519ca553821563eddcff0c830a0fdfc"
@@ -2918,7 +2908,7 @@
       ],
       "id": "32cf07faecfdd5aca9af3c25d11a2d310e22138a08324af6278ca621646ec17d",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "32cf07faecfdd5aca9af3c25d11a2d310e22138a08324af6278ca621646ec17d"
@@ -3218,7 +3208,7 @@
       ],
       "id": "6a3a0a33cf7f7acad14b994b303019ca63f505fd445272b4f46dc8623981f3e5",
       "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "6a3a0a33cf7f7acad14b994b303019ca63f505fd445272b4f46dc8623981f3e5"
@@ -3258,7 +3248,6 @@
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -3321,7 +3310,7 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Pliego de concesión Mangrullo • 523 kB • 399 click 19 octubre, 2026 ANEXO I • 2 MB • 234 click 19 octubre, 2026 Anexo II • 112 kB • 190 click 19 octubre, 2026 Anexo III • 174 kB • 232 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 210 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 206 click 19 octubre, 2026",
+      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Pliego de concesión Mangrullo • 523 kB • 406 click 19 octubre, 2026 ANEXO I • 2 MB • 235 click 19 octubre, 2026 Anexo II • 112 kB • 191 click 19 octubre, 2026 Anexo III • 174 kB • 234 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 211 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 208 click 19 octubre, 2026",
       "url": "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
       "urls_publicacion": [
         "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
@@ -3366,7 +3355,7 @@
       ],
       "id": "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99",
       "primera_deteccion": "2026-10-28T09:35:53.101913-03:00",
-      "ultima_deteccion": "2026-12-17T14:15:49.128509-03:00",
+      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99"
