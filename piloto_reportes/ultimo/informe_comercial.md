@@ -1,6 +1,6 @@
 # Convocatorias con recepción vigente comprobada
 
-Fecha: 2026-12-18T13:49:02.171506-03:00. Total: 18. Sin recortes por rubro, monto ni pago.
+Fecha: 2026-12-19T12:52:08.326455-03:00. Total: 18. Sin recortes por rubro, monto ni pago.
 
 | organismo | provincia | localidad | numero | objeto | fecha_publicacion_comprobada | apertura | limite_presentacion | estado_vigencia | presupuesto | pago | modalidad_presentacion | url | pliego |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -70,13 +70,15 @@ Fecha: 2026-12-18T13:49:02.171506-03:00. Total: 18. Sin recortes por rubro, mont
 - [Municipalidad de Seguí](https://www.segui.gob.ar/sitio/?cat=26): PARCIAL
 - [Municipalidad de Gualeguaychú](https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones): TIEMPO_FUENTE
 - [Municipalidad de Crespo](https://municrespo.gov.ar/digesto/consulta.php?s=consulta): TIEMPO_FUENTE
-- [Concejo Municipal de Rosario](https://www.concejorosario.gov.ar/compras/): PARCIAL
+- [Concejo Municipal de Rosario](https://www.concejorosario.gov.ar/compras/): BLOQUEADA
 - [Concejo Municipal de Rosario](https://compras.concejorosario.gov.ar/): PARCIAL
 - [Gobierno de Santa Fe - Gestiones de Compras](https://www.santafe.gob.ar/gestionesdecompras/site/index.php): BLOQUEADA
 - [Municipalidad de Suardi](https://www.suardiciudad.ar/): PENDIENTE
+- [Vialidad Entre Ríos](https://aplicaciones.vialidadentrerios.gob.ar/contrataciones-licitaciones): BLOQUEADA
 - [Ministerio Público de Buenos Aires](https://www.mpba.gov.ar/licitaciones): TIEMPO_FUENTE
 - [Municipalidad de Santa Ana](https://www.santaana.gob.ar/home/licitaciones/): PARCIAL
 - [Municipalidad de Ceres](https://ceres.gob.ar/compras/): PARCIAL
 - [Municipalidad de Funes](https://funes.gob.ar/boletin_oficial): PARCIAL
 - [Municipalidad de Arrecifes](https://arrecifes.gob.ar/informacion-publica/boletin-oficial/): PENDIENTE
+- [Municipalidad de Sastre y Ortiz](https://sastreciudad.gob.ar/intendencia/): TIEMPO_FUENTE
 - [Municipalidad de General Galarza](https://galarza.gov.ar/autoridades/): PENDIENTE

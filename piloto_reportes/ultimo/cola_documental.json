@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-18T13:49:02.171506-03:00",
+  "fecha": "2026-12-19T12:52:08.326455-03:00",
   "pendientes": [
     {
       "id": "fff8b90ae9ecd95cc930087a2e3065cd613aea4dde21e1c151302c35e3d39611",
@@ -32,6 +32,15 @@
       ]
     },
     {
+      "id": "2295fe047857d38ef2b95d8dbde98f45746cbd5434fa6548c4d7aa63de25392e",
+      "organismo": "Poder Judicial de Entre Ríos",
+      "numero_procedimiento": "299/2026",
+      "objeto": "Contrataciones Solicitud de Cotización Nº299/26 SEGUNDO LLAMADO: “Servicio de dispenser de agua potable frío/calor para las Defensorías de Diamante y la Oficina de Informática del STJ, ubicadas en el inmueble de calle San Martín n.° 531 de la citada localidad” PODER JUDICIAL DE ENTRE RIOS SUPERIOR TRIBUNAL DE JUSTICIA SOLICITUD DE COTIZACIÓN Nº 299/26 -SEGUNDO LLAMADO- De conformidad a lo dispuesto por el Excmo. Superior Tribunal de Justicia de Entre Ríos, llámese a Solicitud de Cotización Nº299/26 SEGUNDO LLAMADO: “Servicio de dispenser de agua potable frío/calor para las Defensorías de Diamante y la Oficina de Informática del STJ, ubicadas en el inmueble de calle San Martín n.° 531 de la citada localidad”. PROVISIÓN DE PLIEGOS : por consultas dirigirse a la Oficina de Compras y Asesoramiento del Poder Judicial sita en planta baja del Edificio Tribunales de Paraná calle Laprida Nº 251 en el horario de Lunes a Viernes de 7.00 hs a 13.00 hs. Tel: (0343) 4206100 int. 6306. VALOR DEL PLIEGO : sin costo. LUGAR DE PRESENTACIÓN DE LAS OFERTAS : en la Oficina de Compras y Asesoramiento del Poder Judicial – Planta baja – Edificio Tribunales – Paraná – Entre Ríos. APERTURA DE LAS PROPUESTAS : 22 de diciembre de 2026 a las 11:30 horas en el Superior Tribunal de Justicia – Oficina de Compras y Asesoramiento – Planta Baja – Paraná – Entre Ríos. DESCARGAS : SC 299-26 SEGUNDO LLAMADO Descargar Imprmir",
+      "url": "https://www.jusentrerios.gov.ar/compras/solicitud-de-cotizacion-no299-26-segundo-llamado-servicio-de-dispenser-de-agua-potable-frio-calor-para-las-defensorias-de-diamante-y-la-oficina-de-informatica-del-stj-ubicadas-en-el-inmuebl/",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
       "id": "28d21acabf479e8b2f6da72d7c3567c27cc9226559835b457699329ba6a482d6",
       "organismo": "Municipalidad de Federación",
       "numero_procedimiento": "12/2026",
@@ -62,6 +71,15 @@
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf"
         }
       ]
+    },
+    {
+      "id": "894f5762c44e363858c7d35e6933150c5b433f92ee8e4b513807a11c5b0c9a3d",
+      "organismo": "Poder Judicial de Entre Ríos",
+      "numero_procedimiento": "287/2026",
+      "objeto": "Contrataciones Solicitud de Cotización Nº287/26 Segundo Llamado: “Provisión, envío y/o instalación de mobiliario y accesorios para destinar a Distintos Organismos Judicial del Poder Judicial de Entre Ríos” PODER JUDICIAL DE ENTRE RIOS SUPERIOR TRIBUNAL DE JUSTICIA SOLICITUD DE COTIZACIÓN Nº 287 /26 -SEGUNDO LLAMADO- De conformidad a lo dispuesto por el Excmo. Superior Tribunal de Justicia de Entre Ríos, llámese a Solicitud de Cotización Nº287/26 –Segundo Llamado-: “Provisión, envío y/o instalación de mobiliario y accesorios para destinar a Distintos Organismos Judicial del Poder Judicial de Entre Ríos”. PROVISIÓN DE PLIEGOS : por consultas dirigirse a la Oficina de Compras y Asesoramiento del Poder Judicial sita en planta baja del Edificio Tribunales de Paraná calle Laprida Nº 251 en el horario de Lunes a Viernes de 7.00 hs a 13.00 hs. Tel: (0343) 4206100 int. 6306. VALOR DEL PLIEGO : sin costo. LUGAR DE PRESENTACIÓN DE LAS OFERTAS : en la Oficina de Compras y Asesoramiento del Poder Judicial – Planta baja – Edificio Tribunales – Paraná – Entre Ríos. APERTURA DE LAS PROPUESTAS : 23 de diciembre de 2026 a las 09:30 horas en el Superior Tribunal de Justicia – Oficina de Compras y Asesoramiento – Planta Baja – Paraná – Entre Ríos. DESCARGAS : SC 287-26 SEGUNDO LLAMADO Descargar Imprmir",
+      "url": "https://www.jusentrerios.gov.ar/compras/solicitud-de-cotizacion-no287-26-segundo-llamado-provision-envio-y-o-instalacion-de-mobiliario-y-accesorios-para-destinar-a-distintos-organismos-judicial-del-poder-judicial-de-entre-rios/",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
     },
     {
       "id": "34d565f0222b37d67653f09c8db30b5945b36b2027ec19a665bd9d9bc76acfba",
@@ -884,6 +902,15 @@
       "documentos": []
     },
     {
+      "id": "110d256b95eb3bd42f55215df6a0fd987f8533de2fc72bd3053c584bdd92b758",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "11614/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39212",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
       "id": "e645055be39b2dcf0e7b1014a07360c86aa2d11e03f70d0786e98f309b4a0033",
       "organismo": "Municipalidad de Rosario",
       "numero_procedimiento": "25295/2026",
@@ -1056,6 +1083,15 @@
       "numero_procedimiento": "82790/2026",
       "objeto": null,
       "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39180",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "8be60c4e1987a43fab3541cdde2e0e6635bf367a8c0014330227ab6a0c43fad5",
+      "organismo": "Poder Judicial de Entre Ríos",
+      "numero_procedimiento": "310/2026",
+      "objeto": "Contrataciones Solicitud de Cotización Nº310/26: “Retiro, provisión e instalación de los aires acondicionados, para ser destinados a la Sala del Trabajo de Concordia y Juzgado Laboral Nº3 de Gualeguaychú” PODER JUDICIAL DE ENTRE RIOS SUPERIOR TRIBUNAL DE JUSTICIA SOLICITUD DE COTIZACIÓN Nº 310/26 De conformidad a lo dispuesto por el Excmo. Superior Tribunal de Justicia de Entre Ríos, llámese a Solicitud de Cotización Nº310/26: “Retiro, provisión e instalación de los aires acondicionados, para ser destinados a la Sala del Trabajo de Concordia y Juzgado Laboral Nº3 de Gualeguaychú”. PROVISIÓN DE PLIEGOS : por consultas dirigirse a la Oficina de Compras y Asesoramiento del Poder Judicial sita en planta baja del Edificio Tribunales de Paraná calle Laprida Nº 251 en el horario de Lunes a Viernes de 7.00 hs a 13.00 hs. Tel: (0343) 4206100 int. 6306. VALOR DEL PLIEGO : sin costo. LUGAR DE PRESENTACIÓN DE LAS OFERTAS : en la Oficina de Compras y Asesoramiento del Poder Judicial – Planta baja – Edificio Tribunales – Paraná – Entre Ríos. APERTURA DE LAS PROPUESTAS : 22 de diciembre de 2026 a las 09:30 horas en el Superior Tribunal de Justicia – Oficina de Compras y Asesoramiento – Planta Baja – Paraná – Entre Ríos. DESCARGAS : SC 310-26 Descargar Imprmir",
+      "url": "https://www.jusentrerios.gov.ar/compras/solicitud-de-cotizacion-no310-26-retiro-provision-e-instalacion-de-los-aires-acondicionados-para-ser-destinados-a-la-sala-del-trabajo-de-concordia-y-juzgado-laboral-no3-de-gualeguaychu/",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
@@ -1294,6 +1330,15 @@
       "documentos": []
     },
     {
+      "id": "83023528c17177d5edf67e5ab2809314358808230fb9e2dd53dd9206f258498e",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "25435/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39213",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
       "id": "6ebd967fe2809df91081e8cb55fa08294656c1ebb3b9ea51083c373b6f7d512c",
       "organismo": "Municipalidad de Rosario",
       "numero_procedimiento": "30/2026",
@@ -1440,6 +1485,15 @@
       "documentos": []
     },
     {
+      "id": "e7a8f763aa9555c957bcf60a532e90ffaeb6cf455cfe852802bdd4a7771bc4ea",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "25445/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39214",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
       "id": "c5e321a2476d37bbbf91c92f4ff632b39bbf0b36cc8cd50c770711f877be826c",
       "organismo": "Municipalidad de Rosario",
       "numero_procedimiento": "101461/2026",
@@ -1463,6 +1517,15 @@
       "numero_procedimiento": "40721/2026",
       "objeto": null,
       "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39170",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "6238619ba9a8049d9301d6f4ca7f5367aae805e1036bbaee7203b02955a68443",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "25455/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39215",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
@@ -1529,6 +1592,15 @@
       "numero_procedimiento": "40643/2026",
       "objeto": null,
       "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39138",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "e706dfb3104db0d870caf54137334b7a7c0824276f628acf93b4318918483636",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "41535/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39209",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
@@ -1868,6 +1940,15 @@
       "numero_procedimiento": "34385/2026",
       "objeto": null,
       "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39153",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "7c6e5d1a7d03c0fc5ca3300138f5e4a8c59e1d07bc50776de9423891f6b173c5",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "41721/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39211",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },

@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-18T13:49:02.171506-03:00",
+  "fecha": "2026-12-19T12:52:08.326455-03:00",
   "total": 18,
   "oportunidades": [
     {
@@ -101,7 +101,7 @@
       ],
       "id": "28d21acabf479e8b2f6da72d7c3567c27cc9226559835b457699329ba6a482d6",
       "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
+      "ultima_deteccion": "2026-12-19T12:52:08.326455-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "28d21acabf479e8b2f6da72d7c3567c27cc9226559835b457699329ba6a482d6"
@@ -240,7 +240,7 @@
       ],
       "id": "f15fcde5ca99bcc2677281ad2e7be225b31dd41788cec9998bc88189d176fd17",
       "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
+      "ultima_deteccion": "2026-12-19T12:52:08.326455-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "f15fcde5ca99bcc2677281ad2e7be225b31dd41788cec9998bc88189d176fd17"
@@ -268,7 +268,6 @@
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -508,7 +507,7 @@
       ],
       "id": "34d565f0222b37d67653f09c8db30b5945b36b2027ec19a665bd9d9bc76acfba",
       "primera_deteccion": "2026-11-24T18:10:31.411068-03:00",
-      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
+      "ultima_deteccion": "2026-12-19T12:52:08.326455-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "34d565f0222b37d67653f09c8db30b5945b36b2027ec19a665bd9d9bc76acfba"
@@ -765,7 +764,7 @@
       ],
       "id": "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a",
       "primera_deteccion": "2026-12-02T05:42:56.711983-03:00",
-      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
+      "ultima_deteccion": "2026-12-19T12:52:08.326455-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a"
@@ -895,7 +894,7 @@
       ],
       "id": "031257c14339cc5b4949d4865aff6ac597bf5647bb6eba0b38dea299134ca495",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
+      "ultima_deteccion": "2026-12-19T12:52:08.326455-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "031257c14339cc5b4949d4865aff6ac597bf5647bb6eba0b38dea299134ca495"
@@ -1038,7 +1037,7 @@
       ],
       "id": "b3b2499425003b3b685b57fc1405f41ac32f8836142ba860f304540deda4dac6",
       "primera_deteccion": "2026-12-12T01:07:23.500128-03:00",
-      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
+      "ultima_deteccion": "2026-12-19T12:52:08.326455-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "b3b2499425003b3b685b57fc1405f41ac32f8836142ba860f304540deda4dac6"
@@ -1169,7 +1168,7 @@
       ],
       "id": "74e84ad78b1aff708a51b45e8aa88e76f39be81c5ac19276e3cf92ee2968394d",
       "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
+      "ultima_deteccion": "2026-12-19T12:52:08.326455-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "74e84ad78b1aff708a51b45e8aa88e76f39be81c5ac19276e3cf92ee2968394d"
@@ -1314,7 +1313,7 @@
       ],
       "id": "e54a631375bb6be76b343f61fddc7f3028a8ec7b15b29c3ad4d4cb263f06baab",
       "primera_deteccion": "2026-12-16T02:08:30.882351-03:00",
-      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
+      "ultima_deteccion": "2026-12-19T12:52:08.326455-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "e54a631375bb6be76b343f61fddc7f3028a8ec7b15b29c3ad4d4cb263f06baab"
@@ -1456,7 +1455,7 @@
       ],
       "id": "21cab8eabb1f2f74c0af20a898d568ad0a0a23fcd45b77b89731e4b4db9e951b",
       "primera_deteccion": "2026-12-16T02:08:30.882351-03:00",
-      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
+      "ultima_deteccion": "2026-12-19T12:52:08.326455-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "21cab8eabb1f2f74c0af20a898d568ad0a0a23fcd45b77b89731e4b4db9e951b"
@@ -1607,7 +1606,7 @@
       ],
       "id": "2fcbac38cc133d1bbe6c26435e5198aa63a5e1bda92e143629a3e4ae8cd6bdf7",
       "primera_deteccion": "2026-12-03T10:16:26.414581-03:00",
-      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
+      "ultima_deteccion": "2026-12-19T12:52:08.326455-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "2fcbac38cc133d1bbe6c26435e5198aa63a5e1bda92e143629a3e4ae8cd6bdf7"
@@ -1749,7 +1748,7 @@
       ],
       "id": "75d9f84bbfa4b280532e0607be1587a9d46854a8e36e6a16f4e625ffeac39ac6",
       "primera_deteccion": "2026-12-11T01:20:23.481636-03:00",
-      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
+      "ultima_deteccion": "2026-12-19T12:52:08.326455-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "75d9f84bbfa4b280532e0607be1587a9d46854a8e36e6a16f4e625ffeac39ac6"
@@ -2091,7 +2090,7 @@
       ],
       "id": "d4c629cd32c0f3cf9814b1ec7e5a34aa94120303baa1a163cc2ea9e803a2fcdb",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
+      "ultima_deteccion": "2026-12-19T12:52:08.326455-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "d4c629cd32c0f3cf9814b1ec7e5a34aa94120303baa1a163cc2ea9e803a2fcdb"
@@ -2188,6 +2187,7 @@
       "hora_limite_presentacion": "10:00",
       "localidad": "Gualeguaychú",
       "modalidad_presentacion": [],
+      "numero_convocatoria": "1",
       "numero_oficial_sin_interpretar": "28/2026",
       "numero_procedimiento": "28/2026",
       "objeto": "LICITACIÓN PÚBLICA Nº 28/2026 SECRETARÍA DE DESARROLLO HUMANO CONTRATACIÓN DEL SERVICIO de QUINIENTOS SESENTA Y UN (561) TRASLADOS EN TRANSPORTE -ida y vuelta- para las diferentes actividades organizadas por la Municipalidad de San José de Gualeguaychú... pdf",
@@ -2248,7 +2248,7 @@
       ],
       "id": "0395ffa7b69aa921dbf95096594a682dae963de413a98dc7352f8ec931d45b10",
       "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
+      "ultima_deteccion": "2026-12-19T12:52:08.326455-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "0395ffa7b69aa921dbf95096594a682dae963de413a98dc7352f8ec931d45b10"
@@ -2261,7 +2261,7 @@
           "fecha_apertura": "2026-12-28",
           "fecha_limite_presentacion": "2026-12-28",
           "evento_publicado": null,
-          "numero_convocatoria": null,
+          "numero_convocatoria": "1",
           "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-28-2026",
           "documentos": [
             {
@@ -2272,7 +2272,6 @@
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "DATOS_COMPLETADOS",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -2322,6 +2321,7 @@
       "hora_limite_presentacion": "10:00",
       "localidad": "Gualeguaychú",
       "modalidad_presentacion": [],
+      "numero_convocatoria": "1",
       "numero_oficial_sin_interpretar": "29/2026",
       "numero_procedimiento": "29/2026",
       "objeto": "LICITACIÓN PÚBLICA Nº 29/2026 SECRETARÍA DE DESARROLLO TERRITORIAL E INFRAESTRUCTURA ADQUISICIÓN de DOS (2) QUEMADORES, destinados a la prestación de servicio en las tareas de pavimentación que lleva adelante la Secretaría de Desarrollo Territorial e Infraestructura de la Municipalidad... pdf",
@@ -2382,7 +2382,7 @@
       ],
       "id": "23ae975fa24e620b911ddda15c9febd2c5c1692bd88bfe0effa5b016f9decd0e",
       "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
+      "ultima_deteccion": "2026-12-19T12:52:08.326455-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "23ae975fa24e620b911ddda15c9febd2c5c1692bd88bfe0effa5b016f9decd0e"
@@ -2395,7 +2395,7 @@
           "fecha_apertura": "2026-12-28",
           "fecha_limite_presentacion": "2026-12-28",
           "evento_publicado": null,
-          "numero_convocatoria": null,
+          "numero_convocatoria": "1",
           "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-29-2026",
           "documentos": [
             {
@@ -2406,7 +2406,6 @@
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "DATOS_COMPLETADOS",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -2750,7 +2749,7 @@
       ],
       "id": "d014db93230c56f3060f107841d4fd988519ca553821563eddcff0c830a0fdfc",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
+      "ultima_deteccion": "2026-12-19T12:52:08.326455-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "d014db93230c56f3060f107841d4fd988519ca553821563eddcff0c830a0fdfc"
@@ -2908,7 +2907,7 @@
       ],
       "id": "32cf07faecfdd5aca9af3c25d11a2d310e22138a08324af6278ca621646ec17d",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
+      "ultima_deteccion": "2026-12-19T12:52:08.326455-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "32cf07faecfdd5aca9af3c25d11a2d310e22138a08324af6278ca621646ec17d"
@@ -3208,7 +3207,7 @@
       ],
       "id": "6a3a0a33cf7f7acad14b994b303019ca63f505fd445272b4f46dc8623981f3e5",
       "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
+      "ultima_deteccion": "2026-12-19T12:52:08.326455-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "6a3a0a33cf7f7acad14b994b303019ca63f505fd445272b4f46dc8623981f3e5"
@@ -3310,7 +3309,7 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Pliego de concesión Mangrullo • 523 kB • 406 click 19 octubre, 2026 ANEXO I • 2 MB • 235 click 19 octubre, 2026 Anexo II • 112 kB • 191 click 19 octubre, 2026 Anexo III • 174 kB • 234 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 211 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 208 click 19 octubre, 2026",
+      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Pliego de concesión Mangrullo • 523 kB • 416 click 19 octubre, 2026 ANEXO I • 2 MB • 241 click 19 octubre, 2026 Anexo II • 112 kB • 198 click 19 octubre, 2026 Anexo III • 174 kB • 240 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 216 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 213 click 19 octubre, 2026",
       "url": "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
       "urls_publicacion": [
         "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
@@ -3355,7 +3354,7 @@
       ],
       "id": "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99",
       "primera_deteccion": "2026-10-28T09:35:53.101913-03:00",
-      "ultima_deteccion": "2026-12-18T13:49:02.171506-03:00",
+      "ultima_deteccion": "2026-12-19T12:52:08.326455-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99"

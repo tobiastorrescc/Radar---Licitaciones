@@ -1,382 +1,173 @@
 {
-  "corrida_anterior": "20261217T170637-2c7f3c33",
-  "corrida_actual": "20261218T163943-b205ef4c",
-  "fecha": "2026-12-18T13:49:02.171506-03:00",
+  "corrida_anterior": "20261218T163943-b205ef4c",
+  "corrida_actual": "20261219T154322-c44ac8c9",
+  "fecha": "2026-12-19T12:52:08.326455-03:00",
   "consulta_nueva_realizada": true,
   "estado": "AUDITADA",
-  "ids_anteriores": 8519,
-  "ids_actuales": 8553,
+  "ids_anteriores": 8553,
+  "ids_actuales": 8568,
   "ids_perdidos": [],
   "versiones_perdidas": [],
   "conteos": {
     "nuevas_confirmadas": 0,
-    "detecciones_sin_fecha_suficiente": 32,
+    "detecciones_sin_fecha_suficiente": 13,
     "recuperaciones_historicas": 2,
-    "modificaciones": 54,
-    "datos_completados": 58
+    "modificaciones": 26,
+    "datos_completados": 0
   },
   "eventos": {
     "nuevas_confirmadas": [],
     "detecciones_sin_fecha_suficiente": [
       {
-        "id": "e8ac0d04c99e53bfb3e93c1c7bc30f66c15746aeb2813f6d7f0c2ccb8c5ee7f6",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "11361/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-21",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39205",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "3afe7ebf661331a0d2431d104d010f9f2d944b134c52ce057abe52f633cbabaf",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "11604/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-21",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39194",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "9befd95fe684f381ccc0682e44c2674067115eac2c6c718eafa80d751469933d",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "3238/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-21",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39189",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "899fb2c9acb177fec7de11a99d6fb42065680d7833085b1f3efa11468e3c5504",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "3239/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-21",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39190",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "f151df249dc9c2efee8295c53b69ab07e4970e1293769cfc113c485ddfb1e7d3",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "3240/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-21",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39191",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "a03164ea2f646e94d97949a6d3af615ae5edf0a86dbea0ada88f11aa06efe678",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "13/2026",
-        "objeto": null,
+        "id": "2295fe047857d38ef2b95d8dbde98f45746cbd5434fa6548c4d7aa63de25392e",
+        "organismo": "Poder Judicial de Entre Ríos",
+        "numero_procedimiento": "299/2026",
+        "objeto": "Contrataciones Solicitud de Cotización Nº299/26 SEGUNDO LLAMADO: “Servicio de dispenser de agua potable frío/calor para las Defensorías de Diamante y la Oficina de Informática del STJ, ubicadas en el inmueble de calle San Martín n.° 531 de la citada localidad” PODER JUDICIAL DE ENTRE RIOS SUPERIOR TRIBUNAL DE JUSTICIA SOLICITUD DE COTIZACIÓN Nº 299/26 -SEGUNDO LLAMADO- De conformidad a lo dispuesto por el Excmo. Superior Tribunal de Justicia de Entre Ríos, llámese a Solicitud de Cotización Nº299/26 SEGUNDO LLAMADO: “Servicio de dispenser de agua potable frío/calor para las Defensorías de Diamante y la Oficina de Informática del STJ, ubicadas en el inmueble de calle San Martín n.° 531 de la citada localidad”. PROVISIÓN DE PLIEGOS : por consultas dirigirse a la Oficina de Compras y Asesoramiento del Poder Judicial sita en planta baja del Edificio Tribunales de Paraná calle Laprida Nº 251 en el horario de Lunes a Viernes de 7.00 hs a 13.00 hs. Tel: (0343) 4206100 int. 6306. VALOR DEL PLIEGO : sin costo. LUGAR DE PRESENTACIÓN DE LAS OFERTAS : en la Oficina de Compras y Asesoramiento del Poder Judicial – Planta baja – Edificio Tribunales – Paraná – Entre Ríos. APERTURA DE LAS PROPUESTAS : 22 de diciembre de 2026 a las 11:30 horas en el Superior Tribunal de Justicia – Oficina de Compras y Asesoramiento – Planta Baja – Paraná – Entre Ríos. DESCARGAS : SC 299-26 SEGUNDO LLAMADO Descargar Imprmir",
         "fecha_publicacion": null,
         "fecha_apertura": "2026-12-22",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39207",
+        "url": "https://www.jusentrerios.gov.ar/compras/solicitud-de-cotizacion-no299-26-segundo-llamado-servicio-de-dispenser-de-agua-potable-frio-calor-para-las-defensorias-de-diamante-y-la-oficina-de-informatica-del-stj-ubicadas-en-el-inmuebl/",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "50ab1e77f832ce12436b97f58c3ab80bda65414e51266bb7bd92820950a1eceb",
+        "id": "894f5762c44e363858c7d35e6933150c5b433f92ee8e4b513807a11c5b0c9a3d",
+        "organismo": "Poder Judicial de Entre Ríos",
+        "numero_procedimiento": "287/2026",
+        "objeto": "Contrataciones Solicitud de Cotización Nº287/26 Segundo Llamado: “Provisión, envío y/o instalación de mobiliario y accesorios para destinar a Distintos Organismos Judicial del Poder Judicial de Entre Ríos” PODER JUDICIAL DE ENTRE RIOS SUPERIOR TRIBUNAL DE JUSTICIA SOLICITUD DE COTIZACIÓN Nº 287 /26 -SEGUNDO LLAMADO- De conformidad a lo dispuesto por el Excmo. Superior Tribunal de Justicia de Entre Ríos, llámese a Solicitud de Cotización Nº287/26 –Segundo Llamado-: “Provisión, envío y/o instalación de mobiliario y accesorios para destinar a Distintos Organismos Judicial del Poder Judicial de Entre Ríos”. PROVISIÓN DE PLIEGOS : por consultas dirigirse a la Oficina de Compras y Asesoramiento del Poder Judicial sita en planta baja del Edificio Tribunales de Paraná calle Laprida Nº 251 en el horario de Lunes a Viernes de 7.00 hs a 13.00 hs. Tel: (0343) 4206100 int. 6306. VALOR DEL PLIEGO : sin costo. LUGAR DE PRESENTACIÓN DE LAS OFERTAS : en la Oficina de Compras y Asesoramiento del Poder Judicial – Planta baja – Edificio Tribunales – Paraná – Entre Ríos. APERTURA DE LAS PROPUESTAS : 23 de diciembre de 2026 a las 09:30 horas en el Superior Tribunal de Justicia – Oficina de Compras y Asesoramiento – Planta Baja – Paraná – Entre Ríos. DESCARGAS : SC 287-26 SEGUNDO LLAMADO Descargar Imprmir",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2026-12-23",
+        "url": "https://www.jusentrerios.gov.ar/compras/solicitud-de-cotizacion-no287-26-segundo-llamado-provision-envio-y-o-instalacion-de-mobiliario-y-accesorios-para-destinar-a-distintos-organismos-judicial-del-poder-judicial-de-entre-rios/",
+        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
+        "campos_modificados": []
+      },
+      {
+        "id": "110d256b95eb3bd42f55215df6a0fd987f8533de2fc72bd3053c584bdd92b758",
         "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "3241/2026",
+        "numero_procedimiento": "11614/2026",
         "objeto": null,
+        "fecha_publicacion": null,
+        "fecha_apertura": "2026-12-21",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39212",
+        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
+        "campos_modificados": []
+      },
+      {
+        "id": "8be60c4e1987a43fab3541cdde2e0e6635bf367a8c0014330227ab6a0c43fad5",
+        "organismo": "Poder Judicial de Entre Ríos",
+        "numero_procedimiento": "310/2026",
+        "objeto": "Contrataciones Solicitud de Cotización Nº310/26: “Retiro, provisión e instalación de los aires acondicionados, para ser destinados a la Sala del Trabajo de Concordia y Juzgado Laboral Nº3 de Gualeguaychú” PODER JUDICIAL DE ENTRE RIOS SUPERIOR TRIBUNAL DE JUSTICIA SOLICITUD DE COTIZACIÓN Nº 310/26 De conformidad a lo dispuesto por el Excmo. Superior Tribunal de Justicia de Entre Ríos, llámese a Solicitud de Cotización Nº310/26: “Retiro, provisión e instalación de los aires acondicionados, para ser destinados a la Sala del Trabajo de Concordia y Juzgado Laboral Nº3 de Gualeguaychú”. PROVISIÓN DE PLIEGOS : por consultas dirigirse a la Oficina de Compras y Asesoramiento del Poder Judicial sita en planta baja del Edificio Tribunales de Paraná calle Laprida Nº 251 en el horario de Lunes a Viernes de 7.00 hs a 13.00 hs. Tel: (0343) 4206100 int. 6306. VALOR DEL PLIEGO : sin costo. LUGAR DE PRESENTACIÓN DE LAS OFERTAS : en la Oficina de Compras y Asesoramiento del Poder Judicial – Planta baja – Edificio Tribunales – Paraná – Entre Ríos. APERTURA DE LAS PROPUESTAS : 22 de diciembre de 2026 a las 09:30 horas en el Superior Tribunal de Justicia – Oficina de Compras y Asesoramiento – Planta Baja – Paraná – Entre Ríos. DESCARGAS : SC 310-26 Descargar Imprmir",
         "fecha_publicacion": null,
         "fecha_apertura": "2026-12-22",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39204",
+        "url": "https://www.jusentrerios.gov.ar/compras/solicitud-de-cotizacion-no310-26-retiro-provision-e-instalacion-de-los-aires-acondicionados-para-ser-destinados-a-la-sala-del-trabajo-de-concordia-y-juzgado-laboral-no3-de-gualeguaychu/",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "667a408d02754b069ba571a1ef13eba0fadd1ed90048ed91b79f6170358ad439",
+        "id": "83023528c17177d5edf67e5ab2809314358808230fb9e2dd53dd9206f258498e",
         "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "25415/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-22",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39202",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "d87ac5a9125863cef581b1fcc66219bdb7c44a6f842949d4c74595a1c98dea36",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "25365/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-22",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39149",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "cf07b6edc2c40e50b154da087140c5a0f73a17ac4a3602f91a00799596e0508a",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "81811/2026",
+        "numero_procedimiento": "25435/2026",
         "objeto": null,
         "fecha_publicacion": null,
         "fecha_apertura": "2026-12-23",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39150",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39213",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "ce22aad4aa7a0b3521a0e0413f42b6be72b562b1b2588c70ebdcc27138b7162c",
+        "id": "e7a8f763aa9555c957bcf60a532e90ffaeb6cf455cfe852802bdd4a7771bc4ea",
         "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "3242/2026",
+        "numero_procedimiento": "25445/2026",
         "objeto": null,
         "fecha_publicacion": null,
         "fecha_apertura": "2026-12-23",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39210",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39214",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "087881d0a0d3a539ce625ec142b19dcdb9df6dbd3beec092a4a8df7d82e290e5",
+        "id": "6238619ba9a8049d9301d6f4ca7f5367aae805e1036bbaee7203b02955a68443",
         "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "31/2026",
+        "numero_procedimiento": "25455/2026",
         "objeto": null,
         "fecha_publicacion": null,
         "fecha_apertura": "2026-12-23",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39159",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39215",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "476735ae981a91fc0e169edd68f1c32c80335da7655d02209188f9828d0cf4fd",
+        "id": "e706dfb3104db0d870caf54137334b7a7c0824276f628acf93b4318918483636",
         "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "3243/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-23",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39206",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "da67bde64c53c4e994eb381eb28921793c75fa5bb1563963829cabe6c1bdac68",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "56/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-23",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39200",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "3cabce43b5189c5dd70ac57f178338adade3e1ab6d0e5de4329115fd684ec865",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "81821/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-23",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39152",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "645782456c18735549c3c99182ef4686292abb14432ebdd046f43a1c21bb8503",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "81831/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-23",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39195",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "4567bfbdfbf268d75cd2c10c1f9bb88a1b1967abc51703113d95e3a5158e1677",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "101451/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-23",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39198",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "48e1f5c721c8d04765895de324e35c7cedab8f2a64c0386e95a1dc46730950e5",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "11321/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-23",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39156",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "c5e321a2476d37bbbf91c92f4ff632b39bbf0b36cc8cd50c770711f877be826c",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "101461/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-23",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39203",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "c6900d75a794405420bc2a3506234af456e31aa60505ee732f7404ad8d0e956a",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "131691/2026",
+        "numero_procedimiento": "41535/2026",
         "objeto": null,
         "fecha_publicacion": null,
         "fecha_apertura": "2026-12-28",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39192",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39209",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "9781c2ff3076746b04c6e40da9e6e3b6a638ef40515cc706803f13e12d353138",
+        "id": "7c6e5d1a7d03c0fc5ca3300138f5e4a8c59e1d07bc50776de9423891f6b173c5",
         "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "131701/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-28",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39193",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "5e15ae93f51d717c6e601855d1b7a58d7ff525ee78bb23504c9962a934bf1aba",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "25425/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-28",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39197",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "08fe9c83d0acfd8c1bc45a097958ea125690de1df27df8eb1cb21302a200d512",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "38783/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-29",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39199",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "54503e310125d865053b1860259a3a230c2b73be6080c53f17d8fdfbc0aed6ec",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "10340/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-29",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39201",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "f5e77a9d5702f8ec31acd61af7c5e2e55f2440a1a035e3c19f91ff92dafc6adf",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "41860/2026",
+        "numero_procedimiento": "41721/2026",
         "objeto": null,
         "fecha_publicacion": null,
         "fecha_apertura": "2026-12-30",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39196",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39211",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "e8bf9f19e692dcdfa2d57dcaacb1b88f10a3a0d6346eea5f781869be77dac6af",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "40160/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2027-01-06",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39208",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "663b21a7f3b060ea7bece93d7da1a1cab124272a5c51794616a6163581b7f564",
-        "organismo": "Municipalidad de Gualeguaychú",
-        "numero_procedimiento": "30/2026",
-        "objeto": "LICITACIÓN PÚBLICA Nº 30/2026 DIRECCIÓN DE OBRAS SANITARIAS ADQUISICIÓN de COAGULANTES PARA SU USO EN POTABILIZACIÓN DE AGUA, para la ciudad de San José de Gualeguaychú, debiendo ajustarse a los Pliegos de Condiciones Particulares. pdf",
+        "id": "76bff99dad2d045e3639ceae39a01bf80e21b411d9ce990fad710d3ff9f47f4a",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "106/2026",
+        "objeto": "Decreto 2026-12-18 18/12/2026 1292 2026 Decreto-1292-2026-llamado-concurso-106-2026-juegos-infantiles-piso-antigolpe-y-pegamento.pdf Llamado a Concurso de Precios Nº 106/2026 adquisición de juegos infantiles, piso antigolpe y pegamento para instalar en plaza de Loma Hermosa",
         "fecha_publicacion": null,
         "fecha_apertura": null,
-        "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-30-2026",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1292-2026-llamado-concurso-106-2026-juegos-infantiles-piso-antigolpe-y-pegamento.pdf",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "31308b1adbac12cc957364dd66ef2ed4088387accc5d4e959c6a43d55c198bae",
-        "organismo": "Municipalidad de Gualeguaychú",
-        "numero_procedimiento": "31/2026",
-        "objeto": "LICITACIÓN PÚBLICA Nº 31/2026 DIRECCIÓN DE OBRAS SANITARIAS ADQUISICIÓN de TREINTA MIL (30000) KILOGRAMOS DE CLORO GASEOSO destinados al tratamiento de agua potable de la ciudad de San José de Gualeguaychú. pdf",
+        "id": "65bf4709f2350cbc6a2baa2346df5fcfa38768241c8f70a1a5af877be32d6d2d",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "103/2026",
+        "objeto": "Decreto 2026-12-18 18/12/2026 1302 2026 Decreto-1302-2026-concurso-103-2026-nafta-grado-2-consumo-enero-2027.pdf Llamado a Concurso de Precios Nº 103/2026 adquisición de nafta grado 2 consumo mes de enero 2027",
         "fecha_publicacion": null,
         "fecha_apertura": null,
-        "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-31-2026",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1302-2026-concurso-103-2026-nafta-grado-2-consumo-enero-2027.pdf",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "986c0d5799d6f91440bba063cad73e68d83f2a871c2e01aac35e07fab052ead4",
-        "organismo": "Gobierno de Timbúes",
-        "numero_procedimiento": "18",
-        "objeto": "Ordenanza 139 2026 Adjudicacion Licitacion 18.pdf Licitación Pública 018 - I - PROVISIÓN DE HASTA 3400 m2 DE LOSETAS GRANITICAS PASEO COMERCIAL A CIELO ABIERTO.pdf",
+        "id": "17fec798f36b62a1f50a62dd6a304f760ba9a7dcd6d8d49e522c2419cf004931",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "104/2026",
+        "objeto": "Decreto 2026-12-18 18/12/2026 1303 2026 Decreto-1303-2026-llamado-concurso-104-2026-gas-oil-grado-2-consumo-enero-2027.pdf Llamado a Concurso de Precios Nº 104/2026 adquisición de gas oil grado 2 consumo mes de enero de 2027",
         "fecha_publicacion": null,
         "fecha_apertura": null,
-        "url": "https://www.timbues.gob.ar/archivos/1481_1797607658_Ordenanza1392026AdjudicacionLicitacion18.pdf",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1303-2026-llamado-concurso-104-2026-gas-oil-grado-2-consumo-enero-2027.pdf",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "e9080bd388a9e98008ef927356a51deb49f0959239f73b8a49dcbf2b065457c3",
-        "organismo": "Gobierno de Timbúes",
-        "numero_procedimiento": "18",
-        "objeto": "Ordenanza 139 2026 Adjudicacion Licitacion 18.pdf Licitación Pública 018 - I - PROVISIÓN DE HASTA 3400 m2 DE LOSETAS GRANITICAS PASEO COMERCIAL A CIELO ABIERTO.pdf",
+        "id": "c998c1216ff3977d7e7f3fa8294d969dd4d96ffe2373fac158df5566ffedcf87",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "105/2026",
+        "objeto": "Decreto 2026-12-18 18/12/2026 1304 2026 Decreto-1304-2026-llamado-concurso-105-2026-gas-oil-grado-3-consumo-primer-quincena-enero-2027.pdf Llamado a Concurso de Precios Nº 105/2026 adquisición de gas oil grado 3 consumo primer quincena mes de enero de 2027",
         "fecha_publicacion": null,
         "fecha_apertura": null,
-        "url": "https://timbues.gob.ar/archivos/1481_1797607658_Ordenanza1392026AdjudicacionLicitacion18.pdf",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "2acebf6d52f63d8854aadf844213644051515d117600b657ae7b6ea921795c70",
-        "organismo": "Gobierno de Timbúes",
-        "numero_procedimiento": "19",
-        "objeto": "Ordenanza 140 2026 Adjudicacion Licitacion 19.pdf Licitación Pública 019 - III - FICHAS TECNICAS.pdf Licitación Pública 019 - II- PLIEGO DE ESPECIFICAICONES TECNICAS.pdf Licitación Pública 019 - I - PROVISIÓN DE JUEGOS INFANTILES Y EQUIPAMIENTO PARA PLAZAS NODALES.pdf",
-        "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://timbues.gob.ar/archivos/1482_1797607628_Ordenanza1402026AdjudicacionLicitacion19.pdf",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "6e97cc1224f56b0ce08274c2220ff72d8fe735731173ec84fb3124ce44ab7e45",
-        "organismo": "Gobierno de Timbúes",
-        "numero_procedimiento": "19",
-        "objeto": "Ordenanza 140 2026 Adjudicacion Licitacion 19.pdf Licitación Pública 019 - III - FICHAS TECNICAS.pdf Licitación Pública 019 - II- PLIEGO DE ESPECIFICAICONES TECNICAS.pdf Licitación Pública 019 - I - PROVISIÓN DE JUEGOS INFANTILES Y EQUIPAMIENTO PARA PLAZAS NODALES.pdf",
-        "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://www.timbues.gob.ar/archivos/1482_1797607628_Ordenanza1402026AdjudicacionLicitacion19.pdf",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1304-2026-llamado-concurso-105-2026-gas-oil-grado-3-consumo-primer-quincena-enero-2027.pdf",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       }
     ],
     "recuperaciones_historicas": [
       {
-        "id": "8436988806e60262d5281a30deff503404a9281c8c5a3f94323af82a1c29acf6",
+        "id": "38f91f2d7505c91f16f728c17f08f8fea62dffbcfed42806381c26014558069d",
         "organismo": "Gobierno de Timbúes",
         "numero_procedimiento": "15",
-        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 390 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
+        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 395 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
         "fecha_publicacion": "2026-10-19",
         "fecha_apertura": null,
         "url": "https://www.timbues.gob.ar/archivos/1440_1796037119_Ordenanza1152026Licitacion152026PisosyZocalos.pdf",
@@ -384,10 +175,10 @@
         "campos_modificados": []
       },
       {
-        "id": "e2d1cc4ab722983284613c123c460b361ea34b42ffa4404629b3c4c9839f2324",
+        "id": "fb42f88aa46083d01a942ccfed4240c0c0dc4703a7ed8a895308b69b7701e786",
         "organismo": "Gobierno de Timbúes",
         "numero_procedimiento": "15",
-        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 391 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
+        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 396 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
         "fecha_publicacion": "2026-10-19",
         "fecha_apertura": null,
         "url": "https://timbues.gob.ar/archivos/1440_1796037119_Ordenanza1152026Licitacion152026PisosyZocalos.pdf",
@@ -397,65 +188,10 @@
     ],
     "modificaciones": [
       {
-        "id": "390426af816e72ec73c907da979fc0e11989a77d9e4c492e9e5cc8278d56388e",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "110931/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-02",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38931",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "situacion_publicada",
-          "evento_publicado"
-        ]
-      },
-      {
-        "id": "4ae6242af85cc9beea7278237cf72a6ef5266947a102af25fc6f5c5c8ca6e841",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "25205/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-14",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39036",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "situacion_publicada",
-          "evento_publicado"
-        ]
-      },
-      {
-        "id": "f15fcde5ca99bcc2677281ad2e7be225b31dd41788cec9998bc88189d176fd17",
-        "organismo": "Municipalidad de Federación",
-        "numero_procedimiento": "13/2026",
-        "objeto": "FEDERACION\n\n                                       MUNICIPALIDAD DE FEDERACIÓN\n                                          Li ci tación Públ ica Nº 13/2026.-\n                         (Segundo Llamado – Con Abreviación de Plazos por Urgencia)\n Llámase a Licitación Pública N.º 13/2026 (Segundo Llamado con abreviación de plazos por razones de urgencia),\nautorizada mediante Decreto N.º 1044/26 del Departamento Ejecutivo Municipal, con el objeto de adjudicar la\nconcesión de uso y explotación comercial de `PARADOR BAHIA CASINO` ubicado en el sector denominado\nBahía Casino de la ciudad de Federación, Entre Ríos, conforme al Pliego de Bases y Condiciones Generales y\nParticulares.\n OBJETO: Concesión de uso y explotación comercial de PARADOR BAHI CASINO – Sector Bahía Casino,\nFederación, Entre Ríos.\n VALOR DEL PLIEGO: Pesos Quince Mil ($ 15.000,00).\n CONSULTA Y VENTA DE PLIEGOS: En Tesorería Municipal, sita en calle Las Hortensias y Av. San Martín de la\nciudad de Federación, en días hábiles administrativos en el horario de 08:00 a 12:00 hs.\n RECEPCIÓN DE OFERTAS: En sobre cerrado en Mesa de Entradas de la Municipalidad de Federación, hasta el\ndía 23 de diciembre de 2026 a las 08:00 hs.\n APERTURA DE SOBRES: El día 23 de diciembre de 2026 a las 10:00 hs., en Salón de La Democracia de la\nMunicipalidad de Federación.\n Federación, Entre Ríos, 15 de diciembre de 2026.- MUNICIPALIDAD DE FEDERACIÓN.-",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-23",
-        "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto",
-          "documentos"
-        ]
-      },
-      {
-        "id": "feadec3d81c83c328d4fcc878c46843ce2bee155ecc1c9d269238cd70705c0df",
-        "organismo": "Municipalidad de Crespo",
-        "numero_procedimiento": "7/2026",
-        "objeto": "La Licitación Privada N° 007/2026, referida a la adquisición de hormigón H-21 para la pavimentación de calle La Rioja (entre calles Entre Ríos y Córdoba), y,     CONSIDERANDO:  Que la apertura de la Licitación se efectuó el 20 de octubre de 2026, habiéndose presentado las firmas “LA AGRÍCOLA REGIONAL COOP. LTDA., CUIT: 33-50404708-9” y “ORGANIZACIÓN AVANZAR SRL. – CUIT Nº 30-70852791-9”.  Que por Decreto N° 992/2026 de fecha 09 de octubre de 2026, correspondiente a la Licitación",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-10-20",
-        "url": "https://www.crespo.gob.ar/wp-content/uploads/2026/10/ACTA-DE-LIC.-PRIVADA-No-07-26-H21.pdf",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "documentos"
-        ]
-      },
-      {
         "id": "6406b92df1c545fea2652c4d94611575420d4fab750edcebe5fbf7b299993a4d",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "12/2024",
-        "objeto": "LICITACIÓN PÚBLICA N° 012/2024 Home / Formularios y Descargas / “CORTE DE CÉSPED CON PROVISIÓN DE PERSONAL, MAQUINARIAS E INSUMOS” PRESUPUESTO OFICIAL: $300.000.000 (pesos trescientos millones). LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Subsecretaria de Gobierno y Coordinación General de Gabinete – Secretaría Legal y Técnica lyt@roldan.gov.ar GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 04/01/2025 – 10 horas. FECHA Y HORA DE RECEPCIÓN DE OFERTAS: hasta las 9 horas del día 04/01/2025 Archivos adjuntos LicPbca012 File extension: pdf File size: 6 MB Licitación Pública N°012/24",
+        "objeto": "Licitación Pública N°012/24 LicPbca012 File extension: pdf File size: 6 MB",
         "fecha_publicacion": null,
         "fecha_apertura": "2025-01-04",
         "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-publica-n012-24/",
@@ -468,10 +204,10 @@
         "id": "21f16a750755508845288aa189d6566b3086e8be3fb9984dddf56d4d20ad2f76",
         "organismo": "Gobierno de Timbúes",
         "numero_procedimiento": "4/2022",
-        "objeto": "La Comuna de Timbúes llama a la licitación Pública N° 04/2022 a partir del día 18 de abril de 2022 y hasta el día 22 de abril a las 12:00 horas o el día inmediato posterior si éste fuera inhábil, para: “Provisión de materiales, mano de obra y equipos para la construcción de hasta 4100 m2 metros cuadrados de pavimento de hormigón simple en 0,30 metros de espesor, en calle España entre Moreno y 16 de julio. PRESUPUESTO OFICIAL: $ 33.800.000 / ORDENANZA 073/2022",
+        "objeto": "LLAMADO A LICITACIÓN PÚBLICA N° 4/2022 PARA CONSTRUCCIÓN DE CUARENTA VIVIENDAS DE DOS DORMITORIOS Publicado, viernes, 11 de marzo de 2022 -- 1104 vistas PRESUPUESTO OFICIAL: $ 239.036.000,00 ORDENANZA 052/2022 La Comuna de Timbúes llama a la licitación Pública N° 04/2022 a partir del día 11 Marzo de 2022 y hasta el día 22 de marzo a las 12:00 horas o el día inmediato posterior si éste fuera inhábil, para la Construcción de 40 Viviendas de 2 dormitorios, en la localidad de Timbúes - Departamento San Lorenzo, conforme a la base y condiciones establecidas en el pliego licitatorio. PRESUPUESTO OFICIAL: $ 239.036.000,00. ORDENANZA 052/2022 Venta y consulta de Pliegos de bases y condiciones a partir del 11 de Marzo en el horario de 8:00 a 12:00, en la sede comunal con domicilio Gaboto 553 Timbúes. Apertura de Ofertas día 23 de marzo de 2022 a las 14:30 hs. Costo del Pliego: Cuatrocientos setenta y Ocho mil setenta y dos pesos ($478.072). -",
         "fecha_publicacion": "2022-03-11",
         "fecha_apertura": "2022-03-23",
-        "url": "https://timbues.gob.ar/index.php?pagina=detalle&idp=261",
+        "url": "https://timbues.gob.ar/index.php?pagina=detalle&idp=256",
         "clasificacion_novedad": "MODIFICADO",
         "campos_modificados": [
           "objeto",
@@ -482,7 +218,7 @@
         "id": "7be9f266bce39f62ef5517df11432b38920fc3789dcc3ee9b5de201dc2036fbc",
         "organismo": "Municipalidad de El Trébol",
         "numero_procedimiento": "10/2015",
-        "objeto": "NewsPaper El Trébol NewsPaper the art of publishing 26.1 C El Trébol Estación Meteorológica Facebook Instagram X Licitaciones Reclamos La Ciudad Gobierno Gabinete Ejecutivo Informes de Gestión Reseña Histórica Ubicación Mapas de la Ciudad Organismos y Ámbitos Públicos Espacios Municipales Festejos Populares Concejo Municipal Banco de Ordenanzas Teléfonos Útiles El Trébol a Futuro Plan de Ordenamiento Urbano y Desarrollo Territorial 2009 Plan de ordenamiento urbano y desarrollo territorial 2019 Boletín Oficial Áreas Intendencia D. Humano y Acción Comunitaria Cultura y Comunicación Producción, Capac. y Empleo Hacienda y Finanzas Convivencia y Seguridad Gestión Urbana y Obras Públicas Servicios Públicos Desarrollo Educativo Ambiente Oficina Virtual Contacto Protección Civil LICITACIÓN PÚBLICA PARA LA GESTIÓN Y EL COBRO EXTRAJUDICIAL DE LAS DEUDAS DE PATENTE 23 de julio de 2015 Facebook X Pinterest WhatsApp El Gobierno de la ciudad comunica que a través de Licitación Nº 10/2015 se implementará la gestión y cobro extrajudicial de las deudas generadas por el impuesto provincial de patente única sobre vehículos. ADQUISICIÓN DEL PLIEGO: En la Administración de la Municipalidad de El Trébol, de 7.15 a 12.15, hasta el día 04/08/2015, a las 9.45 horas. VALOR DEL PLIEGO: $ 2000 (pesos dos mil) RECEPCIÓN DE OFERTAS: Hasta el 04/08/2015, a las 9.45 hs. Informes: Secretaría de Coordinación y Logística – Mail: produccion@eltrebol.gov.ar. Teléfonos: (03401) 422181 – 422271. DÍA DE APERTURA: 04/08/2015, a las 10 hs, en Salón Municipal, sito en Bv. América 1091 – El Trébol. Adjudicado Volver Francisco Díaz de Azevedo Corsaliniweb © Municipalidad de El Trébol - Todos los derechos reservados",
+        "objeto": "NewsPaper El Trébol NewsPaper the art of publishing 27.8 C El Trébol Estación Meteorológica Facebook Instagram X Licitaciones Reclamos La Ciudad Gobierno Gabinete Ejecutivo Informes de Gestión Reseña Histórica Ubicación Mapas de la Ciudad Organismos y Ámbitos Públicos Espacios Municipales Festejos Populares Concejo Municipal Banco de Ordenanzas Teléfonos Útiles El Trébol a Futuro Plan de Ordenamiento Urbano y Desarrollo Territorial 2009 Plan de ordenamiento urbano y desarrollo territorial 2019 Boletín Oficial Áreas Intendencia D. Humano y Acción Comunitaria Cultura y Comunicación Producción, Capac. y Empleo Hacienda y Finanzas Convivencia y Seguridad Gestión Urbana y Obras Públicas Servicios Públicos Desarrollo Educativo Ambiente Oficina Virtual Contacto Protección Civil LICITACIÓN PÚBLICA PARA LA GESTIÓN Y EL COBRO EXTRAJUDICIAL DE LAS DEUDAS DE PATENTE 23 de julio de 2015 Facebook X Pinterest WhatsApp El Gobierno de la ciudad comunica que a través de Licitación Nº 10/2015 se implementará la gestión y cobro extrajudicial de las deudas generadas por el impuesto provincial de patente única sobre vehículos. ADQUISICIÓN DEL PLIEGO: En la Administración de la Municipalidad de El Trébol, de 7.15 a 12.15, hasta el día 04/08/2015, a las 9.45 horas. VALOR DEL PLIEGO: $ 2000 (pesos dos mil) RECEPCIÓN DE OFERTAS: Hasta el 04/08/2015, a las 9.45 hs. Informes: Secretaría de Coordinación y Logística – Mail: produccion@eltrebol.gov.ar. Teléfonos: (03401) 422181 – 422271. DÍA DE APERTURA: 04/08/2015, a las 10 hs, en Salón Municipal, sito en Bv. América 1091 – El Trébol. Adjudicado Volver Francisco Díaz de Azevedo Corsaliniweb © Municipalidad de El Trébol - Todos los derechos reservados",
         "fecha_publicacion": null,
         "fecha_apertura": "2015-08-04",
         "url": "https://eltrebol.gov.ar/wp-content/uploads/2022/04/POUyDT-2009.pdf",
@@ -495,7 +231,7 @@
         "id": "585360f40fa26bfe5a70b8f644eca1f1d72b1d697d548b7aebc73f16b122d839",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "2/2023",
-        "objeto": "CONCURSO DE PRECIOS Nº 002/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE CONTENEDORES PARA MEJORAR EL SERVICIO DE RECOLECCIÓN DE RSU DOMICILIARIOS” Presupuesto oficial:hasta $ 1.600.000 Fecha y Hora de apertura ofertas: 15/5/2023 a las 11 horas Lugar: Municipalidad de Roldán Sargento – Cabral N° 48 – Roldán. Consultas:Subsecretaría de Medio Ambiente E-mail: medioambiente@roldan.gov.ar Archivos adjuntos concurso002 File extension: pdf File size: 13 MB decretollamadoconcurso002 File extension: pdf File size: 3 MB Concurso de Precios N°002/23",
+        "objeto": "Concurso de Precios N°002/23 concurso002 File extension: pdf File size: 13 MB decretollamadoconcurso002 File extension: pdf File size: 3 MB",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-05-15",
         "url": "https://www.roldan.gov.ar/wp/document-category/concurso-de-precios-n002-23/",
@@ -508,7 +244,7 @@
         "id": "0643ee5de5310fd6be41a2b9ab0b18785c7bc55b45dc2fe359fb74e4a553c9c7",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "6/2023",
-        "objeto": "CONCURSO DE PRECIOS Nº 006/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE EQUIPO PARA SERVICIO DE MONITOREO” Presupuesto oficial: hasta $ 1.300.000 Fecha y Hora de apertura ofertas: 25/07/2023 a las 10 horas Lugar: Municipalidad de Roldán Sargento – Cabral N° 48 – Roldán. Consultas: Secretaría de Seguridad y Control seguridadycontrol@roldan.gov.ar Archivos adjuntos ConcursoPrecios006 File extension: pdf File size: 3 MB Concurso de Precios N°006/23",
+        "objeto": "Concurso de Precios N°006/23 ConcursoPrecios006 File extension: pdf File size: 3 MB",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-07-25",
         "url": "https://www.roldan.gov.ar/wp/document-category/concurso-de-precios-n006-23/",
@@ -521,7 +257,7 @@
         "id": "ce5310df05cd9afcd5a9f1972489092d6deb51443b528b3d6288ccf74bc004d6",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "7/2023",
-        "objeto": "CONCURSO DE PRECIOS N° 007/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE 5 MOTOGUADAÑAS PARA EL DESMALEZAMIENTO DE ESPACIO PÚBLICO” PRESUPUESTO OFICIAL: hasta $ 1.559.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Secretaría de Servicios Públicos GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 7/08/2023 10 horas. Archivos adjuntos CONCURSO DE PRECIOS N° 007/2023 File extension: pdf File size: 3 MB Concurso de Precios N°007/23",
+        "objeto": "Concurso de Precios N°007/23 CONCURSO DE PRECIOS N° 007/2023 File extension: pdf File size: 3 MB",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-08-07",
         "url": "https://www.roldan.gov.ar/wp/document-category/concurso-de-precios-n-007-23/",
@@ -534,7 +270,7 @@
         "id": "b6b8d92805557d03cd173dbdc1e351823bcc550c9bd5b14d1d8433ba70377a81",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "8/2023",
-        "objeto": "CONCURSO DE PRECIOS N° 008/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE 2 MOTOCICLETAS DESTINADAS A LA INSPECCIÓN DE OBRAS EN EL EJIDO URBANO” PRESUPUESTO OFICIAL: hasta $ 1.100.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Secretaría de Servicios Públicos GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 04/10/2023 11 horas. Archivos adjuntos CONCURSO DE PRECIOS N° 008/2023 File extension: pdf File size: 14 MB Concurso de Precios N°008/23",
+        "objeto": "Concurso de Precios N°008/23 CONCURSO DE PRECIOS N° 008/2023 File extension: pdf File size: 14 MB",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-10-04",
         "url": "https://www.roldan.gov.ar/wp/document-category/concurso-de-precios-n-00-2023/",
@@ -547,7 +283,7 @@
         "id": "6b201c852f52ec0f7c1017cdc6c50368550b10aa9a0c5e10ea043b67fb51fa2d",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "9/2023",
-        "objeto": "CONCURSO DE PRECIOS N°009/2023 Home / Formularios y Descargas / REPARTO DE TASA DE SERVICIOS PUBLICOS DE CONTRIBUYENTES CON DOMICILIO EN LA CIUDAD DE ROSARIO, VILLA GOBERNADOR GALVEZ Y PEREZ PRESUPUESTO OFICIAL: hasta $ 574.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Secretaría de Servicios Públicos GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 18/10/2023 10 horas. Archivos adjuntos Concurso de precios N°009/23 File extension: pdf File size: 3 MB Concurso de precios N°009/23",
+        "objeto": "Concurso de precios N°009/23 Concurso de precios N°009/23 File extension: pdf File size: 3 MB",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-10-18",
         "url": "https://www.roldan.gov.ar/wp/document-category/concurso-de-precios-n009-23/",
@@ -560,7 +296,7 @@
         "id": "bba6506ff4eef2fd661abe33b7cf290a81338244497cd3f09ed7c01c54997e67",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "11/2023",
-        "objeto": "CONCURSO DE PRECIOS N° 011/2023 Home / Formularios y Descargas / “CONTRATACIÓN DE PALA CARGADORA FRONTAL CON CHOFER PARA REALIZAR REPARACIONES EN LOS CAMINOS RURALES” PRESUPUESTO OFICIAL: Hasta $ 1.600.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: obraspublicas@roldan.gov.ar lyt@roldan.gov.ar GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 11/12/2023 a las 11 horas Archivos adjuntos ConcursoDePrecios011 File extension: pdf File size: 10 MB Concurso de Precios N°011/23",
+        "objeto": "Concurso de Precios N°011/23 ConcursoDePrecios011 File extension: pdf File size: 10 MB",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-12-11",
         "url": "https://www.roldan.gov.ar/wp/document-category/concurso-de-precios-n011-23/",
@@ -570,88 +306,10 @@
         ]
       },
       {
-        "id": "2b59d8b89e08c19b463da0290147dff3ac8f5176d655f547e2c5e5ca9d4f75fc",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "36210/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-01",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38876",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "7d7d5e9e42c2a8d580abc41c0a890d91c51f4e25fc34f40f348d5976ad58da36",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "120941/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-01",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38945",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "b314ba75c0f08816274693b8f2cc0e0395c6edbc5a83c72505f7b4753ba88472",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "60761/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-01",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38936",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "76a182315d9b1abda2ea655c25d50e76d215fa99f84af771540c214ae0839229",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "120931/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-03",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38922",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "c8e66b6be6a6434dc2864343c9f8715aa34a63b64012540c273f3b4e92e9d527",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "25065/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-03",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38944",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "f00fc5eb660db33b8dc9dd9c49810473e11deb8f877e1c8830b35df8c36e2f09",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "81661/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-03",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38947",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
         "id": "eab397143963fa5d8227f92fd35a4980b5a94f6fc017e4c6709f6e1f46008525",
         "organismo": "Ente Administrador Puerto Rosario (ENAPRO)",
         "numero_procedimiento": "3/2026",
-        "objeto": "Cierre de presentación de ofertas: 04 de diciembre de 2026 a las 10:00hs Apertura de ofertas: 04 de diciembre de 2026 a las 11 hs. en la Sala de Directorio de ENAPRO, Av. Belgrano 341 de Rosario. Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Circular sin consulta nro 3 - Licitación 03-2026 • 159 kB • 102 click 2 diciembre, 2026 Circular sin consulta nro 2 - Licitación 03-2026 • 117 kB • 110 click 25 noviembre, 2026 LP N3-2026. circular aclaratoria nº1 • 468 kB • 137 click 12 noviembre, 2026 PBCGyP Bar Terminal Fluvial Puerto Rosario • 587 kB • 363 click 9 octubre, 2026 PET Bar Terminal Fluvial Puerto Rosario • 367 kB • 284 click 9 octubre, 2026 PET - Anexo I – Plano de uso de superficies general • 962 kB • 154 click 9 octubre, 2026 PET - Anexo II – Plano de uso de superficies particular • 789 kB • 154 click 9 octubre, 2026 PET - Anexo III - Anteproyecto de referencia • 4 MB • 163 click 9 octubre, 2026 PET - Anexo IV - Instalaciones existentes • 5 MB • 157 click 9 octubre, 2026",
+        "objeto": "Cierre de presentación de ofertas: 04 de diciembre de 2026 a las 10:00hs Apertura de ofertas: 04 de diciembre de 2026 a las 11 hs. en la Sala de Directorio de ENAPRO, Av. Belgrano 341 de Rosario. Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Circular sin consulta nro 3 - Licitación 03-2026 • 159 kB • 109 click 2 diciembre, 2026 Circular sin consulta nro 2 - Licitación 03-2026 • 117 kB • 114 click 25 noviembre, 2026 LP N3-2026. circular aclaratoria nº1 • 468 kB • 140 click 12 noviembre, 2026 PBCGyP Bar Terminal Fluvial Puerto Rosario • 587 kB • 370 click 9 octubre, 2026 PET Bar Terminal Fluvial Puerto Rosario • 367 kB • 289 click 9 octubre, 2026 PET - Anexo I – Plano de uso de superficies general • 962 kB • 159 click 9 octubre, 2026 PET - Anexo II – Plano de uso de superficies particular • 789 kB • 159 click 9 octubre, 2026 PET - Anexo III - Anteproyecto de referencia • 4 MB • 168 click 9 octubre, 2026 PET - Anexo IV - Instalaciones existentes • 5 MB • 161 click 9 octubre, 2026",
         "fecha_publicacion": null,
         "fecha_apertura": "2026-12-04",
         "url": "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3162",
@@ -661,208 +319,13 @@
         ]
       },
       {
-        "id": "f29dba3be263f9c93bc5b782e045a9604e96221f803746f4349cfab3086ae58e",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "120961/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-09",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38996",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "f8a4d5f543150fec339c248b74141d9a8c246dcd7417ef6073697560c9b97e53",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "120921/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-09",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39019",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "938f9316c79fab9c7d427d9853497037584748d39596feba3aaf63c8ef0668e4",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "131581/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-09",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39016",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "0290c96303e09904a0887acdfd6b287751198bc045fa066e8a0a1cf09993a778",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "81671/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-09",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38985",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "a653ed05e69dcf6766ac52b2b3ea92d2b25c0fd89b13884b194e97cb105070b4",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "120971/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-09",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39000",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "e5b14b9235d5b6b1f1d8b000e67c65755777653d251f1c0cea9ea099389b0ab1",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "120951/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-10",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38970",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "82ae7ff508e69f9202e1125d4b002ab2f17849eb78639eff68dd6ec373992eb7",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "25125/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-10",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38983",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "12f85c5bd09277e9766658fd22a7749f39db74b362990df55b89e2a7b4cd5bc9",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "60771/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-10",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38986",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "4af638660446da6dc0e8aed0870c27d62a980e2aa86bb6f91293f40cbf2a2ce3",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "81681/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-10",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39015",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "523fc2440e1add182a4efa98c918dbc83b3c788e35156cfbda65085e0ea528d9",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "25145/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-10",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38988",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "b2ab02c9d53e45e5d0ef467b31d7b9df4ab7db7a46e8dfb3cdf9ff58e32ba5e3",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "25155/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-11",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38993",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "0c31dc33765fb3f6ecf8d4893ec10e9dc48eda5313fedb06f0e53182de2174d4",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "131591/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-14",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39040",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "c6c40f4317a6cec153ed5c3064d9a4c10fe1e0170136573ad1908a1dc91300ef",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "131601/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-14",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39039",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "16cb278d62de633fc41c7509aa5071afe9ef97307d24821f0d3a464cde6122bc",
-        "organismo": "Municipalidad de Funes",
-        "numero_procedimiento": "15/2026",
-        "objeto": "“CONTRATACION DE LIMPIEZA Y ACONDICIONAMIENTO DE CANALES DE DESAGUE PLUVIAL”",
-        "fecha_publicacion": "2026-12-15",
+        "id": "f6c928d6d600edf021f691332eea084f2db5bc7e8bab6acc9019593b99113227",
+        "organismo": "Municipalidad de Ramallo",
+        "numero_procedimiento": "23/2025",
+        "objeto": "Boletines/Ramallo Decreto Nº310/2025 Decreto Nº 310/2025 Publicado en versión extractada Ramallo, 15/04/2025 ARTÍCULO 1º) Adjudicase el Concurso de Precios Nº 23/25 para la: “ADQUISICIÓN DE PRODUCTOS COMESTIBLES (VERDURAS, FRUTAS Y VARIOS) PARA AYUDA SOCIAL PROGRAMA SAE (SERVICIO ALIMENTARIO ESCOLAR) VILLA RAMALLO (INICIAL, CEAT Y CEC) ”, a la Firma: “RAMALLO AMANECE S.R.L.”, por la suma de PESOS CATORCE MILLONES CINCUENTA Y DOS MIL TRESCIENTOS CINCO C/00/100 ($ 14.052.305,00.-) ; s/actuaciones contenidas en el Expediente N° 4092- 27679/25.",
+        "fecha_publicacion": "2025-04-15",
         "fecha_apertura": null,
-        "url": "https://funes.gob.ar/ajax/data-licitaciones-web.ajax.php",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "documentos"
-        ]
-      },
-      {
-        "id": "fe0138b0f2f7cd0425e623d5cc3778225248e452c60cc3e942d373fcf56e2411",
-        "organismo": "Municipalidad de Armstrong",
-        "numero_procedimiento": "1/2025",
-        "objeto": "Categoría: 2025 Visitas: 137 Licitación 01/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2001-2025.pdf\">Descargar PDF</a>",
-        "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-01-2025",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto"
-        ]
-      },
-      {
-        "id": "fd50621fe4a0505b484ea95f665d0c8c3ab057d88d58bd0c220ec4f1eb2a77df",
-        "organismo": "Municipalidad de Armstrong",
-        "numero_procedimiento": "2/2025",
-        "objeto": "Categoría: 2025 Visitas: 150 Licitación 02/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2002-2025.pdf\">Descargar PDF</a>",
-        "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-02-2025",
+        "url": "https://sibom.slyt.gba.gob.ar/bulletins/13619/contents/2306093",
         "clasificacion_novedad": "MODIFICADO",
         "campos_modificados": [
           "objeto"
@@ -872,7 +335,7 @@
         "id": "9652bec25a013f8a4c36a6615762b66b167bc7a8e711b54dbf1f920bb8c2551c",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "1/2026",
-        "objeto": "Categoría: 2026 Visitas: 213 Licitación 01/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2001-2026.pdf\">Descargar PDF</a> 1 2 Página 2 de 2",
+        "objeto": "Categoría: 2026 Visitas: 214 Licitación 01/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2001-2026.pdf\">Descargar PDF</a> 1 2 Página 2 de 2",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2026/licitacion-01-2026",
@@ -882,10 +345,37 @@
         ]
       },
       {
+        "id": "e731408268bbcbcad8795d5d03310b7cf8bb2f664b4417d61f9c5fdb26287300",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "96/2026",
+        "objeto": "Decreto 2026-11-25 24/11/2026 1150 2026 Decreto-1150-2026-llamado-concurso-096-2026-artefacto-alumbrado-publico-led.pdf Llamado a Concurso de Precios Nº 096/2026 adquisición de artefactos led 100W para alumbrado público",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1150-2026-llamado-concurso-096-2026-artefacto-alumbrado-publico-led.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "documentos"
+        ]
+      },
+      {
+        "id": "bd38aa6c8f3799329983478fb5009b8f68e691e149ff41171700f5326345f816",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "101/2026",
+        "objeto": "Decreto 2026-12-18 18/12/2026 1300 2026 Decreto-1300-2026-adjudicacion-concurso-101-2026-gas-oil-grado-3-segunda-quincena-diciembre.pdf Adjudicación Concurso de Precios N° 101/2026 adquisición de gas oil grado 3 para consumo segunda quincena mes de diciembre de 2026",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1300-2026-adjudicacion-concurso-101-2026-gas-oil-grado-3-segunda-quincena-diciembre.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto",
+          "documentos"
+        ]
+      },
+      {
         "id": "2061bf5c684b468b31ba685c8c3d63897d015cacbb3ff641ccc101ffe368ceb4",
         "organismo": "Municipalidad de Seguí",
         "numero_procedimiento": "1/2021",
-        "objeto": "Home Licitaciones Apertura de sobres de la Licitación Pública Nº 01/2021 Licitaciones Noticias Apertura de sobres de la Licitación Pública Nº 01/2021 by arcast 11 febrero, 2021 0 301 0 En la mañana de hoy, el Presidente Municipal Dr. Gerardo Heberlein junto a su equipo de Gestión y titulares de empresas llevaron a cabo la apertura de sobres de la Licitación Pública Nº 01/2021 aprobada por Decreto Nº 001/2021 DEM en el Salón Auditorio Municipal.El objetivo de este proceso es adquirir los materiales para la ejecución de la obra denominada “Pavimentación con Hormigón Armado, Cordones Cuneta y Alumbrado Público en el Parque Industrial Seguí”. Gerardo Heberlein Municipalidad de Segui segui entre rios 0 previous post No Habrá recolección de Residuos next post Torneo de Golf Croquet y de Tejo",
+        "objeto": "Home Licitaciones Apertura de sobres de la Licitación Pública Nº 01/2021 Licitaciones Noticias Apertura de sobres de la Licitación Pública Nº 01/2021 by arcast 11 febrero, 2021 0 303 0 En la mañana de hoy, el Presidente Municipal Dr. Gerardo Heberlein junto a su equipo de Gestión y titulares de empresas llevaron a cabo la apertura de sobres de la Licitación Pública Nº 01/2021 aprobada por Decreto Nº 001/2021 DEM en el Salón Auditorio Municipal.El objetivo de este proceso es adquirir los materiales para la ejecución de la obra denominada “Pavimentación con Hormigón Armado, Cordones Cuneta y Alumbrado Público en el Parque Industrial Seguí”. Gerardo Heberlein Municipalidad de Segui segui entre rios 0 previous post No Habrá recolección de Residuos next post Torneo de Golf Croquet y de Tejo",
         "fecha_publicacion": "2021-02-11",
         "fecha_apertura": null,
         "url": "https://www.segui.gob.ar/sitio/?p=3668",
@@ -898,7 +388,7 @@
         "id": "a9ce14af685ba55e79c994bf6797bb9d977ef4db3ea6969a5a4926f0a6544088",
         "organismo": "Gobierno de Timbúes",
         "numero_procedimiento": "19/2026",
-        "objeto": "I LICITACIÓN PÚBLICA Nº 19/2026 JUEGOS... 16 de nov de 2026 135",
+        "objeto": "I LICITACIÓN PÚBLICA Nº 19/2026 JUEGOS... 16 de nov de 2026 141",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://www.timbues.gob.ar/index.php?pagina=detalle&idp=1482",
@@ -911,7 +401,7 @@
         "id": "251cb4878ef2a5726b13f2be1fc6e492cb7b577af913909e50cc5291895ee7d6",
         "organismo": "Municipalidad de Seguí",
         "numero_procedimiento": "1/2024",
-        "objeto": "Licitaciones Noticias Apertura de sobres – Solicitud de cotización N° 01/2024 by arcast 9 marzo, 2024 9 marzo, 2024 0 305 0 Objeto de la cotización: Adquisición de materiales con destino a la obra y mejora de la traza vial en el Barrio «Nuestra Señora de la Merced» de la localidad de Seguí. 0",
+        "objeto": "Licitaciones Noticias Apertura de sobres – Solicitud de cotización N° 01/2024 by arcast 9 marzo, 2024 9 marzo, 2024 0 307 0 Objeto de la cotización: Adquisición de materiales con destino a la obra y mejora de la traza vial en el Barrio «Nuestra Señora de la Merced» de la localidad de Seguí. 0",
         "fecha_publicacion": "2024-03-09",
         "fecha_apertura": null,
         "url": "https://www.segui.gob.ar/sitio/?p=7537",
@@ -924,7 +414,7 @@
         "id": "39aff9c4a272aaf527dded724f257a5844a3ccb0d652e64487f103dd7a99b79d",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "7/2026",
-        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 142 Licitación 07/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2007-2026.pdf\">Descargar PDF</a>",
+        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 143 Licitación 07/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2007-2026.pdf\">Descargar PDF</a>",
         "fecha_publicacion": "2026-09-18",
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2026/licitacion-07-2026",
@@ -937,7 +427,7 @@
         "id": "7387eff03513bd9fa3afe8cafcc8755c5cfdce9f6b34847aba191b25ad6c8394",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "8/2025",
-        "objeto": "Categoría: 2025 Visitas: 186 Licitación 08/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2008-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 187 Licitación 08/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2008-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-08-2025",
@@ -950,7 +440,7 @@
         "id": "d5051ec19f2759ccc49da0e0791fbe9cf4632a150c0906faa9a5f509953d2d17",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "8/2026",
-        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 156 Licitación 08/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2008-2026.pdf\">Descargar PDF</a>",
+        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 159 Licitación 08/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2008-2026.pdf\">Descargar PDF</a>",
         "fecha_publicacion": "2026-09-18",
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2026/licitacion-08-2026",
@@ -963,7 +453,7 @@
         "id": "23f6dbc388e198f56fb0b34ca214a74647e7cb9ca867853434f3dfc49bf6d35d",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "9/2025",
-        "objeto": "Categoría: 2025 Visitas: 188 Licitación 09/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2009-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 189 Licitación 09/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2009-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-09-2025",
@@ -976,7 +466,7 @@
         "id": "81097874d56937bc864c41d112b4b20f23744c678504d49634c55eb4681bfb05",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "9/2026",
-        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 199 Licitación 09/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2009-2026.pdf\">Descargar PDF</a>",
+        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 201 Licitación 09/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2009-2026.pdf\">Descargar PDF</a>",
         "fecha_publicacion": "2026-09-18",
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2026/licitacion-09-2026",
@@ -989,7 +479,7 @@
         "id": "cb8c41c08c9e95fe7f9769c6887b1fbda110280b6e247a6f8506f616d96a05eb",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "10/2025",
-        "objeto": "Categoría: 2025 Visitas: 192 Licitación 10/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2010-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 194 Licitación 10/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2010-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-10-2025",
@@ -1002,7 +492,7 @@
         "id": "dce25b6f40beea4a6744b1eb443316f97d503ee9555326aabd44c4f259dc6094",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "11/2025",
-        "objeto": "Categoría: 2025 Visitas: 188 Licitación 11/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2011-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 189 Licitación 11/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2011-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-11-2025",
@@ -1015,7 +505,7 @@
         "id": "dbcfba2063658ee1c370eee9efa36dd11a9ee6c79ce85b30fe439a92c2361745",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "12/2025",
-        "objeto": "Categoría: 2025 Visitas: 211 Licitación 12/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2012-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 212 Licitación 12/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2012-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-12-2025",
@@ -1028,7 +518,7 @@
         "id": "3d22048c5737561acf91741e71c9427a8456e9dd5c8e2dfdfc1c39d854e48f5b",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "13/2023",
-        "objeto": "Categoría: 2023 Visitas: 190 Licitación 13/2023 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2023/Licitacion%2013-2023.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2023 Visitas: 191 Licitación 13/2023 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2023/Licitacion%2013-2023.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2023/licitacion-13-2023",
@@ -1036,837 +526,9 @@
         "campos_modificados": [
           "objeto"
         ]
-      },
-      {
-        "id": "4dd5c8af943b52125e8a9939de3583370f54684c463918c64c3f6b1f9510dfa2",
-        "organismo": "Municipalidad de Armstrong",
-        "numero_procedimiento": "15/2024",
-        "objeto": "Categoría: 2024 Visitas: 195 Licitación 15/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2015-2024.pdf\">Descargar PDF</a>",
-        "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-15-2024",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto"
-        ]
-      },
-      {
-        "id": "70cc8f504c1117c4ad84b152794f61f13837f72d2f60f5f82c64b1a5d7970978",
-        "organismo": "Municipalidad de Armstrong",
-        "numero_procedimiento": "16/2024",
-        "objeto": "Categoría: 2024 Visitas: 176 Licitación 16/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2016-2024.pdf\">Descargar PDF</a>",
-        "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-16-2024",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto"
-        ]
-      },
-      {
-        "id": "f4bea3988861ef33db56983d68770c7361ab1b82b8b48ca6d09ed99a5744b158",
-        "organismo": "Municipalidad de Armstrong",
-        "numero_procedimiento": "17/2024",
-        "objeto": "Categoría: 2024 Visitas: 191 Licitación 17/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2017-2024.pdf\">Descargar PDF</a>",
-        "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-17-2024",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto"
-        ]
-      },
-      {
-        "id": "029b5818f67a34ada9b2ee7252c2a3c59618e08a850169652a0899cccc1978c7",
-        "organismo": "Municipalidad de Armstrong",
-        "numero_procedimiento": "18/2024",
-        "objeto": "Categoría: 2024 Visitas: 179 Licitación 18/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2018-2024.pdf\">Descargar PDF</a>",
-        "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-18-2024",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto"
-        ]
-      },
-      {
-        "id": "5d2a9feba100a0057e1ebbb0a5fa3c4464594e0a055b98140962da60ba6b1de7",
-        "organismo": "Municipalidad de Armstrong",
-        "numero_procedimiento": "19/2024",
-        "objeto": "Categoría: 2024 Visitas: 161 Licitación 19/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2019-2024.pdf\">Descargar PDF</a>",
-        "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-19-2024",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto"
-        ]
       }
     ],
-    "datos_completados": [
-      {
-        "id": "de40676e7ab44e10bbf7397f28f501d218a78dfd42e567976f08407a6c22bb42",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "101321/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-10",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38943",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "820db1ab2895c5122f722b66436d5f98ad30b02e56d90fb0d9a4fe39fec5e922",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "11544/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-10",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38937",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "450deb0cf2f587b7c2363a624f721454b5e594620d1aecc1e042d57a06eca008",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "11584/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-15",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39046",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "350a2fc7dd481a82648d007230e20e31df7710c3bdae8fde4f849538cdc32601",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "80033/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-15",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39030",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "23f52c29d6cd2db7755bef6fd9447f252a43983b984fffb4253adb7dc5fe0e09",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "25/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-15",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39045",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "2a32f53b48f498972ca6f32cad8be9a26b353ed71438a4909c7849c665a0193c",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "71321/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-15",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39037",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "3ef6eadd5b89fc54c9dded86050cb634b411fa5012de7753513742f445fefb11",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "2/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-15",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39050",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "188b1bfb42b0be735b153dd2fab88d08dc75a128dd8bf58302d4993f24a4144d",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "80030/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-15",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39034",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "207a0d7624dcf4c6d8acbb61f6495a3d72262746d05c723573d775e0fb2003f8",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "80427/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-16",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39042",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "5c6553d3f36711e9d253647e93a843bae2cc81df6704a83f24b9e8928d28dc69",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "1/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-16",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39043",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "4134c1695394823b6591f2597ca7a545ff81dc90e165aff902830da2734139e8",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "111011/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-16",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39044",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "fa0daf42f524de0f2c85469b50fafe7abbcd60f6cd93bcdb137e2a11a9da609f",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "25255/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-16",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39077",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "e7d79800401b0c17a651311db877229a528dac3aed43187d923058e8fc71a8b3",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "53/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-16",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39047",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "9298dfe3747c669edbb3dd34815a0db728037ca27d5894597233ac1da800519f",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "50981/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-16",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39074",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "eb00f5527ecd41af921f48dc801d4db398999b5b57f6047dc925066d0f29f451",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "80428/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-16",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39049",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "2434b5f2185df3ac5797dea905e63c6a70c054b35ad0391f0215b92db5b5f9ce",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "81701/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-17",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39031",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "c585b8b4d32d6fd39521a7787d187608f6656824939f98d9d599bca79f969c46",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "3233/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-17",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39056",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "f3e97af5393e85b5c7a6ea6b00093a9610a260310aa130b80378bd672cef8542",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "82134/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-17",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39052",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "c1891994621309cbaed00d562a8bd0563bb6e4cc785f9b7c37ef96327a3207ee",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "25275/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-17",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39086",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "fcdb00680eccebcf87ab63b3fd85d0f0d8ed5be043f38ba61eb537b2b84d64c9",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "3/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-17",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39072",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "848e76bd82e52d3a594ba0c2d3b82eff1aa5c04324859f0a2be17767e13bb088",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "50991/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-17",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39079",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "2954d643430218bea9650c55f369cd062f48bcd2ea461ea64df03bf24af59656",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "81721/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-17",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39065",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "0e05c8f4d6baacc6ca94285f12e66801eca2a442ab48c83d4306ee897c99b628",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "25265/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-17",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39084",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "eeeff103b84f3cab153cbb1f329f1863a6e3431f6bc39c17ec53303d9971268e",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "51001/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-17",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39080",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "9d2eae63cfb933a0dfc84557a1a3f2c5853f9fafe5061f9bcd19d77313dacdd0",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "100931/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-17",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39069",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "76d14b25c5537e7be8a2b603d024a3bdddd8d4baf4ce4c56629a82489e649673",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "25285/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-17",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39087",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "83980a95ddcfe41e2dfe0758e898fab27b4c8793d94f4fd4d0a05d1b78d8cd4a",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "51011/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-17",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39081",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "3ee4576902741adbc65863b55f00fb89305d39cf716cb7263f3ba2fe88845399",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "8/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-17",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39048",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "38b6f972198a6d14708df3dd933a6aa2115ffdd54f543972c19562cb24941bfb",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "80072/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-17",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39063",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "ae111186e433bfac63d331851bee6da53796b4e7b7c2928463c428618f4a4eaa",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "25315/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-17",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39112",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "d6f880714c130b0f8c96507a4854be2355c928623f72ec42bbdb555e982c31a1",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "9/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-17",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39068",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "f0162d188b4cd8b09f5d4c690e3007b3e33bd762fa931bad802d5a9790f578e9",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "80063/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-17",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39064",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "cc835122f4e0faaec11de256bf81203278d23b81b34f8d65ee81f2ba9fedefc2",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "81751/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-18",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39106",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "c174c8dff5c33d816614c5575a2d4ecc8de45ddab88af4aa50cbc1bbd1e7ad34",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "82136/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-18",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39066",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "57946a1d704a0db2711d00bddb18689c611477cd4ebc63a98cf85b3bc5493581",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "101411/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-18",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39070",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "c4da3f3bfb57b1d9e94050966db82b4ba83c664091d9d028c452822c01144864",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "11291/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-18",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39075",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "5e95ca0c46a8e11d253108815b7e967fc0a101e03ec917846bb0404daf43e327",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "121051/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-18",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39083",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "467bcfa843ccc7445ac74d2726be0b328c1c11bb684d442ea22aba630bea6064",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "14/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-18",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39088",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "f49e2f4de23c29e11180afac375a2b9593a0c590ec65073d39a021f2b4960f10",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "25335/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-18",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39144",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "124cbc60240dbbaf49b81b27b6b742d20b20a59637459aa54884a8cafc62f4e4",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "38327/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-18",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39082",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "9511217d3f492ba3059e5d02f13ac3cc282dac361e1685be42674fdbe3f6e2b0",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "44/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-18",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39116",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "a5426cc3cbeeacf91a4aa80f8a32ab3443d860eea7fb8a23a5a84186ac1878b4",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "58/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-18",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39097",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "10c729be527a39e3d8a5dba95e5c56ce8ce59ecc53307998d7d0fee142277134",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "60781/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-18",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39085",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "bffffc2bb642d2b05208249557c5a375ff5f9949c41a1bcbf2f99468305fd44f",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "81761/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-18",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39111",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "9f7fb3c78cd8cb6e7f2c701703c95fa0b30f3a9b258313bc08a301194666b9c4",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "25345/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-18",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39145",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "6e8b5f74552b24762edf88b65a53748016811eec5600b08db76b05a2f3d116a7",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "60791/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-18",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39103",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "5025d319dfbe686c75301453d4051cffcc32faa8b3b58706fa677df80324d48b",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "25305",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-18",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39133",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "76d59c75bd989a59f0bd00cf219d5a8edab0f4baf22727850b8adbc8e032ea1f",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "25305/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-18",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39134",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "a8d4c78cfd61ed321d4c560a403a48bcc47ba4e1b40b9a8d19338452fc606c45",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "51021/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-18",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39101",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "f94200413ed56a4e2bdef47fd01b5dbbff1a394c36f5a66de27bc804b5716f6f",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "81771/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-18",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39113",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "b8dd1d62717e7f9f89ccf12c7cc3f60fe029692ac977eed102676f037fdb2675",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "83662/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-18",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39117",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "6afd1d15c0428b692f91e0733fb2447fc74bfc6e8067b079772b821739b864b6",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "25355/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-18",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39143",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "9555b87eb2b413620dd24b9ce7156296f1a131ea30a3c1a38d45639a18ed9f74",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "51031/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-18",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39110",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "0d3e60f8fb0c12a7dc6f72aa522ae83012dbc7e06e246f2a5017a9a24fe6ec43",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "25355/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-18",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39141",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "7f4ae31363074c738008be9177a7b8619cc53c043080a7acc29ba1a490887ee3",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "59/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-18",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39102",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "25e6689ba25c56013b4c24f495a6c2bf61a5bc78e6ab55a19669e52762eff52d",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "83730/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-18",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39121",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "0395ffa7b69aa921dbf95096594a682dae963de413a98dc7352f8ec931d45b10",
-        "organismo": "Municipalidad de Gualeguaychú",
-        "numero_procedimiento": "28/2026",
-        "objeto": "LICITACIÓN PÚBLICA Nº 28/2026 SECRETARÍA DE DESARROLLO HUMANO CONTRATACIÓN DEL SERVICIO de QUINIENTOS SESENTA Y UN (561) TRASLADOS EN TRANSPORTE -ida y vuelta- para las diferentes actividades organizadas por la Municipalidad de San José de Gualeguaychú... pdf",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-28",
-        "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-28-2026",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "fecha_apertura",
-          "hora_apertura",
-          "fecha_limite_presentacion",
-          "hora_limite_presentacion",
-          "documentos"
-        ]
-      },
-      {
-        "id": "23ae975fa24e620b911ddda15c9febd2c5c1692bd88bfe0effa5b016f9decd0e",
-        "organismo": "Municipalidad de Gualeguaychú",
-        "numero_procedimiento": "29/2026",
-        "objeto": "LICITACIÓN PÚBLICA Nº 29/2026 SECRETARÍA DE DESARROLLO TERRITORIAL E INFRAESTRUCTURA ADQUISICIÓN de DOS (2) QUEMADORES, destinados a la prestación de servicio en las tareas de pavimentación que lleva adelante la Secretaría de Desarrollo Territorial e Infraestructura de la Municipalidad... pdf",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-28",
-        "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-29-2026",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "fecha_apertura",
-          "hora_apertura",
-          "fecha_limite_presentacion",
-          "hora_limite_presentacion",
-          "documentos"
-        ]
-      }
-    ]
+    "datos_completados": []
   },
   "cobertura_por_organismo": [
     {
@@ -1928,16 +590,6 @@
       "errores": [
         {
           "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "The read operation timed out",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "TimeoutError",
-          "url": "https://ceres.gob.ar/?s=compra"
-        },
-        {
-          "categoria": "RED",
           "causa": "LIMITE_SOLICITUDES_TEMPORAL",
           "error": "HTTP Error 429: Too Many Requests",
           "http_status": 429,
@@ -1945,7 +597,7 @@
           "restriccion_acceso_comprobada": false,
           "timeout": false,
           "tipo": "HTTPError",
-          "url": "https://ceres.gob.ar/?s=concurso"
+          "url": "https://ceres.gob.ar/2025/12/18/se-realizaron-las-aperturas-de-sobres-de-las-licitaciones-publicas-n-043-2025-y-044-2025/"
         },
         {
           "categoria": "EXTRACCION",
@@ -1968,10 +620,10 @@
       "organismo": "Municipalidad de Crespo",
       "provincia": "Entre Ríos",
       "localidad": "Crespo",
-      "procedimientos": 175,
+      "procedimientos": 171,
       "abiertas": 0,
       "proximas_a_vencer": 0,
-      "pagos_verificados": 4,
+      "pagos_verificados": 2,
       "unificaciones_revision": 0,
       "url": "https://www.crespo.gob.ar/category/licitacion-publica/",
       "estado_anterior": "PARCIAL",
@@ -2051,9 +703,9 @@
       "estado_actual": "PARCIAL",
       "errores": [
         {
-          "categoria": "RED",
+          "categoria": "EXTRACCION",
           "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "DESCARGA",
+          "fase": "EXTRACCION",
           "timeout": true,
           "tipo": "TIEMPO_FUENTE",
           "causa": "TIEMPO_ESPERA",
@@ -2067,7 +719,7 @@
       "organismo": "IAFAS",
       "provincia": "Entre Ríos",
       "localidad": "Paraná",
-      "procedimientos": 147,
+      "procedimientos": 148,
       "abiertas": 12,
       "proximas_a_vencer": 0,
       "pagos_verificados": 5,
@@ -2206,8 +858,8 @@
       "organismo": "Municipalidad de Rosario",
       "provincia": "Santa Fe",
       "localidad": "Rosario",
-      "procedimientos": 593,
-      "abiertas": 106,
+      "procedimientos": 599,
+      "abiertas": 112,
       "proximas_a_vencer": 0,
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
@@ -2216,7 +868,6 @@
       "estado_actual": "PARCIAL",
       "errores": [
         {
-          "acceso_recuperado": true,
           "categoria": "RED",
           "causa": "TIEMPO_ESPERA",
           "error": "<urlopen error timed out>",
@@ -2225,61 +876,7 @@
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=2"
-        },
-        {
-          "acceso_recuperado": true,
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "reintento_diferido": true,
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=1&page=1"
-        },
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "reintento_diferido": true,
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=13"
-        },
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "reintento_diferido": true,
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1"
-        },
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1"
-        },
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=13"
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?recomendada=apertura&tipoRecomendada=5"
         },
         {
           "acceso_recuperado": true,
@@ -2291,7 +888,41 @@
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&situacionApertura=apertura&page=2"
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=1"
+        },
+        {
+          "categoria": "RED",
+          "causa": "TIEMPO_ESPERA",
+          "error": "<urlopen error timed out>",
+          "permanencia": "NO_DETERMINADA",
+          "restriccion_acceso_comprobada": false,
+          "timeout": true,
+          "tipo": "URLError",
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?recomendada=apertura&tipoRecomendada=5"
+        },
+        {
+          "acceso_recuperado": true,
+          "categoria": "RED",
+          "causa": "TIEMPO_ESPERA",
+          "error": "<urlopen error timed out>",
+          "permanencia": "NO_DETERMINADA",
+          "reintento_diferido": true,
+          "restriccion_acceso_comprobada": false,
+          "timeout": true,
+          "tipo": "URLError",
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=1&page=2"
+        },
+        {
+          "acceso_recuperado": true,
+          "categoria": "RED",
+          "causa": "TIEMPO_ESPERA",
+          "error": "<urlopen error timed out>",
+          "permanencia": "NO_DETERMINADA",
+          "reintento_diferido": true,
+          "restriccion_acceso_comprobada": false,
+          "timeout": true,
+          "tipo": "URLError",
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5"
         },
         {
           "categoria": "RED",
@@ -2302,7 +933,7 @@
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&page=1&situacionApertura=apertura"
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=2"
         },
         {
           "categoria": "RED",
@@ -2312,7 +943,19 @@
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&page=1&situacionApertura=apertura"
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=2"
+        },
+        {
+          "acceso_recuperado": true,
+          "categoria": "RED",
+          "causa": "TIEMPO_ESPERA",
+          "error": "<urlopen error timed out>",
+          "permanencia": "NO_DETERMINADA",
+          "reintento_diferido": true,
+          "restriccion_acceso_comprobada": false,
+          "timeout": true,
+          "tipo": "URLError",
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&page=5&situacionApertura=apertura"
         }
       ],
       "consultada_esta_corrida": true
@@ -2336,7 +979,7 @@
       "organismo": "Gobierno de Timbúes",
       "provincia": "Santa Fe",
       "localidad": "Timbúes",
-      "procedimientos": 237,
+      "procedimientos": 239,
       "abiertas": 0,
       "proximas_a_vencer": 0,
       "pagos_verificados": 1,
@@ -2346,9 +989,9 @@
       "estado_actual": "PARCIAL",
       "errores": [
         {
-          "categoria": "EXTRACCION",
+          "categoria": "RED",
           "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "EXTRACCION",
+          "fase": "DESCARGA",
           "timeout": true,
           "tipo": "TIEMPO_FUENTE",
           "causa": "TIEMPO_ESPERA",
@@ -2592,19 +1235,19 @@
       "organismo": "Municipalidad de Crespo",
       "provincia": "Entre Ríos",
       "localidad": "Crespo",
-      "procedimientos": 703,
+      "procedimientos": 714,
       "abiertas": 0,
       "proximas_a_vencer": 0,
-      "pagos_verificados": 0,
+      "pagos_verificados": 5,
       "unificaciones_revision": 0,
       "url": "https://municrespo.gov.ar/digesto/consulta.php?s=consulta",
-      "estado_anterior": "PARCIAL",
-      "estado_actual": "PENDIENTE",
+      "estado_anterior": "PENDIENTE",
+      "estado_actual": "PARCIAL",
       "errores": [
         {
-          "categoria": "EXTRACCION",
+          "categoria": "RED",
           "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "EXTRACCION",
+          "fase": "DESCARGA",
           "timeout": true,
           "tipo": "TIEMPO_FUENTE",
           "causa": "TIEMPO_ESPERA",
@@ -2618,8 +1261,8 @@
       "organismo": "Poder Judicial de Entre Ríos",
       "provincia": "Entre Ríos",
       "localidad": "Paraná",
-      "procedimientos": 105,
-      "abiertas": 3,
+      "procedimientos": 108,
+      "abiertas": 6,
       "proximas_a_vencer": 0,
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
@@ -3281,106 +1924,6 @@
           "url": "https://armstrong.gov.ar/index.php/licitaciones/2026?format=feed&type=rss"
         },
         {
-          "categoria": "EXTRACCION",
-          "causa": "ERROR_EXTRACCION",
-          "error": "PDF sin texto: requiere OCR; no se declara vacío",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": false,
-          "tipo": "ValueError",
-          "url": "https://armstrong.gov.ar/images/Licitaciones/2025/Licitacion%2008-2025.pdf"
-        },
-        {
-          "categoria": "EXTRACCION",
-          "causa": "ERROR_EXTRACCION",
-          "error": "PDF sin texto: requiere OCR; no se declara vacío",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": false,
-          "tipo": "ValueError",
-          "url": "https://armstrong.gov.ar/images/Licitaciones/2025/Licitacion%2009-2025.pdf"
-        },
-        {
-          "categoria": "EXTRACCION",
-          "causa": "ERROR_EXTRACCION",
-          "error": "PDF sin texto: requiere OCR; no se declara vacío",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": false,
-          "tipo": "ValueError",
-          "url": "https://armstrong.gov.ar/images/Licitaciones/2025/Licitacion%2010-2025.pdf"
-        },
-        {
-          "categoria": "EXTRACCION",
-          "causa": "ERROR_EXTRACCION",
-          "error": "PDF sin texto: requiere OCR; no se declara vacío",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": false,
-          "tipo": "ValueError",
-          "url": "https://armstrong.gov.ar/images/Licitaciones/2025/Licitacion%2011-2025.pdf"
-        },
-        {
-          "categoria": "EXTRACCION",
-          "causa": "ERROR_EXTRACCION",
-          "error": "PDF sin texto: requiere OCR; no se declara vacío",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": false,
-          "tipo": "ValueError",
-          "url": "https://armstrong.gov.ar/images/Licitaciones/2025/Licitacion%2012-2025.pdf"
-        },
-        {
-          "categoria": "EXTRACCION",
-          "causa": "ERROR_EXTRACCION",
-          "error": "PDF sin texto: requiere OCR; no se declara vacío",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": false,
-          "tipo": "ValueError",
-          "url": "https://armstrong.gov.ar/images/Licitaciones/2025/Licitacion%2003-2025.pdf"
-        },
-        {
-          "categoria": "EXTRACCION",
-          "causa": "ERROR_EXTRACCION",
-          "error": "PDF sin texto: requiere OCR; no se declara vacío",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": false,
-          "tipo": "ValueError",
-          "url": "https://armstrong.gov.ar/images/Licitaciones/2025/Licitacion%2002-2025.pdf"
-        },
-        {
-          "categoria": "EXTRACCION",
-          "causa": "ERROR_EXTRACCION",
-          "error": "PDF sin texto: requiere OCR; no se declara vacío",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": false,
-          "tipo": "ValueError",
-          "url": "https://armstrong.gov.ar/images/Licitaciones/2025/Licitacion%2001-2025.pdf"
-        },
-        {
-          "categoria": "EXTRACCION",
-          "causa": "ERROR_EXTRACCION",
-          "error": "Formato de documento no admitido: application/atom+xml; charset=utf-8",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": false,
-          "tipo": "ValueError",
-          "url": "https://armstrong.gov.ar/index.php/licitaciones/2025?format=feed&type=atom"
-        },
-        {
-          "categoria": "EXTRACCION",
-          "causa": "ERROR_EXTRACCION",
-          "error": "Formato de documento no admitido: application/rss+xml; charset=utf-8",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": false,
-          "tipo": "ValueError",
-          "url": "https://armstrong.gov.ar/index.php/licitaciones/2025?format=feed&type=rss"
-        },
-        {
           "categoria": "RED",
           "error": "Plazo agotado; se conserva lo extraído",
           "fase": "DESCARGA",
@@ -3426,10 +1969,10 @@
       "organismo": "Municipalidad de Crespo",
       "provincia": "Entre Ríos",
       "localidad": "Crespo",
-      "procedimientos": 7,
+      "procedimientos": 4,
       "abiertas": 0,
       "proximas_a_vencer": 0,
-      "pagos_verificados": 7,
+      "pagos_verificados": 4,
       "unificaciones_revision": 0,
       "url": "https://www.crespo.gob.ar/licitaciones-privadas-2026/",
       "estado_anterior": "OPERATIVA",
@@ -3447,7 +1990,7 @@
       "pagos_verificados": 1,
       "unificaciones_revision": 0,
       "url": "https://cglagos.gob.ar/comuna/compras-y-licitaciones",
-      "estado_anterior": "PARCIAL",
+      "estado_anterior": "PENDIENTE",
       "estado_actual": "PENDIENTE",
       "errores": [
         {
@@ -3904,8 +2447,20 @@
       "unificaciones_revision": 0,
       "url": "https://aplicaciones.vialidadentrerios.gob.ar/contrataciones-licitaciones",
       "estado_anterior": "OPERATIVA",
-      "estado_actual": "OPERATIVA",
-      "errores": [],
+      "estado_actual": "BLOQUEADA",
+      "errores": [
+        {
+          "categoria": "RED",
+          "causa": "ERROR_SERVIDOR_TEMPORAL",
+          "error": "HTTP Error 523: <none>",
+          "http_status": 523,
+          "permanencia": "NO_DETERMINADA",
+          "restriccion_acceso_comprobada": false,
+          "timeout": false,
+          "tipo": "HTTPError",
+          "url": "https://aplicaciones.vialidadentrerios.gob.ar/contrataciones-licitaciones"
+        }
+      ],
       "consultada_esta_corrida": true
     },
     {
@@ -4004,9 +2559,20 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://sastreciudad.gob.ar/intendencia/",
-      "estado_anterior": "PARCIAL",
-      "estado_actual": "OPERATIVA",
-      "errores": [],
+      "estado_anterior": "OPERATIVA",
+      "estado_actual": "PARCIAL",
+      "errores": [
+        {
+          "categoria": "EXTRACCION",
+          "error": "Plazo agotado; se conserva lo extraído",
+          "fase": "EXTRACCION",
+          "timeout": true,
+          "tipo": "TIEMPO_FUENTE",
+          "causa": "TIEMPO_ESPERA",
+          "restriccion_acceso_comprobada": false,
+          "permanencia": "NO_DETERMINADA"
+        }
+      ],
       "consultada_esta_corrida": true
     },
     {
@@ -4043,7 +2609,7 @@
       "organismo": "DIR. GRAL. DE CONTRATACIONES DEL ESTADO - MIN. DE ECONOMIA Y SERVICIOS PUBLICOS - PODER EJECUTIVO",
       "provincia": "Entre Ríos",
       "localidad": "Paraná",
-      "procedimientos": 102,
+      "procedimientos": 101,
       "abiertas": 3,
       "proximas_a_vencer": 0,
       "pagos_verificados": 0,
@@ -4126,6 +2692,21 @@
       "consultada_esta_corrida": true
     },
     {
+      "organismo": "Municipalidad de Zárate",
+      "provincia": "Buenos Aires",
+      "localidad": "Zárate",
+      "procedimientos": 31,
+      "abiertas": 0,
+      "proximas_a_vencer": 0,
+      "pagos_verificados": 0,
+      "unificaciones_revision": 0,
+      "url": "https://zarate.gob.ar/licitaciones-publicas/",
+      "estado_anterior": "OPERATIVA",
+      "estado_actual": "OPERATIVA",
+      "errores": [],
+      "consultada_esta_corrida": true
+    },
+    {
       "organismo": "Municipalidad de Ramallo",
       "provincia": "Buenos Aires",
       "localidad": "Ramallo",
@@ -4135,8 +2716,8 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://ramallo.gob.ar/boletines",
-      "estado_anterior": "PARCIAL",
-      "estado_actual": "PENDIENTE",
+      "estado_anterior": "PENDIENTE",
+      "estado_actual": "PARCIAL",
       "errores": [
         {
           "categoria": "RED",
@@ -4150,16 +2731,6 @@
         },
         {
           "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "The read operation timed out",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "TimeoutError",
-          "url": "https://sibom.slyt.gba.gob.ar/bulletins/13619"
-        },
-        {
-          "categoria": "RED",
           "error": "Plazo agotado; se conserva lo extraído",
           "fase": "DESCARGA",
           "timeout": true,
@@ -4169,21 +2740,6 @@
           "permanencia": "NO_DETERMINADA"
         }
       ],
-      "consultada_esta_corrida": true
-    },
-    {
-      "organismo": "Municipalidad de Zárate",
-      "provincia": "Buenos Aires",
-      "localidad": "Zárate",
-      "procedimientos": 31,
-      "abiertas": 0,
-      "proximas_a_vencer": 0,
-      "pagos_verificados": 0,
-      "unificaciones_revision": 0,
-      "url": "https://zarate.gob.ar/licitaciones-publicas/",
-      "estado_anterior": "OPERATIVA",
-      "estado_actual": "OPERATIVA",
-      "errores": [],
       "consultada_esta_corrida": true
     },
     {
@@ -4212,32 +2768,17 @@
       "unificaciones_revision": 0,
       "url": "https://www.concejorosario.gov.ar/compras/",
       "estado_anterior": "PARCIAL",
-      "estado_actual": "PARCIAL",
+      "estado_actual": "BLOQUEADA",
       "errores": [
         {
           "categoria": "RED",
           "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>",
+          "error": "<urlopen error timed out>",
           "permanencia": "NO_DETERMINADA",
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.concejorosario.gov.ar/compras/?pagina=16"
-        },
-        {
-          "categoria": "EXTRACCION",
-          "error": "Fichas o datos complementarios pendientes; se conservan los campos comprobados del aviso",
-          "publicaciones": [
-            "a5d76d76bb242e2da375d2d9e348dd8e8b15ec85e1acafe18d6e8c23dd9a903c",
-            "45465ce50d05f05449c8e411fdc101e4e9dc15d300c571e9ddfcce3e80a55c8d",
-            "cffd3cd07b5e06b736f2c638bdf0c2f6bee1e3a5aa86da029dc0ae68163bdd46"
-          ],
-          "timeout": false,
-          "tipo": "DetalleIncompleto",
-          "url": "https://www.concejorosario.gov.ar/compras/",
-          "causa": "ERROR_EXTRACCION",
-          "restriccion_acceso_comprobada": false,
-          "permanencia": "NO_DETERMINADA"
+          "url": "https://www.concejorosario.gov.ar/compras/"
         }
       ],
       "consultada_esta_corrida": true
@@ -4595,7 +3136,7 @@
       "localidad": "Pérez",
       "provincia": "Santa Fe",
       "url": "https://perez.opendata.junar.com/home/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "PENDIENTE",
       "estado_actual": "PENDIENTE",
       "errores": [
         {
@@ -4609,14 +3150,14 @@
           "url": "https://perez.opendata.junar.com/datasets/199847-listados-de-licitaciones-publicas-2024.download/"
         },
         {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "The read operation timed out",
+          "categoria": "EXTRACCION",
+          "causa": "ERROR_EXTRACCION",
+          "error": "Redirección fuera de dominios oficiales declarados",
           "permanencia": "NO_DETERMINADA",
           "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "TimeoutError",
-          "url": "http://perez.opendata.junar.com/dashboards/21665/licitaciones-2023/"
+          "timeout": false,
+          "tipo": "ValueError",
+          "url": "https://perez.opendata.junar.com/datasets/199259-listados-de-licitaciones-publicas-2023.download/"
         },
         {
           "categoria": "RED",
@@ -4975,12 +3516,12 @@
   ],
   "estado_ejecucion": "COMPLETA_CON_INCIDENCIAS",
   "cobertura_estricta": {
-    "PARCIAL": 27,
-    "BLOQUEADA": 14,
-    "OPERATIVA": 50,
-    "PENDIENTE": 14,
+    "PARCIAL": 29,
+    "BLOQUEADA": 16,
+    "OPERATIVA": 48,
+    "PENDIENTE": 12,
     "SIN_PUBLICACIONES_CONFIRMADO": 2
   },
-  "abiertas": 157,
-  "proximas_a_vencer": 106
+  "abiertas": 166,
+  "proximas_a_vencer": 113
 }
