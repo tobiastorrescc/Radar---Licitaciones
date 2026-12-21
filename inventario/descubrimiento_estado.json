@@ -13,7 +13,7 @@
     "sector:Santa Fe:empresa pública ente puerto vialidad": "2026-10-27T23:13:42.954528+00:00",
     "reparar:fuente-015": "2026-10-27T23:13:42.954528+00:00",
     "territorio:060126": "2026-11-23T22:41:25.297940+00:00",
-    "reparar:fuente-023": "2026-10-27T23:13:42.954528+00:00",
+    "reparar:fuente-023": "2026-12-21T20:20:05.882799+00:00",
     "sector:Entre Ríos:hospital SAMCo": "2026-10-27T23:13:42.954528+00:00",
     "reparar:fuente-031": "2026-10-27T23:13:42.954528+00:00",
     "territorio:060140": "2026-11-23T22:41:25.297940+00:00",
@@ -111,13 +111,13 @@
     "territorio:060371": "2026-12-18T16:53:04.480133+00:00",
     "territorio:822959": "2026-10-27T23:34:38.381656+00:00",
     "territorio:302836": "2026-10-27T23:34:38.381656+00:00",
-    "territorio:060385": "2026-10-27T23:34:38.381656+00:00",
+    "territorio:060385": "2026-12-21T20:20:05.882799+00:00",
     "territorio:820182": "2026-10-27T23:34:38.381656+00:00",
     "territorio:302843": "2026-10-27T23:34:38.381656+00:00",
-    "territorio:060408": "2026-10-27T23:34:38.381656+00:00",
+    "territorio:060408": "2026-12-21T20:20:05.882799+00:00",
     "territorio:823491": "2026-10-27T23:34:38.381656+00:00",
     "territorio:302126": "2026-10-27T23:34:38.381656+00:00",
-    "territorio:060410": "2026-10-27T23:34:38.381656+00:00",
+    "territorio:060410": "2026-12-21T20:20:05.882799+00:00",
     "territorio:822035": "2026-10-27T23:34:38.381656+00:00",
     "territorio:309790": "2026-10-27T23:34:38.381656+00:00",
     "territorio:060412": "2026-10-27T23:34:38.381656+00:00",
@@ -822,7 +822,15 @@
     "territorio:300385": "2026-12-18T16:53:04.480133+00:00",
     "territorio:822945": "2026-12-18T16:53:04.480133+00:00",
     "territorio:820217": "2026-12-18T16:53:04.480133+00:00",
-    "territorio:300469": "2026-12-18T16:53:04.480133+00:00"
+    "territorio:300469": "2026-12-18T16:53:04.480133+00:00",
+    "territorio:822875": "2026-12-21T20:20:05.882799+00:00",
+    "territorio:823344": "2026-12-21T20:20:05.882799+00:00",
+    "territorio:300028": "2026-12-21T20:20:05.882799+00:00",
+    "territorio:824037": "2026-12-21T20:20:05.882799+00:00",
+    "territorio:820119": "2026-12-21T20:20:05.882799+00:00",
+    "territorio:300490": "2026-12-21T20:20:05.882799+00:00",
+    "territorio:822392": "2026-12-21T20:20:05.882799+00:00",
+    "territorio:823673": "2026-12-21T20:20:05.882799+00:00"
   },
   "candidatos": {
     "inventario-fuente-034": {
@@ -9351,16 +9359,21 @@
         "estado": "PENDIENTE",
         "motivo": "Nivel rápido sin identidad/señales suficientes; no acredita ausencia de compras"
       },
-      "ultima_revision": "2026-12-04T19:51:46.269966+00:00",
+      "ultima_revision": "2026-12-21T20:20:05.882799+00:00",
       "version_verificador": 4,
       "errores": [],
       "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento/verificacion_ejecuciones/20261031T120626-193e272a/0001.json",
       "prioridad_rapida": {
-        "puntos": 6,
+        "puntos": 8,
         "razones": [
           {
-            "criterio": "identidad_verificada",
+            "criterio": "seccion_compras",
             "peso": 4,
+            "evidencia": true
+          },
+          {
+            "criterio": "historial_convocatorias",
+            "peso": 2,
             "evidencia": true
           },
           {
@@ -9375,14 +9388,12 @@
           }
         ],
         "desconocidos": [
-          "seccion_compras",
-          "publicacion_ultimos_7_dias",
-          "historial_convocatorias"
+          "publicacion_ultimos_7_dias"
         ],
-        "distancia_geodesica_km": 187.7,
-        "ultima_revision": null
+        "distancia_geodesica_km": null,
+        "ultima_revision": "2026-12-04T19:51:46.269966+00:00"
       },
-      "ultima_exploracion_rapida": "2026-12-04T19:51:46.269966+00:00",
+      "ultima_exploracion_rapida": "2026-12-21T20:20:05.882799+00:00",
       "estado_nivel1": "PENDIENTE_IDENTIDAD_O_CONVOCATORIAS"
     },
     "contraste-6633b08307ea72b43ab0": {
@@ -9401,7 +9412,7 @@
         "estado": "PENDIENTE",
         "motivo": "Nivel rápido sin identidad/señales suficientes; no acredita ausencia de compras"
       },
-      "ultima_revision": "2026-12-04T19:51:46.269966+00:00",
+      "ultima_revision": "2026-12-21T20:20:05.882799+00:00",
       "version_verificador": 4,
       "errores": [],
       "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento/verificacion_ejecuciones/20261031T120626-193e272a/0002.json",
@@ -9409,7 +9420,7 @@
         "puntos": 6,
         "razones": [
           {
-            "criterio": "identidad_verificada",
+            "criterio": "seccion_compras",
             "peso": 4,
             "evidencia": true
           },
@@ -9425,14 +9436,13 @@
           }
         ],
         "desconocidos": [
-          "seccion_compras",
           "publicacion_ultimos_7_dias",
           "historial_convocatorias"
         ],
-        "distancia_geodesica_km": 187.7,
-        "ultima_revision": null
+        "distancia_geodesica_km": null,
+        "ultima_revision": "2026-12-04T19:51:46.269966+00:00"
       },
-      "ultima_exploracion_rapida": "2026-12-04T19:51:46.269966+00:00",
+      "ultima_exploracion_rapida": "2026-12-21T20:20:05.882799+00:00",
       "estado_nivel1": "PENDIENTE_IDENTIDAD_O_CONVOCATORIAS"
     },
     "contraste-9ee3f23a152084b09571": {
@@ -9451,7 +9461,7 @@
         "estado": "PENDIENTE",
         "motivo": "Nivel rápido sin identidad/señales suficientes; no acredita ausencia de compras"
       },
-      "ultima_revision": "2026-12-04T19:51:46.269966+00:00",
+      "ultima_revision": "2026-12-21T20:20:05.882799+00:00",
       "version_verificador": 4,
       "errores": [],
       "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento/verificacion_ejecuciones/20261031T120626-193e272a/0006.json",
@@ -9459,7 +9469,7 @@
         "puntos": 6,
         "razones": [
           {
-            "criterio": "identidad_verificada",
+            "criterio": "seccion_compras",
             "peso": 4,
             "evidencia": true
           },
@@ -9475,14 +9485,13 @@
           }
         ],
         "desconocidos": [
-          "seccion_compras",
           "publicacion_ultimos_7_dias",
           "historial_convocatorias"
         ],
-        "distancia_geodesica_km": 187.7,
-        "ultima_revision": null
+        "distancia_geodesica_km": null,
+        "ultima_revision": "2026-12-04T19:51:46.269966+00:00"
       },
-      "ultima_exploracion_rapida": "2026-12-04T19:51:46.269966+00:00",
+      "ultima_exploracion_rapida": "2026-12-21T20:20:05.882799+00:00",
       "estado_nivel1": "PENDIENTE_IDENTIDAD_O_CONVOCATORIAS"
     },
     "contraste-6b5fc6834def2add0155": {
@@ -11456,8 +11465,8 @@
           "historial_convocatorias",
           "documentos_publicados"
         ],
-        "distancia_geodesica_km": null,
-        "ultima_revision": "2026-12-11T04:23:56.962681+00:00"
+        "distancia_geodesica_km": 12.29,
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-18T16:53:04.480133+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
@@ -11490,16 +11499,16 @@
           "nombre_publicado": true,
           "jurisdiccion_publicada": true,
           "url": "https://pujato.gob.ar/",
-          "sha256": "ad220e668b6684315f80f9fd8a2a2104de1db0e740c0bd322e2733ed4715f87e",
+          "sha256": "5feb8ff38ca6c3b03ca926459739aeaf66273ef7e360280cbafbfc937eead8ac",
           "cabecera": "Pujato – El cambio lo hacemos juntos.  PUJATO. ORGULLO DE UN PUEBLO EN MOVIMIENTO Larga “La Scaloneta” en el Rally de Pujato. Pujato mejora, progresa y cambia. Continúan las mejoras en la ruta 33 La Comuna recupera un camión con personal propio. Obras en la Ruta 33: Avanzan las reparación entre Casilda y Pujato Así homenajeamos a nuestro Lionel. Se esperan 80 mil personas para la nueva edición de la Fiesta del Transporte en Pujato La gestión del Presidente Comunal prioriza la seguridad trabajando personalmente en conjunto con la policía. Daniel Quacquarini asumió su cuarta gestión al frente de la comuna de Pujato Nueva ambulancia para Pujato. Fue reelecto el presidente comunal de Pujato Daniel Quacquarini. Comenzamos con la recolección de residuos diferenciada. Eventos en diciembre 2026",
           "motivo": null
         },
         "procedimientos_con_objeto": 0,
-        "fecha": "2026-12-11T04:25:16.631373+00:00",
+        "fecha": "2026-12-21T20:20:56.779717+00:00",
         "motivo": "Extracción incompleta, sin procedimiento/objeto comprobado o con incidencias",
         "ejemplos": []
       },
-      "ultima_revision": "2026-12-11T04:23:56.962681+00:00",
+      "ultima_revision": "2026-12-21T20:20:05.882799+00:00",
       "version_verificador": 4,
       "errores": [
         {
@@ -11510,7 +11519,7 @@
           "error": "Listado no reconocido; no se declara vacío"
         }
       ],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261211T042412-3ab7af03/0007.json",
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261221T202024-b4b422b6/0001.json",
       "config_publica": {
         "noticias_comunales": true,
         "documentos_para_descubrimiento": true
@@ -11539,10 +11548,10 @@
           "historial_convocatorias",
           "documentos_publicados"
         ],
-        "distancia_geodesica_km": 38.55,
-        "ultima_revision": null
+        "distancia_geodesica_km": null,
+        "ultima_revision": "2026-12-11T04:23:56.962681+00:00"
       },
-      "ultima_exploracion_rapida": "2026-12-11T04:23:56.962681+00:00",
+      "ultima_exploracion_rapida": "2026-12-21T20:20:05.882799+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
     },
     "contraste-589ecca9cfe42860c58e": {
@@ -11562,7 +11571,7 @@
         "estado": "PENDIENTE",
         "motivo": "Nivel rápido sin identidad/señales suficientes; no acredita ausencia de compras"
       },
-      "ultima_revision": "2026-12-04T19:51:46.269966+00:00",
+      "ultima_revision": "2026-12-21T20:20:05.882799+00:00",
       "version_verificador": 4,
       "errores": [
         {
@@ -11598,10 +11607,10 @@
           "publicacion_ultimos_7_dias",
           "historial_convocatorias"
         ],
-        "distancia_geodesica_km": 19.92,
-        "ultima_revision": null
+        "distancia_geodesica_km": null,
+        "ultima_revision": "2026-12-04T19:51:46.269966+00:00"
       },
-      "ultima_exploracion_rapida": "2026-12-04T19:51:46.269966+00:00",
+      "ultima_exploracion_rapida": "2026-12-21T20:20:05.882799+00:00",
       "estado_nivel1": "PENDIENTE_IDENTIDAD_O_CONVOCATORIAS"
     },
     "contraste-bd8d7585627dbdd6ba6d": {
@@ -11621,18 +11630,18 @@
         "estado": "PENDIENTE",
         "motivo": "Plazo agotado o worker incompleto; resultados parciales conservados"
       },
-      "ultima_revision": "2026-12-11T04:23:56.962681+00:00",
+      "ultima_revision": "2026-12-21T20:20:05.882799+00:00",
       "version_verificador": 4,
       "errores": [
         {
-          "categoria": "RED",
+          "categoria": "EXTRACCION",
           "tipo": "TIEMPO_FUENTE",
           "timeout": true,
           "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "DESCARGA"
+          "fase": "EXTRACCION"
         }
       ],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261211T042412-3ab7af03/0006.json",
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261221T202024-b4b422b6/0000.json",
       "prioridad_rapida": {
         "puntos": 9,
         "razones": [
@@ -11657,10 +11666,10 @@
           "historial_convocatorias",
           "documentos_publicados"
         ],
-        "distancia_geodesica_km": 159.04,
-        "ultima_revision": null
+        "distancia_geodesica_km": null,
+        "ultima_revision": "2026-12-11T04:23:56.962681+00:00"
       },
-      "ultima_exploracion_rapida": "2026-12-11T04:23:56.962681+00:00",
+      "ultima_exploracion_rapida": "2026-12-21T20:20:05.882799+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
     },
     "contraste-2a9c9db420d4820a158f": {
@@ -16033,8 +16042,8 @@
           "publicacion_ultimos_7_dias",
           "documentos_publicados"
         ],
-        "distancia_geodesica_km": null,
-        "ultima_revision": "2026-12-11T04:23:56.962681+00:00"
+        "distancia_geodesica_km": 165.34,
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-18T16:53:04.480133+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
@@ -18264,8 +18273,18 @@
       ],
       "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261204T195207-e309e94d/0000.json",
       "prioridad_rapida": {
-        "puntos": 1,
+        "puntos": 9,
         "razones": [
+          {
+            "criterio": "identidad_verificada",
+            "peso": 4,
+            "evidencia": true
+          },
+          {
+            "criterio": "seccion_compras",
+            "peso": 4,
+            "evidencia": true
+          },
           {
             "criterio": "accesible",
             "peso": 1,
@@ -18273,14 +18292,12 @@
           }
         ],
         "desconocidos": [
-          "identidad_verificada",
-          "seccion_compras",
           "publicacion_ultimos_7_dias",
           "historial_convocatorias",
           "documentos_publicados"
         ],
-        "distancia_geodesica_km": null,
-        "ultima_revision": "2026-12-04T19:51:46.269966+00:00"
+        "distancia_geodesica_km": 159.04,
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-18T16:53:04.480133+00:00",
       "estado_nivel1": "PENDIENTE_IDENTIDAD_O_CONVOCATORIAS"
@@ -18495,8 +18512,8 @@
           "publicacion_ultimos_7_dias",
           "documentos_publicados"
         ],
-        "distancia_geodesica_km": null,
-        "ultima_revision": "2026-12-11T04:23:56.962681+00:00"
+        "distancia_geodesica_km": 165.34,
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-18T16:53:04.480133+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
@@ -19841,7 +19858,7 @@
           "historial_convocatorias"
         ],
         "distancia_geodesica_km": 46.32,
-        "ultima_revision": "2026-12-11T04:23:56.962681+00:00"
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-18T16:53:04.480133+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES",
@@ -20161,23 +20178,35 @@
         "motivo": "Nivel rápido sin identidad/señales suficientes; no acredita ausencia de compras"
       },
       "prioridad_rapida": {
-        "puntos": 1,
+        "puntos": 10,
         "razones": [
           {
+            "criterio": "identidad_verificada",
+            "peso": 4,
+            "evidencia": true
+          },
+          {
+            "criterio": "seccion_compras",
+            "peso": 4,
+            "evidencia": true
+          },
+          {
             "criterio": "accesible",
+            "peso": 1,
+            "evidencia": true
+          },
+          {
+            "criterio": "documentos_publicados",
             "peso": 1,
             "evidencia": true
           }
         ],
         "desconocidos": [
-          "identidad_verificada",
-          "seccion_compras",
           "publicacion_ultimos_7_dias",
-          "historial_convocatorias",
-          "documentos_publicados"
+          "historial_convocatorias"
         ],
         "distancia_geodesica_km": 52.97,
-        "ultima_revision": "2026-12-11T04:23:56.962681+00:00"
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-18T16:53:04.480133+00:00",
       "estado_nivel1": "PENDIENTE_IDENTIDAD_O_CONVOCATORIAS",
@@ -20382,11 +20411,16 @@
         "motivo": "Nivel rápido sin identidad/señales suficientes; no acredita ausencia de compras"
       },
       "prioridad_rapida": {
-        "puntos": 6,
+        "puntos": 9,
         "razones": [
           {
             "criterio": "identidad_verificada",
             "peso": 4,
+            "evidencia": true
+          },
+          {
+            "criterio": "publicacion_ultimos_7_dias",
+            "peso": 3,
             "evidencia": true
           },
           {
@@ -20402,15 +20436,14 @@
         ],
         "desconocidos": [
           "seccion_compras",
-          "publicacion_ultimos_7_dias",
           "historial_convocatorias"
         ],
         "distancia_geodesica_km": 212.03,
-        "ultima_revision": null
+        "ultima_revision": "2026-11-16T12:10:27.342616+00:00"
       },
-      "ultima_exploracion_rapida": "2026-11-16T12:10:27.342616+00:00",
+      "ultima_exploracion_rapida": "2026-12-21T20:20:05.882799+00:00",
       "estado_nivel1": "PENDIENTE_IDENTIDAD_O_CONVOCATORIAS",
-      "ultima_revision": "2026-11-16T12:10:27.342616+00:00"
+      "ultima_revision": "2026-12-21T20:20:05.882799+00:00"
     },
     "contraste-b5eb8bed757dcae9b60f": {
       "localidad": "Santa Elena",
@@ -20541,38 +20574,25 @@
       "fecha_descubrimiento": "2026-11-13T11:58:54.416318+00:00",
       "validacion": {
         "estado": "PENDIENTE",
-        "motivo": "Plazo agotado o worker incompleto; resultados parciales conservados"
+        "motivo": "Nivel rápido sin identidad/señales suficientes; no acredita ausencia de compras"
       },
       "prioridad_rapida": {
-        "puntos": 8,
-        "razones": [
-          {
-            "criterio": "identidad_verificada",
-            "peso": 4,
-            "evidencia": true
-          },
-          {
-            "criterio": "publicacion_ultimos_7_dias",
-            "peso": 3,
-            "evidencia": true
-          },
-          {
-            "criterio": "accesible",
-            "peso": 1,
-            "evidencia": true
-          }
-        ],
+        "puntos": 0,
+        "razones": [],
         "desconocidos": [
+          "identidad_verificada",
           "seccion_compras",
+          "publicacion_ultimos_7_dias",
           "historial_convocatorias",
+          "accesible",
           "documentos_publicados"
         ],
         "distancia_geodesica_km": 161.86,
-        "ultima_revision": null
+        "ultima_revision": "2026-12-04T19:51:46.269966+00:00"
       },
-      "ultima_exploracion_rapida": "2026-12-04T19:51:46.269966+00:00",
-      "estado_nivel1": "CANDIDATA_CON_SENALES",
-      "ultima_revision": "2026-12-04T19:51:46.269966+00:00",
+      "ultima_exploracion_rapida": "2026-12-21T20:20:05.882799+00:00",
+      "estado_nivel1": "INACCESIBLE",
+      "ultima_revision": "2026-12-21T20:20:05.882799+00:00",
       "version_verificador": 4,
       "errores": [
         {
@@ -20626,7 +20646,7 @@
           "documentos_publicados"
         ],
         "distancia_geodesica_km": 128.95,
-        "ultima_revision": "2026-12-04T19:51:46.269966+00:00"
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-18T16:53:04.480133+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES",
@@ -20918,23 +20938,35 @@
         "motivo": "Nivel rápido sin identidad/señales suficientes; no acredita ausencia de compras"
       },
       "prioridad_rapida": {
-        "puntos": 1,
+        "puntos": 10,
         "razones": [
           {
+            "criterio": "identidad_verificada",
+            "peso": 4,
+            "evidencia": true
+          },
+          {
+            "criterio": "seccion_compras",
+            "peso": 4,
+            "evidencia": true
+          },
+          {
             "criterio": "accesible",
+            "peso": 1,
+            "evidencia": true
+          },
+          {
+            "criterio": "documentos_publicados",
             "peso": 1,
             "evidencia": true
           }
         ],
         "desconocidos": [
-          "identidad_verificada",
-          "seccion_compras",
           "publicacion_ultimos_7_dias",
-          "historial_convocatorias",
-          "documentos_publicados"
+          "historial_convocatorias"
         ],
         "distancia_geodesica_km": 354.1,
-        "ultima_revision": "2026-12-11T04:23:56.962681+00:00"
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-18T16:53:04.480133+00:00",
       "estado_nivel1": "PENDIENTE_IDENTIDAD_O_CONVOCATORIAS",
@@ -21820,5 +21852,5 @@
       "fecha_descubrimiento": "2026-12-01T00:08:12.316342+00:00"
     }
   },
-  "ultima_ejecucion": "2026-12-18T16:53:04.480133+00:00"
+  "ultima_ejecucion": "2026-12-21T20:20:05.882799+00:00"
 }
