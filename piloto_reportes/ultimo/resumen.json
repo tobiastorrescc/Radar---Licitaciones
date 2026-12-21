@@ -1,32 +1,32 @@
 {
-  "fecha": "2026-12-20T13:06:22.464197-03:00",
+  "fecha": "2026-12-21T17:16:06.322075-03:00",
   "estado": "COMPLETA_CON_INCIDENCIAS",
   "totales": {
     "recuperadas_vigentes": 0,
-    "nuevas_confirmadas": 0,
+    "nuevas_confirmadas": 1,
     "publicaciones_nuevas_no_cotizables": 0,
-    "detecciones_sin_fecha_o_mismo_dia": 0,
-    "cambios": 13,
+    "detecciones_sin_fecha_o_mismo_dia": 18,
+    "cambios": 50,
     "recuperaciones_historicas": 0,
-    "recuperaciones_vigencia_pendiente": 0
+    "recuperaciones_vigencia_pendiente": 2
   },
   "linea_base_sin_alerta": 0,
-  "total_informadas": 13,
+  "total_informadas": 71,
   "limite_cantidad": null,
   "envio_activado": false,
-  "ejecucion": "https://github.com/tobiastorrescc/Radar---Licitaciones/actions/runs/50646971043",
+  "ejecucion": "https://github.com/tobiastorrescc/Radar---Licitaciones/actions/runs/50887134097",
   "cobertura_estricta": {
-    "PARCIAL": 16,
-    "BLOQUEADA": 48,
-    "OPERATIVA": 34,
-    "PENDIENTE": 8,
-    "SIN_PUBLICACIONES_CONFIRMADO": 1
+    "PARCIAL": 29,
+    "BLOQUEADA": 16,
+    "OPERATIVA": 49,
+    "PENDIENTE": 11,
+    "SIN_PUBLICACIONES_CONFIRMADO": 2
   },
   "aviso": "No hay novedades confirmadas no significa ausencia de licitaciones si hay incidencias. Detecciones sin fecha no son publicaciones nuevas comprobadas.",
   "totales_comerciales": {
-    "nuevas_confirmadas": 0,
+    "nuevas_confirmadas": 1,
     "detecciones_sin_fecha_o_mismo_dia": 0,
-    "cambios": 0,
+    "cambios": 4,
     "recuperadas_vigentes": 0
   }
 }

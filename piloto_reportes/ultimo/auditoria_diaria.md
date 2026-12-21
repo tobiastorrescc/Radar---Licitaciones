@@ -1,25 +1,149 @@
 # Comparación diaria del piloto
 Estado: AUDITADA; consulta: COMPLETA_CON_INCIDENCIAS.
-Base: 20261219T154322-c44ac8c9; actual: 20261220T155952-311652e3.
-Historial: 8568 → 8568; perdidos: 0; versiones perdidas: 0.
-- nuevas_confirmadas: 0
-- detecciones_sin_fecha_suficiente: 0
-- recuperaciones_historicas: 0
-- modificaciones: 11
-- datos_completados: 2
+Base: 20261220T155952-311652e3; actual: 20261221T200648-b2b6e156.
+Historial: 8568 → 8589; perdidos: 0; versiones perdidas: 0.
+- nuevas_confirmadas: 1
+- detecciones_sin_fecha_suficiente: 18
+- recuperaciones_historicas: 2
+- modificaciones: 44
+- datos_completados: 6
 
 ## nuevas_confirmadas
 
+- Municipalidad de Viale — 2558:                    Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2558
+                               9 de Julio y Estrada
+                         C.P. : (3109) - Viale - E.Ríos
+                       Tel. : (0343) - 4920011-4920135
+                                                                                                                               Para El :     22/12/2026 A Las 10.00 HS.
+                     IVA : Exento - CUIT : 30-99903611-9
+                      eMail : municipalidad@viale.gob.ar                                          Objeto : ALQUILER DE GRUPO ELECTROGENO
+                           WEB : www.viale.gob.ar
+
+
+
+                                                                                                                                           Viale 21 de diciembre de 2026
+                                 Señor/es : - - (0)
+                                Domicilio : -
+                                Localidad : (0000) - -
+
+                                                 Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie
+    Observaciones : -
+Decreto Nº 242/26: Las ofertas presentadas por comerciantes locales y
+contribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización
+final al momento de ser evaluadas y comparadas frente a oferentes de otras
+localidades.
+                                                                                                                                  Jefe de Compras
+ Orden      Cantidad           Unidad          Descripción                                                                                                P.Unitario       Precio Total
+
+   0          1,00                U.             ALQUILER DE GRUPO ELETROGENO DE 100KVA POR 40 DIAS
+
+                                                                                                                                                       TOTAL $
+
+       Duración de la Oferta :
+            CONDICIONES DE PAGO : - CONTADO :
+                                    - FINANCIADO :
+             PLAZO DE ENTREGA DE MATERIALES :
+                       IMPORTA LA SUMA DE PESOS :
+
+                                                     OBSERVACIONES :
+
+                                         LUGAR, FECHA Y HORA :
+Rogamos cotizar marca y especificaciones técnicas.
+Presentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.
+
+
+
+ Hoja : 1 de 1
+
+arielm_130093_pc-168-093
+                                                                                                                                                           Firma y Sello
+ ([oficial](https://viale.gob.ar/wp-content/uploads/2026/12/2558.pdf))
 
 ## detecciones_sin_fecha_suficiente
 
+- Municipalidad de Santa Elena — 20/2026: LA PAZ
+
+                                 MUNICIPALIDAD DE SANTA ELENA
+                                   Licitación Pública N° 20/2026 –
+                                             Dec 507/26
+ OBJETO: “OBRA: PISO DEPORTIVO CANCHA DE BASQUET- CLUB AZOPARDO BELGRANO”.-
+ PRESUPUESTO: ($45.000.000,00), PESOS CUARENTA Y CINCO MILLONES CON 00/100 IVA INCLUIDO
+VALOR DE PLIEGOS: GRATIS
+ FECHA DE APERTURA: 12/01/2027 HORA: 10:00 HS
+ POR PLIEGOS Y CONSULTAS: municipiosantaelenaoficial@gmail.com
+ PRESIDENTE MUNICIPAL - DOMINGO DANIEL ROSSI.- ([oficial](https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf))
+- Municipalidad de Rosario — 11624/2026: None ([oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39229))
+- Municipalidad de Rosario — 25465/2026: None ([oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39223))
+- Municipalidad de Rosario — 35/2026: None ([oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39227))
+- Municipalidad de Rosario — 41866/2026: None ([oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39217))
+- Municipalidad de Rosario — 71381/2026: None ([oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39220))
+- Municipalidad de Rosario — 101471/2026: None ([oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39224))
+- Municipalidad de Rosario — 71391/2026: None ([oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39221))
+- Municipalidad de Rosario — 101481/2026: None ([oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39225))
+- Municipalidad de Rosario — 25475/2026: None ([oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39226))
+- Municipalidad de Rosario — 81841/2026: None ([oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39216))
+- Municipalidad de Rosario — 71371/2026: None ([oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39222))
+- Municipalidad de Rosario — 41868/2026: None ([oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39219))
+- Municipalidad de Rosario — 11/2026: None ([oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39218))
+- Municipalidad de Rosario — 19/2026: None ([oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39228))
+- Municipio de Oro Verde — None: 24 Jul Licitaciones Llamado a licitación para la compra de indumentaria para el personal municipal Leer más ([oficial](https://oroverde.gob.ar/portal/page/179/))
+- Municipio de Oro Verde — None: 28 Jul Municipio Llamado a licitación para la compra de materiales Leer más ([oficial](https://oroverde.gob.ar/portal/page/103/))
+- ATER — 13/2026: Lic. Privada N° 13/2026 Adquisición de DOS (02) equipos informáticos destinados al desarrollo de las tareas de análisis, procesamiento y explotación de datos. Fecha y lugar de Apertura 30/12/26 a las 11 hs Departamento Contabilidad y Presupuesto – Sito en el edificio central de la ADMINISTRADORA TRIBUTARIA DE ENTRE RIOS – Urquiza Nº 1101 – Paraná – Entre Ríos. Pliegos y documentación Pliego de Condiciones Generales Pliego de Condiciones Particulares Pliego de Especificaciones Técnicas Constancia ([oficial](https://www.ater.gob.ar/ater2/Archivos/Licitaciones/13-2026PRIV/PLIEGO%20DE%20BASES%20Y%20CONDICIONES%20GENERALES.pdf))
 
 ## recuperaciones_historicas
 
+- Gobierno de Timbúes — 15: LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 404 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf ([oficial](https://www.timbues.gob.ar/archivos/1440_1796037119_Ordenanza1152026Licitacion152026PisosyZocalos.pdf))
+- Gobierno de Timbúes — 15: LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 405 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf ([oficial](https://timbues.gob.ar/archivos/1440_1796037119_Ordenanza1152026Licitacion152026PisosyZocalos.pdf))
 
 ## modificaciones
 
-- Municipalidad de Rosario — 25235/2026: None ([oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39078))
+- Municipalidad de Federación — 12/2026: -- -- --
+                                 MUNICIPALIDAD DE FEDERACIÓN -ENTRE RÍOS
+                                   DEPARTAMENTO EJECUTIVO MUNICIPAL
+                                           Licitación Pública N° 12/2026 –
+                                            Decreto Nº 1043/26 - D.E.-
+                      (Segundo Llamado – Con Reducción de Plazos por Urgencia Estival)
+  OBJETO: Llámase a Licitación Pública Nº 12/2026 para la “Concesión de la explotación del Parador Playa
+Grande y mantenimiento del sector de playas contiguo, delimitado por los desagües pluviales existentes en la
+intersección de Av. Las Hortensias y Av. De Los Pinos, y la intersección de calle Pío XII y calle Las Rosas de la
+ciudad de Federación”, conforme al Pliego de Bases y Condiciones Generales y Particulares obrante en el
+Expediente Nº 349.314 - Folio Nº 135 - Libro 24 - M.F.-
+
+
+
+ VALOR DEL PLIEGO: Pesos Quince Mil con 00/100 ($ 15.000,00).-
+ CONSULTA Y ADQUISICIÓN DE PLIEGOS: Los interesados podrán consultar y adquirir el Pliego de Bases y
+Condiciones en la Tesorería Municipal (sita en Av. San Martín y Las Hortensias, Federación, Entre Ríos), en días
+hábiles administrativos en el horario de 08:00 a 12:00 horas, y hasta una (1) hora antes de la fijada para el acto de
+apertura de sobres.-
+ PRESENTACIÓN DE OFERTAS: Por Mesa de Entradas de la Municipalidad de Federación o ante la Secretaría
+de Gobierno y Hacienda / Oficina de Compras y Suministros, hasta el día 23 de diciembre de 2026 a las 07:30
+horas.-
+ APERTURA DE SOBRES: Se realizará el día 23 de diciembre de 2026 a las 08:00 horas, en el Salón de la
+Democracia de la Municipalidad de Federación, en presencia de los funcionarios integrantes de la Comisión
+Municipal de Compras y de los oferentes e interesados que deseen concurrir.-
+ Federación, Entre Ríos, 15 de diciembre de 2026.- ([oficial](https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf))
+- Municipalidad de Federación — 13/2026: FEDERACION
+
+                                        MUNICIPALIDAD DE FEDERACIÓN
+                                           Licitación Pública Nº 13/2026.-
+                         (Segundo Llamado – Con Abreviación de Plazos por Urgencia)
+ Llámase a Licitación Pública Nº 13/2026 (Segundo Llamado con abreviación de plazos por razones de urgencia),
+autorizada mediante Decreto Nº 1044/26 del Departamento Ejecutivo Municipal, con el objeto de adjudicar la
+concesión de uso y explotación comercial de `PARADOR BAHIA CASINO` ubicado en el sector denominado
+Bahía Casino de la ciudad de Federación, Entre Ríos, conforme al Pliego de Bases y Condiciones Generales y
+Particulares.
+ OBJETO: Concesión de uso y explotación comercial de PARADOR BAHI CASINO – Sector Bahía Casino,
+Federación, Entre Ríos.
+ VALOR DEL PLIEGO: Pesos Quince Mil ($ 15.000,00).
+ CONSULTA Y VENTA DE PLIEGOS: En Tesorería Municipal, sita en calle Las Hortensias y Av. San Martín de la
+ciudad de Federación, en días hábiles administrativos en el horario de 08:00 a 12:00 hs.
+ RECEPCIÓN DE OFERTAS: En sobre cerrado en Mesa de Entradas de la Municipalidad de Federación, hasta el
+día 23 de diciembre de 2026 a las 08:00 hs.
+ APERTURA DE SOBRES: El día 23 de diciembre de 2026 a las 10:00 hs., en Salón de La Democracia de la
+Municipalidad de Federación.
+ Federación, Entre Ríos, 15 de diciembre de 2026.- MUNICIPALIDAD DE FEDERACIÓN.- ([oficial](https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf))
+- Municipalidad de Crespo — 90/2026: Decreto 2026-12-21 21/12/2026 1314 2026 Decreto-1314-2026-adjudicacion-concurso-090-2026-segundo-llamado-materiales-para-tendido-electrico.pdf Adjudicación Concurso de Precios N° 090/2026 – Segundo llamado adquisición de materiales para tendido eléctrico en loteo social calle Los Ombúes ([oficial](http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1314-2026-adjudicacion-concurso-090-2026-segundo-llamado-materiales-para-tendido-electrico.pdf))
 - Concejo Municipal de Rosario — 13/2026: Contratación de tareas de “Trabajos de yesería y pintura de ingresos en los edificios Palacio Vasallo y Oficina Municipal de los Derechos Ciudadanos, Consumidores y Usuarios”, ubicados en calle 1º de Mayo 828 y Córdoba 852, respectivamente. Incluye tareas de preparación de paredes y cielorrasos, modificación de cielorraso de roca de yeso y pintura.  El/La       proponente...............................................................................................................,   con domicilio legal en calle ........................................................................ N.º ............, de la ciudad de ………………………………………………………………………….., presenta su oferta para la ejecución de la obra objeto de la presente Compra Ágil, conforme a los Pliegos de Bases y Condiciones, Especificaciones Técnicas y demás documentación que rige la contratación.  Monto total de la oferta: $ ........................................................................  En letras: pesos ............................................................................................  La presente oferta tendrá una vigencia de treinta (30) días corridos, de acuerdo con lo establecido en el artículo 4 del Pliego de Bases y Condiciones.    Rosario, ........................................................ de 2026.    Firma: ..............................................................  Aclaración: .........................................................................................................................  Carácter: ............................................................................................................................  ANEXO IV - PLANILLA MODELO DE LA OFERTA  ANEXO V HIGIENE Y SEGURIDAD La empresa CONTRATISTA ADJUDICATARIA y sus SUBCONTRATISTAS (si hubiera) deberán cumplir con todas las normas de seguridad e higiene en el trabajo normado por la Ley 19.587 de Higiene y Seguridad en el Trabajo, Decreto 351/79 y del Decreto 911/96 “Reglamento de Higiene y Seguridad para la industria de la Construcción”. Ley 24.557 de Riesgos del Trabajo, y sus modificatorias. Resoluciones S.R.T 231/96; 51/97; 35/98; 319/99; y toda Resolución SRT aplicable. Ley 11717 de la Provincia de Santa Fe (Medio Ambiente y Desarrollo Sustentable). Y demás Leyes, Decretos, Ordenanzas y/o Reglamentos Nacionales, Provinciales y/o Municipales aplicables al momento de la ejecución de obra. Antes del inicio de los trabajos, la Contratista/Subcontratista deberá presentar la documentación requerida para obtener la autorización del ingreso a obra y poder iniciar los mismos. Toda la documentación debe presentarse con antelación en la Dirección de Arquitectura para su revisión y aprobación. El mero hecho de la presentación de documentación por cualquier vía no autoriza al ingreso a obra hasta tanto se obtenga la aprobación por parte del Área de Higiene y Seguridad del Concejo Municipal de Rosario. Los responsables de Higiene y Seguridad de las empresas involucradas serán los interlocutores directos con el personal de Higiene y Seguridad del Concejo Municipal de Rosario y deberán dejar registro de las visitas a obra semanales con recomendaciones en Libro de Actas de Visitas de Profesionales de Higiene y Seguridad, que se encuentra en la Dirección de Arquitectura del Concejo Municipal de Rosario. Todo accidente o incidente que ocurra debe ser denunciado a Higiene y Seguridad del Concejo Municipal de Rosario en forma inmediata para su registro e investigación. El uso de Elementos de Protección Personal básicos es obligatorio en todos los sectores de obra. Los mismos consisten en ropa adecuada de trabajo, casco de seguridad con mentonera, calzado con puntera de acero y protección visual. Otros EPP serán exigidos para situaciones especiales de acuerdo a lo recomendado por el responsable de Higiene y Seguridad de cada empresa y su análisis de riesgo. La empresa CONTRATISTA es la única responsable por el cumplimiento de todas las obligaciones frente al personal propio y contratado para el desarrollo de los trabajos y se hace responsable por sus bienes y herramientas durante la obra. Asimismo, es responsable por las consecuencias derivadas de todas las actividades desarrolladas en la obra por su personal, contratistas y subcontratistas y de todos los daños ocasionados por estos y/o con las cosas de propiedad y/o por el vicio o riesgo de estas. La CONTRATISTA ADJUDICATARIA deberá contratar seguros necesarios a fin de cubrir todos los riesgos que conlleven las actividades a desarrollar.  1. Seguros Seguro de Accidentes del trabajo (Ley de Riesgos del Trabajo): La CONTRATISTA deberá contratar un Seguro de Riesgos del Trabajo, realizado ante una ART, controlada por la Superintendencia de Riesgos del Trabajo, que cubra en los términos de la Ley N° 24.557 y sus modificatorias, a todo el personal en relación de dependencia laboral afectado a tareas en obra. El mismo deberá contar con cláusula de NO REPETICIÓN a favor del Concejo Municipal de Rosario, sus funcionarios y empleados en caso de que le ocurra un siniestro a alguno de los empleados y/o al personal dependiente de la CONTRATISTA. La CONTRATISTA deberá entregar previamente al inicio de obra, copia sellada por la ART del Certificado de Cobertura del personal cubierto en póliza, donde se aclara que no existe deuda pendiente al período de pago inmediato anterior. Dicho certificado será actualizado en forma mensual. Convenio Colectivo de Trabajo según actividad: Certificado con nómina de personal y libre deuda a la fecha de ingreso. Seguro de Vida: El Contratista deberá contratar para su personal, el seguro de vida obligatorio (Decreto/Ley N° 1.567/74 y sus modificatorias), como asimismo todo otro seguro de vida que, por convenio de trabajo, convención colectiva u otra disposición específica al gremio en cuestión, fuese obligatorio contratar. Seguro de Accidentes Personales: La CONTRATISTA deberá contratar además una póliza de seguro de accidentes personales completa, realizado ante una Compañía de seguros, controlada por la Superintendencia de Seguros de la Nación, para su personal autónomo, monotributista y/o el personal autónomo, monotributista de sus contratistas y subcontratistas, si los hubiere. El monto mínimo de la misma será de $ 100.000.000 (cien millones de pesos), por muerte accidental e invalidez, sin franquicia; y para asistencia médica y farmacia el monto mínimo de la misma será de $ 10.000.000 (diez millones de pesos), sin franquicia. La misma deberá contar con cláusula de NO REPETICIÓN a favor del Concejo Municipal de Rosario, sus funcionarios y empleados en caso de que le ocurra un accidente a dicho personal autónomo o monotributista. Asimismo, el Concejo Municipal de Rosario, titular de la C.U.I.T. N° 30-68467937-2, debe figurar en la póliza y/o certificado como beneficiario principal. La CONTRATISTA deberá presentar el certificado de cobertura de la referida póliza conteniendo los nombres de dicho personal autónomo o monotributista, N° de CUIT, actividad, límites asegurados y constancia de inscripción de esas personas ante la ARCA. Seguro de Responsabilidad Civil: La CONTRATISTA deberá presentar una póliza de seguro amparando la Responsabilidad Civil como consecuencia de todas las tareas a desarrollar por la empresa contratista y subcontratistas a su cargo. Debe cubrir lesiones y/o daños a terceros y/o a bienes de terceros, ocasionados por la Contratista o Subcontratistas de ella en el ejercicio de su actividad en obra. La misma deberá contar con cláusula de NO  REPETICIÓN a favor del Concejo Municipal de Rosario, sus funcionarios y empleados en caso de que ocurra alguno de dichos hechos. La suma asegurada deberá ser acorde con los riesgos frente a terceros que implican los trabajos en cuestión. La suma asegurada mínima debe ser de $100.000.000 (cien millones de pesos), sin franquicia.   Los equipos y vehículos afectados a las tareas deberán contar con la documentación actualizada requerida para su habilitación y/o circulación. El o los conductores de los vehículos deberán contar con carnet habilitante para el uso de los mismos. El COMITENTE no admitirá en los edificios objeto la presente contratación la presencia de personal y/o equipos por los que no se haya acreditado la cobertura correspondiente. A tal efecto, se establece que la CONTRATISTA deberá presentar, obligatoriamente, copia certificada del recibo o factura que acredite fehacientemente el cumplimiento de las obligaciones emanadas del plan de pagos acordado para la Póliza contratada. La fecha de pago deberá ser, inexcusablemente, coincidente o anterior a la establecida en el correspondiente plan de pagos. Dicha presentación deberá hacerse, obligatoriamente, dentro de las veinticuatro (24) horas de haberse efectuado el pago, ante las áreas encargadas de la INSPECCIÓN que se licita. De no cumplimentarse lo dispuesto precedentemente, en tiempo y/o en forma, el COMITENTE suspenderá la prestación del servicio hasta tanto se revierta la situación planteada. El incumplimiento de lo dispuesto por este artículo faculta al COMITENTE a anular la adjudicación y a aplicar las sanciones que pudieren corresponder según las normas en vigencia.   2. Requisitos para el inicio de las tareas objeto de la contratación La CONTRATISTA, deberá presentar previo al inicio de las tareas licitadas la siguiente documentación: 1.     Nómina de personal autorizado por la adjudicataria a efectuar las tareas objeto de la presente contratación, el cual deberá mantener actualizado en caso de cambios. El personal que concurra deberá presentar acreditación por parte de la empresa; 2.     Fotocopia de la matrícula del Responsable de Higiene y Seguridad y habilitación del Colegio Profesional correspondiente para el año en curso; 3.     Nota que acredita la relación contractual de la empresa con el profesional de Higiene y Seguridad actuante, firmado por ambas partes, donde se especifiquen número de matrícula, teléfono y mail de contacto.  Además, la CONTRATISTA deberá presentar previo al inicio de las tareas licitadas la documentación indicada en los puntos 2.1 y/o 2.2, según el personal afectado a la presente se encuentre en relación de dependencia o autónomo/monotributista.   2.1. Empresas con personal en relación de dependencia y ART contratada De forma adicional a lo expresado en el punto 3 del presente Anexo, en caso de que la empresa que resultare adjudicataria cuente con personal en relación de dependencia y ART contratada, deberá presentar previo a la firma del contrato los siguientes elementos: 1.     Programa de Higiene y Seguridad (Res. SRT 51/97, Res. 35/98, Res. SRT 319/99 o Programa de Trabajo Seguro, según correspondiere) conforme lo exige la legislación vigente, aprobado por la ART; 2.     Aviso de Inicio de Obra presentado con 5 días antes del inicio de obra en la ART, con datos coincidentes con el Programa de Seguridad presentado; 3.     Certificado de Cobertura de la ART, con actualización mensual de la nómina de personal asegurado y comprobantes de pago mensuales; 4.     Cláusula de No Repetición a favor del Concejo Municipal de Rosario y sus funcionarios y empleados. Constancias firmadas de capacitación inicial en Higiene y Seguridad a todo el personal, de acuerdo a lo indicado en el Programa de Higiene y Seguridad; 5.     Constancia de capacitación al personal afectado a la presente de acuerdo a lo Previsto por el programa de Higiene y Seguridad; 6.    Constancias de entrega de Elementos de Protección Personal (EPP) y de prevención, de acuerdo a lo previsto por el Programa de Higiene y Seguridad, al personal a ingresar y con una antigüedad menor a 3 meses de la fecha de entrega.   2.2. Empresas con personal monotributista o autónomo De forma adicional a lo expresado en el punto 3 del presente Anexo, en caso de que la empresa que resultare adjudicataria cuente con personal monotributista o autónomo, deberá presentar previo a la firma del contrato los siguientes elementos: 1.      Listado de personal contratado con número de CUIT; 2.      Constancia de Pago mensual del Monotributo de cada persona; 3.      Seguro de Accidentes Personales por el monto mínimo de $ 100.000.000 por muerte accidental e invalidez, sin franquicia; y de $ 10.000.000 para asistencia médica y farmacia, sin franquicia, para titulares de empresas y/o personal técnico sin relación de dependencia que preste servicios por encargo de la CONTRATISTA. Dicha póliza deberá contar con cláusula de NO REPETICIÓN a favor del Concejo Municipal de Rosario, sus funcionarios y  empleados en caso de que le ocurra un accidente al personal sin relación de dependencia (monotributista o autónomo) de la CONTRATISTA. 4.      Constancia de pago mensual de la Póliza de Accidentes Personales con cláusula de No Repetición a favor del Concejo Municipal de Rosario y sus funcionarios y empleados. 5.      Programa de Seguridad (PS) firmado por el profesional habilitado y por el titular de la CONTRATISTA, que abarque cada una de las tareas a realizar por sus empleados en los distintos puestos de trabajo, donde se declaren los pasos de las tareas a realizar, sus riesgos asociados, medidas de mitigación de los mismos y elementos de protección personal necesarios. El tipo de conformación societaria de la CONTRATISTA (Sociedad, Cooperativa, Asociaciones, ONG, etc. de cualquier tipo) no exime a la misma de contar con un Profesional (propio o contratado) como Responsable de Higiene y Seguridad de la misma con las mismas obligaciones que para empresas con ART; 6.      Constancias firmadas de capacitación en Higiene y Seguridad a todo el personal, de acuerdo a lo indicado en el PS. 7.      Constancias de entrega de Elementos de Protección Personal (EPP) y de prevención correspondientes al personal a ingresar y con una antigüedad menor a 3 meses de la fecha de entrega, de acuerdo a lo indicado en el PS.    3. Equipos y elementos de protección personal (EPP) La CONTRATISTA sin perjuicio del cumplimiento de la Legislación vigente respecto a las normativas de Higiene y Seguridad en el Trabajo (Ley Nº 19.587 de Seguridad e Higiene en el Trabajo, los Artículos 98 al 115 del Decreto 911/96 y la Resolución SRT 231/96, Resoluciones SRT, Leyes y Disposiciones Nacionales, Provinciales y Municipales), deberá cumplir con las siguientes obligaciones básicas: 1.      Proveer a todo su personal de los equipos y elementos de protección personal y de prevención que fuera a ser necesario según el Análisis de Riesgo por Puesto de Trabajo realizado por la empresa (calzado de seguridad, ropa de trabajo acorde a la tarea que realiza, guantes, máscara facial, lentes de seguridad, protectores auditivos, etc). Dicho análisis deberá estar documentado. No obstante, el Área de Higiene y Seguridad del CONCEJO MUNICIPAL DE ROSARIO puede requerir el uso de EPP específicos o adicionales en sus auditorías periódicas de seguridad. 2.      Los EPP deberán conservarse en buen estado de uso y cambiarse ante el primer signo de envejecimiento o deterioro. No podrá repararse ningún elemento de protección personal, debiéndose reemplazar por otro nuevo. Su tipo y calidad darán cumplimiento con las normas IRAM vigentes para cada uno de ellos. 3.      El personal operativo deberá cumplir con las normas de Higiene y Seguridad Laboral vigente, debiendo utilizar todo elemento de Protección Personal (EPP) que le fuera provisto por la empresa.  4. Política de seguridad y medio ambiente Todos los accidentes pueden y deben ser evitados. La prevención de riesgos en el trabajo es un compromiso de toda persona física y/o jurídica que se encuentre, aunque sea temporalmente, desarrollando tareas o prestando servicios en los distintos edificios donde desarrolla sus funciones el Concejo Municipal de Rosario, constituyendo además una condición de empleo. Es obligación de la CONTRATISTA, cumplir con todas las leyes, decretos y/o reglamentos provinciales y/o municipales referidos a Protección y Conservación del Medio Ambiente. En consecuencia, la CONTRATISTA debe asumir el compromiso y responsabilidad para el logro de las siguientes metas: 1.     Cumplimiento de toda la legislación vigente en materia de Higiene y Seguridad y Medio Ambiente; 2.     La prevención de riesgos es tan importante como la calidad, la productividad y los costos; 3.     Disponer los controles y acciones en el sentido de la preservación y cuidado ambiental. 4.     Integrar a toda práctica laboral, la preservación de vidas y bienes; 5.     Intervenir activamente en los programas y metas de prevención; 6.     Asumir la prevención mediante actitudes seguras. 7.     Disponer de sus propios residuos y de los que la obra genere en forma segura. 8.     Capacitar al personal en forma permanente sobre prácticas de trabajo seguro y buenas prácticas ambientales en el trabajo.   5. Prohibiciones Queda estrictamente prohibido: 1.      Ingresar a los edificios con bebidas alcohólicas, drogas o estupefacientes, como así también en estado de ebriedad o bajo efecto de drogas o estupefacientes; 2.      Ingresar armas de cualquier tipo, incluido armas blancas; 3.      Dejar materiales, vehículos o cualquier otro elemento obstruyendo pasos y circulaciones. 4.      Hacer fuego o utilizar equipos o herramientas de llama abierta sin previa autorización. 5.      Tomar mate. 6.     Ingresar animales de cualquier especie. 7.     Ingresar personas ajenas a la obra. En caso de requerirse el ingreso de alguna persona como proveedor, asesor profesional, etc. deberá solicitarse autorización de ingreso a la oficina de Higiene y Seguridad del CONCEJO MUNICIPAL DE ROSARIO y deberá cumplir lo requerido en cada caso.  8.     Realizar actividades no autorizadas por el Comitente que generen ruidos molestos o residuos peligrosos. 9.     Instalar cables aéreos o conexiones no indicadas expresamente por el Comitente. 10.    Circular dentro del Concejo en sectores ajenos a la obra. 11.    Filmar, transmitir en vivo o sacar fotos. 12.    Utilizar instalaciones sanitarias del Concejo Municipal, el Contratista deberá proveer sus propios servicios sanitarios que serán ubicados donde indique la inspección de obra. 13.    Escuchar música con cualquier dispositivo, incluido los celulares. 14.    Fumar dentro del ámbito del Concejo Municipal.  ANEXO VI REGISTRO FOTOGRÁFICO Ingreso Palacio Vassallo – 1º de Mayo 828, Rosario:  Ingreso Oficina Municipal de los Derechos Ciudadanos, Consumidores y Usuarios:  ANEXO VI PLANOS  01 – Palacio Vassallo – 1º de Mayo 828 02 – Oficina Municipal de los Derechos Ciudadanos, Consumidores y Usuarios  00-29 Deposito                                                                                                             5,15 1,32 m2                                                                                                                                                                               CORTINA DE AIRE                                                                                                                                           PROYECCIÓN NUEVO CAJÓN                                                                                                                                                                               A COLOCAR                                                                                               00-36 Recepción                                                  2,50                                           00-31 Despacho Concejal                                                                                                                                    00-36 Ingreso 1º de Mayo                                                                                      3,63                                                                             3,85         00-30 Despacho Concejal                                                               19,50 m2         14,20 m2                          15,00 m2                                                                                                                                                   7,75 m2                                                                                              ALTURA 2,20 metros                                                                                              CIELORRASO 33,00 m²                                                                                                                                         0,55                                                                                                                                     2,27                                                   12,00   1,37                                                 CIELORRASO DESMONTABLE                                             10,54                             00-32 Asesores                              00-33 Asesores                         15,40 m2                                    12,40 m2                                        00-35 Depósito                                                                                                         6,90                                                                                                5,77                   00-32 Despacho Concejal                      00-33 Despacho Concejal                                                                                                 00-34 Protocolo               14,40 m2                                     12,20 m2                                                                                                                15,36 m2                                                                                                     1,15                                                                                                                                                                           CONCEJO MUNICIPAL DE ROSARIO                                                                                              EDIFICIO:              CONCEJO MUNCIPAL DE ROSARIO                                                 DIBUJO:     DIRECCIÓN DE ARQUITECTURA   PLANTA BAJA                                                                                              DIRECCION: 1º DE MAYO 828                                                                          INICIO:     07/2026                     RECEPCIÓN                                                                                              OBRA:                                                                                              REVISION: 09/2026                       PLANO N°       01                                                                                             TRABAJOS EN INGRESOS CMR                                                                                                                                                                                                APROBO: Arq. Graciela Garate            ESC.:         1:75                             00-02 Sala de audiencias                                                                  6,37                                                      00-01 Recepción                                                  35 m2                  5,47                                                 ALTURA 2,70 metros                                                                                                   4,92                                                 CIELORRASO 35,00 m²                   2 TAPAS INSPECCIÓN                                            2 TAPAS INSPECCIÓN                    40x40 cm                                                            40x40 cm                                                       6,23                                                       2,20                                                                          PROYECCIÓN NUEVO CAJÓN                                    0,50                                            CORTINA DE AIRE A COLOCAR     L.E.            L.M.                                                                                              L.M.                                    PEATONAL CÓRDOBA                                                                                                                     CONCEJO MUNICIPAL DE ROSARIO                                                                      EDIFICIO:       OFICINA MUNICIPAL CONSUMIDOR        DIBUJO:   DIRECCIÓN DE ARQUITECTURA   PLANTA BAJA                                                                      DIRECCION: CÓRDOBA 852                              INICIO:   07/2026                     RECEPCIÓN                                                                      OBRA:                                               REVISION: 09/2026                     PLANO N°       02                                                                     TRABAJOS EN INGRESOS CMR                                                                                                                         APROBO: Arq. Graciela Garate          ESC.:         1:75  Firmado digitalmente por Firmador de la Provincia de Santa Fe Fecha: 2026.09.21 13:27:51 ART Razón: 27331900767 ARPI, PAOLA ANDREA ([oficial](https://compras.concejorosario.gov.ar/compras/3185/descargar/2))
 - Concejo Municipal de Rosario — 17/2026:                        CONCEJO MUNICIPAL DE ROSARIO
                              Compra Ágil 17/2026
@@ -440,107 +564,142 @@ Firma y aclaración Dir. Gral. de Mantenimiento CMR: ………………………
 Fecha: 2026.11.25 12:15:21 ART
 Razón: 27331900767 ARPI, PAOLA ANDREA
  ([oficial](https://compras.concejorosario.gov.ar/compras/3319/descargar/6))
-- Concejo Municipal de Rosario — 6/2026: Lic. Priv. 06/2026 Adquisición de artículos e insumos informáticos Tipo: Licitación Privada Apertura: 03/11/2026 06:00:00 Adjudicada Ver detalle ([oficial](https://compras.concejorosario.gov.ar/compras/3209))
-- Concejo Municipal de Rosario — 16/2026: Compra ágil 16/2026 Contratación del servicio de "Verificación anual de disyuntores, medición de puesta a tierra y continuidad de las masas" en los edificios del Concejo Municipal de Rosario. Tipo: Compra Ágil Apertura: 25/11/2026 06:00:00 Adjudicada Ver detalle ([oficial](https://compras.concejorosario.gov.ar/compras/3281))
-- Ente Administrador Puerto Rosario (ENAPRO) — 3/2026: Cierre de presentación de ofertas: 04 de diciembre de 2026 a las 10:00hs Apertura de ofertas: 04 de diciembre de 2026 a las 11 hs. en la Sala de Directorio de ENAPRO, Av. Belgrano 341 de Rosario. Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Circular sin consulta nro 3 - Licitación 03-2026 • 159 kB • 113 click 2 diciembre, 2026 Circular sin consulta nro 2 - Licitación 03-2026 • 117 kB • 116 click 25 noviembre, 2026 LP N3-2026. circular aclaratoria nº1 • 468 kB • 144 click 12 noviembre, 2026 PBCGyP Bar Terminal Fluvial Puerto Rosario • 587 kB • 376 click 9 octubre, 2026 PET Bar Terminal Fluvial Puerto Rosario • 367 kB • 295 click 9 octubre, 2026 PET - Anexo I – Plano de uso de superficies general • 962 kB • 162 click 9 octubre, 2026 PET - Anexo II – Plano de uso de superficies particular • 789 kB • 162 click 9 octubre, 2026 PET - Anexo III - Anteproyecto de referencia • 4 MB • 170 click 9 octubre, 2026 PET - Anexo IV - Instalaciones existentes • 5 MB • 165 click 9 octubre, 2026 ([oficial](https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3162))
-- Concejo Municipal de Rosario — 21/2026: Compra ágil 21/2026 Provisión de sillas rodantes y sillas de oficinas para el Concejo Municipal de Rosario y Anexo Alfredo Palacios Tipo: Compra Ágil Apertura: 21/12/2026 06:00:00 Para Apertura Ver detalle ([oficial](https://compras.concejorosario.gov.ar/compras/3347))
-- Concejo Municipal de Rosario — 19/2026: Compras y Contrataciones Compra Ágil 19/2026 Provisión de artículos de higiene Para Apertura Número Compra Ágil 19/2026 Tipo de compra Compra Ágil Valor oficial $ 3.816.820,00 Fecha y hora de Apertura 22/12/2026 06:00:00 Fecha de publicación 17/12/2026 Última actualización 17/12/2026 05:01:11 Documentación Pliego Compra Ágil 19/2026 Pliego ([oficial](https://compras.concejorosario.gov.ar/compras/3327/descargar/9))
-- Municipalidad de Seguí — 1/2021: Home Licitaciones Apertura de sobres de la Licitación Pública Nº 01/2021 Licitaciones Noticias Apertura de sobres de la Licitación Pública Nº 01/2021 by arcast 11 febrero, 2021 0 305 0 En la mañana de hoy, el Presidente Municipal Dr. Gerardo Heberlein junto a su equipo de Gestión y titulares de empresas llevaron a cabo la apertura de sobres de la Licitación Pública Nº 01/2021 aprobada por Decreto Nº 001/2021 DEM en el Salón Auditorio Municipal.El objetivo de este proceso es adquirir los materiales para la ejecución de la obra denominada “Pavimentación con Hormigón Armado, Cordones Cuneta y Alumbrado Público en el Parque Industrial Seguí”. Gerardo Heberlein Municipalidad de Segui segui entre rios 0 previous post No Habrá recolección de Residuos next post Torneo de Golf Croquet y de Tejo ([oficial](https://www.segui.gob.ar/sitio/?p=3668))
-- Municipalidad de Seguí — 1/2024: Licitaciones Noticias Apertura de sobres – Solicitud de cotización N° 01/2024 by arcast 9 marzo, 2024 9 marzo, 2024 0 310 0 Objeto de la cotización: Adquisición de materiales con destino a la obra y mejora de la traza vial en el Barrio «Nuestra Señora de la Merced» de la localidad de Seguí. 0 ([oficial](https://www.segui.gob.ar/sitio/?p=7537))
+- Municipalidad de Roldán — 12/2024: LICITACIÓN PÚBLICA N° 012/2024 Home / Formularios y Descargas / “CORTE DE CÉSPED CON PROVISIÓN DE PERSONAL, MAQUINARIAS E INSUMOS” PRESUPUESTO OFICIAL: $300.000.000 (pesos trescientos millones). LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Subsecretaria de Gobierno y Coordinación General de Gabinete – Secretaría Legal y Técnica lyt@roldan.gov.ar GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 04/01/2025 – 10 horas. FECHA Y HORA DE RECEPCIÓN DE OFERTAS: hasta las 9 horas del día 04/01/2025 Archivos adjuntos LicPbca012 File extension: pdf File size: 6 MB Licitación Pública N°012/24 ([oficial](https://www.roldan.gov.ar/wp/document-category/licitacion-publica-n012-24/))
+- Gobierno de Timbúes — 4/2022: La Comuna de Timbúes llama a la licitación Pública N° 04/2022 a partir del día 18 de abril de 2022 y hasta el día 22 de abril a las 12:00 horas o el día inmediato posterior si éste fuera inhábil, para: “Provisión de materiales, mano de obra y equipos para la construcción de hasta 4100 m2 metros cuadrados de pavimento de hormigón simple en 0,30 metros de espesor, en calle España entre Moreno y 16 de julio. PRESUPUESTO OFICIAL: $ 33.800.000 / ORDENANZA 073/2022 ([oficial](https://timbues.gob.ar/index.php?pagina=detalle&idp=261))
+- Municipalidad de El Trébol — 10/2015: NewsPaper El Trébol NewsPaper the art of publishing 36.4 C El Trébol Estación Meteorológica Facebook Instagram X Licitaciones Reclamos La Ciudad Gobierno Gabinete Ejecutivo Informes de Gestión Reseña Histórica Ubicación Mapas de la Ciudad Organismos y Ámbitos Públicos Espacios Municipales Festejos Populares Concejo Municipal Banco de Ordenanzas Teléfonos Útiles El Trébol a Futuro Plan de Ordenamiento Urbano y Desarrollo Territorial 2009 Plan de ordenamiento urbano y desarrollo territorial 2019 Boletín Oficial Áreas Intendencia D. Humano y Acción Comunitaria Cultura y Comunicación Producción, Capac. y Empleo Hacienda y Finanzas Convivencia y Seguridad Gestión Urbana y Obras Públicas Servicios Públicos Desarrollo Educativo Ambiente Oficina Virtual Contacto Protección Civil LICITACIÓN PÚBLICA PARA LA GESTIÓN Y EL COBRO EXTRAJUDICIAL DE LAS DEUDAS DE PATENTE 23 de julio de 2015 Facebook X Pinterest WhatsApp El Gobierno de la ciudad comunica que a través de Licitación Nº 10/2015 se implementará la gestión y cobro extrajudicial de las deudas generadas por el impuesto provincial de patente única sobre vehículos. ADQUISICIÓN DEL PLIEGO: En la Administración de la Municipalidad de El Trébol, de 7.15 a 12.15, hasta el día 04/08/2015, a las 9.45 horas. VALOR DEL PLIEGO: $ 2000 (pesos dos mil) RECEPCIÓN DE OFERTAS: Hasta el 04/08/2015, a las 9.45 hs. Informes: Secretaría de Coordinación y Logística – Mail: produccion@eltrebol.gov.ar. Teléfonos: (03401) 422181 – 422271. DÍA DE APERTURA: 04/08/2015, a las 10 hs, en Salón Municipal, sito en Bv. América 1091 – El Trébol. Adjudicado Volver Francisco Díaz de Azevedo Corsaliniweb © Municipalidad de El Trébol - Todos los derechos reservados ([oficial](https://eltrebol.gov.ar/wp-content/uploads/2022/04/POUyDT-2009.pdf))
+- Municipalidad de Roldán — 2/2023: CONCURSO DE PRECIOS Nº 002/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE CONTENEDORES PARA MEJORAR EL SERVICIO DE RECOLECCIÓN DE RSU DOMICILIARIOS” Presupuesto oficial:hasta $ 1.600.000 Fecha y Hora de apertura ofertas: 15/5/2023 a las 11 horas Lugar: Municipalidad de Roldán Sargento – Cabral N° 48 – Roldán. Consultas:Subsecretaría de Medio Ambiente E-mail: medioambiente@roldan.gov.ar Archivos adjuntos concurso002 File extension: pdf File size: 13 MB decretollamadoconcurso002 File extension: pdf File size: 3 MB Concurso de Precios N°002/23 ([oficial](https://www.roldan.gov.ar/wp/document-category/concurso-de-precios-n002-23/))
+- Municipalidad de Roldán — 6/2023: CONCURSO DE PRECIOS Nº 006/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE EQUIPO PARA SERVICIO DE MONITOREO” Presupuesto oficial: hasta $ 1.300.000 Fecha y Hora de apertura ofertas: 25/07/2023 a las 10 horas Lugar: Municipalidad de Roldán Sargento – Cabral N° 48 – Roldán. Consultas: Secretaría de Seguridad y Control seguridadycontrol@roldan.gov.ar Archivos adjuntos ConcursoPrecios006 File extension: pdf File size: 3 MB Concurso de Precios N°006/23 ([oficial](https://www.roldan.gov.ar/wp/document-category/concurso-de-precios-n006-23/))
+- Municipalidad de Roldán — 7/2023: CONCURSO DE PRECIOS N° 007/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE 5 MOTOGUADAÑAS PARA EL DESMALEZAMIENTO DE ESPACIO PÚBLICO” PRESUPUESTO OFICIAL: hasta $ 1.559.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Secretaría de Servicios Públicos GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 7/08/2023 10 horas. Archivos adjuntos CONCURSO DE PRECIOS N° 007/2023 File extension: pdf File size: 3 MB Concurso de Precios N°007/23 ([oficial](https://www.roldan.gov.ar/wp/document-category/concurso-de-precios-n-007-23/))
+- Municipalidad de Roldán — 8/2023: CONCURSO DE PRECIOS N° 008/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE 2 MOTOCICLETAS DESTINADAS A LA INSPECCIÓN DE OBRAS EN EL EJIDO URBANO” PRESUPUESTO OFICIAL: hasta $ 1.100.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Secretaría de Servicios Públicos GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 04/10/2023 11 horas. Archivos adjuntos CONCURSO DE PRECIOS N° 008/2023 File extension: pdf File size: 14 MB Concurso de Precios N°008/23 ([oficial](https://www.roldan.gov.ar/wp/document-category/concurso-de-precios-n-00-2023/))
+- Municipalidad de Roldán — 9/2023: CONCURSO DE PRECIOS N°009/2023 Home / Formularios y Descargas / REPARTO DE TASA DE SERVICIOS PUBLICOS DE CONTRIBUYENTES CON DOMICILIO EN LA CIUDAD DE ROSARIO, VILLA GOBERNADOR GALVEZ Y PEREZ PRESUPUESTO OFICIAL: hasta $ 574.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Secretaría de Servicios Públicos GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 18/10/2023 10 horas. Archivos adjuntos Concurso de precios N°009/23 File extension: pdf File size: 3 MB Concurso de precios N°009/23 ([oficial](https://www.roldan.gov.ar/wp/document-category/concurso-de-precios-n009-23/))
+- Municipalidad de Roldán — 11/2023: CONCURSO DE PRECIOS N° 011/2023 Home / Formularios y Descargas / “CONTRATACIÓN DE PALA CARGADORA FRONTAL CON CHOFER PARA REALIZAR REPARACIONES EN LOS CAMINOS RURALES” PRESUPUESTO OFICIAL: Hasta $ 1.600.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: obraspublicas@roldan.gov.ar lyt@roldan.gov.ar GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 11/12/2023 a las 11 horas Archivos adjuntos ConcursoDePrecios011 File extension: pdf File size: 10 MB Concurso de Precios N°011/23 ([oficial](https://www.roldan.gov.ar/wp/document-category/concurso-de-precios-n011-23/))
+- Concejo Municipal de Rosario — 6/2026: Lic. Priv. 06/2026 Adquisición de artículos e insumos informáticos Tipo: Licitación Privada Apertura: 03/11/2026 08:00:00 Adjudicada Ver detalle ([oficial](https://compras.concejorosario.gov.ar/compras/3209))
+- Concejo Municipal de Rosario — 16/2026: Compra ágil 16/2026 Contratación del servicio de "Verificación anual de disyuntores, medición de puesta a tierra y continuidad de las masas" en los edificios del Concejo Municipal de Rosario. Tipo: Compra Ágil Apertura: 25/11/2026 08:00:00 Adjudicada Ver detalle ([oficial](https://compras.concejorosario.gov.ar/compras/3281))
+- Ente Administrador Puerto Rosario (ENAPRO) — 3/2026: Cierre de presentación de ofertas: 04 de diciembre de 2026 a las 10:00hs Apertura de ofertas: 04 de diciembre de 2026 a las 11 hs. en la Sala de Directorio de ENAPRO, Av. Belgrano 341 de Rosario. Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Circular sin consulta nro 3 - Licitación 03-2026 • 159 kB • 120 click 2 diciembre, 2026 Circular sin consulta nro 2 - Licitación 03-2026 • 117 kB • 122 click 25 noviembre, 2026 LP N3-2026. circular aclaratoria nº1 • 468 kB • 149 click 12 noviembre, 2026 PBCGyP Bar Terminal Fluvial Puerto Rosario • 587 kB • 384 click 9 octubre, 2026 PET Bar Terminal Fluvial Puerto Rosario • 367 kB • 301 click 9 octubre, 2026 PET - Anexo I – Plano de uso de superficies general • 962 kB • 165 click 9 octubre, 2026 PET - Anexo II – Plano de uso de superficies particular • 789 kB • 166 click 9 octubre, 2026 PET - Anexo III - Anteproyecto de referencia • 4 MB • 174 click 9 octubre, 2026 PET - Anexo IV - Instalaciones existentes • 5 MB • 169 click 9 octubre, 2026 ([oficial](https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3162))
+- Concejo Municipal de Rosario — 21/2026: Compra ágil 21/2026 Provisión de sillas rodantes y sillas de oficinas para el Concejo Municipal de Rosario y Anexo Alfredo Palacios Tipo: Compra Ágil Apertura: 21/12/2026 08:00:00 Para Apertura Ver detalle ([oficial](https://compras.concejorosario.gov.ar/compras/3347))
+- Concejo Municipal de Rosario — 19/2026: Compras y Contrataciones Compra Ágil 19/2026 Provisión de artículos de higiene Para Apertura Número Compra Ágil 19/2026 Tipo de compra Compra Ágil Valor oficial $ 3.816.820,00 Fecha y hora de Apertura 22/12/2026 08:00:00 Fecha de publicación 17/12/2026 Última actualización 17/12/2026 07:01:11 Documentación Pliego Compra Ágil 19/2026 Pliego ([oficial](https://compras.concejorosario.gov.ar/compras/3327/descargar/9))
+- Municipalidad de Gualeguaychú — 28/2026: LICITACIÓN PÚBLICA Nº 28/2026 SECRETARÍA DE DESARROLLO HUMANO CONTRATACIÓN DEL SERVICIO de QUINIENTOS SESENTA Y UN (561) TRASLADOS EN TRANSPORTE -ida y vuelta- para las diferentes actividades organizadas por la Municipalidad de San José de Gualeguaychú... pdf ([oficial](https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-28-2026))
+- Municipalidad de Gualeguaychú — 29/2026: LICITACIÓN PÚBLICA Nº 29/2026 SECRETARÍA DE DESARROLLO TERRITORIAL E INFRAESTRUCTURA ADQUISICIÓN de DOS (2) QUEMADORES, destinados a la prestación de servicio en las tareas de pavimentación que lleva adelante la Secretaría de Desarrollo Territorial e Infraestructura de la Municipalidad... pdf ([oficial](https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-29-2026))
+- Municipalidad de Armstrong — 1/2025: Categoría: 2025 Visitas: 139 Licitación 01/2025 Este navegador no soporta PDFs. <a href="/images/Licitaciones/2025/Licitacion%2001-2025.pdf">Descargar PDF</a> ([oficial](https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-01-2025))
+- Municipalidad de Armstrong — 2/2025: Categoría: 2025 Visitas: 154 Licitación 02/2025 Este navegador no soporta PDFs. <a href="/images/Licitaciones/2025/Licitacion%2002-2025.pdf">Descargar PDF</a> ([oficial](https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-02-2025))
+- Municipalidad de Armstrong — 1/2026: Categoría: 2026 Visitas: 218 Licitación 01/2026 Este navegador no soporta PDFs. <a href="/images/Licitaciones/2026/Licitacion%2001-2026.pdf">Descargar PDF</a> 1 2 Página 2 de 2 ([oficial](https://armstrong.gov.ar/index.php/licitaciones/2026/licitacion-01-2026))
+- Municipalidad de Crespo — 102/2026: Decreto 2026-12-11 10/12/2026 1263 2026 Decreto-1263-2026-llamado-concurso-102-2026-vehiculo-utilitario.pdf Llamado a Concurso de Precios Nº 102/2026 adquisición de un vehículo utilitario furgón o furgón con asientos, para área de obras públicas ([oficial](http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1263-2026-llamado-concurso-102-2026-vehiculo-utilitario.pdf))
+- Municipalidad de Seguí — 1/2021: Home Licitaciones Apertura de sobres de la Licitación Pública Nº 01/2021 Licitaciones Noticias Apertura de sobres de la Licitación Pública Nº 01/2021 by arcast 11 febrero, 2021 0 307 0 En la mañana de hoy, el Presidente Municipal Dr. Gerardo Heberlein junto a su equipo de Gestión y titulares de empresas llevaron a cabo la apertura de sobres de la Licitación Pública Nº 01/2021 aprobada por Decreto Nº 001/2021 DEM en el Salón Auditorio Municipal.El objetivo de este proceso es adquirir los materiales para la ejecución de la obra denominada “Pavimentación con Hormigón Armado, Cordones Cuneta y Alumbrado Público en el Parque Industrial Seguí”. Gerardo Heberlein Municipalidad de Segui segui entre rios 0 previous post No Habrá recolección de Residuos next post Torneo de Golf Croquet y de Tejo ([oficial](https://www.segui.gob.ar/sitio/?p=3668))
+- Gobierno de Timbúes — 19/2026: I LICITACIÓN PÚBLICA Nº 19/2026 JUEGOS... 16 de nov de 2026 154 ([oficial](https://www.timbues.gob.ar/index.php?pagina=detalle&idp=1482))
+- Municipalidad de Funes — 14/2026: “ADQUISICION DE 4.500 LUMINARIAS TIPO TORTA LED” ([oficial](https://funes.gob.ar/ajax/data-licitaciones-web.ajax.php))
+- Municipalidad de Seguí — 1/2024: Licitaciones Noticias Apertura de sobres – Solicitud de cotización N° 01/2024 by arcast 9 marzo, 2024 9 marzo, 2024 0 313 0 Objeto de la cotización: Adquisición de materiales con destino a la obra y mejora de la traza vial en el Barrio «Nuestra Señora de la Merced» de la localidad de Seguí. 0 ([oficial](https://www.segui.gob.ar/sitio/?p=7537))
+- Municipalidad de Armstrong — 7/2026: Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 149 Licitación 07/2026 Este navegador no soporta PDFs. <a href="/images/Licitaciones/2026/Licitacion%2007-2026.pdf">Descargar PDF</a> ([oficial](https://armstrong.gov.ar/index.php/licitaciones/2026/licitacion-07-2026))
+- Municipalidad de Armstrong — 8/2025: Categoría: 2025 Visitas: 189 Licitación 08/2025 Este navegador no soporta PDFs. <a href="/images/Licitaciones/2025/Licitacion%2008-2025.pdf">Descargar PDF</a> ([oficial](https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-08-2025))
+- Municipalidad de Armstrong — 8/2026: Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 165 Licitación 08/2026 Este navegador no soporta PDFs. <a href="/images/Licitaciones/2026/Licitacion%2008-2026.pdf">Descargar PDF</a> ([oficial](https://armstrong.gov.ar/index.php/licitaciones/2026/licitacion-08-2026))
+- Municipalidad de Armstrong — 9/2025: Categoría: 2025 Visitas: 193 Licitación 09/2025 Este navegador no soporta PDFs. <a href="/images/Licitaciones/2025/Licitacion%2009-2025.pdf">Descargar PDF</a> ([oficial](https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-09-2025))
+- Municipalidad de Armstrong — 9/2026: Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 207 Licitación 09/2026 Este navegador no soporta PDFs. <a href="/images/Licitaciones/2026/Licitacion%2009-2026.pdf">Descargar PDF</a> ([oficial](https://armstrong.gov.ar/index.php/licitaciones/2026/licitacion-09-2026))
+- Municipalidad de Armstrong — 10/2025: Categoría: 2025 Visitas: 197 Licitación 10/2025 Este navegador no soporta PDFs. <a href="/images/Licitaciones/2025/Licitacion%2010-2025.pdf">Descargar PDF</a> ([oficial](https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-10-2025))
+- Municipalidad de Armstrong — 11/2025: Categoría: 2025 Visitas: 191 Licitación 11/2025 Este navegador no soporta PDFs. <a href="/images/Licitaciones/2025/Licitacion%2011-2025.pdf">Descargar PDF</a> ([oficial](https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-11-2025))
+- Municipalidad de Armstrong — 12/2025: Categoría: 2025 Visitas: 216 Licitación 12/2025 Este navegador no soporta PDFs. <a href="/images/Licitaciones/2025/Licitacion%2012-2025.pdf">Descargar PDF</a> ([oficial](https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-12-2025))
+- Municipalidad de Armstrong — 13/2023: Categoría: 2023 Visitas: 194 Licitación 13/2023 Este navegador no soporta PDFs. <a href="/images/Licitaciones/2023/Licitacion%2013-2023.pdf">Descargar PDF</a> ([oficial](https://armstrong.gov.ar/index.php/licitaciones/2023/licitacion-13-2023))
+- Municipalidad de Armstrong — 15/2024: Categoría: 2024 Visitas: 199 Licitación 15/2024 Este navegador no soporta PDFs. <a href="/images/Licitaciones/2024/Licitacion%2015-2024.pdf">Descargar PDF</a> ([oficial](https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-15-2024))
+- Municipalidad de Armstrong — 16/2024: Categoría: 2024 Visitas: 179 Licitación 16/2024 Este navegador no soporta PDFs. <a href="/images/Licitaciones/2024/Licitacion%2016-2024.pdf">Descargar PDF</a> ([oficial](https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-16-2024))
+- Municipalidad de Armstrong — 17/2024: Categoría: 2024 Visitas: 194 Licitación 17/2024 Este navegador no soporta PDFs. <a href="/images/Licitaciones/2024/Licitacion%2017-2024.pdf">Descargar PDF</a> ([oficial](https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-17-2024))
+- Municipalidad de Armstrong — 18/2024: Categoría: 2024 Visitas: 182 Licitación 18/2024 Este navegador no soporta PDFs. <a href="/images/Licitaciones/2024/Licitacion%2018-2024.pdf">Descargar PDF</a> ([oficial](https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-18-2024))
+- Municipalidad de Armstrong — 19/2024: Categoría: 2024 Visitas: 164 Licitación 19/2024 Este navegador no soporta PDFs. <a href="/images/Licitaciones/2024/Licitacion%2019-2024.pdf">Descargar PDF</a> ([oficial](https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-19-2024))
 
 ## datos_completados
 
-- Municipalidad de Rosario — 50971/2026: None ([oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38880))
-- Municipalidad de Rosario — 101311/2026: None ([oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38857))
+- Municipalidad de Rosario — 11361/2026: None ([oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39205))
+- Municipalidad de Rosario — 11604/2026: None ([oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39194))
+- Municipalidad de Rosario — 80260/2026: None ([oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39028))
+- Municipalidad de Rosario — 11614/2026: None ([oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39212))
+- Municipalidad de Rosario — 1/2026: None ([oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39071))
+- Municipalidad de Rosario — 2/2026: None ([oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39073))
 
 ## Cobertura por organismo
 
 | Organismo | Estado anterior | Actual | Procedimientos | Errores |
 |---|---|---|---:|---|
-| Municipalidad de Villa Elisa | PARCIAL | BLOQUEADA | 86 | 3 |
-| Municipalidad de Ceres | PARCIAL | BLOQUEADA | 8 | 1 |
-| Municipalidad de Crespo | PARCIAL | PARCIAL | 168 | 5 |
+| Municipalidad de Villa Elisa | BLOQUEADA | PARCIAL | 86 | 1 |
+| Municipalidad de Ceres | BLOQUEADA | PARCIAL | 8 | 2 |
+| Municipalidad de Crespo | PARCIAL | PARCIAL | 173 | 5 |
 | Aeropuerto Internacional Rosario | PARCIAL | PARCIAL | 218 | 1 |
-| IAFAS | OPERATIVA | OPERATIVA | 150 | 0 |
+| IAFAS | OPERATIVA | OPERATIVA | 149 | 0 |
 | Municipalidad de Salto | OPERATIVA | OPERATIVA | 22 | 0 |
 | Municipalidad de Sunchales | OPERATIVA | OPERATIVA | 82 | 0 |
 | Municipalidad de La Paz | OPERATIVA | OPERATIVA | 58 | 0 |
 | Municipalidad de Villa Gobernador Gálvez | OPERATIVA | OPERATIVA | 109 | 0 |
 | Municipalidad de Concepción del Uruguay | OPERATIVA | OPERATIVA | 277 | 0 |
-| Municipalidad de Alvear | PARCIAL | BLOQUEADA | 69 | 1 |
+| Municipalidad de Alvear | BLOQUEADA | PARCIAL | 69 | 1 |
 | Municipalidad de Colón | OPERATIVA | OPERATIVA | 57 | 0 |
-| Municipalidad de Rosario | PARCIAL | PARCIAL | 599 | 0 |
-| Municipalidad de Hasenkamp | OPERATIVA | BLOQUEADA | 33 | 1 |
-| Gobierno de Timbúes | PARCIAL | BLOQUEADA | 239 | 1 |
+| Municipalidad de Rosario | PARCIAL | PARCIAL | 613 | 15 |
+| Municipalidad de Hasenkamp | BLOQUEADA | OPERATIVA | 33 | 0 |
+| Gobierno de Timbúes | BLOQUEADA | PARCIAL | 241 | 1 |
 | Municipalidad de Chajarí | OPERATIVA | OPERATIVA | 711 | 0 |
-| Municipalidad de San Salvador | OPERATIVA | BLOQUEADA | 27 | 1 |
+| Municipalidad de San Salvador | BLOQUEADA | OPERATIVA | 27 | 0 |
 | Municipalidad de General Ramírez | OPERATIVA | OPERATIVA | 91 | 0 |
-| ATER | OPERATIVA | OPERATIVA | 223 | 0 |
+| ATER | OPERATIVA | OPERATIVA | 224 | 0 |
 | Municipalidad de Seguí | PARCIAL | PARCIAL | 31 | 2 |
 | Municipalidad de Junín | PARCIAL | PARCIAL | 34 | 1 |
 | Ministerio de Planeamiento e Infraestructura | OPERATIVA | OPERATIVA | 1001 | 0 |
 | IAFAS | PARCIAL | PARCIAL | 101 | 2 |
-| Comuna de María Teresa | OPERATIVA | BLOQUEADA | 25 | 1 |
-| CAFESG | OPERATIVA | OPERATIVA | 72 | 0 |
+| Comuna de María Teresa | BLOQUEADA | OPERATIVA | 25 | 0 |
+| CAFESG | OPERATIVA | BLOQUEADA | 72 | 1 |
 | Municipalidad de Reconquista | OPERATIVA | OPERATIVA | 4 | 0 |
-| Municipalidad de Crespo | PARCIAL | PARCIAL | 719 | 1 |
+| Municipalidad de Crespo | PARCIAL | PARCIAL | 710 | 1 |
 | Poder Judicial de Entre Ríos | OPERATIVA | OPERATIVA | 108 | 0 |
-| Municipalidad de Villaguay | PENDIENTE | BLOQUEADA | 238 | 1 |
+| Municipalidad de Villaguay | BLOQUEADA | PENDIENTE | 238 | 3 |
 | Municipalidad de General Ramírez | OPERATIVA | OPERATIVA | 1 | 0 |
-| Municipalidad de El Trébol | OPERATIVA | BLOQUEADA | 203 | 1 |
-| Municipalidad de Victoria | PARCIAL | BLOQUEADA | 404 | 1 |
+| Municipalidad de El Trébol | BLOQUEADA | OPERATIVA | 203 | 0 |
+| Municipalidad de Victoria | BLOQUEADA | PARCIAL | 404 | 2 |
 | Municipalidad de Casilda | OPERATIVA | OPERATIVA | 80 | 0 |
 | Municipalidad de Baradero | OPERATIVA | OPERATIVA | 128 | 0 |
 | Municipalidad de Nogoyá | OPERATIVA | OPERATIVA | 20 | 0 |
 | Municipalidad de Reconquista | OPERATIVA | OPERATIVA | 13 | 0 |
 | Municipalidad de Rosario del Tala | PARCIAL | PARCIAL | 4 | 1 |
-| Municipalidad de San José | OPERATIVA | BLOQUEADA | 152 | 1 |
+| Municipalidad de San José | BLOQUEADA | OPERATIVA | 154 | 0 |
 | Municipalidad de Funes | PARCIAL | PARCIAL | 44 | 2 |
 | Municipalidad de Federación | BLOQUEADA | BLOQUEADA | 100 | 1 |
-| Municipalidad de Viale | PARCIAL | BLOQUEADA | 59 | 1 |
-| Municipalidad de Armstrong | PARCIAL | BLOQUEADA | 93 | 3 |
+| Municipalidad de Viale | BLOQUEADA | PARCIAL | 60 | 1 |
+| Municipalidad de Armstrong | BLOQUEADA | PARCIAL | 93 | 14 |
 | Concejo Municipal de Rosario | PARCIAL | PARCIAL | 8 | 1 |
-| Municipalidad de Crespo | OPERATIVA | OPERATIVA | 2 | 0 |
+| Municipalidad de Crespo | OPERATIVA | OPERATIVA | 6 | 0 |
 | Comuna de General Lagos | PENDIENTE | PENDIENTE | 10 | 1 |
 | EPE | BLOQUEADA | BLOQUEADA | 37 | 2 |
 | Ente Administrador Puerto Rosario (ENAPRO) | OPERATIVA | OPERATIVA | 13 | 0 |
-| Universidad Nacional de Rosario | PARCIAL | BLOQUEADA | 16 | 1 |
-| Municipalidad de Roldán | PARCIAL | BLOQUEADA | 223 | 4 |
-| Municipalidad de Villa del Rosario | OPERATIVA | BLOQUEADA | 2 | 1 |
-| Municipalidad de Arrecifes | OPERATIVA | BLOQUEADA | 7 | 1 |
+| Universidad Nacional de Rosario | BLOQUEADA | PARCIAL | 16 | 1 |
+| Municipalidad de Roldán | BLOQUEADA | PARCIAL | 223 | 1 |
+| Municipalidad de Villa del Rosario | BLOQUEADA | OPERATIVA | 2 | 0 |
+| Municipalidad de Arrecifes | BLOQUEADA | OPERATIVA | 7 | 0 |
 | Municipalidad de Colonia Avellaneda | OPERATIVA | OPERATIVA | 9 | 0 |
 | Municipalidad de Lucas González | OPERATIVA | OPERATIVA | 2 | 0 |
 | Concejo Municipal de Santa Fe | OPERATIVA | OPERATIVA | 2 | 0 |
 | Municipalidad de Colón | PARCIAL | PARCIAL | 3 | 1 |
-| Municipalidad de San Nicolás | PARCIAL | BLOQUEADA | 21 | 1 |
-| Municipalidad de Gualeguaychú | PARCIAL | PARCIAL | 287 | 2 |
-| Municipalidad de Arrecifes | PENDIENTE | BLOQUEADA | 7 | 1 |
-| Municipalidad de Santa Ana | PARCIAL | BLOQUEADA | 33 | 1 |
+| Municipalidad de San Nicolás | BLOQUEADA | PARCIAL | 21 | 1 |
+| Municipalidad de Gualeguaychú | PARCIAL | PARCIAL | 287 | 1 |
+| Municipalidad de Arrecifes | BLOQUEADA | PENDIENTE | 7 | 1 |
+| Municipalidad de Santa Ana | BLOQUEADA | PARCIAL | 33 | 1 |
 | Ministerio Público de Buenos Aires | PARCIAL | PARCIAL | 125 | 1 |
-| Vialidad Entre Ríos | BLOQUEADA | BLOQUEADA | 531 | 1 |
-| Municipalidad de Carcarañá | PARCIAL | BLOQUEADA | 10 | 1 |
-| Municipalidad de Carmen de Areco | OPERATIVA | BLOQUEADA | 7 | 1 |
-| Comuna de Chabás | OPERATIVA | BLOQUEADA | 3 | 1 |
+| Vialidad Entre Ríos | BLOQUEADA | OPERATIVA | 531 | 0 |
+| Municipalidad de Carcarañá | BLOQUEADA | PARCIAL | 10 | 1 |
+| Municipalidad de Carmen de Areco | BLOQUEADA | OPERATIVA | 7 | 0 |
+| Comuna de Chabás | BLOQUEADA | OPERATIVA | 3 | 0 |
 | Municipalidad de Reconquista | OPERATIVA | OPERATIVA | 14 | 0 |
-| Comuna de Humboldt | SIN_PUBLICACIONES_CONFIRMADO | BLOQUEADA | 2 | 1 |
-| Municipalidad de Sastre y Ortiz | PARCIAL | BLOQUEADA | 12 | 1 |
+| Comuna de Humboldt | BLOQUEADA | SIN_PUBLICACIONES_CONFIRMADO | 2 | 0 |
+| Municipalidad de Sastre y Ortiz | BLOQUEADA | OPERATIVA | 12 | 0 |
 | Vialidad Entre Ríos | OPERATIVA | OPERATIVA | 23 | 0 |
 | ASSA | OPERATIVA | OPERATIVA | 15 | 0 |
 | DIR. GRAL. DE CONTRATACIONES DEL ESTADO - MIN. DE ECONOMIA Y SERVICIOS PUBLICOS - PODER EJECUTIVO | OPERATIVA | OPERATIVA | 101 | 0 |
 | Municipalidad de Venado Tuerto | OPERATIVA | OPERATIVA | 27 | 0 |
 | Municipalidad de Gualeguay | OPERATIVA | OPERATIVA | 7 | 0 |
-| Comuna de Arequito | OPERATIVA | BLOQUEADA | 10 | 1 |
-| Municipio de Oro Verde | PARCIAL | BLOQUEADA | 5 | 2 |
-| Municipalidad de Zárate | OPERATIVA | BLOQUEADA | 31 | 1 |
+| Comuna de Arequito | BLOQUEADA | OPERATIVA | 10 | 0 |
+| Municipio de Oro Verde | BLOQUEADA | PARCIAL | 7 | 1 |
+| Municipalidad de Zárate | BLOQUEADA | OPERATIVA | 31 | 0 |
 | Municipalidad de Ramallo | PARCIAL | PARCIAL | 21 | 2 |
 | Municipalidad de Rafaela | OPERATIVA | OPERATIVA | 11 | 0 |
-| Concejo Municipal de Rosario | BLOQUEADA | PARCIAL | 4 | 1 |
+| Concejo Municipal de Rosario | PARCIAL | PARCIAL | 4 | 1 |
 | Municipalidad de Suardi | PENDIENTE | PENDIENTE | 2 | 1 |
 | Municipalidad de San Justo | OPERATIVA | OPERATIVA | 3 | 0 |
 | Municipalidad de Rojas | OPERATIVA | OPERATIVA | 10 | 0 |
-| Municipalidad de Villa Cañás | OPERATIVA | BLOQUEADA | 27 | 1 |
+| Municipalidad de Villa Cañás | BLOQUEADA | OPERATIVA | 27 | 0 |
 | Municipalidad de San Andrés de Giles | OPERATIVA | OPERATIVA | 3 | 0 |
-| Municipalidad de General Galarza | PENDIENTE | BLOQUEADA | 1 | 1 |
+| Municipalidad de General Galarza | BLOQUEADA | PENDIENTE | 1 | 1 |
 | Municipalidad de Cañada de Gómez | BLOQUEADA | BLOQUEADA | 0 | 1 |
 | Municipalidad de Colón | PENDIENTE | PENDIENTE | 0 | 1 |
 | Municipalidad de Pergamino | PENDIENTE | PENDIENTE | 0 | 1 |
@@ -550,8 +709,8 @@ Razón: 27331900767 ARPI, PAOLA ANDREA
 | Municipalidad de Funes | PARCIAL | PARCIAL | 0 | 2 |
 | Instituto Becario | BLOQUEADA | BLOQUEADA | 0 | 1 |
 | Municipalidad de Las Parejas | PENDIENTE | PENDIENTE | 0 | 1 |
-| Municipalidad de Pérez | PENDIENTE | PENDIENTE | 0 | 3 |
-| Municipalidad de San Lorenzo | PENDIENTE | BLOQUEADA | 0 | 1 |
+| Municipalidad de Pérez | PENDIENTE | BLOQUEADA | 0 | 1 |
+| Municipalidad de San Lorenzo | BLOQUEADA | PENDIENTE | 0 | 1 |
 | Municipalidad de San Pedro | PENDIENTE | PENDIENTE | 0 | 1 |
 | Municipalidad de Rojas | SIN_PUBLICACIONES_CONFIRMADO | SIN_PUBLICACIONES_CONFIRMADO | 0 | 0 |
 | Municipalidad de Santa Fe | BLOQUEADA | BLOQUEADA | 0 | 1 |
@@ -562,5 +721,5 @@ Razón: 27331900767 ARPI, PAOLA ANDREA
 | Boletín Oficial de Santa Fe | BLOQUEADA | BLOQUEADA | 0 | 6 |
 | Municipalidad de Santo Tomé | PENDIENTE | PENDIENTE | 0 | 1 |
 | Gobierno de Santa Fe - Gestiones de Compras | BLOQUEADA | BLOQUEADA | 0 | 2 |
-| Municipalidad de El Trébol | OPERATIVA | BLOQUEADA | 0 | 1 |
-| Municipalidad de Villa Cañás | OPERATIVA | BLOQUEADA | 0 | 1 |
+| Municipalidad de El Trébol | BLOQUEADA | OPERATIVA | 0 | 0 |
+| Municipalidad de Villa Cañás | BLOQUEADA | OPERATIVA | 0 | 0 |
