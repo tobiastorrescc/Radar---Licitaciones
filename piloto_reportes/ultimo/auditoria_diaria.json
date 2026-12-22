@@ -1,240 +1,284 @@
 {
-  "corrida_anterior": "20261220T155952-311652e3",
-  "corrida_actual": "20261221T200648-b2b6e156",
-  "fecha": "2026-12-21T17:16:06.322075-03:00",
+  "corrida_anterior": "20261221T200648-b2b6e156",
+  "corrida_actual": "20261222T175328-a1d5a3c0",
+  "fecha": "2026-12-22T15:03:26.801151-03:00",
   "consulta_nueva_realizada": true,
   "estado": "AUDITADA",
-  "ids_anteriores": 8568,
-  "ids_actuales": 8589,
+  "ids_anteriores": 8589,
+  "ids_actuales": 8614,
   "ids_perdidos": [],
   "versiones_perdidas": [],
   "conteos": {
     "nuevas_confirmadas": 1,
-    "detecciones_sin_fecha_suficiente": 18,
+    "detecciones_sin_fecha_suficiente": 22,
     "recuperaciones_historicas": 2,
-    "modificaciones": 44,
+    "modificaciones": 59,
     "datos_completados": 6
   },
   "eventos": {
     "nuevas_confirmadas": [
       {
-        "id": "2ffa69333726fb625e643119ac1eb9f6488ad0a990332325f14740eea788eb86",
-        "organismo": "Municipalidad de Viale",
-        "numero_procedimiento": "2558",
-        "objeto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2558\n                               9 de Julio y Estrada\n                         C.P. : (3109) - Viale - E.Ríos\n                       Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     22/12/2026 A Las 10.00 HS.\n                     IVA : Exento - CUIT : 30-99903611-9\n                      eMail : municipalidad@viale.gob.ar                                          Objeto : ALQUILER DE GRUPO ELECTROGENO\n                           WEB : www.viale.gob.ar\n\n\n\n                                                                                                                                           Viale 21 de diciembre de 2026\n                                 Señor/es : - - (0)\n                                Domicilio : -\n                                Localidad : (0000) - -\n\n                                                 Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : -\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad           Unidad          Descripción                                                                                                P.Unitario       Precio Total\n\n   0          1,00                U.             ALQUILER DE GRUPO ELETROGENO DE 100KVA POR 40 DIAS\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                     OBSERVACIONES :\n\n                                         LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f",
-        "fecha_publicacion": "2026-12-21",
+        "id": "18e5bf9b19ee931afff5a0fde5fed1ba7978f44040450d815a373601a6c07524",
+        "organismo": "Universidad Nacional de Rosario",
+        "numero_procedimiento": "1870/2026",
+        "objeto": "Obra Pública Rampa Ingreso en la Facultad de Ciencias Exactas, Ingeniería y Agrimensura – U.N.R.",
+        "fecha_publicacion": "2026-12-22",
         "fecha_apertura": null,
-        "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2558.pdf",
+        "url": "https://unr.edu.ar/convocatoria-contratacion-directa-n-1870-2026-obra-rampa-ingreso-fceia/",
         "clasificacion_novedad": "NUEVO_CONFIRMADO",
         "campos_modificados": []
       }
     ],
     "detecciones_sin_fecha_suficiente": [
       {
-        "id": "9844cee20dbacdd681d05d40c8ebece692e146c5e3461ee28f422f881719bc99",
-        "organismo": "Municipalidad de Santa Elena",
-        "numero_procedimiento": "20/2026",
-        "objeto": "LA PAZ\n\n                                 MUNICIPALIDAD DE SANTA ELENA\n                                   Licitación Pública N° 20/2026 –\n                                             Dec 507/26\n OBJETO: “OBRA: PISO DEPORTIVO CANCHA DE BASQUET- CLUB AZOPARDO BELGRANO”.-\n PRESUPUESTO: ($45.000.000,00), PESOS CUARENTA Y CINCO MILLONES CON 00/100 IVA INCLUIDO\nVALOR DE PLIEGOS: GRATIS\n FECHA DE APERTURA: 12/01/2027 HORA: 10:00 HS\n POR PLIEGOS Y CONSULTAS: municipiosantaelenaoficial@gmail.com\n PRESIDENTE MUNICIPAL - DOMINGO DANIEL ROSSI.-",
+        "id": "14db2f7dc27ef06fd136be1f714454b1e38f34d4a5480003a4b6821138b02fd2",
+        "organismo": "Aeropuerto Internacional Rosario",
+        "numero_procedimiento": "LPU-2026-00000006-APPSF-OD",
+        "objeto": "Adquisición de generador de energía de 400KVA para el Aeropuerto Internacional Rosario",
         "fecha_publicacion": null,
-        "fecha_apertura": "2027-01-12",
-        "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf",
+        "fecha_apertura": "2027-01-22",
+        "url": "https://aeropuertorosario.com/licitaciones/lpu-2026-00000006-appsf-odaeroroscom-con-air-ros/",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "c126c12ef34a132b2fc2f25bd3b0d6c9581b0b1c790129726952c92eed9f4601",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "11624/2026",
-        "objeto": null,
+        "id": "60f623fe8bb5451919878c058266e92ddc2ffda12efdbf6c487a75d25a2e0751",
+        "organismo": "Municipalidad de Hasenkamp",
+        "numero_procedimiento": "1/2027",
+        "objeto": "Adquisición de bienes de consumo para Carnavales de Hasenkamp Edición 2027. APERURA: 5 de enero de 2027.",
         "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-23",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39229",
+        "fecha_apertura": null,
+        "url": "https://www.hasenkamp.gob.ar/wp-content/uploads/2026/12/LIC.-PUB.-2027.pdf",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "99f6555e2ce834240e7f76d3640e00407b1b5a55e23069dec892a87aeb4757bb",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "25465/2026",
-        "objeto": null,
+        "id": "0da84db2f325fdff22ed917f51d871d779dc3101fea954115dfba38a48f8c884",
+        "organismo": "Vialidad Entre Ríos",
+        "numero_procedimiento": "S/N",
+        "objeto": "CONSTRUCCION DE ACCESO DE RIPIO NATURAL ARCILLOSO A ESC. Nº 29 ALTE BROWN TRAMO: ROSARIO DEL TALA – ESCUELA Nº 29 DPTO TALA ZONAL VIII TALA",
         "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-24",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39223",
+        "fecha_apertura": "2022-09-21",
+        "url": "https://aplicaciones.vialidadentrerios.gob.ar/contrataciones-licitaciones?page=22",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "1f65fab8a5065eec7d729b1e07021f6227b1619ba552da35a283b6a8e91fdaee",
+        "id": "5d3f5fb638e8ead3fbdb25d2b190972c15ddf342797599aa63f08413adf836f7",
         "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "35/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-24",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39227",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "555c08de8943ea02287fc5b3a10bca087fd44ba0e932dd972213131d5161c9be",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "41866/2026",
+        "numero_procedimiento": "5/2026",
         "objeto": null,
         "fecha_publicacion": null,
         "fecha_apertura": "2026-12-28",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39217",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39239",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "62bf26c251a40bd60d20c812f9c684337283e89a08d6b7f1fca490a5cd2a2635",
+        "id": "6d11b124f03606081c1debd176d0404f6d2aff96eb32a61b9e642683a862561d",
         "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "71381/2026",
+        "numero_procedimiento": "11371/2026",
         "objeto": null,
         "fecha_publicacion": null,
         "fecha_apertura": "2026-12-28",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39220",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39243",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "31b3a0aee6e6e02c1bbf9c19b3f223b0de3ae4f17e7a41c207798d2a36d2783a",
+        "id": "a8da2f24eece9c982fdc1aec6aa009fbf522287cf369d0ccbd553264340329d9",
         "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "101471/2026",
+        "numero_procedimiento": "81851/2026",
         "objeto": null,
         "fecha_publicacion": null,
         "fecha_apertura": "2026-12-28",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39224",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39232",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "5a65783940510210eb078b883c26cce342fab5bdc76f6e98dede375d567b899d",
+        "id": "1e8f885e992fc9905ccffd0937e4c9e95eea30ae24995fe8068db30c0339e8ef",
         "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "71391/2026",
+        "numero_procedimiento": "40741/2026",
         "objeto": null,
         "fecha_publicacion": null,
         "fecha_apertura": "2026-12-28",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39221",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39236",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "60780b1578b9c5ba4e9501b1cb226318e237d9d90384ee26d25bbbc71388d87d",
+        "id": "413d048384875397f97dcec97f2cdbbb814f4c1eda0c6249bb53bd2890b71fae",
         "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "101481/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-28",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39225",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "03607f8b1303073f06aedb88e94e07fe05f7c79a1744a340eea4f2ec9b8aefd1",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "25475/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-28",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39226",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "6bcab50e22e7c6dba6e1b69b6ecfcf4247ee02edd0fd6d5a2e8622ad1cf1b262",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "81841/2026",
+        "numero_procedimiento": "111061/2026",
         "objeto": null,
         "fecha_publicacion": null,
         "fecha_apertura": "2026-12-29",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39216",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39230",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "ab5bad9647f1b778e0eef5ddab61e01261a54ba212961cf06ae5cf272dc065f0",
+        "id": "d7cb33cfe8d4e21f4cb70bd903ac4253d319b558cb8e868c313d2eb2870d740a",
         "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "71371/2026",
+        "numero_procedimiento": "11341/2026",
         "objeto": null,
         "fecha_publicacion": null,
         "fecha_apertura": "2026-12-29",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39222",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39238",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "9513f73b131fd553595d345acb5f9e86ff647bac7daaa1fb28c6951222ad71fc",
+        "id": "f4b1c1173c07da4e69b7bbc09317cf6880f21987fded502161b0d290c0cae02c",
         "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "41868/2026",
+        "numero_procedimiento": "3244/2026",
         "objeto": null,
         "fecha_publicacion": null,
         "fecha_apertura": "2026-12-29",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39219",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39242",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "0a5e5c63b28cd3954fc5d9af5643ccdc3a23021094330b21995b6df0b6710763",
+        "id": "1042af15b212916f93f616bdf209d7f006d2d0eddd7dd0636ce3eb0db98f767d",
         "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "11/2026",
+        "numero_procedimiento": "54/2026",
         "objeto": null,
         "fecha_publicacion": null,
-        "fecha_apertura": "2027-01-08",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39218",
+        "fecha_apertura": "2026-12-29",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39240",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "6c7165ee33977831c40770d8418dc63beff19040cbcb3e32dfc4ca18f4a3de76",
+        "id": "1f604958a68fdb9a7ed8db843b038e243940d0b62fb3eee38bbbbe3c17e73f14",
+        "organismo": "Vialidad Entre Ríos",
+        "numero_procedimiento": "93/2026",
+        "objeto": "ADQUISICIÓN DE FORMULARIOS PARA TRÁMITES DEL ÁREA AUTOMOTOR",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2026-12-29",
+        "url": "https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones",
+        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
+        "campos_modificados": []
+      },
+      {
+        "id": "1520e878c14ceb657c40dd1325a6ead000d4f8c48e1229076bc1dad0a83d296b",
+        "organismo": "Vialidad Entre Ríos",
+        "numero_procedimiento": "93",
+        "objeto": "ADQUISICIÓN DE FORMULARIOS PARA TRÁMITES DEL ÁREA AUTOMOTOR",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2026-12-29",
+        "url": "https://aplicaciones.vialidadentrerios.gob.ar/api/contrataciones-licitaciones/540/adjunto",
+        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
+        "campos_modificados": []
+      },
+      {
+        "id": "c02ce3d02b267d3618904abe6177eb076e97e6e3804bfb0c674c847d46e788fd",
         "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "19/2026",
+        "numero_procedimiento": "101491/2026",
         "objeto": null,
         "fecha_publicacion": null,
-        "fecha_apertura": "2027-01-13",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39228",
+        "fecha_apertura": "2026-12-29",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39231",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "547598c1798024187a5165343f1a2d8fd1c2d73579a5b21262033d6c8a6d6b58",
-        "organismo": "Municipio de Oro Verde",
-        "numero_procedimiento": null,
-        "objeto": "24 Jul Licitaciones Llamado a licitación para la compra de indumentaria para el personal municipal Leer más",
+        "id": "21a6c00909214fabd556707d8f6aef3131ffe85b81db1ac8c266c3171ec5a093",
+        "organismo": "Vialidad Entre Ríos",
+        "numero_procedimiento": "89/2026",
+        "objeto": "ADQUISICIÓN DE REPUESTOS PARA PICK UP FORD RANGER",
         "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://oroverde.gob.ar/portal/page/179/",
+        "fecha_apertura": "2026-12-30",
+        "url": "https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "4802275d41e05f5811c450843fa8bdda70a5d31bafdf484cc492accf50d79425",
-        "organismo": "Municipio de Oro Verde",
-        "numero_procedimiento": null,
-        "objeto": "28 Jul Municipio Llamado a licitación para la compra de materiales Leer más",
+        "id": "f66626c140d8ca03337f1146be0ee89c2373ea75e6b3ae66e7d8e25408e7f37c",
+        "organismo": "Vialidad Entre Ríos",
+        "numero_procedimiento": "89",
+        "objeto": "ADQUISICIÓN DE REPUESTOS PARA PICK UP FORD RANGER",
         "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://oroverde.gob.ar/portal/page/103/",
+        "fecha_apertura": "2026-12-30",
+        "url": "https://aplicaciones.vialidadentrerios.gob.ar/api/contrataciones-licitaciones/539/adjunto",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "4bd43f1e578795dada64c2767d4efb6bba87658df30e6d51433d3108922630c6",
-        "organismo": "ATER",
-        "numero_procedimiento": "13/2026",
-        "objeto": "Lic. Privada N° 13/2026 Adquisición de DOS (02) equipos informáticos destinados al desarrollo de las tareas de análisis, procesamiento y explotación de datos. Fecha y lugar de Apertura 30/12/26 a las 11 hs Departamento Contabilidad y Presupuesto – Sito en el edificio central de la ADMINISTRADORA TRIBUTARIA DE ENTRE RIOS – Urquiza Nº 1101 – Paraná – Entre Ríos. Pliegos y documentación Pliego de Condiciones Generales Pliego de Condiciones Particulares Pliego de Especificaciones Técnicas Constancia",
+        "id": "03b6e5ed8284ac54ea6ce8010b6250f0adc12270f462638a7c5a7d097425a6f9",
+        "organismo": "Municipalidad de Rosario",
+        "numero_procedimiento": "11281/2026",
+        "objeto": null,
+        "fecha_publicacion": null,
+        "fecha_apertura": "2026-12-30",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39237",
+        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
+        "campos_modificados": []
+      },
+      {
+        "id": "e295c589790e60aa9d5ff861920e8c0707121fbf2d99eebfdf16878c470e98fa",
+        "organismo": "Municipalidad de Rosario",
+        "numero_procedimiento": "111041/2026",
+        "objeto": null,
+        "fecha_publicacion": null,
+        "fecha_apertura": "2026-12-30",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39241",
+        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
+        "campos_modificados": []
+      },
+      {
+        "id": "85558ff0d0e5cbebd3374913470cf554eaf76e5d6447788a2a142b33f9c8cbe8",
+        "organismo": "Municipalidad de Rosario",
+        "numero_procedimiento": "40635/2026",
+        "objeto": null,
+        "fecha_publicacion": null,
+        "fecha_apertura": "2027-01-04",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39234",
+        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
+        "campos_modificados": []
+      },
+      {
+        "id": "f0223981a7163e2413de2a21bf10d92a5d43fc9f9d450da65dce9db5bd1ec4e3",
+        "organismo": "Municipalidad de Rosario",
+        "numero_procedimiento": "40774/2026",
+        "objeto": null,
+        "fecha_publicacion": null,
+        "fecha_apertura": "2027-01-05",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39235",
+        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
+        "campos_modificados": []
+      },
+      {
+        "id": "d2f8157eed6df269891f8753e1af6d0feefb42e0f2a768824e714191a2ade6c6",
+        "organismo": "Municipalidad de Federación",
+        "numero_procedimiento": "14/2026",
+        "objeto": "FEDERACION\n\n                                            MUNICIPALIDAD DE FEDERACIÓN\n                                        Llam ado a Licitación Pública Nº 14/2026\n                                                 Decreto Nº 1048/2026\n OBJETO: Contratación de mano de obra y provisión de repuestos destinados a la reparación integral de seis (6)\nbombas sumergibles pertenecientes a diversas estaciones elevadoras de la ciudad de Federación.-\n PRESUPUESTO OFICIAL: PESOS SESENTA Y TRES MILLONES OCHOCIENTOS CINCUENTA Y DOS MIL\nNOVECIENTOS SETENTA Y DOS CON 81/100 ($ 63.852.972,81).-\n VALOR DEL PLIEGO: PESOS QUINCE MIL CON 00/100 ($ 15.000,00).-\n ADQUISICIÓN DE PLIEGOS: En Tesorería de la Municipalidad de Federación (sita en Av. San Martín y Las\nHortensias, Federación, Entre Ríos), en días hábiles administrativos en el horario de 07:00 a 12:00 horas, hasta el\ndía hábil anterior a la fecha de apertura.-\n\n\n\n RECEPCIÓN DE OFERTAS: En Mesa de Entradas / Oficina de Compras y Suministros de la Municipalidad de\nFederación, hasta las 12:00 horas del día 17 de enero de 2027.-\n APERTURA DE SOBRES: El día 18 de enero de 2027, a las 08:00 horas, en el Departamento Ejecutivo de la\nMunicipalidad de Federación.-\n FEDERACIÓN (Entre Ríos), 18 de diciembre de 2026.-",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2027-01-18",
+        "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/22-12-26.pdf",
+        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
+        "campos_modificados": []
+      },
+      {
+        "id": "304213001e6647fe64e13d5fcb3f0190d7963322b1f3cf942bf7a0330a7f29ba",
+        "organismo": "Municipalidad de Venado Tuerto",
+        "numero_procedimiento": "28/2026",
+        "objeto": "LICITACIÓN PÚBLICA Nº 028/26 – Provisión de Piedra Triturada",
         "fecha_publicacion": null,
         "fecha_apertura": null,
-        "url": "https://www.ater.gob.ar/ater2/Archivos/Licitaciones/13-2026PRIV/PLIEGO%20DE%20BASES%20Y%20CONDICIONES%20GENERALES.pdf",
+        "url": "https://venadotuerto.gob.ar/licitaciones/",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       }
     ],
     "recuperaciones_historicas": [
       {
-        "id": "19e58ef56a8cbc31e82339e23a1c685e39c9ab40c929f18cd16a106b6e4e3a15",
+        "id": "20c2852092f69d8ca20212532945524abbf5b449413f2170f75cbcf2b9171712",
         "organismo": "Gobierno de Timbúes",
         "numero_procedimiento": "15",
-        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 404 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
+        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 408 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
         "fecha_publicacion": "2026-10-19",
         "fecha_apertura": null,
         "url": "https://www.timbues.gob.ar/archivos/1440_1796037119_Ordenanza1152026Licitacion152026PisosyZocalos.pdf",
@@ -242,10 +286,10 @@
         "campos_modificados": []
       },
       {
-        "id": "0c24d1ea1c8cb277437d6cdcd9fa78179bafd92a88ab42c84a25b9ee313569af",
+        "id": "640b2b5d536a778a111264a9a755dac764853fe550f45da84b17a55423a0d33f",
         "organismo": "Gobierno de Timbúes",
         "numero_procedimiento": "15",
-        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 405 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
+        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 409 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
         "fecha_publicacion": "2026-10-19",
         "fecha_apertura": null,
         "url": "https://timbues.gob.ar/archivos/1440_1796037119_Ordenanza1152026Licitacion152026PisosyZocalos.pdf",
@@ -255,45 +299,159 @@
     ],
     "modificaciones": [
       {
-        "id": "28d21acabf479e8b2f6da72d7c3567c27cc9226559835b457699329ba6a482d6",
-        "organismo": "Municipalidad de Federación",
-        "numero_procedimiento": "12/2026",
-        "objeto": "-- -- --\n                                 MUNICIPALIDAD DE FEDERACIÓN -ENTRE RÍOS\n                                   DEPARTAMENTO EJECUTIVO MUNICIPAL\n                                           Licitación Pública N° 12/2026 –\n                                            Decreto Nº 1043/26 - D.E.-\n                      (Segundo Llamado – Con Reducción de Plazos por Urgencia Estival)\n  OBJETO: Llámase a Licitación Pública Nº 12/2026 para la “Concesión de la explotación del Parador Playa\nGrande y mantenimiento del sector de playas contiguo, delimitado por los desagües pluviales existentes en la\nintersección de Av. Las Hortensias y Av. De Los Pinos, y la intersección de calle Pío XII y calle Las Rosas de la\nciudad de Federación”, conforme al Pliego de Bases y Condiciones Generales y Particulares obrante en el\nExpediente Nº 349.314 - Folio Nº 135 - Libro 24 - M.F.-\n\n\n\n VALOR DEL PLIEGO: Pesos Quince Mil con 00/100 ($ 15.000,00).-\n CONSULTA Y ADQUISICIÓN DE PLIEGOS: Los interesados podrán consultar y adquirir el Pliego de Bases y\nCondiciones en la Tesorería Municipal (sita en Av. San Martín y Las Hortensias, Federación, Entre Ríos), en días\nhábiles administrativos en el horario de 08:00 a 12:00 horas, y hasta una (1) hora antes de la fijada para el acto de\napertura de sobres.-\n PRESENTACIÓN DE OFERTAS: Por Mesa de Entradas de la Municipalidad de Federación o ante la Secretaría\nde Gobierno y Hacienda / Oficina de Compras y Suministros, hasta el día 23 de diciembre de 2026 a las 07:30\nhoras.-\n APERTURA DE SOBRES: Se realizará el día 23 de diciembre de 2026 a las 08:00 horas, en el Salón de la\nDemocracia de la Municipalidad de Federación, en presencia de los funcionarios integrantes de la Comisión\nMunicipal de Compras y de los oferentes e interesados que deseen concurrir.-\n Federación, Entre Ríos, 15 de diciembre de 2026.-",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-23",
-        "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf",
+        "id": "69cd452ba9bfa47bbd29f890fb4665223d1ee75150340634e22c8c3d359478a1",
+        "organismo": "Comuna de María Teresa",
+        "numero_procedimiento": "6/2024",
+        "objeto": "SEGUNDA LLAMADO A LICITACIÓN DE CONCESIÓN DE MÓDULO... L 03-10-2024 Llámese a Licitación Pública Nº 06/24, para la Concesión de dos (2) Módulos... leer más...",
+        "fecha_publicacion": "2024-10-03",
+        "fecha_apertura": "2024-10-21",
+        "url": "https://mariateresa.gob.ar/index.php?pagina=lista&sec=270&page=2",
         "clasificacion_novedad": "MODIFICADO",
         "campos_modificados": [
-          "objeto",
-          "documentos"
+          "objeto"
         ]
       },
       {
-        "id": "f15fcde5ca99bcc2677281ad2e7be225b31dd41788cec9998bc88189d176fd17",
-        "organismo": "Municipalidad de Federación",
-        "numero_procedimiento": "13/2026",
-        "objeto": "FEDERACION\n\n                                        MUNICIPALIDAD DE FEDERACIÓN\n                                           Licitación Pública Nº 13/2026.-\n                         (Segundo Llamado – Con Abreviación de Plazos por Urgencia)\n Llámase a Licitación Pública Nº 13/2026 (Segundo Llamado con abreviación de plazos por razones de urgencia),\nautorizada mediante Decreto Nº 1044/26 del Departamento Ejecutivo Municipal, con el objeto de adjudicar la\nconcesión de uso y explotación comercial de `PARADOR BAHIA CASINO` ubicado en el sector denominado\nBahía Casino de la ciudad de Federación, Entre Ríos, conforme al Pliego de Bases y Condiciones Generales y\nParticulares.\n OBJETO: Concesión de uso y explotación comercial de PARADOR BAHI CASINO – Sector Bahía Casino,\nFederación, Entre Ríos.\n VALOR DEL PLIEGO: Pesos Quince Mil ($ 15.000,00).\n CONSULTA Y VENTA DE PLIEGOS: En Tesorería Municipal, sita en calle Las Hortensias y Av. San Martín de la\nciudad de Federación, en días hábiles administrativos en el horario de 08:00 a 12:00 hs.\n RECEPCIÓN DE OFERTAS: En sobre cerrado en Mesa de Entradas de la Municipalidad de Federación, hasta el\ndía 23 de diciembre de 2026 a las 08:00 hs.\n APERTURA DE SOBRES: El día 23 de diciembre de 2026 a las 10:00 hs., en Salón de La Democracia de la\nMunicipalidad de Federación.\n Federación, Entre Ríos, 15 de diciembre de 2026.- MUNICIPALIDAD DE FEDERACIÓN.-",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-23",
-        "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto",
-          "documentos"
-        ]
-      },
-      {
-        "id": "6736cda9e310c89adf2e0511f9f6d7cadabf749a3b8e74c157ba30f42796c8ef",
-        "organismo": "Municipalidad de Crespo",
-        "numero_procedimiento": "90/2026",
-        "objeto": "Decreto 2026-12-21 21/12/2026 1314 2026 Decreto-1314-2026-adjudicacion-concurso-090-2026-segundo-llamado-materiales-para-tendido-electrico.pdf Adjudicación Concurso de Precios N° 090/2026 – Segundo llamado adquisición de materiales para tendido eléctrico en loteo social calle Los Ombúes",
-        "fecha_publicacion": null,
+        "id": "05275089c2580edc95f666e8e9872e076ac6ef30a137645767b853bda3ae958d",
+        "organismo": "Municipalidad de Viale",
+        "numero_procedimiento": "2536",
+        "objeto": "Horario de atención de Lunes a Viernes: 6.30 hs a 12.00 hs Noticias Publicaciones Gobierno Autoridades Secretarías y Direcciones Secretaría de Gobierno Secretaría de Ingresos Públicos, Estadísticas y Modernización Subsecretaría de cultura y educación Secretaría de Desarrollo Social y Humano Subsecretaría de la mujer Subsecretaría de Obras Sanitarias Subsecretaría de Desarrollo Local y Productivo Dirección de Deportes HCD Autoridades HCD Transparente Comunicados Libro de Visitas Trámites y Servicios Atención Ciudadana Boletín Oficial Bromatologia Centro de Salud Compras Cuentas Claras Cultura y Educación Defensa Al Consumidor Emprendedurismo Expedientes Licencias de Conducir Punto Digital Recaudaciones Obras Sanitarias Subsecretaría de Servicios Públicos Sistema de ahorro previo para obras de infraestructura Ciudad Turismo Parque Industrial Recaudaciones Cotejo de Precios N° 2536 – ADQ. DE PRODUCTOS DE LIMPIEZA PARA SERVICIOS PUBLICOS 4 noviembre, 2026 | In Pliegos | By Lautaro Ledesma Descargar PDF Guía Telefónica y Servicios de la Ciudad Bomberos100 Policía101 Emergencias Médicas107 Mesa de Entrada PalacioInt. 101 Reclamos CentralInt. 111 Honorable Concejo Delib.Int. 113 Juzgado de FaltasInt. 142 Guardia UrbanaInt. 120 Centro de MonitoreoInt. 121 Centro Salud «R. Carrillo»Int. 119 Hogar «Madre Teresa»Int. 127 Sec. Desarrollo SocialInt. 129 Subsecretaría de la MujerInt. 130 ANAFInt. 131 Desarrollo Local y Prod.Int. 137 Defensa del ConsumidorInt. 136 Licencias de ConducirInt. 132 Cultura y EducaciónInt. 134 Dirección de DeportesInt. 135 Obras SanitariasInt. 141 Servicios PúblicosInt. 125 ComprasInt. 115 CatastroInt. 116 RecaudacionesInt. 117 Bromatología y AmbienteInt. 143 Obras Públicas (Tinglado)Int. 144 Guardias y Urgencias fuera de horario administrativo: Salud: 3434151615 Guardia Urbana/Monitoreo: 3434676828 Subsec. Mujer: 3434055981 ANAF: 3434524860 Licencias: 3434283457 Reclamos: 3434282868 Diseño y desarrollo por AV consultora + Minds",
+        "fecha_publicacion": "2026-11-04",
         "fecha_apertura": null,
-        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1314-2026-adjudicacion-concurso-090-2026-segundo-llamado-materiales-para-tendido-electrico.pdf",
+        "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2536.pdf",
         "clasificacion_novedad": "MODIFICADO",
         "campos_modificados": [
-          "objeto",
-          "documentos"
+          "objeto"
+        ]
+      },
+      {
+        "id": "8b47a5ea538cf251506017a30a5b3de37cefb4ea565c4f392a38ff368960dd27",
+        "organismo": "Municipalidad de Viale",
+        "numero_procedimiento": "2537",
+        "objeto": "Horario de atención de Lunes a Viernes: 6.30 hs a 12.00 hs Noticias Publicaciones Gobierno Autoridades Secretarías y Direcciones Secretaría de Gobierno Secretaría de Ingresos Públicos, Estadísticas y Modernización Subsecretaría de cultura y educación Secretaría de Desarrollo Social y Humano Subsecretaría de la mujer Subsecretaría de Obras Sanitarias Subsecretaría de Desarrollo Local y Productivo Dirección de Deportes HCD Autoridades HCD Transparente Comunicados Libro de Visitas Trámites y Servicios Atención Ciudadana Boletín Oficial Bromatologia Centro de Salud Compras Cuentas Claras Cultura y Educación Defensa Al Consumidor Emprendedurismo Expedientes Licencias de Conducir Punto Digital Recaudaciones Obras Sanitarias Subsecretaría de Servicios Públicos Sistema de ahorro previo para obras de infraestructura Ciudad Turismo Parque Industrial Recaudaciones Cotejo de Precios N° 2537 – REPARACION DE GATERAS (HIPORECTA) 4 noviembre, 2026 | In Pliegos | By Lautaro Ledesma Descargar PDF Guía Telefónica y Servicios de la Ciudad Bomberos100 Policía101 Emergencias Médicas107 Mesa de Entrada PalacioInt. 101 Reclamos CentralInt. 111 Honorable Concejo Delib.Int. 113 Juzgado de FaltasInt. 142 Guardia UrbanaInt. 120 Centro de MonitoreoInt. 121 Centro Salud «R. Carrillo»Int. 119 Hogar «Madre Teresa»Int. 127 Sec. Desarrollo SocialInt. 129 Subsecretaría de la MujerInt. 130 ANAFInt. 131 Desarrollo Local y Prod.Int. 137 Defensa del ConsumidorInt. 136 Licencias de ConducirInt. 132 Cultura y EducaciónInt. 134 Dirección de DeportesInt. 135 Obras SanitariasInt. 141 Servicios PúblicosInt. 125 ComprasInt. 115 CatastroInt. 116 RecaudacionesInt. 117 Bromatología y AmbienteInt. 143 Obras Públicas (Tinglado)Int. 144 Guardias y Urgencias fuera de horario administrativo: Salud: 3434151615 Guardia Urbana/Monitoreo: 3434676828 Subsec. Mujer: 3434055981 ANAF: 3434524860 Licencias: 3434283457 Reclamos: 3434282868 Diseño y desarrollo por AV consultora + Minds",
+        "fecha_publicacion": "2026-11-04",
+        "fecha_apertura": null,
+        "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2537.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "5c3deacf3f19e7bd44257e0273caab0fedc4a17c771a1d1f151b84fc2889b218",
+        "organismo": "Municipalidad de Viale",
+        "numero_procedimiento": "2538",
+        "objeto": "Horario de atención de Lunes a Viernes: 6.30 hs a 12.00 hs Noticias Publicaciones Gobierno Autoridades Secretarías y Direcciones Secretaría de Gobierno Secretaría de Ingresos Públicos, Estadísticas y Modernización Subsecretaría de cultura y educación Secretaría de Desarrollo Social y Humano Subsecretaría de la mujer Subsecretaría de Obras Sanitarias Subsecretaría de Desarrollo Local y Productivo Dirección de Deportes HCD Autoridades HCD Transparente Comunicados Libro de Visitas Trámites y Servicios Atención Ciudadana Boletín Oficial Bromatologia Centro de Salud Compras Cuentas Claras Cultura y Educación Defensa Al Consumidor Emprendedurismo Expedientes Licencias de Conducir Punto Digital Recaudaciones Obras Sanitarias Subsecretaría de Servicios Públicos Sistema de ahorro previo para obras de infraestructura Ciudad Turismo Parque Industrial Recaudaciones Cotejo de Precios N° 2538 – MANO DE OBRA PARA CONSTRUCCION DE VIVIENDA No14 SEGUN PLANOS -CIRCULO CERRADO- 4 noviembre, 2026 | In Pliegos | By Lautaro Ledesma Descargar PDF Guía Telefónica y Servicios de la Ciudad Bomberos100 Policía101 Emergencias Médicas107 Mesa de Entrada PalacioInt. 101 Reclamos CentralInt. 111 Honorable Concejo Delib.Int. 113 Juzgado de FaltasInt. 142 Guardia UrbanaInt. 120 Centro de MonitoreoInt. 121 Centro Salud «R. Carrillo»Int. 119 Hogar «Madre Teresa»Int. 127 Sec. Desarrollo SocialInt. 129 Subsecretaría de la MujerInt. 130 ANAFInt. 131 Desarrollo Local y Prod.Int. 137 Defensa del ConsumidorInt. 136 Licencias de ConducirInt. 132 Cultura y EducaciónInt. 134 Dirección de DeportesInt. 135 Obras SanitariasInt. 141 Servicios PúblicosInt. 125 ComprasInt. 115 CatastroInt. 116 RecaudacionesInt. 117 Bromatología y AmbienteInt. 143 Obras Públicas (Tinglado)Int. 144 Guardias y Urgencias fuera de horario administrativo: Salud: 3434151615 Guardia Urbana/Monitoreo: 3434676828 Subsec. Mujer: 3434055981 ANAF: 3434524860 Licencias: 3434283457 Reclamos: 3434282868 Diseño y desarrollo por AV consultora + Minds",
+        "fecha_publicacion": "2026-11-04",
+        "fecha_apertura": null,
+        "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2538.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "5231a9468b54e221860f9af7e1adaa07efd7beef1de4f8bf63342e7ee6bdd1d3",
+        "organismo": "Municipalidad de Viale",
+        "numero_procedimiento": "2539",
+        "objeto": "Horario de atención de Lunes a Viernes: 6.30 hs a 12.00 hs Noticias Publicaciones Gobierno Autoridades Secretarías y Direcciones Secretaría de Gobierno Secretaría de Ingresos Públicos, Estadísticas y Modernización Subsecretaría de cultura y educación Secretaría de Desarrollo Social y Humano Subsecretaría de la mujer Subsecretaría de Obras Sanitarias Subsecretaría de Desarrollo Local y Productivo Dirección de Deportes HCD Autoridades HCD Transparente Comunicados Libro de Visitas Trámites y Servicios Atención Ciudadana Boletín Oficial Bromatologia Centro de Salud Compras Cuentas Claras Cultura y Educación Defensa Al Consumidor Emprendedurismo Expedientes Licencias de Conducir Punto Digital Recaudaciones Obras Sanitarias Subsecretaría de Servicios Públicos Sistema de ahorro previo para obras de infraestructura Ciudad Turismo Parque Industrial Recaudaciones Cotejo de Precios N° 2539 – Adquisición de Tanza para Motoguadaña 5 noviembre, 2026 | In Pliegos | By pliegos Descargar PDF Guía Telefónica y Servicios de la Ciudad Bomberos100 Policía101 Emergencias Médicas107 Mesa de Entrada PalacioInt. 101 Reclamos CentralInt. 111 Honorable Concejo Delib.Int. 113 Juzgado de FaltasInt. 142 Guardia UrbanaInt. 120 Centro de MonitoreoInt. 121 Centro Salud «R. Carrillo»Int. 119 Hogar «Madre Teresa»Int. 127 Sec. Desarrollo SocialInt. 129 Subsecretaría de la MujerInt. 130 ANAFInt. 131 Desarrollo Local y Prod.Int. 137 Defensa del ConsumidorInt. 136 Licencias de ConducirInt. 132 Cultura y EducaciónInt. 134 Dirección de DeportesInt. 135 Obras SanitariasInt. 141 Servicios PúblicosInt. 125 ComprasInt. 115 CatastroInt. 116 RecaudacionesInt. 117 Bromatología y AmbienteInt. 143 Obras Públicas (Tinglado)Int. 144 Guardias y Urgencias fuera de horario administrativo: Salud: 3434151615 Guardia Urbana/Monitoreo: 3434676828 Subsec. Mujer: 3434055981 ANAF: 3434524860 Licencias: 3434283457 Reclamos: 3434282868 Diseño y desarrollo por AV consultora + Minds",
+        "fecha_publicacion": "2026-11-05",
+        "fecha_apertura": null,
+        "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2539.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "06037342e04b42388b7586bfa2be51080b9cdaa68ce4d5a745a32e3b85160d24",
+        "organismo": "Municipalidad de Viale",
+        "numero_procedimiento": "2540",
+        "objeto": "Horario de atención de Lunes a Viernes: 6.30 hs a 12.00 hs Noticias Publicaciones Gobierno Autoridades Secretarías y Direcciones Secretaría de Gobierno Secretaría de Ingresos Públicos, Estadísticas y Modernización Subsecretaría de cultura y educación Secretaría de Desarrollo Social y Humano Subsecretaría de la mujer Subsecretaría de Obras Sanitarias Subsecretaría de Desarrollo Local y Productivo Dirección de Deportes HCD Autoridades HCD Transparente Comunicados Libro de Visitas Trámites y Servicios Atención Ciudadana Boletín Oficial Bromatologia Centro de Salud Compras Cuentas Claras Cultura y Educación Defensa Al Consumidor Emprendedurismo Expedientes Licencias de Conducir Punto Digital Recaudaciones Obras Sanitarias Subsecretaría de Servicios Públicos Sistema de ahorro previo para obras de infraestructura Ciudad Turismo Parque Industrial Recaudaciones Cotejo de Precios N° 2540 – Adquisición de Hormigon Elaborado H21 12 noviembre, 2026 | In Pliegos | By pliegos Descargar PDF Guía Telefónica y Servicios de la Ciudad Bomberos100 Policía101 Emergencias Médicas107 Mesa de Entrada PalacioInt. 101 Reclamos CentralInt. 111 Honorable Concejo Delib.Int. 113 Juzgado de FaltasInt. 142 Guardia UrbanaInt. 120 Centro de MonitoreoInt. 121 Centro Salud «R. Carrillo»Int. 119 Hogar «Madre Teresa»Int. 127 Sec. Desarrollo SocialInt. 129 Subsecretaría de la MujerInt. 130 ANAFInt. 131 Desarrollo Local y Prod.Int. 137 Defensa del ConsumidorInt. 136 Licencias de ConducirInt. 132 Cultura y EducaciónInt. 134 Dirección de DeportesInt. 135 Obras SanitariasInt. 141 Servicios PúblicosInt. 125 ComprasInt. 115 CatastroInt. 116 RecaudacionesInt. 117 Bromatología y AmbienteInt. 143 Obras Públicas (Tinglado)Int. 144 Guardias y Urgencias fuera de horario administrativo: Salud: 3434151615 Guardia Urbana/Monitoreo: 3434676828 Subsec. Mujer: 3434055981 ANAF: 3434524860 Licencias: 3434283457 Reclamos: 3434282868 Diseño y desarrollo por AV consultora + Minds",
+        "fecha_publicacion": "2026-11-12",
+        "fecha_apertura": null,
+        "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2540.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "e3292fede2648d992584c00e30c022f0c185b7b251274514b8898bfe815d4d03",
+        "organismo": "Municipalidad de Viale",
+        "numero_procedimiento": "2541",
+        "objeto": "Horario de atención de Lunes a Viernes: 6.30 hs a 12.00 hs Noticias Publicaciones Gobierno Autoridades Secretarías y Direcciones Secretaría de Gobierno Secretaría de Ingresos Públicos, Estadísticas y Modernización Subsecretaría de cultura y educación Secretaría de Desarrollo Social y Humano Subsecretaría de la mujer Subsecretaría de Obras Sanitarias Subsecretaría de Desarrollo Local y Productivo Dirección de Deportes HCD Autoridades HCD Transparente Comunicados Libro de Visitas Trámites y Servicios Atención Ciudadana Boletín Oficial Bromatologia Centro de Salud Compras Cuentas Claras Cultura y Educación Defensa Al Consumidor Emprendedurismo Expedientes Licencias de Conducir Punto Digital Recaudaciones Obras Sanitarias Subsecretaría de Servicios Públicos Sistema de ahorro previo para obras de infraestructura Ciudad Turismo Parque Industrial Recaudaciones Cotejo de Precios N° 2541 – Adq.sonido Fiesta del Deporte 24 noviembre, 2026 | In Pliegos | By pliegos Descargar PDF Guía Telefónica y Servicios de la Ciudad Bomberos100 Policía101 Emergencias Médicas107 Mesa de Entrada PalacioInt. 101 Reclamos CentralInt. 111 Honorable Concejo Delib.Int. 113 Juzgado de FaltasInt. 142 Guardia UrbanaInt. 120 Centro de MonitoreoInt. 121 Centro Salud «R. Carrillo»Int. 119 Hogar «Madre Teresa»Int. 127 Sec. Desarrollo SocialInt. 129 Subsecretaría de la MujerInt. 130 ANAFInt. 131 Desarrollo Local y Prod.Int. 137 Defensa del ConsumidorInt. 136 Licencias de ConducirInt. 132 Cultura y EducaciónInt. 134 Dirección de DeportesInt. 135 Obras SanitariasInt. 141 Servicios PúblicosInt. 125 ComprasInt. 115 CatastroInt. 116 RecaudacionesInt. 117 Bromatología y AmbienteInt. 143 Obras Públicas (Tinglado)Int. 144 Guardias y Urgencias fuera de horario administrativo: Salud: 3434151615 Guardia Urbana/Monitoreo: 3434676828 Subsec. Mujer: 3434055981 ANAF: 3434524860 Licencias: 3434283457 Reclamos: 3434282868 Diseño y desarrollo por AV consultora + Minds",
+        "fecha_publicacion": "2026-11-24",
+        "fecha_apertura": null,
+        "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2541.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "df394a3dfa026d61e174a5d6bda5c7952706109f2da7d9bfc0919dc534e5d6c9",
+        "organismo": "Municipalidad de Viale",
+        "numero_procedimiento": "2542",
+        "objeto": "Horario de atención de Lunes a Viernes: 6.30 hs a 12.00 hs Noticias Publicaciones Gobierno Autoridades Secretarías y Direcciones Secretaría de Gobierno Secretaría de Ingresos Públicos, Estadísticas y Modernización Subsecretaría de cultura y educación Secretaría de Desarrollo Social y Humano Subsecretaría de la mujer Subsecretaría de Obras Sanitarias Subsecretaría de Desarrollo Local y Productivo Dirección de Deportes HCD Autoridades HCD Transparente Comunicados Libro de Visitas Trámites y Servicios Atención Ciudadana Boletín Oficial Bromatologia Centro de Salud Compras Cuentas Claras Cultura y Educación Defensa Al Consumidor Emprendedurismo Expedientes Licencias de Conducir Punto Digital Recaudaciones Obras Sanitarias Subsecretaría de Servicios Públicos Sistema de ahorro previo para obras de infraestructura Ciudad Turismo Parque Industrial Recaudaciones Cotejo de Precios N° 2542 – Reparacion Integral de la Cabina del Camion 24 noviembre, 2026 | In Pliegos | By pliegos Descargar PDF Guía Telefónica y Servicios de la Ciudad Bomberos100 Policía101 Emergencias Médicas107 Mesa de Entrada PalacioInt. 101 Reclamos CentralInt. 111 Honorable Concejo Delib.Int. 113 Juzgado de FaltasInt. 142 Guardia UrbanaInt. 120 Centro de MonitoreoInt. 121 Centro Salud «R. Carrillo»Int. 119 Hogar «Madre Teresa»Int. 127 Sec. Desarrollo SocialInt. 129 Subsecretaría de la MujerInt. 130 ANAFInt. 131 Desarrollo Local y Prod.Int. 137 Defensa del ConsumidorInt. 136 Licencias de ConducirInt. 132 Cultura y EducaciónInt. 134 Dirección de DeportesInt. 135 Obras SanitariasInt. 141 Servicios PúblicosInt. 125 ComprasInt. 115 CatastroInt. 116 RecaudacionesInt. 117 Bromatología y AmbienteInt. 143 Obras Públicas (Tinglado)Int. 144 Guardias y Urgencias fuera de horario administrativo: Salud: 3434151615 Guardia Urbana/Monitoreo: 3434676828 Subsec. Mujer: 3434055981 ANAF: 3434524860 Licencias: 3434283457 Reclamos: 3434282868 Diseño y desarrollo por AV consultora + Minds",
+        "fecha_publicacion": "2026-11-24",
+        "fecha_apertura": null,
+        "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2542.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "86bea9c240babed40a692ff5448888854a972af0fab429df850cd4143d97a541",
+        "organismo": "Municipalidad de Viale",
+        "numero_procedimiento": "2543",
+        "objeto": "Horario de atención de Lunes a Viernes: 6.30 hs a 12.00 hs Noticias Publicaciones Gobierno Autoridades Secretarías y Direcciones Secretaría de Gobierno Secretaría de Ingresos Públicos, Estadísticas y Modernización Subsecretaría de cultura y educación Secretaría de Desarrollo Social y Humano Subsecretaría de la mujer Subsecretaría de Obras Sanitarias Subsecretaría de Desarrollo Local y Productivo Dirección de Deportes HCD Autoridades HCD Transparente Comunicados Libro de Visitas Trámites y Servicios Atención Ciudadana Boletín Oficial Bromatologia Centro de Salud Compras Cuentas Claras Cultura y Educación Defensa Al Consumidor Emprendedurismo Expedientes Licencias de Conducir Punto Digital Recaudaciones Obras Sanitarias Subsecretaría de Servicios Públicos Sistema de ahorro previo para obras de infraestructura Ciudad Turismo Parque Industrial Recaudaciones Cotejo de Precios N° 2543 – Reparar Caja Volcadora Mercedes Benz Dominio 24 noviembre, 2026 | In Pliegos | By pliegos Descargar PDF Guía Telefónica y Servicios de la Ciudad Bomberos100 Policía101 Emergencias Médicas107 Mesa de Entrada PalacioInt. 101 Reclamos CentralInt. 111 Honorable Concejo Delib.Int. 113 Juzgado de FaltasInt. 142 Guardia UrbanaInt. 120 Centro de MonitoreoInt. 121 Centro Salud «R. Carrillo»Int. 119 Hogar «Madre Teresa»Int. 127 Sec. Desarrollo SocialInt. 129 Subsecretaría de la MujerInt. 130 ANAFInt. 131 Desarrollo Local y Prod.Int. 137 Defensa del ConsumidorInt. 136 Licencias de ConducirInt. 132 Cultura y EducaciónInt. 134 Dirección de DeportesInt. 135 Obras SanitariasInt. 141 Servicios PúblicosInt. 125 ComprasInt. 115 CatastroInt. 116 RecaudacionesInt. 117 Bromatología y AmbienteInt. 143 Obras Públicas (Tinglado)Int. 144 Guardias y Urgencias fuera de horario administrativo: Salud: 3434151615 Guardia Urbana/Monitoreo: 3434676828 Subsec. Mujer: 3434055981 ANAF: 3434524860 Licencias: 3434283457 Reclamos: 3434282868 Diseño y desarrollo por AV consultora + Minds",
+        "fecha_publicacion": "2026-11-24",
+        "fecha_apertura": null,
+        "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2543.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "e4f8524dae83a5fdfe114a0a77cd2db98557974d6e0b9029cb458efdc84ee29b",
+        "organismo": "Municipalidad de Viale",
+        "numero_procedimiento": "2544",
+        "objeto": "Horario de atención de Lunes a Viernes: 6.30 hs a 12.00 hs Noticias Publicaciones Gobierno Autoridades Secretarías y Direcciones Secretaría de Gobierno Secretaría de Ingresos Públicos, Estadísticas y Modernización Subsecretaría de cultura y educación Secretaría de Desarrollo Social y Humano Subsecretaría de la mujer Subsecretaría de Obras Sanitarias Subsecretaría de Desarrollo Local y Productivo Dirección de Deportes HCD Autoridades HCD Transparente Comunicados Libro de Visitas Trámites y Servicios Atención Ciudadana Boletín Oficial Bromatologia Centro de Salud Compras Cuentas Claras Cultura y Educación Defensa Al Consumidor Emprendedurismo Expedientes Licencias de Conducir Punto Digital Recaudaciones Obras Sanitarias Subsecretaría de Servicios Públicos Sistema de ahorro previo para obras de infraestructura Ciudad Turismo Parque Industrial Recaudaciones Cotejo de Precios N° 2544 – Reparacion y Mantenimiento Piscina Municipal 24 noviembre, 2026 | In Pliegos | By pliegos Descargar PDF Guía Telefónica y Servicios de la Ciudad Bomberos100 Policía101 Emergencias Médicas107 Mesa de Entrada PalacioInt. 101 Reclamos CentralInt. 111 Honorable Concejo Delib.Int. 113 Juzgado de FaltasInt. 142 Guardia UrbanaInt. 120 Centro de MonitoreoInt. 121 Centro Salud «R. Carrillo»Int. 119 Hogar «Madre Teresa»Int. 127 Sec. Desarrollo SocialInt. 129 Subsecretaría de la MujerInt. 130 ANAFInt. 131 Desarrollo Local y Prod.Int. 137 Defensa del ConsumidorInt. 136 Licencias de ConducirInt. 132 Cultura y EducaciónInt. 134 Dirección de DeportesInt. 135 Obras SanitariasInt. 141 Servicios PúblicosInt. 125 ComprasInt. 115 CatastroInt. 116 RecaudacionesInt. 117 Bromatología y AmbienteInt. 143 Obras Públicas (Tinglado)Int. 144 Guardias y Urgencias fuera de horario administrativo: Salud: 3434151615 Guardia Urbana/Monitoreo: 3434676828 Subsec. Mujer: 3434055981 ANAF: 3434524860 Licencias: 3434283457 Reclamos: 3434282868 Diseño y desarrollo por AV consultora + Minds",
+        "fecha_publicacion": "2026-11-24",
+        "fecha_apertura": null,
+        "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2544.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "8d284872ed0bc0f58fae631085ff30996b37d35f30ed948b40b40851dfd81bfd",
+        "organismo": "Municipalidad de Viale",
+        "numero_procedimiento": "2545",
+        "objeto": "Horario de atención de Lunes a Viernes: 6.30 hs a 12.00 hs Noticias Publicaciones Gobierno Autoridades Secretarías y Direcciones Secretaría de Gobierno Secretaría de Ingresos Públicos, Estadísticas y Modernización Subsecretaría de cultura y educación Secretaría de Desarrollo Social y Humano Subsecretaría de la mujer Subsecretaría de Obras Sanitarias Subsecretaría de Desarrollo Local y Productivo Dirección de Deportes HCD Autoridades HCD Transparente Comunicados Libro de Visitas Trámites y Servicios Atención Ciudadana Boletín Oficial Bromatologia Centro de Salud Compras Cuentas Claras Cultura y Educación Defensa Al Consumidor Emprendedurismo Expedientes Licencias de Conducir Punto Digital Recaudaciones Obras Sanitarias Subsecretaría de Servicios Públicos Sistema de ahorro previo para obras de infraestructura Ciudad Turismo Parque Industrial Recaudaciones Cotejo de Precios N° 2545 – Adquisición de Luminarias para Alumbrado Publico 24 noviembre, 2026 | In Pliegos | By pliegos Descargar PDF Guía Telefónica y Servicios de la Ciudad Bomberos100 Policía101 Emergencias Médicas107 Mesa de Entrada PalacioInt. 101 Reclamos CentralInt. 111 Honorable Concejo Delib.Int. 113 Juzgado de FaltasInt. 142 Guardia UrbanaInt. 120 Centro de MonitoreoInt. 121 Centro Salud «R. Carrillo»Int. 119 Hogar «Madre Teresa»Int. 127 Sec. Desarrollo SocialInt. 129 Subsecretaría de la MujerInt. 130 ANAFInt. 131 Desarrollo Local y Prod.Int. 137 Defensa del ConsumidorInt. 136 Licencias de ConducirInt. 132 Cultura y EducaciónInt. 134 Dirección de DeportesInt. 135 Obras SanitariasInt. 141 Servicios PúblicosInt. 125 ComprasInt. 115 CatastroInt. 116 RecaudacionesInt. 117 Bromatología y AmbienteInt. 143 Obras Públicas (Tinglado)Int. 144 Guardias y Urgencias fuera de horario administrativo: Salud: 3434151615 Guardia Urbana/Monitoreo: 3434676828 Subsec. Mujer: 3434055981 ANAF: 3434524860 Licencias: 3434283457 Reclamos: 3434282868 Diseño y desarrollo por AV consultora + Minds",
+        "fecha_publicacion": "2026-11-24",
+        "fecha_apertura": null,
+        "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2545.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "741244c3268e47aa387147bff98eeb42c74f225ca3678c16bd2ffb66fc17c727",
+        "organismo": "Municipalidad de Viale",
+        "numero_procedimiento": "14/2026",
+        "objeto": "Horario de atención de Lunes a Viernes: 6.30 hs a 12.00 hs Noticias Publicaciones Gobierno Autoridades Secretarías y Direcciones Secretaría de Gobierno Secretaría de Ingresos Públicos, Estadísticas y Modernización Subsecretaría de cultura y educación Secretaría de Desarrollo Social y Humano Subsecretaría de la mujer Subsecretaría de Obras Sanitarias Subsecretaría de Desarrollo Local y Productivo Dirección de Deportes HCD Autoridades HCD Transparente Comunicados Libro de Visitas Trámites y Servicios Atención Ciudadana Boletín Oficial Bromatologia Centro de Salud Compras Cuentas Claras Cultura y Educación Defensa Al Consumidor Emprendedurismo Expedientes Licencias de Conducir Punto Digital Recaudaciones Obras Sanitarias Subsecretaría de Servicios Públicos Sistema de ahorro previo para obras de infraestructura Ciudad Turismo Parque Industrial Recaudaciones Licitación Privada N° 14/26 – Adquisición de Materiales de Construcción – P.M. de Construcción de Viviendas 16 noviembre, 2026 | In Pliegos | By pliegos Descargar PDF Guía Telefónica y Servicios de la Ciudad Bomberos100 Policía101 Emergencias Médicas107 Mesa de Entrada PalacioInt. 101 Reclamos CentralInt. 111 Honorable Concejo Delib.Int. 113 Juzgado de FaltasInt. 142 Guardia UrbanaInt. 120 Centro de MonitoreoInt. 121 Centro Salud «R. Carrillo»Int. 119 Hogar «Madre Teresa»Int. 127 Sec. Desarrollo SocialInt. 129 Subsecretaría de la MujerInt. 130 ANAFInt. 131 Desarrollo Local y Prod.Int. 137 Defensa del ConsumidorInt. 136 Licencias de ConducirInt. 132 Cultura y EducaciónInt. 134 Dirección de DeportesInt. 135 Obras SanitariasInt. 141 Servicios PúblicosInt. 125 ComprasInt. 115 CatastroInt. 116 RecaudacionesInt. 117 Bromatología y AmbienteInt. 143 Obras Públicas (Tinglado)Int. 144 Guardias y Urgencias fuera de horario administrativo: Salud: 3434151615 Guardia Urbana/Monitoreo: 3434676828 Subsec. Mujer: 3434055981 ANAF: 3434524860 Licencias: 3434283457 Reclamos: 3434282868 Diseño y desarrollo por AV consultora + Minds",
+        "fecha_publicacion": "2026-11-16",
+        "fecha_apertura": "2026-11-27",
+        "url": "https://viale.gob.ar/wp-content/uploads/2026/11/14-26.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
         ]
       },
       {
@@ -336,37 +494,159 @@
         ]
       },
       {
-        "id": "6406b92df1c545fea2652c4d94611575420d4fab750edcebe5fbf7b299993a4d",
-        "organismo": "Municipalidad de Roldán",
-        "numero_procedimiento": "12/2024",
-        "objeto": "LICITACIÓN PÚBLICA N° 012/2024 Home / Formularios y Descargas / “CORTE DE CÉSPED CON PROVISIÓN DE PERSONAL, MAQUINARIAS E INSUMOS” PRESUPUESTO OFICIAL: $300.000.000 (pesos trescientos millones). LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Subsecretaria de Gobierno y Coordinación General de Gabinete – Secretaría Legal y Técnica lyt@roldan.gov.ar GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 04/01/2025 – 10 horas. FECHA Y HORA DE RECEPCIÓN DE OFERTAS: hasta las 9 horas del día 04/01/2025 Archivos adjuntos LicPbca012 File extension: pdf File size: 6 MB Licitación Pública N°012/24",
+        "id": "dfa4e6d88a92c572545b6921491e9b699ea8202474237abf5ac0881703705528",
+        "organismo": "Concejo Municipal de Rosario",
+        "numero_procedimiento": "19/2026",
+        "objeto": "                          CONCEJO MUNICIPAL DE ROSARIO\n                                Compra Ágil 19/2026\n                          PLIEGO DE BASES Y CONDICIONES\n\nART. 1.- OBJETO\nProvisión de artículos e insumos de higiene para reposición de stock de la Dirección de\nEconomato del Concejo Municipal de Rosario.\n\nART. 2.- ARTÍCULOS SOLICITADOS\n\n\n\n   ITEM Nº      CANTIDAD                                DETALLE\n\n      1             312        Papel higiénico cono chico por 300 metros, color\n                               blanco. (Tipo Elegante o similar)\n\n      2             240        Rollo de servilletas x 200 mts. Color blanco, para\n                               equipo de dispensador plástico sin palanca y de corte\n                               automático. Hoja de 190/200mm. de ancho, ultra\n                               absorbente (tipo Elegante o similar)\n\n      3               2        Alcohol líquido 70/30 por 5 litros.\n\n      4             9600       Servilletas de papel de como mínimo 30 x 30 cm cada\n                               una. Deberán ser presentadas en paquetes de 50, 80,\n                               100, 150 o 200 unidades. No se aceptarán\n                               presentaciones que difieran de las cantidades\n                               establecidas, productos envasados en formatos\n                               distintos ni provisión a granel. (Las cantidades se\n                               expresan en unidades de servilletas)\n\n      5              36        Repuesto desodorante de ambiente por 270/280cc.\n                               fragancia cítrica.\n\n      6               2        Caja de toallas intercaladas por 2.500 unidades c/u.\n                               Medidas aproximadas 19x24cm. Color blanco.\n\n      7              10        Jabón líquido 5 litros\n\n      8              12        Repelente de como mínimo 170cc.\n\n      9              12        Insecticida en aerosol mata moscas y mosquitos, de\n                               como mínimo 360cc.\n\n      10             24        Esponja para lavar vajilla (Tipo Mortimer o similar)\n\n\n   ✔​ Se deberá informar marca de todos los ítems requeridos.\n\f   ✔​ Se deberá presentar muestra de todos los ítems, la no presentación de estas al\n       momento de la apertura será causal de desestimación del ítem correspondiente.\n   ✔​ En el caso de los ítems 1 y 2 (papel higiénico en rollo y rollo de servilletas) la\n       muestra deberá ser el rollo completo dado que se abrirá la misma a fin de\n       verificar el metraje ofrecido. En este caso, se aceptará una tolerancia de hasta\n       3% respecto del metraje solicitado. Si se verifica una diferencia superior a dicho\n       porcentaje el ítem correspondiente será desestimado.\n   ✔​ Por cuestiones de almacenaje los ítems 1 y 2 deben ser fraccionados en paquetes de\n       4, 6 u 8 unidades máximas.\n\nART. 3.- FORMA DE COTIZAR\nDeberá presentar la oferta en sobre cerrado identificándose el número de compra, fecha\ny hora de apertura.\nLa Propuesta Económica deberá ser en pesos y con I.V.A. incluido. Se considerará\nincluido en el precio final todo aquel costo o gasto que se refiera al armado, desarmado,\nentrega, traslado, descarga en depósito, diferencia de cambio, etc., ya que no se aceptará\nadicional alguno por sobre la cotización presentada bajo ningún motivo. Conteniendo el\nsobre de la propuesta lo siguiente:\n   °​ El oferente deberá estar inscripto y habilitado en el Padrón de Agentes de Cobro\n       (P.A.C) de la municipalidad de Rosario. En caso de no contar con la inscripción se\n       deberá tener iniciado el trámite de inscripción al momento de la apertura de las\n       ofertas y finalizado previo a la adjudicación, debiendo figurar como habilitado para\n       dicha instancia. En caso de representación, el firmante de la oferta deberá acreditar\n       la representación jurídica suficiente para obligar a quien la formule.\n   °​ Oferta económica firmada y aclarada la firma por el oferente en todas sus páginas.\n\n   °​ Declaraciones juradas firmadas según Anexo.\n\nLa entrega de los sobres se efectuará en la Dirección General de Compras y Suministros\ndel CM, Córdoba 501, y se aceptarán hasta media hora antes del día y hora establecidos\npara la apertura.\n\n\nART. 4.- MANTENIMIENTO DE LA PROPUESTA\nEl oferente queda obligado a mantener la validez de su propuesta durante 30 (treinta) días\ncorridos contados a partir de la fecha de apertura de la compra. Pasados los mismos, sin\nhaberse dispuesto la adjudicación definitiva, se considerará prorrogada la oferta, salvo\nmanifestación en contrario del proponente antes del vencimiento, por otros 30 (treinta)\ndías corridos.\n\fART. 5.- ADJUDICACIÓN\nSe podrá cotizar por todos o por algún ítem en función de que la adjudicación se efectuará\npor ítem.\nLuego del análisis de la documentación presentada y de las correspondientes propuestas\neconómicas, el CM se reserva el derecho de aceptar la oferta que considere más\nconveniente a sus intereses o rechazarlas a todas sin lugar a reclamo alguno.\n\nART. 6.- PLAZO DE ENTREGA\nLos artículos adjudicados deberán ser entregados dentro de un plazo máximo de 5 días\ncorridos contados a partir de la comunicación de adjudicación. Los mismos deberán ser\nentregados en el edificio del Palacio Vassallo sito en calle Córdoba 501 de la ciudad de\nRosario.\n\nART. 7.- FACTURACIÓN\nLa misma se efectuará al momento de la entrega del total de los artículos adjudicados.\n\nART. 8.- PLAZO DE PAGO\nEl pago se efectuará a los 10 días corridos de conformidad de la entrega.\n\nART. 9.- VALOR ESTIMADO\nEl valor estimado de la presente compra asciende a la suma de $3.816.820.-\n\nART. 10.- FECHA DE APERTURA\nLa apertura de las propuestas se llevará a cabo el día 22 de diciembre de 2026 a las 11hs\nen el ámbito del Concejo Municipal de Rosario.\n\f                                     ANEXO I\n\n                          DECLARACIONES JURADAS\n\na) Quien suscribe ……………………………………………………………... y en mi\ncarácter   de   ……………………………………………………………………….                                    con\nfacultades suficientes para este acto, declaro bajo juramento el pleno conocimiento,\naceptación y sometimiento a las cláusulas del pliego de bases y condiciones y, de\ncorresponder, de las circulares aclaratorias/modificatorias, de las especificaciones\ntécnicas complementarias, anexos, y planos que integren el presente legajo y su\nnormativa aplicable.\n\n\nb)   ​ Declaro/amos el siguiente domicilio legal en la ciudad de Rosario:\n………………………………………………………………………………………………\nNúmero telefónico de contacto: …………………………………………………………\nCorreo electrónico donde serán válidas todas y cada una de las notificaciones que\neventualmente se cursen: ……………………………………………………………………\n\n\n\n\nManifiesto asimismo nuestro consentimiento a someter cualquier cuestión judicial que\nse suscite a la jurisdicción de los Tribunales ordinarios de la ciudad de Rosario,\nrenunciando a cualquier otro fuero que pudiere corresponder.\n\f",
+        "fecha_publicacion": "2026-12-17",
+        "fecha_apertura": "2026-12-22",
+        "url": "https://compras.concejorosario.gov.ar/compras/3327/descargar/9",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto",
+          "hora_apertura",
+          "situacion_publicada",
+          "modalidad_presentacion",
+          "documentos",
+          "pago"
+        ]
+      },
+      {
+        "id": "e4906d645499e0b70adbbcb02fc4ccf657789be0c08f1690ac24c8d60fd93564",
+        "organismo": "Municipalidad de Alvear",
+        "numero_procedimiento": "6/2026",
+        "objeto": "LICITACIÓN PÚBLICA N° 06/2026 18/11/2026 Ver detalle",
         "fecha_publicacion": null,
-        "fecha_apertura": "2025-01-04",
-        "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-publica-n012-24/",
+        "fecha_apertura": "2026-12-04",
+        "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&anio=2026",
         "clasificacion_novedad": "MODIFICADO",
         "campos_modificados": [
           "objeto"
         ]
       },
       {
-        "id": "21f16a750755508845288aa189d6566b3086e8be3fb9984dddf56d4d20ad2f76",
-        "organismo": "Gobierno de Timbúes",
-        "numero_procedimiento": "4/2022",
-        "objeto": "La Comuna de Timbúes llama a la licitación Pública N° 04/2022 a partir del día 18 de abril de 2022 y hasta el día 22 de abril a las 12:00 horas o el día inmediato posterior si éste fuera inhábil, para: “Provisión de materiales, mano de obra y equipos para la construcción de hasta 4100 m2 metros cuadrados de pavimento de hormigón simple en 0,30 metros de espesor, en calle España entre Moreno y 16 de julio. PRESUPUESTO OFICIAL: $ 33.800.000 / ORDENANZA 073/2022",
-        "fecha_publicacion": "2022-03-11",
-        "fecha_apertura": "2022-03-23",
-        "url": "https://timbues.gob.ar/index.php?pagina=detalle&idp=261",
+        "id": "c17e2391c519e2c59fabf3773a29e1ef2728c9b23172fc8b219085d8a7990c78",
+        "organismo": "Municipalidad de Alvear",
+        "numero_procedimiento": "5/2026",
+        "objeto": "LICITACIÓN PÚBLICA N° 05/2026 17/11/2026 Ver detalle",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2026-12-04",
+        "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&anio=2026",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "97b4e17a4ac179140d8f640ec62524b7070763a3a6f7a0cf62143502ef74c738",
+        "organismo": "Municipalidad de Alvear",
+        "numero_procedimiento": "8/2026",
+        "objeto": "LICITACIÓN PÚBLICA N° 08/2026 25/11/2026 Ver detalle",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2026-12-14",
+        "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&anio=2026",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "b50f9685cd9b602852c8ecad5f641fd53d4a33141a9379218e62d2a0a3c001e3",
+        "organismo": "Municipalidad de Alvear",
+        "numero_procedimiento": "7/2026",
+        "objeto": "LICITACIÓN PÚBLICA N° 07/2026 19/11/2026 Ver detalle",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2026-12-09",
+        "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&anio=2026",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "cc8ec4eba57959bdb9316848e3eaba523bdff89a341156a89a95156980075b4c",
+        "organismo": "Municipalidad de Alvear",
+        "numero_procedimiento": "1/2026",
+        "objeto": "LICITACIÓN PÚBLICA N° 01/2026 30/06/2026 Ver detalle",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&anio=2026",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "88169d4aa4e50397249aded2cb0bd3ea41541a6a69c25b75fa7cdc04d94f7f08",
+        "organismo": "Municipalidad de Alvear",
+        "numero_procedimiento": "2/2026",
+        "objeto": "LICITACIÓN PÚBLICA N° 02/2026 08/07/2026 Ver detalle",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&anio=2026",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "9844cee20dbacdd681d05d40c8ebece692e146c5e3461ee28f422f881719bc99",
+        "organismo": "Municipalidad de Santa Elena",
+        "numero_procedimiento": "20/2026",
+        "objeto": "LA PAZ\n\n                                 MUNICIPALIDAD DE SANTA ELENA\n                                   Licitación Pública N° 20/2026 –\n                                             Dec 507/26\n OBJETO: “OBRA: PISO DEPORTIVO CANCHA DE BASQUET- CLUB AZOPARDO BELGRANO”.-\n PRESUPUESTO: ($ 45.000.000,00), PESOS CUARENTA Y CINCO MILLONES CON 00/100 IVA INCLUIDO\nVALOR DE PLIEGOS: GRATIS\n FECHA DE APERTURA: 12/01/2027\n HORA: 10:00 HS\n POR PLIEGOS Y CONSULTAS: municipiosantaelenaoficial@gmail.com\n PRESIDENTE MUNICIPAL - DOMINGO DANIEL ROSSI.-",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2027-01-12",
+        "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/22-12-26.pdf",
         "clasificacion_novedad": "MODIFICADO",
         "campos_modificados": [
           "objeto",
-          "presupuesto"
+          "documentos"
+        ]
+      },
+      {
+        "id": "600a64a7075949414113e71bdd88de5615cf4597929056fb6c4bd354be04006e",
+        "organismo": "Municipalidad de La Paz",
+        "numero_procedimiento": "46/2026",
+        "objeto": "ADQUISICIÓN DE MATERIALES PARA REALIZAR BOCA CALLE EN CALLES PTE. PERÓN EN LAS INTERSECCIONES DE VICTORIA, DORREGO E ITUZAINGÓ.",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2026-12-17",
+        "url": "https://haciendalapaz.gob.ar/archivos/20261222095908-f_acta.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "documentos"
+        ]
+      },
+      {
+        "id": "acf219a5d970186474452237bf1c0137106db9a5b80b5356b9f0c9c5226858dd",
+        "organismo": "Municipalidad de La Paz",
+        "numero_procedimiento": "43/2026",
+        "objeto": "ADQUISICIÓN DE MATERIALES PARA REALIZAR PAVIMENTACIÓN EN LA INTERSECCIÓN DE CALLE FRENCH Y 3 DE FEBRERO.",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2026-12-03",
+        "url": "https://haciendalapaz.gob.ar/archivos/20261204124107-f_acta.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "documentos"
+        ]
+      },
+      {
+        "id": "036dbf54202af8cd88bed1eb6709ceed24458f7157b6fef98ed292662aebed90",
+        "organismo": "Municipalidad de La Paz",
+        "numero_procedimiento": "45/2026",
+        "objeto": "ADQUISICIÓN DE MATERIALES PARA REALIZAR PAVIMENTACIÓN EN LA INTERSECCIÓN DE CALLE FRENCH Y 3 DE FEBRERO.",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2026-12-16",
+        "url": "https://haciendalapaz.gob.ar/archivos/20261222094419-f_acta.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "documentos"
         ]
       },
       {
         "id": "7be9f266bce39f62ef5517df11432b38920fc3789dcc3ee9b5de201dc2036fbc",
         "organismo": "Municipalidad de El Trébol",
         "numero_procedimiento": "10/2015",
-        "objeto": "NewsPaper El Trébol NewsPaper the art of publishing 36.4 C El Trébol Estación Meteorológica Facebook Instagram X Licitaciones Reclamos La Ciudad Gobierno Gabinete Ejecutivo Informes de Gestión Reseña Histórica Ubicación Mapas de la Ciudad Organismos y Ámbitos Públicos Espacios Municipales Festejos Populares Concejo Municipal Banco de Ordenanzas Teléfonos Útiles El Trébol a Futuro Plan de Ordenamiento Urbano y Desarrollo Territorial 2009 Plan de ordenamiento urbano y desarrollo territorial 2019 Boletín Oficial Áreas Intendencia D. Humano y Acción Comunitaria Cultura y Comunicación Producción, Capac. y Empleo Hacienda y Finanzas Convivencia y Seguridad Gestión Urbana y Obras Públicas Servicios Públicos Desarrollo Educativo Ambiente Oficina Virtual Contacto Protección Civil LICITACIÓN PÚBLICA PARA LA GESTIÓN Y EL COBRO EXTRAJUDICIAL DE LAS DEUDAS DE PATENTE 23 de julio de 2015 Facebook X Pinterest WhatsApp El Gobierno de la ciudad comunica que a través de Licitación Nº 10/2015 se implementará la gestión y cobro extrajudicial de las deudas generadas por el impuesto provincial de patente única sobre vehículos. ADQUISICIÓN DEL PLIEGO: En la Administración de la Municipalidad de El Trébol, de 7.15 a 12.15, hasta el día 04/08/2015, a las 9.45 horas. VALOR DEL PLIEGO: $ 2000 (pesos dos mil) RECEPCIÓN DE OFERTAS: Hasta el 04/08/2015, a las 9.45 hs. Informes: Secretaría de Coordinación y Logística – Mail: produccion@eltrebol.gov.ar. Teléfonos: (03401) 422181 – 422271. DÍA DE APERTURA: 04/08/2015, a las 10 hs, en Salón Municipal, sito en Bv. América 1091 – El Trébol. Adjudicado Volver Francisco Díaz de Azevedo Corsaliniweb © Municipalidad de El Trébol - Todos los derechos reservados",
+        "objeto": "NewsPaper El Trébol NewsPaper the art of publishing 27.8 C El Trébol Estación Meteorológica Facebook Instagram X Licitaciones Reclamos La Ciudad Gobierno Gabinete Ejecutivo Informes de Gestión Reseña Histórica Ubicación Mapas de la Ciudad Organismos y Ámbitos Públicos Espacios Municipales Festejos Populares Concejo Municipal Banco de Ordenanzas Teléfonos Útiles El Trébol a Futuro Plan de Ordenamiento Urbano y Desarrollo Territorial 2009 Plan de ordenamiento urbano y desarrollo territorial 2019 Boletín Oficial Áreas Intendencia D. Humano y Acción Comunitaria Cultura y Comunicación Producción, Capac. y Empleo Hacienda y Finanzas Convivencia y Seguridad Gestión Urbana y Obras Públicas Servicios Públicos Desarrollo Educativo Ambiente Oficina Virtual Contacto Protección Civil LICITACIÓN PÚBLICA PARA LA GESTIÓN Y EL COBRO EXTRAJUDICIAL DE LAS DEUDAS DE PATENTE 23 de julio de 2015 Facebook X Pinterest WhatsApp El Gobierno de la ciudad comunica que a través de Licitación Nº 10/2015 se implementará la gestión y cobro extrajudicial de las deudas generadas por el impuesto provincial de patente única sobre vehículos. ADQUISICIÓN DEL PLIEGO: En la Administración de la Municipalidad de El Trébol, de 7.15 a 12.15, hasta el día 04/08/2015, a las 9.45 horas. VALOR DEL PLIEGO: $ 2000 (pesos dos mil) RECEPCIÓN DE OFERTAS: Hasta el 04/08/2015, a las 9.45 hs. Informes: Secretaría de Coordinación y Logística – Mail: produccion@eltrebol.gov.ar. Teléfonos: (03401) 422181 – 422271. DÍA DE APERTURA: 04/08/2015, a las 10 hs, en Salón Municipal, sito en Bv. América 1091 – El Trébol. Adjudicado Volver Francisco Díaz de Azevedo Corsaliniweb © Municipalidad de El Trébol - Todos los derechos reservados",
         "fecha_publicacion": null,
         "fecha_apertura": "2015-08-04",
         "url": "https://eltrebol.gov.ar/wp-content/uploads/2022/04/POUyDT-2009.pdf",
@@ -376,10 +656,23 @@
         ]
       },
       {
+        "id": "9020efb47ca12193b95df0c9001ff4db1800dff81e37f83065c0c01c2da82943",
+        "organismo": "Municipalidad de Alvear",
+        "numero_procedimiento": "10/2021",
+        "objeto": "Licitación Pública Nº 10/2021 11/05/2021 Ver detalle",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2021-05-20",
+        "url": "https://alvear.gob.ar/index.php?pagina=licitaciones&anio=2021",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
         "id": "585360f40fa26bfe5a70b8f644eca1f1d72b1d697d548b7aebc73f16b122d839",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "2/2023",
-        "objeto": "CONCURSO DE PRECIOS Nº 002/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE CONTENEDORES PARA MEJORAR EL SERVICIO DE RECOLECCIÓN DE RSU DOMICILIARIOS” Presupuesto oficial:hasta $ 1.600.000 Fecha y Hora de apertura ofertas: 15/5/2023 a las 11 horas Lugar: Municipalidad de Roldán Sargento – Cabral N° 48 – Roldán. Consultas:Subsecretaría de Medio Ambiente E-mail: medioambiente@roldan.gov.ar Archivos adjuntos concurso002 File extension: pdf File size: 13 MB decretollamadoconcurso002 File extension: pdf File size: 3 MB Concurso de Precios N°002/23",
+        "objeto": "Concurso de Precios N°002/23 concurso002 File extension: pdf File size: 13 MB decretollamadoconcurso002 File extension: pdf File size: 3 MB",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-05-15",
         "url": "https://www.roldan.gov.ar/wp/document-category/concurso-de-precios-n002-23/",
@@ -392,7 +685,7 @@
         "id": "0643ee5de5310fd6be41a2b9ab0b18785c7bc55b45dc2fe359fb74e4a553c9c7",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "6/2023",
-        "objeto": "CONCURSO DE PRECIOS Nº 006/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE EQUIPO PARA SERVICIO DE MONITOREO” Presupuesto oficial: hasta $ 1.300.000 Fecha y Hora de apertura ofertas: 25/07/2023 a las 10 horas Lugar: Municipalidad de Roldán Sargento – Cabral N° 48 – Roldán. Consultas: Secretaría de Seguridad y Control seguridadycontrol@roldan.gov.ar Archivos adjuntos ConcursoPrecios006 File extension: pdf File size: 3 MB Concurso de Precios N°006/23",
+        "objeto": "Concurso de Precios N°006/23 ConcursoPrecios006 File extension: pdf File size: 3 MB",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-07-25",
         "url": "https://www.roldan.gov.ar/wp/document-category/concurso-de-precios-n006-23/",
@@ -402,36 +695,10 @@
         ]
       },
       {
-        "id": "ce5310df05cd9afcd5a9f1972489092d6deb51443b528b3d6288ccf74bc004d6",
-        "organismo": "Municipalidad de Roldán",
-        "numero_procedimiento": "7/2023",
-        "objeto": "CONCURSO DE PRECIOS N° 007/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE 5 MOTOGUADAÑAS PARA EL DESMALEZAMIENTO DE ESPACIO PÚBLICO” PRESUPUESTO OFICIAL: hasta $ 1.559.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Secretaría de Servicios Públicos GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 7/08/2023 10 horas. Archivos adjuntos CONCURSO DE PRECIOS N° 007/2023 File extension: pdf File size: 3 MB Concurso de Precios N°007/23",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2023-08-07",
-        "url": "https://www.roldan.gov.ar/wp/document-category/concurso-de-precios-n-007-23/",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto"
-        ]
-      },
-      {
-        "id": "b6b8d92805557d03cd173dbdc1e351823bcc550c9bd5b14d1d8433ba70377a81",
-        "organismo": "Municipalidad de Roldán",
-        "numero_procedimiento": "8/2023",
-        "objeto": "CONCURSO DE PRECIOS N° 008/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE 2 MOTOCICLETAS DESTINADAS A LA INSPECCIÓN DE OBRAS EN EL EJIDO URBANO” PRESUPUESTO OFICIAL: hasta $ 1.100.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Secretaría de Servicios Públicos GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 04/10/2023 11 horas. Archivos adjuntos CONCURSO DE PRECIOS N° 008/2023 File extension: pdf File size: 14 MB Concurso de Precios N°008/23",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2023-10-04",
-        "url": "https://www.roldan.gov.ar/wp/document-category/concurso-de-precios-n-00-2023/",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto"
-        ]
-      },
-      {
         "id": "6b201c852f52ec0f7c1017cdc6c50368550b10aa9a0c5e10ea043b67fb51fa2d",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "9/2023",
-        "objeto": "CONCURSO DE PRECIOS N°009/2023 Home / Formularios y Descargas / REPARTO DE TASA DE SERVICIOS PUBLICOS DE CONTRIBUYENTES CON DOMICILIO EN LA CIUDAD DE ROSARIO, VILLA GOBERNADOR GALVEZ Y PEREZ PRESUPUESTO OFICIAL: hasta $ 574.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Secretaría de Servicios Públicos GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 18/10/2023 10 horas. Archivos adjuntos Concurso de precios N°009/23 File extension: pdf File size: 3 MB Concurso de precios N°009/23",
+        "objeto": "Concurso de precios N°009/23 Concurso de precios N°009/23 File extension: pdf File size: 3 MB",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-10-18",
         "url": "https://www.roldan.gov.ar/wp/document-category/concurso-de-precios-n009-23/",
@@ -444,7 +711,7 @@
         "id": "bba6506ff4eef2fd661abe33b7cf290a81338244497cd3f09ed7c01c54997e67",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "11/2023",
-        "objeto": "CONCURSO DE PRECIOS N° 011/2023 Home / Formularios y Descargas / “CONTRATACIÓN DE PALA CARGADORA FRONTAL CON CHOFER PARA REALIZAR REPARACIONES EN LOS CAMINOS RURALES” PRESUPUESTO OFICIAL: Hasta $ 1.600.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: obraspublicas@roldan.gov.ar lyt@roldan.gov.ar GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 11/12/2023 a las 11 horas Archivos adjuntos ConcursoDePrecios011 File extension: pdf File size: 10 MB Concurso de Precios N°011/23",
+        "objeto": "Concurso de Precios N°011/23 ConcursoDePrecios011 File extension: pdf File size: 10 MB",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-12-11",
         "url": "https://www.roldan.gov.ar/wp/document-category/concurso-de-precios-n011-23/",
@@ -454,10 +721,88 @@
         ]
       },
       {
+        "id": "f7d05f8836573daf77ff35b3c572bd2ede2d266484163b2576aeed17db1f4844",
+        "organismo": "Municipalidad de Sastre y Ortiz",
+        "numero_procedimiento": "2/2026",
+        "objeto": "Inicio › Noticias › La Municipalidad de Sastre y Ortiz llamó a Licitación Pública para adquirir una niveladora de arrastre Institucional 📅 07 de August de 2026 ✍️ Prensa Municipalidad Sastre & Ortiz La Municipalidad de Sastre y Ortiz anunció el llamado a Licitación Pública N.º 02/2026 para la adquisición de una niveladora de arrastre, destinada a fortalecer y ampliar el equipamiento municipal. De acuerdo con la convocatoria, el objeto de la licitación es la compra de una (1) niveladora de arrastre , herramienta que será incorporada al parque de maquinaria del municipio para acompañar las tareas y servicios que se desarrollan en la ciudad. Los interesados en participar podrán retirar el Pliego de Bases en el Palacio Municipal, en días hábiles, de 7:15 a 12:00 horas . También podrán solicitarlo por correo electrónico a arealegal@sastre.gob.ar . El valor del pliego fue establecido en $85.000 (pesos ochenta y cinco mil) . La apertura de sobres se realizará el próximo 3 de septiembre de 2026, a las 10:00 horas , en el Palacio Municipal de Sastre y Ortiz. Desde el municipio indicaron que quienes requieran mayor información podrán acercarse a la sede municipal o comunicarse a través de los medios habilitados. La convocatoria forma parte de las acciones orientadas a fortalecer el equipamiento municipal y mejorar las herramientas disponibles para el desarrollo de obras y la prestación de servicios a la comunidad. ← Volver a Noticias 🌤️ Estado del Tiempo 📍 Sastre, Santa Fe Cargando clima... ⛅ --° -- Sensación --° Humedad --% Viento -- km/h Actualizado --:-- Noticias Recientes Avanza la pavimentación de avenida Belgrano: preparan la base de la segunda cuadra 22/12/2026 Realizan tareas de limpieza y mantenimiento de desagües en distintos sectores de Sastre 22/12/2026 La Intendente Mary Brunazzo participó del Pesebre Viviente organizado por la Parroquia San José 21/12/2026 El Municipio recuerda que está prohibido el uso de pirotecnia en Sastre 20/12/2026",
+        "fecha_publicacion": "2026-10-29",
+        "fecha_apertura": "2026-09-03",
+        "url": "https://sastreciudad.gob.ar/la-municipalidad-de-sastre-y-ortiz-llamo-a-licitacion-publica-para-adquirir-una-niveladora-de-arrastre/",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "44755f5a7d8ae0e1f9462eb32817dbd942227397d5d0974a808e675786bef573",
+        "organismo": "Municipalidad de Sastre y Ortiz",
+        "numero_procedimiento": "1/2026",
+        "objeto": "Inicio › Noticias › Licitación Pública N.º 01/2026: Concesión del Bar-Confitería de la Terminal de Ómnibus “Manuel Belgrano” Institucional 📅 06 de August de 2026 ✍️ Prensa Municipalidad Sastre & Ortiz La Municipalidad de Sastre y Ortiz informa a la comunidad y a los interesados que se encuentra abierta la Licitación Pública N.º 01/2026, destinada a la concesión en arrendamiento del servicio de Bar-Confitería de la Terminal de Ómnibus Municipal “Manuel Belgrano”. Objeto de la licitación Concesión del servicio de Bar-Confitería ubicado en la Terminal de Ómnibus Municipal. Pliego de Bases y Condiciones Los interesados podrán retirar el Pliego de Bases y Condiciones en el Palacio Municipal, de lunes a viernes, en el horario de 7:15 a 12:30 horas. Valor del pliego: $30.000 (pesos treinta mil). Apertura de sobres Fecha: 4 de septiembre de 2026 Hora: 10:00 horas Lugar: Palacio Municipal. Para obtener mayor información, los interesados deberán dirigirse a la Municipalidad dentro del horario de atención establecido. ← Volver a Noticias 🌤️ Estado del Tiempo 📍 Sastre, Santa Fe Cargando clima... ⛅ --° -- Sensación --° Humedad --% Viento -- km/h Actualizado --:-- Noticias Recientes Avanza la pavimentación de avenida Belgrano: preparan la base de la segunda cuadra 22/12/2026 Realizan tareas de limpieza y mantenimiento de desagües en distintos sectores de Sastre 22/12/2026 La Intendente Mary Brunazzo participó del Pesebre Viviente organizado por la Parroquia San José 21/12/2026 El Municipio recuerda que está prohibido el uso de pirotecnia en Sastre 20/12/2026",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2026-09-04",
+        "url": "https://sastreciudad.gob.ar/licitacion-publica-n-o-01-2026-concesion-del-bar-confiteria-de-la-terminal-de-omnibus-manuel-belgrano/",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "2fe934e173e29628074b0831947f657c14dec0e423b8e87d1f41bb7e6b5ba481",
+        "organismo": "Municipalidad de Sastre y Ortiz",
+        "numero_procedimiento": "3/2026",
+        "objeto": "Inicio › Noticias › La Municipalidad de Sastre y Ortiz llamó a Licitación Pública para adquirir un tractor Institucional 📅 07 de August de 2026 ✍️ Prensa Municipalidad Sastre & Ortiz La Municipalidad de Sastre y Ortiz anunció el llamado a Licitación Pública N.º 03/2026 para la adquisición de un tractor, con el objetivo de fortalecer el equipamiento y las tareas operativas que lleva adelante el municipio. El proceso contempla la compra de un (1) tractor , que será destinado a ampliar y mejorar el parque de maquinaria municipal y acompañar las distintas labores que se desarrollan en la ciudad. Los interesados podrán retirar el Pliego de Bases en el Palacio Municipal, en días hábiles, de 7:15 a 12:00 horas . Asimismo, podrán solicitarlo vía correo electrónico a arealegal@sastre.gob.ar . El valor del pliego fue fijado en $65.000 (pesos sesenta y cinco mil) . La apertura de sobres tendrá lugar el 8 de septiembre de 2026, a las 10:00 horas , en el Palacio Municipal de Sastre y Ortiz. Para obtener mayor información, los interesados podrán acercarse a la Municipalidad o comunicarse a través de los medios habilitados. La convocatoria se enmarca en el objetivo de continuar fortaleciendo el equipamiento municipal y mejorar las herramientas disponibles para las tareas operativas y la prestación de servicios a la comunidad. ← Volver a Noticias 🌤️ Estado del Tiempo 📍 Sastre, Santa Fe Cargando clima... ⛅ --° -- Sensación --° Humedad --% Viento -- km/h Actualizado --:-- Noticias Recientes Avanza la pavimentación de avenida Belgrano: preparan la base de la segunda cuadra 22/12/2026 Realizan tareas de limpieza y mantenimiento de desagües en distintos sectores de Sastre 22/12/2026 La Intendente Mary Brunazzo participó del Pesebre Viviente organizado por la Parroquia San José 21/12/2026 El Municipio recuerda que está prohibido el uso de pirotecnia en Sastre 20/12/2026",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2026-09-08",
+        "url": "https://sastreciudad.gob.ar/la-municipalidad-de-sastre-y-ortiz-llamo-a-licitacion-publica-para-adquirir-un-tractor/",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "15d15ccfbcc0db67984f2b6071c93b4d263336f6454a163754752820a19d2c89",
+        "organismo": "Municipalidad de Sastre y Ortiz",
+        "numero_procedimiento": "4/2026",
+        "objeto": "Inicio › Noticias › La Municipalidad de Sastre y Ortiz llamó a Licitación Pública para adquirir un nuevo tractor Institucional 📅 07 de August de 2026 ✍️ Prensa Municipalidad Sastre & Ortiz La Municipalidad de Sastre y Ortiz anunció el llamado a Licitación Pública N.º 04/2026 para la adquisición de un tractor, con el objetivo de continuar fortaleciendo el equipamiento municipal y mejorar la prestación de servicios a la comunidad. El objeto de la convocatoria es la compra de un (1) tractor, que será incorporado al parque de maquinaria municipal para acompañar las distintas tareas operativas que se desarrollan en la localidad. Los interesados podrán retirar el Pliego de Bases en el Palacio Municipal, en días hábiles, de 7:15 a 12:00 horas. También podrán solicitarlo vía correo electrónico a arealegal@sastre.gob.ar . El valor del pliego fue establecido en $90.000 (pesos noventa mil). La apertura de sobres se realizará el 8 de septiembre de 2026, a las 11:30 horas, en el Palacio Municipal de Sastre y Ortiz. Para mayor información, los interesados podrán acercarse a la Municipalidad o comunicarse a través de los medios habilitados. Con esta nueva convocatoria, el municipio continúa avanzando en el fortalecimiento de su equipamiento, con el propósito de contar con mejores herramientas para el desarrollo de las tareas y la prestación de servicios en la comunidad. ← Volver a Noticias 🌤️ Estado del Tiempo 📍 Sastre, Santa Fe Cargando clima... ⛅ --° -- Sensación --° Humedad --% Viento -- km/h Actualizado --:-- Noticias Recientes Avanza la pavimentación de avenida Belgrano: preparan la base de la segunda cuadra 22/12/2026 Realizan tareas de limpieza y mantenimiento de desagües en distintos sectores de Sastre 22/12/2026 La Intendente Mary Brunazzo participó del Pesebre Viviente organizado por la Parroquia San José 21/12/2026 El Municipio recuerda que está prohibido el uso de pirotecnia en Sastre 20/12/2026",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2026-09-08",
+        "url": "https://sastreciudad.gob.ar/la-municipalidad-de-sastre-y-ortiz-llamo-a-licitacion-publica-para-adquirir-un-nuevo-tractor/",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "f614da3a2920decdf00ec187bd798eb85079e2691a21de85f90f56aaa9d6ca2a",
+        "organismo": "Municipalidad de Sastre y Ortiz",
+        "numero_procedimiento": "5/2026",
+        "objeto": "Inicio › Noticias › Licitación Pública N.º 05/2026: el Municipio convoca a la presentación de ofertas Institucional 📅 28 de September de 2026 ✍️ Prensa Municipalidad Sastre & Ortiz La Municipalidad de Sastre y Ortiz informa el llamado a Licitación Pública N.º 05/2026 para la adquisición de hormigón elaborado destinado a obras y trabajos que se llevarán adelante en la ciudad. El objeto de la licitación contempla la compra de 826 m³ de hormigón elaborado tipo H-25, con piedra granítica 1:3 y un asentamiento de 6 cm, admitiéndose una variación de más o menos el 20%. Los interesados podrán retirar el Pliego de Bases y Condiciones en el Palacio Municipal, de lunes a viernes, en el horario de 7:15 a 12:30 hs., durante los días hábiles. El valor del pliego es de $200.000. La apertura de sobres se realizará el domingo 18 de octubre de 2026, a las 10:00 hs., en el Palacio Municipal. La Municipalidad de Sastre y Ortiz continúa impulsando los procesos administrativos necesarios para la ejecución de obras y el mejoramiento de la infraestructura de la ciudad. ← Volver a Noticias 🌤️ Estado del Tiempo 📍 Sastre, Santa Fe Cargando clima... ⛅ --° -- Sensación --° Humedad --% Viento -- km/h Actualizado --:-- Noticias Recientes Avanza la pavimentación de avenida Belgrano: preparan la base de la segunda cuadra 22/12/2026 Realizan tareas de limpieza y mantenimiento de desagües en distintos sectores de Sastre 22/12/2026 La Intendente Mary Brunazzo participó del Pesebre Viviente organizado por la Parroquia San José 21/12/2026 El Municipio recuerda que está prohibido el uso de pirotecnia en Sastre 20/12/2026",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2026-10-18",
+        "url": "https://sastreciudad.gob.ar/licitacion-publica-n-o-05-2026-el-municipio-convoca-a-la-presentacion-de-ofertas/",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "dc264dce169fce4ffcf816207e8d1537bd4af30b5338990c26c10f0a8298c557",
+        "organismo": "Municipalidad de Sastre y Ortiz",
+        "numero_procedimiento": "6/2026",
+        "objeto": "Inicio › Noticias › Licitación Pública N.º 06/2026: el Municipio convoca a la presentación de ofertas Institucional 📅 28 de September de 2026 ✍️ Prensa Municipalidad Sastre & Ortiz La Municipalidad de Sastre y Ortiz informa el llamado a Licitación Pública N.º 06/2026 para la adquisición de un hidroelevador nuevo, destinado a fortalecer el equipamiento y las herramientas de trabajo del Municipio. El objeto de la licitación contempla la compra de un (1) hidroelevador nuevo, montado sobre tráiler, con un alcance no menor a 12 metros de altura. Los interesados podrán retirar el Pliego de Bases y Condiciones en el Palacio Municipal, de lunes a viernes, de 7:15 a 12:00 hs., durante los días hábiles. También podrán solicitarlo vía correo electrónico a arealegal@sastre.gob.ar. El valor del pliego es de $70.000. La apertura de sobres se realizará el miércoles 21 de octubre de 2026, a las 10:00 hs., en el Palacio Municipal. ← Volver a Noticias 🌤️ Estado del Tiempo 📍 Sastre, Santa Fe Cargando clima... ⛅ --° -- Sensación --° Humedad --% Viento -- km/h Actualizado --:-- Noticias Recientes Avanza la pavimentación de avenida Belgrano: preparan la base de la segunda cuadra 22/12/2026 Realizan tareas de limpieza y mantenimiento de desagües en distintos sectores de Sastre 22/12/2026 La Intendente Mary Brunazzo participó del Pesebre Viviente organizado por la Parroquia San José 21/12/2026 El Municipio recuerda que está prohibido el uso de pirotecnia en Sastre 20/12/2026",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2026-10-21",
+        "url": "https://sastreciudad.gob.ar/licitacion-publica-n-o-06-2026-el-municipio-convoca-a-la-presentacion-de-ofertas/",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
         "id": "9d6cbaee8ed98c38821f1fb25416500e4f1aa379217b180fe593073da8fa65d3",
         "organismo": "Concejo Municipal de Rosario",
         "numero_procedimiento": "6/2026",
-        "objeto": "Lic. Priv. 06/2026 Adquisición de artículos e insumos informáticos Tipo: Licitación Privada Apertura: 03/11/2026 08:00:00 Adjudicada Ver detalle",
+        "objeto": "Lic. Priv. 06/2026 Adquisición de artículos e insumos informáticos Tipo: Licitación Privada Apertura: 03/11/2026 06:00:00 Adjudicada Ver detalle",
         "fecha_publicacion": null,
         "fecha_apertura": "2026-11-03",
         "url": "https://compras.concejorosario.gov.ar/compras/3209",
@@ -471,7 +816,7 @@
         "id": "e7414e21b95f006aa752afd7d9d3a001fce1651bca564814f8f653a8f20feff3",
         "organismo": "Concejo Municipal de Rosario",
         "numero_procedimiento": "16/2026",
-        "objeto": "Compra ágil 16/2026 Contratación del servicio de \"Verificación anual de disyuntores, medición de puesta a tierra y continuidad de las masas\" en los edificios del Concejo Municipal de Rosario. Tipo: Compra Ágil Apertura: 25/11/2026 08:00:00 Adjudicada Ver detalle",
+        "objeto": "Compra ágil 16/2026 Contratación del servicio de \"Verificación anual de disyuntores, medición de puesta a tierra y continuidad de las masas\" en los edificios del Concejo Municipal de Rosario. Tipo: Compra Ágil Apertura: 25/11/2026 06:00:00 Adjudicada Ver detalle",
         "fecha_publicacion": null,
         "fecha_apertura": "2026-11-25",
         "url": "https://compras.concejorosario.gov.ar/compras/3281",
@@ -485,7 +830,7 @@
         "id": "eab397143963fa5d8227f92fd35a4980b5a94f6fc017e4c6709f6e1f46008525",
         "organismo": "Ente Administrador Puerto Rosario (ENAPRO)",
         "numero_procedimiento": "3/2026",
-        "objeto": "Cierre de presentación de ofertas: 04 de diciembre de 2026 a las 10:00hs Apertura de ofertas: 04 de diciembre de 2026 a las 11 hs. en la Sala de Directorio de ENAPRO, Av. Belgrano 341 de Rosario. Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Circular sin consulta nro 3 - Licitación 03-2026 • 159 kB • 120 click 2 diciembre, 2026 Circular sin consulta nro 2 - Licitación 03-2026 • 117 kB • 122 click 25 noviembre, 2026 LP N3-2026. circular aclaratoria nº1 • 468 kB • 149 click 12 noviembre, 2026 PBCGyP Bar Terminal Fluvial Puerto Rosario • 587 kB • 384 click 9 octubre, 2026 PET Bar Terminal Fluvial Puerto Rosario • 367 kB • 301 click 9 octubre, 2026 PET - Anexo I – Plano de uso de superficies general • 962 kB • 165 click 9 octubre, 2026 PET - Anexo II – Plano de uso de superficies particular • 789 kB • 166 click 9 octubre, 2026 PET - Anexo III - Anteproyecto de referencia • 4 MB • 174 click 9 octubre, 2026 PET - Anexo IV - Instalaciones existentes • 5 MB • 169 click 9 octubre, 2026",
+        "objeto": "Cierre de presentación de ofertas: 04 de diciembre de 2026 a las 10:00hs Apertura de ofertas: 04 de diciembre de 2026 a las 11 hs. en la Sala de Directorio de ENAPRO, Av. Belgrano 341 de Rosario. Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Circular sin consulta nro 3 - Licitación 03-2026 • 159 kB • 127 click 2 diciembre, 2026 Circular sin consulta nro 2 - Licitación 03-2026 • 117 kB • 127 click 25 noviembre, 2026 LP N3-2026. circular aclaratoria nº1 • 468 kB • 154 click 12 noviembre, 2026 PBCGyP Bar Terminal Fluvial Puerto Rosario • 587 kB • 391 click 9 octubre, 2026 PET Bar Terminal Fluvial Puerto Rosario • 367 kB • 308 click 9 octubre, 2026 PET - Anexo I – Plano de uso de superficies general • 962 kB • 169 click 9 octubre, 2026 PET - Anexo II – Plano de uso de superficies particular • 789 kB • 170 click 9 octubre, 2026 PET - Anexo III - Anteproyecto de referencia • 4 MB • 178 click 9 octubre, 2026 PET - Anexo IV - Instalaciones existentes • 5 MB • 173 click 9 octubre, 2026",
         "fecha_publicacion": null,
         "fecha_apertura": "2026-12-04",
         "url": "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3162",
@@ -495,90 +840,65 @@
         ]
       },
       {
+        "id": "88c558f0d709c9d9d0a0fa7cece25b8ad815ba08defc58686d34aa6c3b392463",
+        "organismo": "Municipalidad de Sastre y Ortiz",
+        "numero_procedimiento": "7/2026",
+        "objeto": "Inicio › Noticias › La Municipalidad realizó la apertura de sobres de la Licitación Pública Nº 07/2026 Interes General 📅 09 de December de 2026 ✍️ Prensa Municipalidad Sastre & Ortiz La Municipalidad de Sastre y Ortiz llevó adelante el acto de apertura de sobres correspondiente a la Licitación Pública Nº 07/2026, cuyo objeto es el arrendamiento del local comercial ubicado en la Terminal de Ómnibus de la ciudad. El procedimiento contó con la presencia de la única oferente y de integrantes del Departamento Ejecutivo Municipal competentes, quienes participaron del acto administrativo. La propuesta presentada será ahora analizada y evaluada de acuerdo con las condiciones y los requisitos establecidos en el pliego licitatorio, a fin de determinar los pasos a seguir en el proceso. Desde el Gobierno Municipal destacaron la importancia de llevar adelante estos procedimientos bajo criterios de transparencia, responsabilidad y cumplimiento de las normativas vigentes, garantizando la correcta administración de los bienes municipales. ← Volver a Noticias 🌤️ Estado del Tiempo 📍 Sastre, Santa Fe Cargando clima... ⛅ --° -- Sensación --° Humedad --% Viento -- km/h Actualizado --:-- Noticias Recientes Avanza la pavimentación de avenida Belgrano: preparan la base de la segunda cuadra 22/12/2026 Realizan tareas de limpieza y mantenimiento de desagües en distintos sectores de Sastre 22/12/2026 La Intendente Mary Brunazzo participó del Pesebre Viviente organizado por la Parroquia San José 21/12/2026 El Municipio recuerda que está prohibido el uso de pirotecnia en Sastre 20/12/2026",
+        "fecha_publicacion": "2026-12-09",
+        "fecha_apertura": "2026-12-08",
+        "url": "https://sastreciudad.gob.ar/la-municipalidad-realizo-la-apertura-de-sobres-de-la-licitacion-publica-no-07-2026/",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto",
+          "fecha_apertura"
+        ]
+      },
+      {
         "id": "fd8ca304e8f73c5d2429bb69045d93d16e2e509f42bc830d9f8e18b67b972c1c",
         "organismo": "Concejo Municipal de Rosario",
         "numero_procedimiento": "21/2026",
-        "objeto": "Compra ágil 21/2026 Provisión de sillas rodantes y sillas de oficinas para el Concejo Municipal de Rosario y Anexo Alfredo Palacios Tipo: Compra Ágil Apertura: 21/12/2026 08:00:00 Para Apertura Ver detalle",
+        "objeto": "Compra ágil 21/2026 Provisión de sillas rodantes y sillas de oficinas para el Concejo Municipal de Rosario y Anexo Alfredo Palacios Tipo: Compra Ágil Apertura: 21/12/2026 06:00:00 En evaluación Ver detalle",
         "fecha_publicacion": null,
         "fecha_apertura": "2026-12-21",
         "url": "https://compras.concejorosario.gov.ar/compras/3347",
         "clasificacion_novedad": "MODIFICADO",
         "campos_modificados": [
           "objeto",
-          "hora_apertura"
+          "hora_apertura",
+          "situacion_publicada"
         ]
       },
       {
-        "id": "dfa4e6d88a92c572545b6921491e9b699ea8202474237abf5ac0881703705528",
-        "organismo": "Concejo Municipal de Rosario",
-        "numero_procedimiento": "19/2026",
-        "objeto": "Compras y Contrataciones Compra Ágil 19/2026 Provisión de artículos de higiene Para Apertura Número Compra Ágil 19/2026 Tipo de compra Compra Ágil Valor oficial $ 3.816.820,00 Fecha y hora de Apertura 22/12/2026 08:00:00 Fecha de publicación 17/12/2026 Última actualización 17/12/2026 07:01:11 Documentación Pliego Compra Ágil 19/2026 Pliego",
-        "fecha_publicacion": "2026-12-17",
-        "fecha_apertura": "2026-12-22",
-        "url": "https://compras.concejorosario.gov.ar/compras/3327/descargar/9",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto",
-          "hora_apertura"
-        ]
-      },
-      {
-        "id": "0395ffa7b69aa921dbf95096594a682dae963de413a98dc7352f8ec931d45b10",
-        "organismo": "Municipalidad de Gualeguaychú",
-        "numero_procedimiento": "28/2026",
-        "objeto": "LICITACIÓN PÚBLICA Nº 28/2026 SECRETARÍA DE DESARROLLO HUMANO CONTRATACIÓN DEL SERVICIO de QUINIENTOS SESENTA Y UN (561) TRASLADOS EN TRANSPORTE -ida y vuelta- para las diferentes actividades organizadas por la Municipalidad de San José de Gualeguaychú... pdf",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-28",
-        "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-28-2026",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "documentos"
-        ]
-      },
-      {
-        "id": "23ae975fa24e620b911ddda15c9febd2c5c1692bd88bfe0effa5b016f9decd0e",
-        "organismo": "Municipalidad de Gualeguaychú",
-        "numero_procedimiento": "29/2026",
-        "objeto": "LICITACIÓN PÚBLICA Nº 29/2026 SECRETARÍA DE DESARROLLO TERRITORIAL E INFRAESTRUCTURA ADQUISICIÓN de DOS (2) QUEMADORES, destinados a la prestación de servicio en las tareas de pavimentación que lleva adelante la Secretaría de Desarrollo Territorial e Infraestructura de la Municipalidad... pdf",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-28",
-        "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-29-2026",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "documentos"
-        ]
-      },
-      {
-        "id": "fe0138b0f2f7cd0425e623d5cc3778225248e452c60cc3e942d373fcf56e2411",
-        "organismo": "Municipalidad de Armstrong",
-        "numero_procedimiento": "1/2025",
-        "objeto": "Categoría: 2025 Visitas: 139 Licitación 01/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2001-2025.pdf\">Descargar PDF</a>",
-        "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-01-2025",
+        "id": "1c24a083da026f518b668d8e59dbdda76692de64c70c8b7700702c5b181d691d",
+        "organismo": "Municipalidad de Sastre y Ortiz",
+        "numero_procedimiento": "8/2026",
+        "objeto": "Inicio › Noticias › La Municipalidad de Sastre y Ortiz llamó a Licitación Pública Nº 08/2026 para la contratación de seguros Interes General 📅 09 de December de 2026 ✍️ Prensa Municipalidad Sastre & Ortiz La Municipalidad de Sastre y Ortiz informó el llamado a Licitación Pública Nº 08/2026, destinado a la contratación de pólizas de seguro contra terceros para máquinas viales, agrícolas y móviles municipales. Según se informó, los interesados podrán retirar el pliego de bases y condiciones en el Palacio Municipal, de lunes a viernes, en días hábiles, en el horario de 7:15 a 12:30. El valor del pliego fue establecido en 250.000 pesos (doscientos cincuenta mil pesos). La apertura de sobres se realizará el 23 de diciembre de 2026, a las 10:00 horas , en las instalaciones del Palacio Municipal. Desde el Municipio invitaron a los interesados a participar de este procedimiento licitatorio, que tiene como objetivo garantizar la cobertura de seguros para el parque de maquinarias y los vehículos pertenecientes al Estado local. ← Volver a Noticias 🌤️ Estado del Tiempo 📍 Sastre, Santa Fe Cargando clima... ⛅ --° -- Sensación --° Humedad --% Viento -- km/h Actualizado --:-- Noticias Recientes Avanza la pavimentación de avenida Belgrano: preparan la base de la segunda cuadra 22/12/2026 Realizan tareas de limpieza y mantenimiento de desagües en distintos sectores de Sastre 22/12/2026 La Intendente Mary Brunazzo participó del Pesebre Viviente organizado por la Parroquia San José 21/12/2026 El Municipio recuerda que está prohibido el uso de pirotecnia en Sastre 20/12/2026",
+        "fecha_publicacion": "2026-12-09",
+        "fecha_apertura": "2026-12-23",
+        "url": "https://sastreciudad.gob.ar/la-municipalidad-de-sastre-y-ortiz-llamo-a-licitacion-publica-no-08-2026-para-la-contratacion-de-seguros/",
         "clasificacion_novedad": "MODIFICADO",
         "campos_modificados": [
           "objeto"
         ]
       },
       {
-        "id": "fd50621fe4a0505b484ea95f665d0c8c3ab057d88d58bd0c220ec4f1eb2a77df",
-        "organismo": "Municipalidad de Armstrong",
-        "numero_procedimiento": "2/2025",
-        "objeto": "Categoría: 2025 Visitas: 154 Licitación 02/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2002-2025.pdf\">Descargar PDF</a>",
+        "id": "c5e321a2476d37bbbf91c92f4ff632b39bbf0b36cc8cd50c770711f877be826c",
+        "organismo": "Municipalidad de Rosario",
+        "numero_procedimiento": "101461/2026",
+        "objeto": null,
         "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-02-2025",
+        "fecha_apertura": "2026-12-29",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39203",
         "clasificacion_novedad": "MODIFICADO",
         "campos_modificados": [
-          "objeto"
+          "fecha_apertura"
         ]
       },
       {
         "id": "9652bec25a013f8a4c36a6615762b66b167bc7a8e711b54dbf1f920bb8c2551c",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "1/2026",
-        "objeto": "Categoría: 2026 Visitas: 218 Licitación 01/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2001-2026.pdf\">Descargar PDF</a> 1 2 Página 2 de 2",
+        "objeto": "Categoría: 2026 Visitas: 222 Licitación 01/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2001-2026.pdf\">Descargar PDF</a> 1 2 Página 2 de 2",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2026/licitacion-01-2026",
@@ -588,23 +908,10 @@
         ]
       },
       {
-        "id": "437fcbb07ccee50a902fb75dd86f595cf44a54a0d0bbc7abc0dc63047bccdd05",
-        "organismo": "Municipalidad de Crespo",
-        "numero_procedimiento": "102/2026",
-        "objeto": "Decreto 2026-12-11 10/12/2026 1263 2026 Decreto-1263-2026-llamado-concurso-102-2026-vehiculo-utilitario.pdf Llamado a Concurso de Precios Nº 102/2026 adquisición de un vehículo utilitario furgón o furgón con asientos, para área de obras públicas",
-        "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1263-2026-llamado-concurso-102-2026-vehiculo-utilitario.pdf",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "documentos"
-        ]
-      },
-      {
         "id": "2061bf5c684b468b31ba685c8c3d63897d015cacbb3ff641ccc101ffe368ceb4",
         "organismo": "Municipalidad de Seguí",
         "numero_procedimiento": "1/2021",
-        "objeto": "Home Licitaciones Apertura de sobres de la Licitación Pública Nº 01/2021 Licitaciones Noticias Apertura de sobres de la Licitación Pública Nº 01/2021 by arcast 11 febrero, 2021 0 307 0 En la mañana de hoy, el Presidente Municipal Dr. Gerardo Heberlein junto a su equipo de Gestión y titulares de empresas llevaron a cabo la apertura de sobres de la Licitación Pública Nº 01/2021 aprobada por Decreto Nº 001/2021 DEM en el Salón Auditorio Municipal.El objetivo de este proceso es adquirir los materiales para la ejecución de la obra denominada “Pavimentación con Hormigón Armado, Cordones Cuneta y Alumbrado Público en el Parque Industrial Seguí”. Gerardo Heberlein Municipalidad de Segui segui entre rios 0 previous post No Habrá recolección de Residuos next post Torneo de Golf Croquet y de Tejo",
+        "objeto": "Home Licitaciones Apertura de sobres de la Licitación Pública Nº 01/2021 Licitaciones Noticias Apertura de sobres de la Licitación Pública Nº 01/2021 by arcast 11 febrero, 2021 0 309 0 En la mañana de hoy, el Presidente Municipal Dr. Gerardo Heberlein junto a su equipo de Gestión y titulares de empresas llevaron a cabo la apertura de sobres de la Licitación Pública Nº 01/2021 aprobada por Decreto Nº 001/2021 DEM en el Salón Auditorio Municipal.El objetivo de este proceso es adquirir los materiales para la ejecución de la obra denominada “Pavimentación con Hormigón Armado, Cordones Cuneta y Alumbrado Público en el Parque Industrial Seguí”. Gerardo Heberlein Municipalidad de Segui segui entre rios 0 previous post No Habrá recolección de Residuos next post Torneo de Golf Croquet y de Tejo",
         "fecha_publicacion": "2021-02-11",
         "fecha_apertura": null,
         "url": "https://www.segui.gob.ar/sitio/?p=3668",
@@ -617,7 +924,7 @@
         "id": "a9ce14af685ba55e79c994bf6797bb9d977ef4db3ea6969a5a4926f0a6544088",
         "organismo": "Gobierno de Timbúes",
         "numero_procedimiento": "19/2026",
-        "objeto": "I LICITACIÓN PÚBLICA Nº 19/2026 JUEGOS... 16 de nov de 2026 154",
+        "objeto": "I LICITACIÓN PÚBLICA Nº 19/2026 JUEGOS... 16 de nov de 2026 161",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://www.timbues.gob.ar/index.php?pagina=detalle&idp=1482",
@@ -627,23 +934,10 @@
         ]
       },
       {
-        "id": "002f8009ce62b739f79df9fb8f03aa0c8f8f7e2d203670ecb49837b823962be4",
-        "organismo": "Municipalidad de Funes",
-        "numero_procedimiento": "14/2026",
-        "objeto": "“ADQUISICION DE 4.500 LUMINARIAS TIPO TORTA LED”",
-        "fecha_publicacion": "2026-11-18",
-        "fecha_apertura": null,
-        "url": "https://funes.gob.ar/ajax/data-licitaciones-web.ajax.php",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "documentos"
-        ]
-      },
-      {
         "id": "251cb4878ef2a5726b13f2be1fc6e492cb7b577af913909e50cc5291895ee7d6",
         "organismo": "Municipalidad de Seguí",
         "numero_procedimiento": "1/2024",
-        "objeto": "Licitaciones Noticias Apertura de sobres – Solicitud de cotización N° 01/2024 by arcast 9 marzo, 2024 9 marzo, 2024 0 313 0 Objeto de la cotización: Adquisición de materiales con destino a la obra y mejora de la traza vial en el Barrio «Nuestra Señora de la Merced» de la localidad de Seguí. 0",
+        "objeto": "Licitaciones Noticias Apertura de sobres – Solicitud de cotización N° 01/2024 by arcast 9 marzo, 2024 9 marzo, 2024 0 316 0 Objeto de la cotización: Adquisición de materiales con destino a la obra y mejora de la traza vial en el Barrio «Nuestra Señora de la Merced» de la localidad de Seguí. 0",
         "fecha_publicacion": "2024-03-09",
         "fecha_apertura": null,
         "url": "https://www.segui.gob.ar/sitio/?p=7537",
@@ -656,7 +950,7 @@
         "id": "39aff9c4a272aaf527dded724f257a5844a3ccb0d652e64487f103dd7a99b79d",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "7/2026",
-        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 149 Licitación 07/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2007-2026.pdf\">Descargar PDF</a>",
+        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 154 Licitación 07/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2007-2026.pdf\">Descargar PDF</a>",
         "fecha_publicacion": "2026-09-18",
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2026/licitacion-07-2026",
@@ -669,7 +963,7 @@
         "id": "7387eff03513bd9fa3afe8cafcc8755c5cfdce9f6b34847aba191b25ad6c8394",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "8/2025",
-        "objeto": "Categoría: 2025 Visitas: 189 Licitación 08/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2008-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 193 Licitación 08/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2008-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-08-2025",
@@ -682,7 +976,7 @@
         "id": "d5051ec19f2759ccc49da0e0791fbe9cf4632a150c0906faa9a5f509953d2d17",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "8/2026",
-        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 165 Licitación 08/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2008-2026.pdf\">Descargar PDF</a>",
+        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 171 Licitación 08/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2008-2026.pdf\">Descargar PDF</a>",
         "fecha_publicacion": "2026-09-18",
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2026/licitacion-08-2026",
@@ -695,7 +989,7 @@
         "id": "23f6dbc388e198f56fb0b34ca214a74647e7cb9ca867853434f3dfc49bf6d35d",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "9/2025",
-        "objeto": "Categoría: 2025 Visitas: 193 Licitación 09/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2009-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 198 Licitación 09/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2009-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-09-2025",
@@ -708,7 +1002,7 @@
         "id": "81097874d56937bc864c41d112b4b20f23744c678504d49634c55eb4681bfb05",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "9/2026",
-        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 207 Licitación 09/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2009-2026.pdf\">Descargar PDF</a>",
+        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 212 Licitación 09/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2009-2026.pdf\">Descargar PDF</a>",
         "fecha_publicacion": "2026-09-18",
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2026/licitacion-09-2026",
@@ -721,7 +1015,7 @@
         "id": "cb8c41c08c9e95fe7f9769c6887b1fbda110280b6e247a6f8506f616d96a05eb",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "10/2025",
-        "objeto": "Categoría: 2025 Visitas: 197 Licitación 10/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2010-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 202 Licitación 10/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2010-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-10-2025",
@@ -734,7 +1028,7 @@
         "id": "dce25b6f40beea4a6744b1eb443316f97d503ee9555326aabd44c4f259dc6094",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "11/2025",
-        "objeto": "Categoría: 2025 Visitas: 191 Licitación 11/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2011-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 195 Licitación 11/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2011-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-11-2025",
@@ -747,7 +1041,7 @@
         "id": "dbcfba2063658ee1c370eee9efa36dd11a9ee6c79ce85b30fe439a92c2361745",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "12/2025",
-        "objeto": "Categoría: 2025 Visitas: 216 Licitación 12/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2012-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 220 Licitación 12/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2012-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-12-2025",
@@ -760,7 +1054,7 @@
         "id": "3d22048c5737561acf91741e71c9427a8456e9dd5c8e2dfdfc1c39d854e48f5b",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "13/2023",
-        "objeto": "Categoría: 2023 Visitas: 194 Licitación 13/2023 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2023/Licitacion%2013-2023.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2023 Visitas: 199 Licitación 13/2023 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2023/Licitacion%2013-2023.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2023/licitacion-13-2023",
@@ -770,65 +1064,13 @@
         ]
       },
       {
-        "id": "4dd5c8af943b52125e8a9939de3583370f54684c463918c64c3f6b1f9510dfa2",
-        "organismo": "Municipalidad de Armstrong",
-        "numero_procedimiento": "15/2024",
-        "objeto": "Categoría: 2024 Visitas: 199 Licitación 15/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2015-2024.pdf\">Descargar PDF</a>",
+        "id": "c9153c5c3b238fafae4f03268d82c1b48a25df9dfbef7fcf53c6585ccb3c36d1",
+        "organismo": "Municipalidad de Alvear",
+        "numero_procedimiento": "5/2025",
+        "objeto": "Licitación pública n°05/2025 19/09/2025 Ver detalle",
         "fecha_publicacion": null,
         "fecha_apertura": null,
-        "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-15-2024",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto"
-        ]
-      },
-      {
-        "id": "70cc8f504c1117c4ad84b152794f61f13837f72d2f60f5f82c64b1a5d7970978",
-        "organismo": "Municipalidad de Armstrong",
-        "numero_procedimiento": "16/2024",
-        "objeto": "Categoría: 2024 Visitas: 179 Licitación 16/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2016-2024.pdf\">Descargar PDF</a>",
-        "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-16-2024",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto"
-        ]
-      },
-      {
-        "id": "f4bea3988861ef33db56983d68770c7361ab1b82b8b48ca6d09ed99a5744b158",
-        "organismo": "Municipalidad de Armstrong",
-        "numero_procedimiento": "17/2024",
-        "objeto": "Categoría: 2024 Visitas: 194 Licitación 17/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2017-2024.pdf\">Descargar PDF</a>",
-        "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-17-2024",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto"
-        ]
-      },
-      {
-        "id": "029b5818f67a34ada9b2ee7252c2a3c59618e08a850169652a0899cccc1978c7",
-        "organismo": "Municipalidad de Armstrong",
-        "numero_procedimiento": "18/2024",
-        "objeto": "Categoría: 2024 Visitas: 182 Licitación 18/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2018-2024.pdf\">Descargar PDF</a>",
-        "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-18-2024",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto"
-        ]
-      },
-      {
-        "id": "5d2a9feba100a0057e1ebbb0a5fa3c4464594e0a055b98140962da60ba6b1de7",
-        "organismo": "Municipalidad de Armstrong",
-        "numero_procedimiento": "19/2024",
-        "objeto": "Categoría: 2024 Visitas: 164 Licitación 19/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2019-2024.pdf\">Descargar PDF</a>",
-        "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-19-2024",
+        "url": "https://alvear.gob.ar/index.php?anio=2025&pagina=licitaciones",
         "clasificacion_novedad": "MODIFICADO",
         "campos_modificados": [
           "objeto"
@@ -837,81 +1079,89 @@
     ],
     "datos_completados": [
       {
-        "id": "e8ac0d04c99e53bfb3e93c1c7bc30f66c15746aeb2813f6d7f0c2ccb8c5ee7f6",
+        "id": "a03164ea2f646e94d97949a6d3af615ae5edf0a86dbea0ada88f11aa06efe678",
         "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "11361/2026",
+        "numero_procedimiento": "13/2026",
         "objeto": null,
         "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-21",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39205",
+        "fecha_apertura": "2026-12-22",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39207",
         "clasificacion_novedad": "DATOS_COMPLETADOS",
         "campos_modificados": [
           "situacion_publicada"
         ]
       },
       {
-        "id": "3afe7ebf661331a0d2431d104d010f9f2d944b134c52ce057abe52f633cbabaf",
+        "id": "50ab1e77f832ce12436b97f58c3ab80bda65414e51266bb7bd92820950a1eceb",
         "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "11604/2026",
+        "numero_procedimiento": "3241/2026",
         "objeto": null,
         "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-21",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39194",
+        "fecha_apertura": "2026-12-22",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39204",
         "clasificacion_novedad": "DATOS_COMPLETADOS",
         "campos_modificados": [
           "situacion_publicada"
         ]
       },
       {
-        "id": "d3abcd6a6a7af5526287277d5cce4fcb855b0f037b17c0e3d1669b9657be7f3e",
+        "id": "c8d12d18c4f4f9c6e445ff2c9122c25c1904d3ca5a5ed5c0cb5be8302f9feef5",
         "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "80260/2026",
+        "numero_procedimiento": "32426/2026",
         "objeto": null,
         "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-21",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39028",
+        "fecha_apertura": "2026-12-22",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39013",
         "clasificacion_novedad": "DATOS_COMPLETADOS",
         "campos_modificados": [
           "situacion_publicada"
         ]
       },
       {
-        "id": "110d256b95eb3bd42f55215df6a0fd987f8533de2fc72bd3053c584bdd92b758",
+        "id": "667a408d02754b069ba571a1ef13eba0fadd1ed90048ed91b79f6170358ad439",
         "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "11614/2026",
+        "numero_procedimiento": "25415/2026",
         "objeto": null,
         "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-21",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39212",
+        "fecha_apertura": "2026-12-22",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39202",
         "clasificacion_novedad": "DATOS_COMPLETADOS",
         "campos_modificados": [
           "situacion_publicada"
         ]
       },
       {
-        "id": "b8ad4ca473e976df8518346bfe56fe936bbd763831e32f6935e7b01b387d469f",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "1/2026",
-        "objeto": null,
+        "id": "663b21a7f3b060ea7bece93d7da1a1cab124272a5c51794616a6163581b7f564",
+        "organismo": "Municipalidad de Gualeguaychú",
+        "numero_procedimiento": "30/2026",
+        "objeto": "LICITACIÓN PÚBLICA Nº 30/2026 DIRECCIÓN DE OBRAS SANITARIAS ADQUISICIÓN de COAGULANTES PARA SU USO EN POTABILIZACIÓN DE AGUA, para la ciudad de San José de Gualeguaychú, debiendo ajustarse a los Pliegos de Condiciones Particulares. pdf",
         "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-21",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39071",
+        "fecha_apertura": "2027-01-06",
+        "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-30-2026",
         "clasificacion_novedad": "DATOS_COMPLETADOS",
         "campos_modificados": [
-          "situacion_publicada"
+          "fecha_apertura",
+          "hora_apertura",
+          "fecha_limite_presentacion",
+          "hora_limite_presentacion",
+          "documentos"
         ]
       },
       {
-        "id": "6a9ff175d23ce81e7a92ea06b2002e36ab26b5d2903e927f8cc8752e31fd41fe",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "2/2026",
-        "objeto": null,
+        "id": "31308b1adbac12cc957364dd66ef2ed4088387accc5d4e959c6a43d55c198bae",
+        "organismo": "Municipalidad de Gualeguaychú",
+        "numero_procedimiento": "31/2026",
+        "objeto": "LICITACIÓN PÚBLICA Nº 31/2026 DIRECCIÓN DE OBRAS SANITARIAS ADQUISICIÓN de TREINTA MIL (30000) KILOGRAMOS DE CLORO GASEOSO destinados al tratamiento de agua potable de la ciudad de San José de Gualeguaychú. pdf",
         "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-21",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39073",
+        "fecha_apertura": "2027-01-06",
+        "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-31-2026",
         "clasificacion_novedad": "DATOS_COMPLETADOS",
         "campos_modificados": [
-          "situacion_publicada"
+          "fecha_apertura",
+          "hora_apertura",
+          "fecha_limite_presentacion",
+          "hora_limite_presentacion",
+          "documentos"
         ]
       }
     ]
@@ -927,7 +1177,7 @@
       "pagos_verificados": 39,
       "unificaciones_revision": 0,
       "url": "https://villaelisa.gov.ar/transparencia/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "PARCIAL",
       "estado_actual": "PARCIAL",
       "errores": [
         {
@@ -971,7 +1221,7 @@
       "pagos_verificados": 1,
       "unificaciones_revision": 0,
       "url": "https://ceres.gob.ar/compras/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "PARCIAL",
       "estado_actual": "PARCIAL",
       "errores": [
         {
@@ -1006,10 +1256,10 @@
       "organismo": "Municipalidad de Crespo",
       "provincia": "Entre Ríos",
       "localidad": "Crespo",
-      "procedimientos": 173,
+      "procedimientos": 175,
       "abiertas": 0,
       "proximas_a_vencer": 0,
-      "pagos_verificados": 2,
+      "pagos_verificados": 4,
       "unificaciones_revision": 0,
       "url": "https://www.crespo.gob.ar/category/licitacion-publica/",
       "estado_anterior": "PARCIAL",
@@ -1079,7 +1329,7 @@
       "organismo": "Aeropuerto Internacional Rosario",
       "provincia": "Santa Fe",
       "localidad": "Rosario",
-      "procedimientos": 218,
+      "procedimientos": 219,
       "abiertas": 4,
       "proximas_a_vencer": 0,
       "pagos_verificados": 25,
@@ -1105,8 +1355,8 @@
       "organismo": "IAFAS",
       "provincia": "Entre Ríos",
       "localidad": "Paraná",
-      "procedimientos": 149,
-      "abiertas": 13,
+      "procedimientos": 152,
+      "abiertas": 11,
       "proximas_a_vencer": 0,
       "pagos_verificados": 5,
       "unificaciones_revision": 0,
@@ -1166,7 +1416,7 @@
       "provincia": "Santa Fe",
       "localidad": "Villa Gobernador Gálvez",
       "procedimientos": 109,
-      "abiertas": 1,
+      "abiertas": 0,
       "proximas_a_vencer": 0,
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
@@ -1201,24 +1451,16 @@
       "pagos_verificados": 7,
       "unificaciones_revision": 0,
       "url": "https://alvear.gob.ar/index.php?anio=2025&pagina=licitaciones",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "PARCIAL",
       "estado_actual": "PARCIAL",
       "errores": [
         {
-          "categoria": "EXTRACCION",
-          "error": "Fichas o datos complementarios pendientes; se conservan los campos comprobados del aviso",
-          "publicaciones": [
-            "df9d31691a9f3885fb699c6ceab22e42b5cef7cec8c54a5e4c82f2b5ed1ad57a",
-            "887c41fe8a1ff44ba1d1f5a80a6b5e9da79f5e6afa0ce4d0794622e37c3b594a",
-            "e8e1f139f4235932f565f889a825fe76f0630c17d0d97923a823ae7548b8dabc",
-            "e278b589075da0bb4bd471040f7cb9ebb52749d8bd3ef4fa869b2191743c68dd",
-            "d9eb8c9b5c688f46882cabeb2384a706b803b8bf4a78fc451bc902f94112f4f5",
-            "6354c5c61bae9e69f509df791aabbec2c8a0d7ba84aa4d0d7a044ba1730fcb48"
-          ],
-          "timeout": false,
-          "tipo": "DetalleIncompleto",
-          "url": "https://alvear.gob.ar/index.php?anio=2025&pagina=licitaciones",
-          "causa": "ERROR_EXTRACCION",
+          "categoria": "RED",
+          "error": "Plazo agotado; se conserva lo extraído",
+          "fase": "DESCARGA",
+          "timeout": true,
+          "tipo": "TIEMPO_FUENTE",
+          "causa": "TIEMPO_ESPERA",
           "restriccion_acceso_comprobada": false,
           "permanencia": "NO_DETERMINADA"
         }
@@ -1244,8 +1486,8 @@
       "organismo": "Municipalidad de Rosario",
       "provincia": "Santa Fe",
       "localidad": "Rosario",
-      "procedimientos": 613,
-      "abiertas": 88,
+      "procedimientos": 626,
+      "abiertas": 81,
       "proximas_a_vencer": 0,
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
@@ -1265,7 +1507,6 @@
           "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?recomendada=apertura&tipoRecomendada=2"
         },
         {
-          "acceso_recuperado": true,
           "categoria": "RED",
           "causa": "TIEMPO_ESPERA",
           "error": "<urlopen error timed out>",
@@ -1281,55 +1522,20 @@
           "causa": "TIEMPO_ESPERA",
           "error": "<urlopen error timed out>",
           "permanencia": "NO_DETERMINADA",
-          "reintento_diferido": true,
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=1"
-        },
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=1"
-        },
-        {
-          "acceso_recuperado": true,
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "reintento_diferido": true,
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=2"
-        },
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
           "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?recomendada=apertura&tipoRecomendada=2"
         },
         {
-          "acceso_recuperado": true,
           "categoria": "RED",
           "causa": "TIEMPO_ESPERA",
           "error": "<urlopen error timed out>",
           "permanencia": "NO_DETERMINADA",
-          "reintento_diferido": true,
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=1"
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?recomendada=apertura&tipoRecomendada=5"
         },
         {
           "acceso_recuperado": true,
@@ -1341,7 +1547,7 @@
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=2"
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=1&page=1"
         },
         {
           "acceso_recuperado": true,
@@ -1364,7 +1570,7 @@
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=2"
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=3"
         },
         {
           "categoria": "RED",
@@ -1374,7 +1580,7 @@
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=2"
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=3"
         },
         {
           "acceso_recuperado": true,
@@ -1386,7 +1592,7 @@
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5"
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?page=1&verTipo=5&situacionApertura=apertura"
         },
         {
           "categoria": "RED",
@@ -1397,7 +1603,7 @@
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&situacionApertura=apertura&page=2"
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?page=3&verTipo=5&situacionApertura=apertura"
         },
         {
           "categoria": "RED",
@@ -1407,23 +1613,7 @@
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&situacionApertura=apertura&page=2"
-        },
-        {
-          "categoria": "EXTRACCION",
-          "error": "El recorrido no alcanza el total publicado por el portal; no se declara cobertura completa",
-          "por_tipo": {
-            "compra agil": {
-              "extraidas": 36,
-              "publicadas": 61
-            }
-          },
-          "timeout": false,
-          "tipo": "ConteoRosarioIncompleto",
-          "url": "https://www.rosario.gob.ar/inicio/compras-y-licitaciones",
-          "causa": "ERROR_EXTRACCION",
-          "restriccion_acceso_comprobada": false,
-          "permanencia": "NO_DETERMINADA"
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?page=3&verTipo=5&situacionApertura=apertura"
         }
       ],
       "consultada_esta_corrida": true
@@ -1432,13 +1622,13 @@
       "organismo": "Municipalidad de Hasenkamp",
       "provincia": "Entre Ríos",
       "localidad": "Hasenkamp",
-      "procedimientos": 33,
+      "procedimientos": 34,
       "abiertas": 0,
       "proximas_a_vencer": 0,
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://www.hasenkamp.gob.ar/licitaciones/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "OPERATIVA",
       "estado_actual": "OPERATIVA",
       "errores": [],
       "consultada_esta_corrida": true
@@ -1447,13 +1637,13 @@
       "organismo": "Gobierno de Timbúes",
       "provincia": "Santa Fe",
       "localidad": "Timbúes",
-      "procedimientos": 241,
+      "procedimientos": 243,
       "abiertas": 0,
       "proximas_a_vencer": 0,
       "pagos_verificados": 1,
       "unificaciones_revision": 0,
       "url": "https://www.timbues.gob.ar/index.php?pagina=lista&sec=210",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "PARCIAL",
       "estado_actual": "PARCIAL",
       "errores": [
         {
@@ -1489,12 +1679,12 @@
       "provincia": "Entre Ríos",
       "localidad": "San Salvador",
       "procedimientos": 27,
-      "abiertas": 1,
+      "abiertas": 0,
       "proximas_a_vencer": 0,
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://sansalvadorer.gob.ar/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "OPERATIVA",
       "estado_actual": "OPERATIVA",
       "errores": [],
       "consultada_esta_corrida": true
@@ -1664,9 +1854,20 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://mariateresa.gob.ar/",
-      "estado_anterior": "BLOQUEADA",
-      "estado_actual": "OPERATIVA",
-      "errores": [],
+      "estado_anterior": "OPERATIVA",
+      "estado_actual": "PARCIAL",
+      "errores": [
+        {
+          "categoria": "RED",
+          "error": "Plazo agotado; se conserva lo extraído",
+          "fase": "DESCARGA",
+          "timeout": true,
+          "tipo": "TIEMPO_FUENTE",
+          "causa": "TIEMPO_ESPERA",
+          "restriccion_acceso_comprobada": false,
+          "permanencia": "NO_DETERMINADA"
+        }
+      ],
       "consultada_esta_corrida": true
     },
     {
@@ -1679,20 +1880,9 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://cafesg.gob.ar/cafesg2/licitaciones/",
-      "estado_anterior": "OPERATIVA",
-      "estado_actual": "BLOQUEADA",
-      "errores": [
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "The read operation timed out",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "TimeoutError",
-          "url": "https://cafesg.gob.ar/cafesg2/licitaciones/"
-        }
-      ],
+      "estado_anterior": "BLOQUEADA",
+      "estado_actual": "OPERATIVA",
+      "errores": [],
       "consultada_esta_corrida": true
     },
     {
@@ -1714,19 +1904,19 @@
       "organismo": "Municipalidad de Crespo",
       "provincia": "Entre Ríos",
       "localidad": "Crespo",
-      "procedimientos": 710,
+      "procedimientos": 707,
       "abiertas": 0,
       "proximas_a_vencer": 0,
-      "pagos_verificados": 3,
+      "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://municrespo.gov.ar/digesto/consulta.php?s=consulta",
       "estado_anterior": "PARCIAL",
-      "estado_actual": "PARCIAL",
+      "estado_actual": "PENDIENTE",
       "errores": [
         {
-          "categoria": "PRESUPUESTO",
+          "categoria": "EXTRACCION",
           "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "PAGINA_FINALIZADA",
+          "fase": "EXTRACCION",
           "timeout": true,
           "tipo": "TIEMPO_FUENTE",
           "causa": "TIEMPO_ESPERA",
@@ -1741,14 +1931,25 @@
       "provincia": "Entre Ríos",
       "localidad": "Paraná",
       "procedimientos": 108,
-      "abiertas": 4,
+      "abiertas": 1,
       "proximas_a_vencer": 0,
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://www.jusentrerios.gov.ar/contrataciones/",
       "estado_anterior": "OPERATIVA",
-      "estado_actual": "OPERATIVA",
-      "errores": [],
+      "estado_actual": "PARCIAL",
+      "errores": [
+        {
+          "categoria": "RED",
+          "error": "Plazo agotado; se conserva lo extraído",
+          "fase": "DESCARGA",
+          "timeout": true,
+          "tipo": "TIEMPO_FUENTE",
+          "causa": "TIEMPO_ESPERA",
+          "restriccion_acceso_comprobada": false,
+          "permanencia": "NO_DETERMINADA"
+        }
+      ],
       "consultada_esta_corrida": true
     },
     {
@@ -1761,7 +1962,7 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://villaguay.gob.ar/boletindigital/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "PENDIENTE",
       "estado_actual": "PENDIENTE",
       "errores": [
         {
@@ -1825,7 +2026,7 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://eltrebol.gov.ar/tipo_licitaciones/licitacion-publica/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "OPERATIVA",
       "estado_actual": "OPERATIVA",
       "errores": [],
       "consultada_esta_corrida": true
@@ -1840,7 +2041,7 @@
       "pagos_verificados": 1,
       "unificaciones_revision": 0,
       "url": "https://victoria.gob.ar/web-compras/Invitaciones-Compras/concurso-de-precios/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "PARCIAL",
       "estado_actual": "PARCIAL",
       "errores": [
         {
@@ -2262,7 +2463,7 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://sanjose.gob.ar/concursos-licitaciones/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "OPERATIVA",
       "estado_actual": "OPERATIVA",
       "errores": [],
       "consultada_esta_corrida": true
@@ -2338,12 +2539,12 @@
       "provincia": "Entre Ríos",
       "localidad": "Viale",
       "procedimientos": 60,
-      "abiertas": 1,
+      "abiertas": 0,
       "proximas_a_vencer": 0,
       "pagos_verificados": 48,
       "unificaciones_revision": 0,
       "url": "https://viale.gob.ar/pliegos/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "PARCIAL",
       "estado_actual": "PARCIAL",
       "errores": [
         {
@@ -2369,7 +2570,7 @@
       "pagos_verificados": 3,
       "unificaciones_revision": 0,
       "url": "https://armstrong.gov.ar/index.php/transparencia",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "PARCIAL",
       "estado_actual": "PARCIAL",
       "errores": [
         {
@@ -2483,26 +2684,6 @@
           "url": "https://armstrong.gov.ar/images/Licitaciones/2025/Licitacion%2001-2025.pdf"
         },
         {
-          "categoria": "EXTRACCION",
-          "causa": "ERROR_EXTRACCION",
-          "error": "Formato de documento no admitido: application/atom+xml; charset=utf-8",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": false,
-          "tipo": "ValueError",
-          "url": "https://armstrong.gov.ar/index.php/licitaciones/2025?format=feed&type=atom"
-        },
-        {
-          "categoria": "EXTRACCION",
-          "causa": "ERROR_EXTRACCION",
-          "error": "Formato de documento no admitido: application/rss+xml; charset=utf-8",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": false,
-          "tipo": "ValueError",
-          "url": "https://armstrong.gov.ar/index.php/licitaciones/2025?format=feed&type=rss"
-        },
-        {
           "categoria": "RED",
           "error": "Plazo agotado; se conserva lo extraído",
           "fase": "DESCARGA",
@@ -2520,9 +2701,9 @@
       "provincia": "Santa Fe",
       "localidad": "Rosario",
       "procedimientos": 8,
-      "abiertas": 1,
+      "abiertas": 0,
       "proximas_a_vencer": 0,
-      "pagos_verificados": 3,
+      "pagos_verificados": 4,
       "unificaciones_revision": 0,
       "url": "https://compras.concejorosario.gov.ar/",
       "estado_anterior": "PARCIAL",
@@ -2548,10 +2729,10 @@
       "organismo": "Municipalidad de Crespo",
       "provincia": "Entre Ríos",
       "localidad": "Crespo",
-      "procedimientos": 6,
+      "procedimientos": 7,
       "abiertas": 0,
       "proximas_a_vencer": 0,
-      "pagos_verificados": 6,
+      "pagos_verificados": 7,
       "unificaciones_revision": 0,
       "url": "https://www.crespo.gob.ar/licitaciones-privadas-2026/",
       "estado_anterior": "OPERATIVA",
@@ -2610,8 +2791,8 @@
         },
         {
           "categoria": "RED",
-          "causa": "ERROR_CONEXION_TLS",
-          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)>",
+          "causa": "ERROR_RED_POR_CONFIRMAR",
+          "error": "<urlopen error [Errno 104] Connection reset by peer>",
           "permanencia": "NO_DETERMINADA",
           "restriccion_acceso_comprobada": false,
           "timeout": false,
@@ -2632,21 +2813,32 @@
       "unificaciones_revision": 0,
       "url": "https://enapro.com.ar/category/licitaciones/",
       "estado_anterior": "OPERATIVA",
-      "estado_actual": "OPERATIVA",
-      "errores": [],
+      "estado_actual": "PARCIAL",
+      "errores": [
+        {
+          "categoria": "RED",
+          "error": "Plazo agotado; se conserva lo extraído",
+          "fase": "DESCARGA",
+          "timeout": true,
+          "tipo": "TIEMPO_FUENTE",
+          "causa": "TIEMPO_ESPERA",
+          "restriccion_acceso_comprobada": false,
+          "permanencia": "NO_DETERMINADA"
+        }
+      ],
       "consultada_esta_corrida": true
     },
     {
       "organismo": "Universidad Nacional de Rosario",
       "provincia": "Santa Fe",
       "localidad": "Rosario",
-      "procedimientos": 16,
+      "procedimientos": 17,
       "abiertas": 1,
       "proximas_a_vencer": 0,
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://unr.edu.ar/obras-publicas/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "PARCIAL",
       "estado_actual": "PARCIAL",
       "errores": [
         {
@@ -2672,13 +2864,13 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://www.roldan.gov.ar/wp/documents/licitaciones-y-contrataciones/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "PARCIAL",
       "estado_actual": "PARCIAL",
       "errores": [
         {
-          "categoria": "RED",
+          "categoria": "EXTRACCION",
           "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "DESCARGA",
+          "fase": "EXTRACCION",
           "timeout": true,
           "tipo": "TIEMPO_FUENTE",
           "causa": "TIEMPO_ESPERA",
@@ -2698,7 +2890,7 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://vrosario.gob.ar/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "OPERATIVA",
       "estado_actual": "OPERATIVA",
       "errores": [],
       "consultada_esta_corrida": true
@@ -2713,7 +2905,7 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://arrecifes.gob.ar/informacion-publica/licitaciones/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "OPERATIVA",
       "estado_actual": "OPERATIVA",
       "errores": [],
       "consultada_esta_corrida": true
@@ -2858,7 +3050,7 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://www.sannicolasciudad.gob.ar/areas/economia-y-finanzas/licitacionesyconcursos",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "PARCIAL",
       "estado_actual": "PARCIAL",
       "errores": [
         {
@@ -2890,7 +3082,7 @@
       "provincia": "Entre Ríos",
       "localidad": "Gualeguaychú",
       "procedimientos": 287,
-      "abiertas": 2,
+      "abiertas": 4,
       "proximas_a_vencer": 0,
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
@@ -2900,11 +3092,26 @@
       "errores": [
         {
           "categoria": "RED",
-          "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "DESCARGA",
-          "timeout": true,
-          "tipo": "TIEMPO_FUENTE",
-          "causa": "TIEMPO_ESPERA",
+          "causa": "LIMITE_SOLICITUDES_TEMPORAL",
+          "error": "HTTP Error 429: Too Many Requests",
+          "http_status": 429,
+          "permanencia": "NO_DETERMINADA",
+          "restriccion_acceso_comprobada": false,
+          "timeout": false,
+          "tipo": "HTTPError",
+          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones&tags=Licitaciones&tags=Licitacion&tags=licitacion"
+        },
+        {
+          "categoria": "EXTRACCION",
+          "error": "Fichas o datos complementarios pendientes; se conservan los campos comprobados del aviso",
+          "publicaciones": [
+            "54fb0be29330d12c52b333ad3151df4e2d1b6b4cd803c827ee2cf3b45a54e6cd",
+            "5c6e75cd34a7b7bea4a1f952ec6175ca757f0c3ef40f0610e8d301a7f5c903be"
+          ],
+          "timeout": false,
+          "tipo": "DetalleIncompleto",
+          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
+          "causa": "ERROR_EXTRACCION",
           "restriccion_acceso_comprobada": false,
           "permanencia": "NO_DETERMINADA"
         }
@@ -2921,7 +3128,7 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://arrecifes.gob.ar/informacion-publica/boletin-oficial/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "PENDIENTE",
       "estado_actual": "PENDIENTE",
       "errores": [
         {
@@ -2948,7 +3155,7 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://www.santaana.gob.ar/home/licitaciones/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "PARCIAL",
       "estado_actual": "PARCIAL",
       "errores": [
         {
@@ -3019,13 +3226,13 @@
       "organismo": "Vialidad Entre Ríos",
       "provincia": "Entre Ríos",
       "localidad": "Paraná",
-      "procedimientos": 531,
-      "abiertas": 0,
+      "procedimientos": 534,
+      "abiertas": 2,
       "proximas_a_vencer": 0,
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://aplicaciones.vialidadentrerios.gob.ar/contrataciones-licitaciones",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "OPERATIVA",
       "estado_actual": "OPERATIVA",
       "errores": [],
       "consultada_esta_corrida": true
@@ -3040,7 +3247,7 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://xn--carcaraa-j3a.gob.ar/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "PARCIAL",
       "estado_actual": "PARCIAL",
       "errores": [
         {
@@ -3066,7 +3273,7 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://carmendeareco.gob.ar/transparencia/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "OPERATIVA",
       "estado_actual": "OPERATIVA",
       "errores": [],
       "consultada_esta_corrida": true
@@ -3081,7 +3288,7 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://chabas.gob.ar/descargas/92-licitaciones/129-licitaciones-2026/5002-licitacion-publica-01-2026",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "OPERATIVA",
       "estado_actual": "OPERATIVA",
       "errores": [],
       "consultada_esta_corrida": true
@@ -3111,7 +3318,7 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://www.humboldt.gob.ar/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "SIN_PUBLICACIONES_CONFIRMADO",
       "estado_actual": "SIN_PUBLICACIONES_CONFIRMADO",
       "errores": [],
       "consultada_esta_corrida": true
@@ -3126,9 +3333,20 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://sastreciudad.gob.ar/intendencia/",
-      "estado_anterior": "BLOQUEADA",
-      "estado_actual": "OPERATIVA",
-      "errores": [],
+      "estado_anterior": "OPERATIVA",
+      "estado_actual": "PARCIAL",
+      "errores": [
+        {
+          "categoria": "RED",
+          "error": "Plazo agotado; se conserva lo extraído",
+          "fase": "DESCARGA",
+          "timeout": true,
+          "tipo": "TIEMPO_FUENTE",
+          "causa": "TIEMPO_ESPERA",
+          "restriccion_acceso_comprobada": false,
+          "permanencia": "NO_DETERMINADA"
+        }
+      ],
       "consultada_esta_corrida": true
     },
     {
@@ -3166,7 +3384,7 @@
       "provincia": "Entre Ríos",
       "localidad": "Paraná",
       "procedimientos": 101,
-      "abiertas": 0,
+      "abiertas": 2,
       "proximas_a_vencer": 0,
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
@@ -3180,7 +3398,7 @@
       "organismo": "Municipalidad de Venado Tuerto",
       "provincia": "Santa Fe",
       "localidad": "Venado Tuerto",
-      "procedimientos": 27,
+      "procedimientos": 28,
       "abiertas": 0,
       "proximas_a_vencer": 0,
       "pagos_verificados": 0,
@@ -3216,7 +3434,7 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://comunaarequito.gob.ar/licitaciones/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "OPERATIVA",
       "estado_actual": "OPERATIVA",
       "errores": [],
       "consultada_esta_corrida": true
@@ -3231,7 +3449,7 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://oroverde.gob.ar/portal/secciones/licitaciones/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "PARCIAL",
       "estado_actual": "PARCIAL",
       "errores": [
         {
@@ -3257,7 +3475,7 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://zarate.gob.ar/licitaciones-publicas/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "OPERATIVA",
       "estado_actual": "OPERATIVA",
       "errores": [],
       "consultada_esta_corrida": true
@@ -3405,7 +3623,7 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://www.muvc.gob.ar/licitaciones.php",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "OPERATIVA",
       "estado_actual": "OPERATIVA",
       "errores": [],
       "consultada_esta_corrida": true
@@ -3435,7 +3653,7 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://galarza.gov.ar/autoridades/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "PENDIENTE",
       "estado_actual": "PENDIENTE",
       "errores": [
         {
@@ -3649,8 +3867,8 @@
       "errores": [
         {
           "categoria": "RED",
-          "causa": "ERROR_CERTIFICADO_TLS",
-          "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)>",
+          "causa": "ERROR_RED_POR_CONFIRMAR",
+          "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
           "permanencia": "NO_DETERMINADA",
           "restriccion_acceso_comprobada": false,
           "timeout": false,
@@ -3692,18 +3910,28 @@
       "localidad": "Pérez",
       "provincia": "Santa Fe",
       "url": "https://perez.opendata.junar.com/home/",
-      "estado_anterior": "PENDIENTE",
-      "estado_actual": "BLOQUEADA",
+      "estado_anterior": "BLOQUEADA",
+      "estado_actual": "PENDIENTE",
       "errores": [
         {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "The read operation timed out",
+          "categoria": "EXTRACCION",
+          "causa": "ERROR_EXTRACCION",
+          "error": "Redirección fuera de dominios oficiales declarados",
           "permanencia": "NO_DETERMINADA",
           "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "TimeoutError",
-          "url": "https://perez.opendata.junar.com/home/"
+          "timeout": false,
+          "tipo": "ValueError",
+          "url": "https://perez.opendata.junar.com/datasets/199847-listados-de-licitaciones-publicas-2024.download/"
+        },
+        {
+          "categoria": "EXTRACCION",
+          "causa": "ERROR_EXTRACCION",
+          "error": "Redirección fuera de dominios oficiales declarados",
+          "permanencia": "NO_DETERMINADA",
+          "restriccion_acceso_comprobada": false,
+          "timeout": false,
+          "tipo": "ValueError",
+          "url": "https://perez.opendata.junar.com/datasets/199259-listados-de-licitaciones-publicas-2023.download/"
         }
       ],
       "consultada_esta_corrida": true
@@ -3716,7 +3944,7 @@
       "localidad": "San Lorenzo",
       "provincia": "Santa Fe",
       "url": "https://sanlorenzo.gob.ar/licitaciones/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "PENDIENTE",
       "estado_actual": "PENDIENTE",
       "errores": [
         {
@@ -3910,6 +4138,16 @@
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
+          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-22licitaciones.html"
+        },
+        {
+          "categoria": "RED",
+          "causa": "TIEMPO_ESPERA",
+          "error": "<urlopen error timed out>",
+          "permanencia": "NO_DETERMINADA",
+          "restriccion_acceso_comprobada": false,
+          "timeout": true,
+          "tipo": "URLError",
           "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-21licitaciones.html"
         },
         {
@@ -3940,16 +4178,6 @@
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-16licitaciones.html"
-        },
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
           "url": "https://www.santafe.gov.ar/boletinoficial/"
         },
         {
@@ -3960,7 +4188,7 @@
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.santafe.gov.ar/boletinoficial/recursos/boletines/pdf/2026/12/BO21122026.pdf"
+          "url": "https://www.santafe.gov.ar/boletinoficial/recursos/boletines/pdf/2026/12/BO22122026.pdf"
         }
       ],
       "consultada_esta_corrida": true
@@ -4031,7 +4259,7 @@
       "localidad": "El Trébol",
       "provincia": "Santa Fe",
       "url": "https://eltrebol.gov.ar/licitaciones-y-contrataciones/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "OPERATIVA",
       "estado_actual": "OPERATIVA",
       "errores": [],
       "consultada_esta_corrida": true
@@ -4044,7 +4272,7 @@
       "localidad": "Villa Cañás",
       "provincia": "Santa Fe",
       "url": "https://www.muvc.gob.ar/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "OPERATIVA",
       "estado_actual": "OPERATIVA",
       "errores": [],
       "consultada_esta_corrida": true
@@ -4052,12 +4280,12 @@
   ],
   "estado_ejecucion": "COMPLETA_CON_INCIDENCIAS",
   "cobertura_estricta": {
-    "PARCIAL": 29,
-    "BLOQUEADA": 16,
-    "OPERATIVA": 49,
-    "PENDIENTE": 11,
+    "PARCIAL": 32,
+    "BLOQUEADA": 14,
+    "OPERATIVA": 46,
+    "PENDIENTE": 13,
     "SIN_PUBLICACIONES_CONFIRMADO": 2
   },
-  "abiertas": 131,
-  "proximas_a_vencer": 91
+  "abiertas": 121,
+  "proximas_a_vencer": 87
 }
