@@ -1,302 +1,7 @@
 {
-  "fecha": "2026-12-22T15:03:26.801151-03:00",
-  "total": 17,
+  "fecha": "2026-12-23T14:57:15.868651-03:00",
+  "total": 15,
   "oportunidades": [
-    {
-      "detalle_completo": true,
-      "documentos": [
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf"
-        },
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf"
-        }
-      ],
-      "enlace_pliego": null,
-      "evento_publicado": "segundo llamado",
-      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf",
-      "evidencias_campos": {
-        "fecha_apertura": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf",
-          "texto": "se realizara el dia 23 de diciembre de 2026 a las 08:00 horas, en el salon de la democraci"
-        },
-        "fecha_limite_presentacion": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf",
-          "texto": "2026-12-23t07:30:00-03:00"
-        },
-        "modalidad_presentacion": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf",
-          "texto": "-- -- --\n                                 MUNICIPALIDAD DE FEDERACIÓN -ENTRE RÍOS\n                                   DEPARTAMENTO EJECUTIVO MUNICIPAL\n                                           Licitación Pública N° 12/2026 –\n                                            Decreto Nº 1043/26 - D.E.-\n                      (Segundo Llamado – Con Reducción de Plazos por Urgencia Estival)\n  OBJETO: Llámase a Licitación Pública Nº 12/2026 para la “Concesión de la explotación del Parador Playa\nGrande y mantenimiento del sector de playas contiguo, delimitado por los desagües pluviales existentes en la\nintersección de Av. Las Hortensias y Av. De Los Pinos, y la intersección de calle Pío XII y calle Las Rosas de la\nciudad de Federación”, conforme al Pliego de Bases y Condiciones Generales y Particulares obrante en el\nExpediente Nº 349.314 - Folio Nº 135 - Libro 24 - M.F.-\n\n\n\n VALOR DEL PLIEGO: Pesos Quince Mil con 00/100 ($ 15.000,00).-\n CONSULTA Y ADQUISICIÓN DE PLIEGOS: Los interesados podrán consultar y adquirir el Pliego de Bases y\nCondiciones en la Tesorería Municipal (sita en Av. San Martín y Las Hortensias, Federación, Entre Ríos), en días\nhábiles administrativos en el horario de 08:00 a 12:00 horas, y hasta una (1) hora antes de la fijada para el acto de\napertura de sobres.-\n PRESENTACIÓN DE OFERTAS: Por Mesa de Entradas de la Municipalidad de Federación o ante la Secretaría\nde Gobierno y Hacienda / Oficina de Compras y Suministros, hasta el día 23 de diciembre de 2026 a las 07:30\nhoras.-\n APERTURA DE SOBRES: Se realizará el día 23 de diciembre de 2026 a las 08:00 horas, en el Salón de la\nDemocracia de la Municipalidad de Federación, en presencia de los funcionarios integrantes de la Comisión\nMunicipal de Compras y de los oferentes e interesados que deseen concurrir.-\n Federación, Entre Ríos, 15 de diciembre de 2026.-"
-        },
-        "numero_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf",
-          "texto": "licitacion publica 12/2026"
-        },
-        "tipo_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf",
-          "texto": "licitacion publica 12/2026"
-        }
-      },
-      "fecha_apertura": "2026-12-23",
-      "fecha_apertura_texto": null,
-      "fecha_limite_presentacion": "2026-12-23",
-      "fecha_limite_presentacion_texto": "2026-12-23T07:30:00-03:00",
-      "fecha_publicacion": null,
-      "fuente": "https://www.entrerios.gov.ar/boletin/",
-      "fuentes_observadas": [
-        "https://www.entrerios.gov.ar/boletin/"
-      ],
-      "hora_apertura": "08:00",
-      "hora_limite_presentacion": "07:30",
-      "localidad": "Federación",
-      "modalidad_presentacion": [
-        "PRESENCIAL"
-      ],
-      "numero_convocatoria": "2",
-      "numero_oficial_sin_interpretar": "12/2026",
-      "numero_procedimiento": "12/2026",
-      "objeto": "-- -- --\n                                 MUNICIPALIDAD DE FEDERACIÓN -ENTRE RÍOS\n                                   DEPARTAMENTO EJECUTIVO MUNICIPAL\n                                           Licitación Pública N° 12/2026 –\n                                            Decreto Nº 1043/26 - D.E.-\n                      (Segundo Llamado – Con Reducción de Plazos por Urgencia Estival)\n  OBJETO: Llámase a Licitación Pública Nº 12/2026 para la “Concesión de la explotación del Parador Playa\nGrande y mantenimiento del sector de playas contiguo, delimitado por los desagües pluviales existentes en la\nintersección de Av. Las Hortensias y Av. De Los Pinos, y la intersección de calle Pío XII y calle Las Rosas de la\nciudad de Federación”, conforme al Pliego de Bases y Condiciones Generales y Particulares obrante en el\nExpediente Nº 349.314 - Folio Nº 135 - Libro 24 - M.F.-\n\n\n\n VALOR DEL PLIEGO: Pesos Quince Mil con 00/100 ($ 15.000,00).-\n CONSULTA Y ADQUISICIÓN DE PLIEGOS: Los interesados podrán consultar y adquirir el Pliego de Bases y\nCondiciones en la Tesorería Municipal (sita en Av. San Martín y Las Hortensias, Federación, Entre Ríos), en días\nhábiles administrativos en el horario de 08:00 a 12:00 horas, y hasta una (1) hora antes de la fijada para el acto de\napertura de sobres.-\n PRESENTACIÓN DE OFERTAS: Por Mesa de Entradas de la Municipalidad de Federación o ante la Secretaría\nde Gobierno y Hacienda / Oficina de Compras y Suministros, hasta el día 23 de diciembre de 2026 a las 07:30\nhoras.-\n APERTURA DE SOBRES: Se realizará el día 23 de diciembre de 2026 a las 08:00 horas, en el Salón de la\nDemocracia de la Municipalidad de Federación, en presencia de los funcionarios integrantes de la Comisión\nMunicipal de Compras y de los oferentes e interesados que deseen concurrir.-\n Federación, Entre Ríos, 15 de diciembre de 2026.-",
-      "organismo": "Municipalidad de Federación",
-      "pago_evidencias": [],
-      "presupuesto": null,
-      "procedimiento": "licitacion publica 12/2026",
-      "provincia": "Entre Ríos",
-      "registro_estructurado": true,
-      "requiere_revalidacion": false,
-      "situacion_publicada": null,
-      "tipo_procedimiento": "licitacion publica",
-      "titulo": "licitacion publica 12/2026 -- -- --\n                                 MUNICIPALIDAD DE FEDERACIÓN -ENTRE RÍOS\n                                   DEPARTAMENTO EJECUTIVO MUNICIPAL\n                                           Licitación Pública N° 12/2026 –\n                                            Decreto Nº 1043/26 - D.E.-\n                      (Segundo Llamado – Con Reducción de Plazos por Urgencia Estival)\n  OBJETO: Llámase a Licitación Pública Nº 12/2026 para la “Concesión de la explotación del Parador Playa\nGrande y mantenimiento del sector de playas contiguo, delimitado por los desagües pluviales existentes en la\nintersección de Av. Las Hortensias y Av. De Los Pinos, y la intersección de calle Pío XII y calle Las Rosas de la\nciudad de Federación”, conforme al Pliego de Bases y Condiciones Generales y Particulares obrante en el\nExpediente Nº 349.314 - Folio Nº 135 - Libro 24 - M.F.-\n\n\n\n VALOR DEL PLIEGO: Pesos Quince Mil con 00/100 ($ 15.000,00).-\n CONSULTA Y ADQUISICIÓN DE PLIEGOS: Los interesados podrán consultar y adquirir el Pliego de Bases y\nCondiciones en la Tesorería Municipal (sita en Av. San Martín y Las Hortensias, Federación, Entre Ríos), en días\nhábiles administrativos en el horario de 08:00 a 12:00 horas, y hasta una (1) hora antes de la fijada para el acto de\napertura de sobres.-\n PRESENTACIÓN DE OFERTAS: Por Mesa de Entradas de la Municipalidad de Federación o ante la Secretaría\nde Gobierno y Hacienda / Oficina de Compras y Suministros, hasta el día 23 de diciembre de 2026 a las 07:30\nhoras.-\n APERTURA DE SOBRES: Se realizará el día 23 de diciembre de 2026 a las 08:00 horas, en el Salón de la\nDemocracia de la Municipalidad de Federación, en presencia de los funcionarios integrantes de la Comisión\nMunicipal de Compras y de los oferentes e interesados que deseen concurrir.-\n Federación, Entre Ríos, 15 de diciembre de 2026.-",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf",
-      "urls_publicacion": [
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf"
-      ],
-      "pago": {
-        "estado": "PENDIENTE",
-        "clasificacion": "NO_INFORMADO",
-        "etiqueta": "Pendiente de verificar",
-        "plazos_dias": [],
-        "hitos_inicio": [],
-        "documento_respaldo": null,
-        "documentos_respaldo": [],
-        "evidencias": [],
-        "prioritario": false,
-        "motivo": "SIN_CLAUSULA_COMPROBADA"
-      },
-      "condiciones_pago": "Pendiente de verificar",
-      "enlace_condiciones_pago": null,
-      "pago_prioritario": false,
-      "desierta": false,
-      "fracasada": false,
-      "segundo_llamado": true,
-      "reapertura": false,
-      "llamado_especial": true,
-      "procedimiento_canonico": "licitacion publica 12/2026",
-      "convocatoria": "2",
-      "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": "2026-12-23T08:00:00-03:00",
-      "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": "2026-12-23T07:30:00-03:00",
-      "fecha_referencia_vencimiento": "2026-12-23",
-      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
-      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
-      "antiguedad_publicacion": "DESCONOCIDA",
-      "estimacion_comercial": null,
-      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
-      "campos_desconocidos": [
-        "presupuesto",
-        "fecha_publicacion",
-        "enlace_pliego"
-      ],
-      "id": "28d21acabf479e8b2f6da72d7c3567c27cc9226559835b457699329ba6a482d6",
-      "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-22T15:03:26.801151-03:00",
-      "observada_esta_corrida": true,
-      "ids_historial": [
-        "28d21acabf479e8b2f6da72d7c3567c27cc9226559835b457699329ba6a482d6"
-      ],
-      "variantes_historial": [
-        {
-          "id": "28d21acabf479e8b2f6da72d7c3567c27cc9226559835b457699329ba6a482d6",
-          "numero_procedimiento": "12/2026",
-          "objeto": "-- -- --\n                                 MUNICIPALIDAD DE FEDERACIÓN -ENTRE RÍOS\n                                   DEPARTAMENTO EJECUTIVO MUNICIPAL\n                                           Licitación Pública N° 12/2026 –\n                                            Decreto Nº 1043/26 - D.E.-\n                      (Segundo Llamado – Con Reducción de Plazos por Urgencia Estival)\n  OBJETO: Llámase a Licitación Pública Nº 12/2026 para la “Concesión de la explotación del Parador Playa\nGrande y mantenimiento del sector de playas contiguo, delimitado por los desagües pluviales existentes en la\nintersección de Av. Las Hortensias y Av. De Los Pinos, y la intersección de calle Pío XII y calle Las Rosas de la\nciudad de Federación”, conforme al Pliego de Bases y Condiciones Generales y Particulares obrante en el\nExpediente Nº 349.314 - Folio Nº 135 - Libro 24 - M.F.-\n\n\n\n VALOR DEL PLIEGO: Pesos Quince Mil con 00/100 ($ 15.000,00).-\n CONSULTA Y ADQUISICIÓN DE PLIEGOS: Los interesados podrán consultar y adquirir el Pliego de Bases y\nCondiciones en la Tesorería Municipal (sita en Av. San Martín y Las Hortensias, Federación, Entre Ríos), en días\nhábiles administrativos en el horario de 08:00 a 12:00 horas, y hasta una (1) hora antes de la fijada para el acto de\napertura de sobres.-\n PRESENTACIÓN DE OFERTAS: Por Mesa de Entradas de la Municipalidad de Federación o ante la Secretaría\nde Gobierno y Hacienda / Oficina de Compras y Suministros, hasta el día 23 de diciembre de 2026 a las 07:30\nhoras.-\n APERTURA DE SOBRES: Se realizará el día 23 de diciembre de 2026 a las 08:00 horas, en el Salón de la\nDemocracia de la Municipalidad de Federación, en presencia de los funcionarios integrantes de la Comisión\nMunicipal de Compras y de los oferentes e interesados que deseen concurrir.-\n Federación, Entre Ríos, 15 de diciembre de 2026.-",
-          "fecha_apertura": "2026-12-23",
-          "fecha_limite_presentacion": "2026-12-23",
-          "evento_publicado": "segundo llamado",
-          "numero_convocatoria": "2",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf",
-          "documentos": [
-            {
-              "titulo": "Boletín complementario",
-              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf"
-            },
-            {
-              "titulo": "Boletín complementario",
-              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf"
-            }
-          ]
-        }
-      ],
-      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "estado_comercial": "VIGENTE_VERIFICADA",
-      "presentacion_verificada": true,
-      "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-23T07:30:00-03:00"
-    },
-    {
-      "detalle_completo": true,
-      "documentos": [
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf"
-        },
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf"
-        },
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf"
-        }
-      ],
-      "enlace_pliego": null,
-      "evento_publicado": "segundo llamado",
-      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf",
-      "evidencias_campos": {
-        "fecha_apertura": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf",
-          "texto": "el dia 23 de diciembre de 2026 a las 10:00 hs., en salon de la democracia de la municipali"
-        },
-        "fecha_limite_presentacion": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf",
-          "texto": "2026-12-23t08:00:00-03:00"
-        },
-        "modalidad_presentacion": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf",
-          "texto": "FEDERACION\n\n                                        MUNICIPALIDAD DE FEDERACIÓN\n                                           Licitación Pública Nº 13/2026.-\n                         (Segundo Llamado – Con Abreviación de Plazos por Urgencia)\n Llámase a Licitación Pública Nº 13/2026 (Segundo Llamado con abreviación de plazos por razones de urgencia),\nautorizada mediante Decreto Nº 1044/26 del Departamento Ejecutivo Municipal, con el objeto de adjudicar la\nconcesión de uso y explotación comercial de `PARADOR BAHIA CASINO` ubicado en el sector denominado\nBahía Casino de la ciudad de Federación, Entre Ríos, conforme al Pliego de Bases y Condiciones Generales y\nParticulares.\n OBJETO: Concesión de uso y explotación comercial de PARADOR BAHI CASINO – Sector Bahía Casino,\nFederación, Entre Ríos.\n VALOR DEL PLIEGO: Pesos Quince Mil ($ 15.000,00).\n CONSULTA Y VENTA DE PLIEGOS: En Tesorería Municipal, sita en calle Las Hortensias y Av. San Martín de la\nciudad de Federación, en días hábiles administrativos en el horario de 08:00 a 12:00 hs.\n RECEPCIÓN DE OFERTAS: En sobre cerrado en Mesa de Entradas de la Municipalidad de Federación, hasta el\ndía 23 de diciembre de 2026 a las 08:00 hs.\n APERTURA DE SOBRES: El día 23 de diciembre de 2026 a las 10:00 hs., en Salón de La Democracia de la\nMunicipalidad de Federación.\n Federación, Entre Ríos, 15 de diciembre de 2026.- MUNICIPALIDAD DE FEDERACIÓN.-"
-        },
-        "numero_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf",
-          "texto": "licitacion publica 13/2026"
-        },
-        "tipo_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf",
-          "texto": "licitacion publica 13/2026"
-        }
-      },
-      "fecha_apertura": "2026-12-23",
-      "fecha_apertura_texto": null,
-      "fecha_limite_presentacion": "2026-12-23",
-      "fecha_limite_presentacion_texto": "2026-12-23T08:00:00-03:00",
-      "fecha_publicacion": null,
-      "fuente": "https://www.entrerios.gov.ar/boletin/",
-      "fuentes_observadas": [
-        "https://www.entrerios.gov.ar/boletin/"
-      ],
-      "hora_apertura": "10:00",
-      "hora_limite_presentacion": "08:00",
-      "localidad": "Federación",
-      "modalidad_presentacion": [
-        "PRESENCIAL"
-      ],
-      "numero_convocatoria": "2",
-      "numero_oficial_sin_interpretar": "13/2026",
-      "numero_procedimiento": "13/2026",
-      "objeto": "FEDERACION\n\n                                        MUNICIPALIDAD DE FEDERACIÓN\n                                           Licitación Pública Nº 13/2026.-\n                         (Segundo Llamado – Con Abreviación de Plazos por Urgencia)\n Llámase a Licitación Pública Nº 13/2026 (Segundo Llamado con abreviación de plazos por razones de urgencia),\nautorizada mediante Decreto Nº 1044/26 del Departamento Ejecutivo Municipal, con el objeto de adjudicar la\nconcesión de uso y explotación comercial de `PARADOR BAHIA CASINO` ubicado en el sector denominado\nBahía Casino de la ciudad de Federación, Entre Ríos, conforme al Pliego de Bases y Condiciones Generales y\nParticulares.\n OBJETO: Concesión de uso y explotación comercial de PARADOR BAHI CASINO – Sector Bahía Casino,\nFederación, Entre Ríos.\n VALOR DEL PLIEGO: Pesos Quince Mil ($ 15.000,00).\n CONSULTA Y VENTA DE PLIEGOS: En Tesorería Municipal, sita en calle Las Hortensias y Av. San Martín de la\nciudad de Federación, en días hábiles administrativos en el horario de 08:00 a 12:00 hs.\n RECEPCIÓN DE OFERTAS: En sobre cerrado en Mesa de Entradas de la Municipalidad de Federación, hasta el\ndía 23 de diciembre de 2026 a las 08:00 hs.\n APERTURA DE SOBRES: El día 23 de diciembre de 2026 a las 10:00 hs., en Salón de La Democracia de la\nMunicipalidad de Federación.\n Federación, Entre Ríos, 15 de diciembre de 2026.- MUNICIPALIDAD DE FEDERACIÓN.-",
-      "organismo": "Municipalidad de Federación",
-      "pago_evidencias": [],
-      "presupuesto": null,
-      "procedimiento": "licitacion publica 13/2026",
-      "provincia": "Entre Ríos",
-      "registro_estructurado": true,
-      "requiere_revalidacion": false,
-      "situacion_publicada": null,
-      "tipo_procedimiento": "licitacion publica",
-      "titulo": "licitacion publica 13/2026 FEDERACION\n\n                                        MUNICIPALIDAD DE FEDERACIÓN\n                                           Licitación Pública Nº 13/2026.-\n                         (Segundo Llamado – Con Abreviación de Plazos por Urgencia)\n Llámase a Licitación Pública Nº 13/2026 (Segundo Llamado con abreviación de plazos por razones de urgencia),\nautorizada mediante Decreto Nº 1044/26 del Departamento Ejecutivo Municipal, con el objeto de adjudicar la\nconcesión de uso y explotación comercial de `PARADOR BAHIA CASINO` ubicado en el sector denominado\nBahía Casino de la ciudad de Federación, Entre Ríos, conforme al Pliego de Bases y Condiciones Generales y\nParticulares.\n OBJETO: Concesión de uso y explotación comercial de PARADOR BAHI CASINO – Sector Bahía Casino,\nFederación, Entre Ríos.\n VALOR DEL PLIEGO: Pesos Quince Mil ($ 15.000,00).\n CONSULTA Y VENTA DE PLIEGOS: En Tesorería Municipal, sita en calle Las Hortensias y Av. San Martín de la\nciudad de Federación, en días hábiles administrativos en el horario de 08:00 a 12:00 hs.\n RECEPCIÓN DE OFERTAS: En sobre cerrado en Mesa de Entradas de la Municipalidad de Federación, hasta el\ndía 23 de diciembre de 2026 a las 08:00 hs.\n APERTURA DE SOBRES: El día 23 de diciembre de 2026 a las 10:00 hs., en Salón de La Democracia de la\nMunicipalidad de Federación.\n Federación, Entre Ríos, 15 de diciembre de 2026.- MUNICIPALIDAD DE FEDERACIÓN.-",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf",
-      "urls_publicacion": [
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf",
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf",
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf"
-      ],
-      "pago": {
-        "estado": "PENDIENTE",
-        "clasificacion": "NO_INFORMADO",
-        "etiqueta": "Pendiente de verificar",
-        "plazos_dias": [],
-        "hitos_inicio": [],
-        "documento_respaldo": null,
-        "documentos_respaldo": [],
-        "evidencias": [],
-        "prioritario": false,
-        "motivo": "SIN_CLAUSULA_COMPROBADA"
-      },
-      "condiciones_pago": "Pendiente de verificar",
-      "enlace_condiciones_pago": null,
-      "pago_prioritario": false,
-      "desierta": false,
-      "fracasada": false,
-      "segundo_llamado": true,
-      "reapertura": false,
-      "llamado_especial": true,
-      "procedimiento_canonico": "licitacion publica 13/2026",
-      "convocatoria": "2",
-      "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": "2026-12-23T10:00:00-03:00",
-      "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": "2026-12-23T08:00:00-03:00",
-      "fecha_referencia_vencimiento": "2026-12-23",
-      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
-      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
-      "antiguedad_publicacion": "DESCONOCIDA",
-      "estimacion_comercial": null,
-      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
-      "campos_desconocidos": [
-        "presupuesto",
-        "fecha_publicacion",
-        "enlace_pliego"
-      ],
-      "id": "f15fcde5ca99bcc2677281ad2e7be225b31dd41788cec9998bc88189d176fd17",
-      "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-22T15:03:26.801151-03:00",
-      "observada_esta_corrida": true,
-      "ids_historial": [
-        "f15fcde5ca99bcc2677281ad2e7be225b31dd41788cec9998bc88189d176fd17"
-      ],
-      "variantes_historial": [
-        {
-          "id": "f15fcde5ca99bcc2677281ad2e7be225b31dd41788cec9998bc88189d176fd17",
-          "numero_procedimiento": "13/2026",
-          "objeto": "FEDERACION\n\n                                        MUNICIPALIDAD DE FEDERACIÓN\n                                           Licitación Pública Nº 13/2026.-\n                         (Segundo Llamado – Con Abreviación de Plazos por Urgencia)\n Llámase a Licitación Pública Nº 13/2026 (Segundo Llamado con abreviación de plazos por razones de urgencia),\nautorizada mediante Decreto Nº 1044/26 del Departamento Ejecutivo Municipal, con el objeto de adjudicar la\nconcesión de uso y explotación comercial de `PARADOR BAHIA CASINO` ubicado en el sector denominado\nBahía Casino de la ciudad de Federación, Entre Ríos, conforme al Pliego de Bases y Condiciones Generales y\nParticulares.\n OBJETO: Concesión de uso y explotación comercial de PARADOR BAHI CASINO – Sector Bahía Casino,\nFederación, Entre Ríos.\n VALOR DEL PLIEGO: Pesos Quince Mil ($ 15.000,00).\n CONSULTA Y VENTA DE PLIEGOS: En Tesorería Municipal, sita en calle Las Hortensias y Av. San Martín de la\nciudad de Federación, en días hábiles administrativos en el horario de 08:00 a 12:00 hs.\n RECEPCIÓN DE OFERTAS: En sobre cerrado en Mesa de Entradas de la Municipalidad de Federación, hasta el\ndía 23 de diciembre de 2026 a las 08:00 hs.\n APERTURA DE SOBRES: El día 23 de diciembre de 2026 a las 10:00 hs., en Salón de La Democracia de la\nMunicipalidad de Federación.\n Federación, Entre Ríos, 15 de diciembre de 2026.- MUNICIPALIDAD DE FEDERACIÓN.-",
-          "fecha_apertura": "2026-12-23",
-          "fecha_limite_presentacion": "2026-12-23",
-          "evento_publicado": "segundo llamado",
-          "numero_convocatoria": "2",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf",
-          "documentos": [
-            {
-              "titulo": "Boletín complementario",
-              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/17-12-26.pdf"
-            },
-            {
-              "titulo": "Boletín complementario",
-              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf"
-            },
-            {
-              "titulo": "Boletín complementario",
-              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf"
-            }
-          ]
-        }
-      ],
-      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "estado_comercial": "VIGENTE_VERIFICADA",
-      "presentacion_verificada": true,
-      "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-23T08:00:00-03:00"
-    },
     {
       "detalle_completo": true,
       "documentos": [],
@@ -401,7 +106,7 @@
       ],
       "id": "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a",
       "primera_deteccion": "2026-12-02T05:42:56.711983-03:00",
-      "ultima_deteccion": "2026-12-22T15:03:26.801151-03:00",
+      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a"
@@ -424,6 +129,152 @@
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
       "limite_presentacion_comprobado": "2027-01-15"
+    },
+    {
+      "detalle_completo": true,
+      "documentos": [
+        {
+          "titulo": "Descargar",
+          "url": "https://www.hasenkamp.gob.ar/wp-content/uploads/2026/12/LIC.-PUB.-2027.pdf"
+        },
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf"
+        }
+      ],
+      "enlace_pliego": null,
+      "evento_publicado": null,
+      "evidencia_url": "https://www.hasenkamp.gob.ar/licitaciones/",
+      "evidencias_campos": {
+        "fecha_apertura": {
+          "texto": "martes 5 de enero de 2027 a las 11:00 horas, en la escuela municipal de artes y oficios, e",
+          "url": "https://www.hasenkamp.gob.ar/licitaciones/"
+        },
+        "fecha_limite_presentacion": {
+          "url": "https://www.hasenkamp.gob.ar/licitaciones/",
+          "texto": "2027-01-05t11:00:00-03:00"
+        },
+        "numero_procedimiento": {
+          "url": "https://www.hasenkamp.gob.ar/licitaciones/",
+          "texto": "licitacion publica 1/2027"
+        },
+        "presupuesto": {
+          "texto": "presupuesto oficial: $58.000.000",
+          "url": "https://www.hasenkamp.gob.ar/licitaciones/"
+        },
+        "tipo_procedimiento": {
+          "url": "https://www.hasenkamp.gob.ar/licitaciones/",
+          "texto": "licitacion publica 1/2027"
+        }
+      },
+      "fecha_apertura": "2027-01-05",
+      "fecha_apertura_texto": null,
+      "fecha_limite_presentacion": "2027-01-05",
+      "fecha_limite_presentacion_texto": "2027-01-05T11:00:00-03:00",
+      "fecha_publicacion": null,
+      "fecha_publicacion_texto": null,
+      "fuente": "https://www.hasenkamp.gob.ar/licitaciones/",
+      "fuentes_observadas": [
+        "https://www.entrerios.gov.ar/boletin/",
+        "https://www.hasenkamp.gob.ar/licitaciones/"
+      ],
+      "hora_apertura": "11:00",
+      "hora_limite_presentacion": "11:00",
+      "localidad": "Hasenkamp",
+      "modalidad_presentacion": [],
+      "numero_oficial_sin_interpretar": "1/2027",
+      "numero_procedimiento": "1/2027",
+      "objeto": "Adquisición de bienes de consumo para Carnavales de Hasenkamp Edición 2027. APERURA: 5 de enero de 2027.",
+      "organismo": "Municipalidad de Hasenkamp",
+      "presupuesto": {
+        "importe": "58000000",
+        "moneda": null
+      },
+      "procedimiento": "licitacion publica 1/2027",
+      "provincia": "Entre Ríos",
+      "rango_evidencia": 1,
+      "registro_estructurado": false,
+      "requiere_revalidacion": false,
+      "situacion_publicada": null,
+      "tipo_procedimiento": "licitacion publica",
+      "titulo": "Licitación Publica 1/2027 16/12/2026 Descargar OBJETO: Adquisición de bienes de consumo para Carnavales de Hasenkamp Edición 2027. APERURA: 5 de enero de 2027. PRESUPUESTO OFICIAL: $58.000.000 (PESOS CINCUENTA Y OCHO MILLONES). VALOR DEL PLIEGO: Sin Arancel. ESTADO: Abierta",
+      "url": "https://www.hasenkamp.gob.ar/wp-content/uploads/2026/12/LIC.-PUB.-2027.pdf",
+      "urls_publicacion": [
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf",
+        "https://www.hasenkamp.gob.ar/licitaciones/",
+        "https://www.hasenkamp.gob.ar/wp-content/uploads/2026/12/LIC.-PUB.-2027.pdf"
+      ],
+      "pago": {
+        "estado": "PENDIENTE",
+        "clasificacion": "NO_INFORMADO",
+        "etiqueta": "Pendiente de verificar",
+        "plazos_dias": [],
+        "hitos_inicio": [],
+        "documento_respaldo": null,
+        "documentos_respaldo": [],
+        "evidencias": [],
+        "prioritario": false,
+        "motivo": "SIN_CLAUSULA_COMPROBADA"
+      },
+      "condiciones_pago": "Pendiente de verificar",
+      "enlace_condiciones_pago": null,
+      "pago_prioritario": false,
+      "desierta": false,
+      "fracasada": false,
+      "segundo_llamado": false,
+      "reapertura": false,
+      "llamado_especial": false,
+      "procedimiento_canonico": "licitacion publica 1/2027",
+      "convocatoria": "1",
+      "clasificacion_registro": "PROCEDIMIENTO",
+      "fecha_hora_apertura": "2027-01-05T11:00:00-03:00",
+      "vigencia": "ABIERTA",
+      "fecha_hora_limite_presentacion": "2027-01-05T11:00:00-03:00",
+      "fecha_referencia_vencimiento": "2027-01-05",
+      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
+      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
+      "antiguedad_publicacion": "DESCONOCIDA",
+      "estimacion_comercial": null,
+      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
+      "campos_desconocidos": [
+        "fecha_publicacion",
+        "enlace_pliego"
+      ],
+      "id": "60f623fe8bb5451919878c058266e92ddc2ffda12efdbf6c487a75d25a2e0751",
+      "primera_deteccion": "2026-12-22T15:03:26.801151-03:00",
+      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
+      "observada_esta_corrida": true,
+      "ids_historial": [
+        "60f623fe8bb5451919878c058266e92ddc2ffda12efdbf6c487a75d25a2e0751"
+      ],
+      "variantes_historial": [
+        {
+          "id": "60f623fe8bb5451919878c058266e92ddc2ffda12efdbf6c487a75d25a2e0751",
+          "numero_procedimiento": "1/2027",
+          "objeto": "Adquisición de bienes de consumo para Carnavales de Hasenkamp Edición 2027. APERURA: 5 de enero de 2027.",
+          "fecha_apertura": "2027-01-05",
+          "fecha_limite_presentacion": "2027-01-05",
+          "evento_publicado": null,
+          "numero_convocatoria": null,
+          "url": "https://www.hasenkamp.gob.ar/wp-content/uploads/2026/12/LIC.-PUB.-2027.pdf",
+          "documentos": [
+            {
+              "titulo": "Descargar",
+              "url": "https://www.hasenkamp.gob.ar/wp-content/uploads/2026/12/LIC.-PUB.-2027.pdf"
+            },
+            {
+              "titulo": "Boletín complementario",
+              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf"
+            }
+          ]
+        }
+      ],
+      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "MODIFICADO",
+      "estado_comercial": "VIGENTE_VERIFICADA",
+      "presentacion_verificada": true,
+      "motivo_comercial": "Plazo de presentación explícito y no vencido",
+      "limite_presentacion_comprobado": "2027-01-05T11:00:00-03:00"
     },
     {
       "detalle_completo": true,
@@ -531,7 +382,7 @@
       ],
       "id": "031257c14339cc5b4949d4865aff6ac597bf5647bb6eba0b38dea299134ca495",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-22T15:03:26.801151-03:00",
+      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "031257c14339cc5b4949d4865aff6ac597bf5647bb6eba0b38dea299134ca495"
@@ -654,7 +505,7 @@
       ],
       "id": "74e84ad78b1aff708a51b45e8aa88e76f39be81c5ac19276e3cf92ee2968394d",
       "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-22T15:03:26.801151-03:00",
+      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "74e84ad78b1aff708a51b45e8aa88e76f39be81c5ac19276e3cf92ee2968394d"
@@ -799,7 +650,7 @@
       ],
       "id": "e54a631375bb6be76b343f61fddc7f3028a8ec7b15b29c3ad4d4cb263f06baab",
       "primera_deteccion": "2026-12-16T02:08:30.882351-03:00",
-      "ultima_deteccion": "2026-12-22T15:03:26.801151-03:00",
+      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "e54a631375bb6be76b343f61fddc7f3028a8ec7b15b29c3ad4d4cb263f06baab"
@@ -941,7 +792,7 @@
       ],
       "id": "21cab8eabb1f2f74c0af20a898d568ad0a0a23fcd45b77b89731e4b4db9e951b",
       "primera_deteccion": "2026-12-16T02:08:30.882351-03:00",
-      "ultima_deteccion": "2026-12-22T15:03:26.801151-03:00",
+      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "21cab8eabb1f2f74c0af20a898d568ad0a0a23fcd45b77b89731e4b4db9e951b"
@@ -973,372 +824,6 @@
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
       "limite_presentacion_comprobado": "2027-01-08T10:50:00-03:00"
-    },
-    {
-      "campos_oficiales": {
-        "actas": [],
-        "aperturasSobre": [
-          {
-            "contactoEntrega": null,
-            "fechaApertura": "2026-12-23T13:00:00Z",
-            "noEsSede": false,
-            "numeroSobre": 1,
-            "oficina": {
-              "direccion": null,
-              "nombreOficina": "Dpto. Licitaciones y Compras Centralizadas - Ituzaingo 1501- SANTA FE.",
-              "uuid": "4c6af17c086d4ffdb84e9ac0e38cb4e0"
-            },
-            "uuid": "c37a5f04d73f4ed39214d130368e699f"
-          }
-        ],
-        "categoria": {
-          "nombreCategoria": "Bienes",
-          "uuid": "801b7a815bdb4b458d71352f08d507f5"
-        },
-        "circulares": [
-          {
-            "adjuntos": [
-              {
-                "nombre": "Circular Sin Consulta Nº 1  Lic. Pública Nº 1735.pdf",
-                "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/0160ebec-eb84-41cf-a2bb-3ae53c406fb9.pdf"
-              }
-            ],
-            "descripcion": "",
-            "documentoAdjuntoUrl": null,
-            "estado": "ESTADO_APROBADA",
-            "fechaCircular": "2026-12-14T00:00:00Z",
-            "uuid": "9f85017f4d53445fabf0a57be924aeb6"
-          }
-        ],
-        "consideracionesGenerales": null,
-        "contactosAdministrativos": [
-          {
-            "apellido": "RAMIREZ",
-            "email": "cecilia.ramirez@aguassantafesinas.com.ar",
-            "nombre": "CECILIA",
-            "sector": "Compras ",
-            "telefono": "342-4504507",
-            "uuid": "b892dae1b3df48a3adb46fea3ca24526"
-          }
-        ],
-        "contactosEntrega": [],
-        "contactosTecnicos": [
-          {
-            "apellido": "MAGLIANESI",
-            "email": "dante.maglianesi@aguassantafesinas.com.ar",
-            "nombre": "DANTE ANTONIO",
-            "sector": null,
-            "sede": "Santa Fe - Ituzaingo 1501     ",
-            "telefono": "3424504548",
-            "uuid": "2885e33c2aae43babcf93a46a13004d1"
-          },
-          {
-            "apellido": "CINI",
-            "email": "luciano.cini@aguassantafesinas.com.ar",
-            "nombre": "LUCIANO HERNAN",
-            "sector": null,
-            "sede": "Rosario - Echeverria y French",
-            "telefono": "3414378525",
-            "uuid": "6d0ad4a0e94341798f6a963dcc6d297f"
-          }
-        ],
-        "documentosAdjuntos": [
-          {
-            "generico": false,
-            "mostrarPublico": false,
-            "nombreDocumento": "Anexos",
-            "tipoDocumento": "",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/72c5f4a2-cf15-4d54-950a-021848c7b3bd.pdf",
-            "uuid": "c73f722e06be405f96412ce598f1ca8d"
-          },
-          {
-            "generico": false,
-            "mostrarPublico": false,
-            "nombreDocumento": "EETT PLANTA BAIGORRIA",
-            "tipoDocumento": "",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/6cfab917-5aa5-4ea3-8489-9561a24096e2.pdf",
-            "uuid": "561b9af56f4c4954b41ca400f93c645b"
-          },
-          {
-            "generico": false,
-            "mostrarPublico": false,
-            "nombreDocumento": "EETT PLANTA ROSARIO",
-            "tipoDocumento": "",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/4c1d7109-ce24-4b3f-a033-6e0d79c746d6.pdf",
-            "uuid": "2d69b8f69e1d455a9fa6381d6b7099cb"
-          },
-          {
-            "generico": false,
-            "mostrarPublico": false,
-            "nombreDocumento": "EETT RECONQUISTA",
-            "tipoDocumento": "",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/55178b11-d466-4260-b0aa-2909eb03c68b.pdf",
-            "uuid": "f6d38efe53e6429fb4f006b124a07f6c"
-          },
-          {
-            "generico": false,
-            "mostrarPublico": false,
-            "nombreDocumento": "PLIEGO PARTICULAR",
-            "tipoDocumento": "",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/044439a0-4cea-479c-8544-754b260114bd.pdf",
-            "uuid": "2578536914b646a19abbc5037c7de5bf"
-          }
-        ],
-        "documentosGenericos": [
-          {
-            "generico": true,
-            "mostrarPublico": true,
-            "nombreDocumento": "LEY COMPRE SANTAFESINO",
-            "tipoDocumento": "Legal",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/2339de25-7826-4855-a013-79d1f9bdfd22.pdf",
-            "uuid": "8e4adb5e52f4425fac32828607b38485"
-          },
-          {
-            "generico": true,
-            "mostrarPublico": true,
-            "nombreDocumento": "Pliego Único de Bases y Condiciones Generales para la adquisición de bienes y contratación de Servicios",
-            "tipoDocumento": "Pliego General Bienes y Servicios",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/764e3ab9-4e6e-4fd9-add9-63af11119baa.pdf",
-            "uuid": "a575c746c661471087e92ec82040d9fa"
-          }
-        ],
-        "estado": "ESTADO_APROBADO",
-        "fecha": "2026-12-04T03:00:00Z",
-        "fechaLimiteEntregaOfertasDesde": "2026-12-09T13:00:00Z",
-        "fechaLimiteEntregaOfertasHasta": "2026-12-23T13:00:00Z",
-        "fechaLimiteOferta": "2026-12-23T13:00:00Z",
-        "fechaSugeridaPublicacion": "2026-12-09T03:00:00Z",
-        "informacionGarantia": "",
-        "informacionPresupuestaria": "2638310800",
-        "localidades": [
-          {
-            "descripcion": "Gdro Baigorria",
-            "uuid": "f808d3b8bd55489e855f71921978bb46"
-          },
-          {
-            "descripcion": "Reconquista                   ",
-            "uuid": "c15f0f0776194bb89f8c2f25249104fe"
-          },
-          {
-            "descripcion": "Rosario",
-            "uuid": "a4ade3c5e3b9449e8a286f280584ca73"
-          }
-        ],
-        "mediosComunicacion": [
-          {
-            "descripcion": "El Ciudadano (Rosario)",
-            "uuid": "b33da770-c5ac-496e-b877-a0fc4af0ac16"
-          },
-          {
-            "descripcion": "El Litoral (Sta Fe)",
-            "uuid": "9fdb6c62-85bf-4f1d-8b20-40fef03805d6"
-          }
-        ],
-        "numeroPliego": "1735",
-        "numeroSolicitud": "10028808/ 10028837/ 10028841",
-        "objetoLicitacion": "<p>PROVISION DE POLICLORURO DE ALUMINIO- ASSA</p>",
-        "otrasPresentaciones": null,
-        "rubros": [
-          {
-            "nombre": "Bienes",
-            "uuid": "1a3f4ba2-ad92-4b3b-85f7-fce1e20380ba"
-          }
-        ],
-        "soloPaginaWeb": true,
-        "subrubros": [
-          {
-            "nombreSubrubro": "Insumos quimicos",
-            "uuid": "6fd532511d30477da41d1c77d17cb390"
-          }
-        ],
-        "tipoPliego": {
-          "nombreTipo": "Licitación pública",
-          "uuid": "17ab2090bc784629ac594a81cb65349e"
-        },
-        "titulo": "PROVISION DE POLICLORURO DE ALUMINIO- ASSA",
-        "usuarioModificador": null,
-        "uuid": "1532b9b4c79e4da0914395b603e5e04b"
-      },
-      "detalle_completo": true,
-      "documentos": [
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/72c5f4a2-cf15-4d54-950a-021848c7b3bd.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/6cfab917-5aa5-4ea3-8489-9561a24096e2.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/4c1d7109-ce24-4b3f-a033-6e0d79c746d6.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/55178b11-d466-4260-b0aa-2909eb03c68b.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/044439a0-4cea-479c-8544-754b260114bd.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/2339de25-7826-4855-a013-79d1f9bdfd22.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/764e3ab9-4e6e-4fd9-add9-63af11119baa.pdf"
-        }
-      ],
-      "enlace_pliego": null,
-      "evento_publicado": null,
-      "evidencia_url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/1532b9b4c79e4da0914395b603e5e04b",
-      "evidencias_campos": {
-        "fecha_apertura": {
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/1532b9b4c79e4da0914395b603e5e04b",
-          "texto": "2026-12-23 10:00"
-        },
-        "fecha_limite_presentacion": {
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/1532b9b4c79e4da0914395b603e5e04b",
-          "texto": "2026-12-23 10:00"
-        },
-        "localidad": {
-          "texto": "API: localidades=[]; localidad del procedimiento desconocida",
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/1532b9b4c79e4da0914395b603e5e04b"
-        },
-        "numero_procedimiento": {
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/1532b9b4c79e4da0914395b603e5e04b",
-          "texto": "licitacion publica no 1735"
-        },
-        "tipo_procedimiento": {
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/1532b9b4c79e4da0914395b603e5e04b",
-          "texto": "licitacion publica no 1735"
-        }
-      },
-      "fecha_apertura": "2026-12-23",
-      "fecha_apertura_texto": "2026-12-23 10:00",
-      "fecha_limite_presentacion": "2026-12-23",
-      "fecha_limite_presentacion_texto": "2026-12-23 10:00",
-      "fecha_publicacion": null,
-      "fuente": "https://www.aguassantafesinas.com.ar/portal/licitaciones",
-      "fuentes_observadas": [
-        "https://www.aguassantafesinas.com.ar/portal/licitaciones"
-      ],
-      "hora_apertura": "10:00",
-      "hora_limite_presentacion": "10:00",
-      "id_origen": "1532b9b4c79e4da0914395b603e5e04b",
-      "identidad_ambito": "1532b9b4c79e4da0914395b603e5e04b",
-      "localidad": "Rosario",
-      "modalidad_presentacion": [],
-      "numero_oficial_sin_interpretar": "1735",
-      "numero_procedimiento": "1735",
-      "objeto": "PROVISION DE POLICLORURO DE ALUMINIO- ASSA",
-      "organismo": "ASSA",
-      "pago_evidencias": [],
-      "presupuesto": null,
-      "procedimiento": "licitacion publica no 1735",
-      "provincia": "Santa Fe",
-      "rango_evidencia": 3,
-      "registro_estructurado": true,
-      "requiere_revalidacion": false,
-      "situacion_publicada": null,
-      "tipo_procedimiento": "licitacion publica",
-      "titulo": "Licitación pública Nº 1735 — PROVISION DE POLICLORURO DE ALUMINIO- ASSA",
-      "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/1532b9b4c79e4da0914395b603e5e04b",
-      "urls_publicacion": [
-        "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/1532b9b4c79e4da0914395b603e5e04b"
-      ],
-      "pago": {
-        "estado": "PENDIENTE",
-        "clasificacion": "NO_INFORMADO",
-        "etiqueta": "Pendiente de verificar",
-        "plazos_dias": [],
-        "hitos_inicio": [],
-        "documento_respaldo": null,
-        "documentos_respaldo": [],
-        "evidencias": [],
-        "prioritario": false,
-        "motivo": "SIN_CLAUSULA_COMPROBADA"
-      },
-      "condiciones_pago": "Pendiente de verificar",
-      "enlace_condiciones_pago": null,
-      "pago_prioritario": false,
-      "desierta": false,
-      "fracasada": false,
-      "segundo_llamado": false,
-      "reapertura": false,
-      "llamado_especial": false,
-      "procedimiento_canonico": "licitacion publica ASSA-1735",
-      "convocatoria": "1",
-      "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": "2026-12-23T10:00:00-03:00",
-      "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": "2026-12-23T10:00:00-03:00",
-      "fecha_referencia_vencimiento": "2026-12-23",
-      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
-      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
-      "antiguedad_publicacion": "DESCONOCIDA",
-      "estimacion_comercial": null,
-      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
-      "campos_desconocidos": [
-        "presupuesto",
-        "fecha_publicacion",
-        "enlace_pliego"
-      ],
-      "id": "d4c629cd32c0f3cf9814b1ec7e5a34aa94120303baa1a163cc2ea9e803a2fcdb",
-      "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-22T15:03:26.801151-03:00",
-      "observada_esta_corrida": true,
-      "ids_historial": [
-        "d4c629cd32c0f3cf9814b1ec7e5a34aa94120303baa1a163cc2ea9e803a2fcdb"
-      ],
-      "variantes_historial": [
-        {
-          "id": "d4c629cd32c0f3cf9814b1ec7e5a34aa94120303baa1a163cc2ea9e803a2fcdb",
-          "numero_procedimiento": "1735",
-          "objeto": "PROVISION DE POLICLORURO DE ALUMINIO- ASSA",
-          "fecha_apertura": "2026-12-23",
-          "fecha_limite_presentacion": "2026-12-23",
-          "evento_publicado": null,
-          "numero_convocatoria": null,
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/1532b9b4c79e4da0914395b603e5e04b",
-          "documentos": [
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/72c5f4a2-cf15-4d54-950a-021848c7b3bd.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/6cfab917-5aa5-4ea3-8489-9561a24096e2.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/4c1d7109-ce24-4b3f-a033-6e0d79c746d6.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/55178b11-d466-4260-b0aa-2909eb03c68b.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/044439a0-4cea-479c-8544-754b260114bd.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/2339de25-7826-4855-a013-79d1f9bdfd22.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/764e3ab9-4e6e-4fd9-add9-63af11119baa.pdf"
-            }
-          ]
-        }
-      ],
-      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "estado_comercial": "VIGENTE_VERIFICADA",
-      "presentacion_verificada": true,
-      "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-23T10:00:00-03:00"
     },
     {
       "detalle_completo": true,
@@ -1450,7 +935,7 @@
       ],
       "id": "0395ffa7b69aa921dbf95096594a682dae963de413a98dc7352f8ec931d45b10",
       "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-22T15:03:26.801151-03:00",
+      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "0395ffa7b69aa921dbf95096594a682dae963de413a98dc7352f8ec931d45b10"
@@ -1593,7 +1078,7 @@
       ],
       "id": "23ae975fa24e620b911ddda15c9febd2c5c1692bd88bfe0effa5b016f9decd0e",
       "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-22T15:03:26.801151-03:00",
+      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "23ae975fa24e620b911ddda15c9febd2c5c1692bd88bfe0effa5b016f9decd0e"
@@ -1964,7 +1449,7 @@
       ],
       "id": "d014db93230c56f3060f107841d4fd988519ca553821563eddcff0c830a0fdfc",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-22T15:03:26.801151-03:00",
+      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "d014db93230c56f3060f107841d4fd988519ca553821563eddcff0c830a0fdfc"
@@ -2122,7 +1607,7 @@
       ],
       "id": "32cf07faecfdd5aca9af3c25d11a2d310e22138a08324af6278ca621646ec17d",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-22T15:03:26.801151-03:00",
+      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "32cf07faecfdd5aca9af3c25d11a2d310e22138a08324af6278ca621646ec17d"
@@ -2422,7 +1907,7 @@
       ],
       "id": "6a3a0a33cf7f7acad14b994b303019ca63f505fd445272b4f46dc8623981f3e5",
       "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-22T15:03:26.801151-03:00",
+      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "6a3a0a33cf7f7acad14b994b303019ca63f505fd445272b4f46dc8623981f3e5"
@@ -2473,6 +1958,10 @@
         {
           "titulo": "Boletín complementario",
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/22-12-26.pdf"
+        },
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf"
         }
       ],
       "enlace_pliego": null,
@@ -2511,6 +2000,7 @@
       "hora_limite_presentacion": "10:00",
       "localidad": "Gualeguaychú",
       "modalidad_presentacion": [],
+      "numero_convocatoria": "1",
       "numero_oficial_sin_interpretar": "30/2026",
       "numero_procedimiento": "30/2026",
       "objeto": "LICITACIÓN PÚBLICA Nº 30/2026 DIRECCIÓN DE OBRAS SANITARIAS ADQUISICIÓN de COAGULANTES PARA SU USO EN POTABILIZACIÓN DE AGUA, para la ciudad de San José de Gualeguaychú, debiendo ajustarse a los Pliegos de Condiciones Particulares. pdf",
@@ -2530,7 +2020,8 @@
         "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-30-2026",
         "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
         "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones&page=1",
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/22-12-26.pdf"
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/22-12-26.pdf",
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf"
       ],
       "pago": {
         "estado": "PENDIENTE",
@@ -2571,7 +2062,7 @@
       ],
       "id": "663b21a7f3b060ea7bece93d7da1a1cab124272a5c51794616a6163581b7f564",
       "primera_deteccion": "2026-12-18T13:49:02.171506-03:00",
-      "ultima_deteccion": "2026-12-22T15:03:26.801151-03:00",
+      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "663b21a7f3b060ea7bece93d7da1a1cab124272a5c51794616a6163581b7f564"
@@ -2584,18 +2075,22 @@
           "fecha_apertura": "2027-01-06",
           "fecha_limite_presentacion": "2027-01-06",
           "evento_publicado": null,
-          "numero_convocatoria": null,
+          "numero_convocatoria": "1",
           "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-30-2026",
           "documentos": [
             {
               "titulo": "Boletín complementario",
               "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/22-12-26.pdf"
+            },
+            {
+              "titulo": "Boletín complementario",
+              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf"
             }
           ]
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "DATOS_COMPLETADOS",
+      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -2607,6 +2102,10 @@
         {
           "titulo": "Boletín complementario",
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/22-12-26.pdf"
+        },
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf"
         }
       ],
       "enlace_pliego": null,
@@ -2645,6 +2144,7 @@
       "hora_limite_presentacion": "10:00",
       "localidad": "Gualeguaychú",
       "modalidad_presentacion": [],
+      "numero_convocatoria": "1",
       "numero_oficial_sin_interpretar": "31/2026",
       "numero_procedimiento": "31/2026",
       "objeto": "LICITACIÓN PÚBLICA Nº 31/2026 DIRECCIÓN DE OBRAS SANITARIAS ADQUISICIÓN de TREINTA MIL (30000) KILOGRAMOS DE CLORO GASEOSO destinados al tratamiento de agua potable de la ciudad de San José de Gualeguaychú. pdf",
@@ -2664,7 +2164,8 @@
         "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-31-2026",
         "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
         "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones&page=1",
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/22-12-26.pdf"
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/22-12-26.pdf",
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf"
       ],
       "pago": {
         "estado": "PENDIENTE",
@@ -2705,7 +2206,7 @@
       ],
       "id": "31308b1adbac12cc957364dd66ef2ed4088387accc5d4e959c6a43d55c198bae",
       "primera_deteccion": "2026-12-18T13:49:02.171506-03:00",
-      "ultima_deteccion": "2026-12-22T15:03:26.801151-03:00",
+      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "31308b1adbac12cc957364dd66ef2ed4088387accc5d4e959c6a43d55c198bae"
@@ -2718,18 +2219,22 @@
           "fecha_apertura": "2027-01-06",
           "fecha_limite_presentacion": "2027-01-06",
           "evento_publicado": null,
-          "numero_convocatoria": null,
+          "numero_convocatoria": "1",
           "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-31-2026",
           "documentos": [
             {
               "titulo": "Boletín complementario",
               "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/22-12-26.pdf"
+            },
+            {
+              "titulo": "Boletín complementario",
+              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf"
             }
           ]
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "DATOS_COMPLETADOS",
+      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -2741,30 +2246,34 @@
         {
           "titulo": "Boletín complementario",
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/22-12-26.pdf"
+        },
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf"
         }
       ],
       "enlace_pliego": null,
       "evento_publicado": null,
-      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/22-12-26.pdf",
+      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf",
       "evidencias_campos": {
         "fecha_apertura": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/22-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf",
           "texto": "el dia 18 de enero de 2027, a las 08:00 horas, en el departamento ejecutivo de la municipa"
         },
         "fecha_limite_presentacion": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/22-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf",
           "texto": "2027-01-17t12:00:00-03:00"
         },
         "modalidad_presentacion": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/22-12-26.pdf",
-          "texto": "FEDERACION\n\n                                            MUNICIPALIDAD DE FEDERACIÓN\n                                        Llam ado a Licitación Pública Nº 14/2026\n                                                 Decreto Nº 1048/2026\n OBJETO: Contratación de mano de obra y provisión de repuestos destinados a la reparación integral de seis (6)\nbombas sumergibles pertenecientes a diversas estaciones elevadoras de la ciudad de Federación.-\n PRESUPUESTO OFICIAL: PESOS SESENTA Y TRES MILLONES OCHOCIENTOS CINCUENTA Y DOS MIL\nNOVECIENTOS SETENTA Y DOS CON 81/100 ($ 63.852.972,81).-\n VALOR DEL PLIEGO: PESOS QUINCE MIL CON 00/100 ($ 15.000,00).-\n ADQUISICIÓN DE PLIEGOS: En Tesorería de la Municipalidad de Federación (sita en Av. San Martín y Las\nHortensias, Federación, Entre Ríos), en días hábiles administrativos en el horario de 07:00 a 12:00 horas, hasta el\ndía hábil anterior a la fecha de apertura.-\n\n\n\n RECEPCIÓN DE OFERTAS: En Mesa de Entradas / Oficina de Compras y Suministros de la Municipalidad de\nFederación, hasta las 12:00 horas del día 17 de enero de 2027.-\n APERTURA DE SOBRES: El día 18 de enero de 2027, a las 08:00 horas, en el Departamento Ejecutivo de la\nMunicipalidad de Federación.-\n FEDERACIÓN (Entre Ríos), 18 de diciembre de 2026.-"
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf",
+          "texto": "FEDERACION\n\n                                          MUNICIPALIDAD DE FEDERACIÓN\n                                       Llam ado a Licitación Pública Nº 14/2026\n                                                Decreto Nº 1048/2026\nOBJETO: Contratación de mano de obra y provisión de repuestos destinados a la reparación integral de seis (6)\nbombas sumergibles pertenecientes a diversas estaciones elevadoras de la ciudad de Federación.-\nPRESUPUESTO OFICIAL: PESOS SESENTA Y TRES MILLONES OCHOCIENTOS CINCUENTA Y DOS MIL\nNOVECIENTOS SETENTA Y DOS CON 81/100 ($ 63.852.972,81).-\nVALOR DEL PLIEGO: PESOS QUINCE MIL CON 00/100 ($ 15.000,00).-\nADQUISICIÓN DE PLIEGOS: En Tesorería de la Municipalidad de Federación (sita en Av. San Martín y Las\nHortensias, Federación, Entre Ríos), en días hábiles administrativos en el horario de 07:00 a 12:00 horas, hasta el\ndía hábil anterior a la fecha de apertura.-\nRECEPCIÓN DE OFERTAS: En Mesa de Entradas / Oficina de Compras y Suministros de la Municipalidad de\nFederación, hasta las 12:00 horas del día 17 de enero de 2027.-\nAPERTURA DE SOBRES: El día 18 de enero de 2027, a las 08:00 horas, en el Departamento Ejecutivo de la\nMunicipalidad de Federación.-\nFEDERACIÓN (Entre Ríos), 18 de diciembre de 2026.-"
         },
         "numero_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/22-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf",
           "texto": "licitacion publica 14/2026"
         },
         "tipo_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/22-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf",
           "texto": "licitacion publica 14/2026"
         }
       },
@@ -2774,15 +2283,19 @@
       "fecha_limite_presentacion_texto": "2027-01-17T12:00:00-03:00",
       "fecha_publicacion": null,
       "fuente": "https://www.entrerios.gov.ar/boletin/",
+      "fuentes_observadas": [
+        "https://www.entrerios.gov.ar/boletin/"
+      ],
       "hora_apertura": "08:00",
       "hora_limite_presentacion": "12:00",
       "localidad": "Federación",
       "modalidad_presentacion": [
         "PRESENCIAL"
       ],
+      "numero_convocatoria": "1",
       "numero_oficial_sin_interpretar": "14/2026",
       "numero_procedimiento": "14/2026",
-      "objeto": "FEDERACION\n\n                                            MUNICIPALIDAD DE FEDERACIÓN\n                                        Llam ado a Licitación Pública Nº 14/2026\n                                                 Decreto Nº 1048/2026\n OBJETO: Contratación de mano de obra y provisión de repuestos destinados a la reparación integral de seis (6)\nbombas sumergibles pertenecientes a diversas estaciones elevadoras de la ciudad de Federación.-\n PRESUPUESTO OFICIAL: PESOS SESENTA Y TRES MILLONES OCHOCIENTOS CINCUENTA Y DOS MIL\nNOVECIENTOS SETENTA Y DOS CON 81/100 ($ 63.852.972,81).-\n VALOR DEL PLIEGO: PESOS QUINCE MIL CON 00/100 ($ 15.000,00).-\n ADQUISICIÓN DE PLIEGOS: En Tesorería de la Municipalidad de Federación (sita en Av. San Martín y Las\nHortensias, Federación, Entre Ríos), en días hábiles administrativos en el horario de 07:00 a 12:00 horas, hasta el\ndía hábil anterior a la fecha de apertura.-\n\n\n\n RECEPCIÓN DE OFERTAS: En Mesa de Entradas / Oficina de Compras y Suministros de la Municipalidad de\nFederación, hasta las 12:00 horas del día 17 de enero de 2027.-\n APERTURA DE SOBRES: El día 18 de enero de 2027, a las 08:00 horas, en el Departamento Ejecutivo de la\nMunicipalidad de Federación.-\n FEDERACIÓN (Entre Ríos), 18 de diciembre de 2026.-",
+      "objeto": "FEDERACION\n\n                                          MUNICIPALIDAD DE FEDERACIÓN\n                                       Llam ado a Licitación Pública Nº 14/2026\n                                                Decreto Nº 1048/2026\nOBJETO: Contratación de mano de obra y provisión de repuestos destinados a la reparación integral de seis (6)\nbombas sumergibles pertenecientes a diversas estaciones elevadoras de la ciudad de Federación.-\nPRESUPUESTO OFICIAL: PESOS SESENTA Y TRES MILLONES OCHOCIENTOS CINCUENTA Y DOS MIL\nNOVECIENTOS SETENTA Y DOS CON 81/100 ($ 63.852.972,81).-\nVALOR DEL PLIEGO: PESOS QUINCE MIL CON 00/100 ($ 15.000,00).-\nADQUISICIÓN DE PLIEGOS: En Tesorería de la Municipalidad de Federación (sita en Av. San Martín y Las\nHortensias, Federación, Entre Ríos), en días hábiles administrativos en el horario de 07:00 a 12:00 horas, hasta el\ndía hábil anterior a la fecha de apertura.-\nRECEPCIÓN DE OFERTAS: En Mesa de Entradas / Oficina de Compras y Suministros de la Municipalidad de\nFederación, hasta las 12:00 horas del día 17 de enero de 2027.-\nAPERTURA DE SOBRES: El día 18 de enero de 2027, a las 08:00 horas, en el Departamento Ejecutivo de la\nMunicipalidad de Federación.-\nFEDERACIÓN (Entre Ríos), 18 de diciembre de 2026.-",
       "organismo": "Municipalidad de Federación",
       "pago_evidencias": [],
       "presupuesto": null,
@@ -2792,8 +2305,12 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "licitacion publica 14/2026 FEDERACION\n\n                                            MUNICIPALIDAD DE FEDERACIÓN\n                                        Llam ado a Licitación Pública Nº 14/2026\n                                                 Decreto Nº 1048/2026\n OBJETO: Contratación de mano de obra y provisión de repuestos destinados a la reparación integral de seis (6)\nbombas sumergibles pertenecientes a diversas estaciones elevadoras de la ciudad de Federación.-\n PRESUPUESTO OFICIAL: PESOS SESENTA Y TRES MILLONES OCHOCIENTOS CINCUENTA Y DOS MIL\nNOVECIENTOS SETENTA Y DOS CON 81/100 ($ 63.852.972,81).-\n VALOR DEL PLIEGO: PESOS QUINCE MIL CON 00/100 ($ 15.000,00).-\n ADQUISICIÓN DE PLIEGOS: En Tesorería de la Municipalidad de Federación (sita en Av. San Martín y Las\nHortensias, Federación, Entre Ríos), en días hábiles administrativos en el horario de 07:00 a 12:00 horas, hasta el\ndía hábil anterior a la fecha de apertura.-\n\n\n\n RECEPCIÓN DE OFERTAS: En Mesa de Entradas / Oficina de Compras y Suministros de la Municipalidad de\nFederación, hasta las 12:00 horas del día 17 de enero de 2027.-\n APERTURA DE SOBRES: El día 18 de enero de 2027, a las 08:00 horas, en el Departamento Ejecutivo de la\nMunicipalidad de Federación.-\n FEDERACIÓN (Entre Ríos), 18 de diciembre de 2026.-",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/22-12-26.pdf",
+      "titulo": "licitacion publica 14/2026 FEDERACION\n\n                                          MUNICIPALIDAD DE FEDERACIÓN\n                                       Llam ado a Licitación Pública Nº 14/2026\n                                                Decreto Nº 1048/2026\nOBJETO: Contratación de mano de obra y provisión de repuestos destinados a la reparación integral de seis (6)\nbombas sumergibles pertenecientes a diversas estaciones elevadoras de la ciudad de Federación.-\nPRESUPUESTO OFICIAL: PESOS SESENTA Y TRES MILLONES OCHOCIENTOS CINCUENTA Y DOS MIL\nNOVECIENTOS SETENTA Y DOS CON 81/100 ($ 63.852.972,81).-\nVALOR DEL PLIEGO: PESOS QUINCE MIL CON 00/100 ($ 15.000,00).-\nADQUISICIÓN DE PLIEGOS: En Tesorería de la Municipalidad de Federación (sita en Av. San Martín y Las\nHortensias, Federación, Entre Ríos), en días hábiles administrativos en el horario de 07:00 a 12:00 horas, hasta el\ndía hábil anterior a la fecha de apertura.-\nRECEPCIÓN DE OFERTAS: En Mesa de Entradas / Oficina de Compras y Suministros de la Municipalidad de\nFederación, hasta las 12:00 horas del día 17 de enero de 2027.-\nAPERTURA DE SOBRES: El día 18 de enero de 2027, a las 08:00 horas, en el Departamento Ejecutivo de la\nMunicipalidad de Federación.-\nFEDERACIÓN (Entre Ríos), 18 de diciembre de 2026.-",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf",
+      "urls_publicacion": [
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/22-12-26.pdf",
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf"
+      ],
       "pago": {
         "estado": "PENDIENTE",
         "clasificacion": "NO_INFORMADO",
@@ -2833,7 +2350,7 @@
       ],
       "id": "d2f8157eed6df269891f8753e1af6d0feefb42e0f2a768824e714191a2ade6c6",
       "primera_deteccion": "2026-12-22T15:03:26.801151-03:00",
-      "ultima_deteccion": "2026-12-22T15:03:26.801151-03:00",
+      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "d2f8157eed6df269891f8753e1af6d0feefb42e0f2a768824e714191a2ade6c6"
@@ -2842,22 +2359,26 @@
         {
           "id": "d2f8157eed6df269891f8753e1af6d0feefb42e0f2a768824e714191a2ade6c6",
           "numero_procedimiento": "14/2026",
-          "objeto": "FEDERACION\n\n                                            MUNICIPALIDAD DE FEDERACIÓN\n                                        Llam ado a Licitación Pública Nº 14/2026\n                                                 Decreto Nº 1048/2026\n OBJETO: Contratación de mano de obra y provisión de repuestos destinados a la reparación integral de seis (6)\nbombas sumergibles pertenecientes a diversas estaciones elevadoras de la ciudad de Federación.-\n PRESUPUESTO OFICIAL: PESOS SESENTA Y TRES MILLONES OCHOCIENTOS CINCUENTA Y DOS MIL\nNOVECIENTOS SETENTA Y DOS CON 81/100 ($ 63.852.972,81).-\n VALOR DEL PLIEGO: PESOS QUINCE MIL CON 00/100 ($ 15.000,00).-\n ADQUISICIÓN DE PLIEGOS: En Tesorería de la Municipalidad de Federación (sita en Av. San Martín y Las\nHortensias, Federación, Entre Ríos), en días hábiles administrativos en el horario de 07:00 a 12:00 horas, hasta el\ndía hábil anterior a la fecha de apertura.-\n\n\n\n RECEPCIÓN DE OFERTAS: En Mesa de Entradas / Oficina de Compras y Suministros de la Municipalidad de\nFederación, hasta las 12:00 horas del día 17 de enero de 2027.-\n APERTURA DE SOBRES: El día 18 de enero de 2027, a las 08:00 horas, en el Departamento Ejecutivo de la\nMunicipalidad de Federación.-\n FEDERACIÓN (Entre Ríos), 18 de diciembre de 2026.-",
+          "objeto": "FEDERACION\n\n                                          MUNICIPALIDAD DE FEDERACIÓN\n                                       Llam ado a Licitación Pública Nº 14/2026\n                                                Decreto Nº 1048/2026\nOBJETO: Contratación de mano de obra y provisión de repuestos destinados a la reparación integral de seis (6)\nbombas sumergibles pertenecientes a diversas estaciones elevadoras de la ciudad de Federación.-\nPRESUPUESTO OFICIAL: PESOS SESENTA Y TRES MILLONES OCHOCIENTOS CINCUENTA Y DOS MIL\nNOVECIENTOS SETENTA Y DOS CON 81/100 ($ 63.852.972,81).-\nVALOR DEL PLIEGO: PESOS QUINCE MIL CON 00/100 ($ 15.000,00).-\nADQUISICIÓN DE PLIEGOS: En Tesorería de la Municipalidad de Federación (sita en Av. San Martín y Las\nHortensias, Federación, Entre Ríos), en días hábiles administrativos en el horario de 07:00 a 12:00 horas, hasta el\ndía hábil anterior a la fecha de apertura.-\nRECEPCIÓN DE OFERTAS: En Mesa de Entradas / Oficina de Compras y Suministros de la Municipalidad de\nFederación, hasta las 12:00 horas del día 17 de enero de 2027.-\nAPERTURA DE SOBRES: El día 18 de enero de 2027, a las 08:00 horas, en el Departamento Ejecutivo de la\nMunicipalidad de Federación.-\nFEDERACIÓN (Entre Ríos), 18 de diciembre de 2026.-",
           "fecha_apertura": "2027-01-18",
           "fecha_limite_presentacion": "2027-01-17",
           "evento_publicado": null,
-          "numero_convocatoria": null,
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/22-12-26.pdf",
+          "numero_convocatoria": "1",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf",
           "documentos": [
             {
               "titulo": "Boletín complementario",
               "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/22-12-26.pdf"
+            },
+            {
+              "titulo": "Boletín complementario",
+              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf"
             }
           ]
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
+      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -2920,7 +2441,7 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Pliego de concesión Mangrullo • 523 kB • 446 click 19 octubre, 2026 ANEXO I • 2 MB • 263 click 19 octubre, 2026 Anexo II • 112 kB • 215 click 19 octubre, 2026 Anexo III • 174 kB • 256 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 235 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 232 click 19 octubre, 2026",
+      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Pliego de concesión Mangrullo • 523 kB • 453 click 19 octubre, 2026 ANEXO I • 2 MB • 271 click 19 octubre, 2026 Anexo II • 112 kB • 224 click 19 octubre, 2026 Anexo III • 174 kB • 265 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 242 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 238 click 19 octubre, 2026",
       "url": "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
       "urls_publicacion": [
         "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
@@ -2965,7 +2486,7 @@
       ],
       "id": "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99",
       "primera_deteccion": "2026-10-28T09:35:53.101913-03:00",
-      "ultima_deteccion": "2026-12-22T15:03:26.801151-03:00",
+      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99"
