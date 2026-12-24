@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-23T14:57:15.868651-03:00",
-  "total": 15,
+  "fecha": "2026-12-24T14:42:55.892529-03:00",
+  "total": 16,
   "oportunidades": [
     {
       "detalle_completo": true,
@@ -106,7 +106,7 @@
       ],
       "id": "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a",
       "primera_deteccion": "2026-12-02T05:42:56.711983-03:00",
-      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
+      "ultima_deteccion": "2026-12-24T14:42:55.892529-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a"
@@ -140,30 +140,34 @@
         {
           "titulo": "Boletín complementario",
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf"
+        },
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf"
         }
       ],
       "enlace_pliego": null,
       "evento_publicado": null,
-      "evidencia_url": "https://www.hasenkamp.gob.ar/licitaciones/",
+      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
       "evidencias_campos": {
         "fecha_apertura": {
-          "texto": "martes 5 de enero de 2027 a las 11:00 horas, en la escuela municipal de artes y oficios, e",
-          "url": "https://www.hasenkamp.gob.ar/licitaciones/"
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
+          "texto": "martes 5 de enero de 2027 a las 11:00 horas, en la escuela municipal de artes y oficios, e"
         },
         "fecha_limite_presentacion": {
-          "url": "https://www.hasenkamp.gob.ar/licitaciones/",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
           "texto": "2027-01-05t11:00:00-03:00"
         },
         "numero_procedimiento": {
-          "url": "https://www.hasenkamp.gob.ar/licitaciones/",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
           "texto": "licitacion publica 1/2027"
         },
         "presupuesto": {
-          "texto": "presupuesto oficial: $58.000.000",
-          "url": "https://www.hasenkamp.gob.ar/licitaciones/"
+          "texto": "presupuesto oficial ARS 58.000.000,00",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf"
         },
         "tipo_procedimiento": {
-          "url": "https://www.hasenkamp.gob.ar/licitaciones/",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
           "texto": "licitacion publica 1/2027"
         }
       },
@@ -173,7 +177,7 @@
       "fecha_limite_presentacion_texto": "2027-01-05T11:00:00-03:00",
       "fecha_publicacion": null,
       "fecha_publicacion_texto": null,
-      "fuente": "https://www.hasenkamp.gob.ar/licitaciones/",
+      "fuente": "https://www.entrerios.gov.ar/boletin/",
       "fuentes_observadas": [
         "https://www.entrerios.gov.ar/boletin/",
         "https://www.hasenkamp.gob.ar/licitaciones/"
@@ -182,6 +186,7 @@
       "hora_limite_presentacion": "11:00",
       "localidad": "Hasenkamp",
       "modalidad_presentacion": [],
+      "numero_convocatoria": "1",
       "numero_oficial_sin_interpretar": "1/2027",
       "numero_procedimiento": "1/2027",
       "objeto": "Adquisición de bienes de consumo para Carnavales de Hasenkamp Edición 2027. APERURA: 5 de enero de 2027.",
@@ -193,14 +198,15 @@
       "procedimiento": "licitacion publica 1/2027",
       "provincia": "Entre Ríos",
       "rango_evidencia": 1,
-      "registro_estructurado": false,
+      "registro_estructurado": true,
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "Licitación Publica 1/2027 16/12/2026 Descargar OBJETO: Adquisición de bienes de consumo para Carnavales de Hasenkamp Edición 2027. APERURA: 5 de enero de 2027. PRESUPUESTO OFICIAL: $58.000.000 (PESOS CINCUENTA Y OCHO MILLONES). VALOR DEL PLIEGO: Sin Arancel. ESTADO: Abierta",
-      "url": "https://www.hasenkamp.gob.ar/wp-content/uploads/2026/12/LIC.-PUB.-2027.pdf",
+      "titulo": "licitacion publica 1/2027 PARANA\n\n                                       MUNICIPALIDAD DE HASENKAMP\n                                          Licitación Pública Nº 01/2027\n  OBJETO: Adquisición de bienes de consumo para las cantinas de los Carnavales de Hasenkamp, edición 2027.\n  RECEPCIÓN DE OFERTAS: en la Oficina de Suministros, Sarmiento 315, Hasenkamp, hasta el martes 5 de\nenero de 2027 a las 11:00 horas.\n  APERTURA DE OFERTAS: martes 5 de enero de 2027 a las 11:00 horas, en la Escuela Municipal de Artes y\nOficios, esquina de Sarmiento y San Lorenzo, Hasenkamp, Entre Ríos.\n  PRESUPUESTO OFICIAL: PESOS CINCUENTA Y OCHO MILLONES ($ 58.000.000,00).\n  VALOR DEL PLIEGO: sin arancel.\n  CONSULTA DEL PLIEGO: en www.hasenkamp.gob.ar o en la Oficina de Suministros, Sarmiento 315,\nHasenkamp, los días hábiles de 8:00 a 12:30 horas.\n  CONSULTAS: (0343) 4930069. Correo electrónico: gobierno@hasenkamp.gob.ar.",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
       "urls_publicacion": [
         "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf",
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
         "https://www.hasenkamp.gob.ar/licitaciones/",
         "https://www.hasenkamp.gob.ar/wp-content/uploads/2026/12/LIC.-PUB.-2027.pdf"
       ],
@@ -242,7 +248,7 @@
       ],
       "id": "60f623fe8bb5451919878c058266e92ddc2ffda12efdbf6c487a75d25a2e0751",
       "primera_deteccion": "2026-12-22T15:03:26.801151-03:00",
-      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
+      "ultima_deteccion": "2026-12-24T14:42:55.892529-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "60f623fe8bb5451919878c058266e92ddc2ffda12efdbf6c487a75d25a2e0751"
@@ -255,8 +261,8 @@
           "fecha_apertura": "2027-01-05",
           "fecha_limite_presentacion": "2027-01-05",
           "evento_publicado": null,
-          "numero_convocatoria": null,
-          "url": "https://www.hasenkamp.gob.ar/wp-content/uploads/2026/12/LIC.-PUB.-2027.pdf",
+          "numero_convocatoria": "1",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
           "documentos": [
             {
               "titulo": "Descargar",
@@ -265,6 +271,10 @@
             {
               "titulo": "Boletín complementario",
               "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf"
+            },
+            {
+              "titulo": "Boletín complementario",
+              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf"
             }
           ]
         }
@@ -382,7 +392,7 @@
       ],
       "id": "031257c14339cc5b4949d4865aff6ac597bf5647bb6eba0b38dea299134ca495",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
+      "ultima_deteccion": "2026-12-24T14:42:55.892529-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "031257c14339cc5b4949d4865aff6ac597bf5647bb6eba0b38dea299134ca495"
@@ -505,7 +515,7 @@
       ],
       "id": "74e84ad78b1aff708a51b45e8aa88e76f39be81c5ac19276e3cf92ee2968394d",
       "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
+      "ultima_deteccion": "2026-12-24T14:42:55.892529-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "74e84ad78b1aff708a51b45e8aa88e76f39be81c5ac19276e3cf92ee2968394d"
@@ -650,7 +660,7 @@
       ],
       "id": "e54a631375bb6be76b343f61fddc7f3028a8ec7b15b29c3ad4d4cb263f06baab",
       "primera_deteccion": "2026-12-16T02:08:30.882351-03:00",
-      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
+      "ultima_deteccion": "2026-12-24T14:42:55.892529-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "e54a631375bb6be76b343f61fddc7f3028a8ec7b15b29c3ad4d4cb263f06baab"
@@ -682,6 +692,140 @@
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
       "limite_presentacion_comprobado": "2027-02-02T10:00:00-03:00"
+    },
+    {
+      "detalle_completo": true,
+      "documentos": [
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf"
+        }
+      ],
+      "enlace_pliego": null,
+      "evento_publicado": null,
+      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
+      "evidencias_campos": {
+        "fecha_apertura": {
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
+          "texto": "el dia 2 de febrero de 2027, a las 12:00 horas, en la sede municipal. consulta y retiro de"
+        },
+        "fecha_limite_presentacion": {
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
+          "texto": "2027-02-02t12:00:00-03:00"
+        },
+        "modalidad_presentacion": {
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
+          "texto": "ISLAS DEL IBICUY\n\n                                             MUNICIPALIDAD DE IBICUY\n                                            Li ci taci ón Pública Nº 05/2026\n                                                   Decreto Nº 270/2026\n OBJETO: Adquisición de un (1) camión nuevo, 0 km, sin uso, completo, carrozado y equipado con caja volcadora\ntipo trivuelco de ocho (8) a diez (10) m³ montada sobre el chasis, destinado al Área de Obras Públicas de la\nMunicipalidad de Ibicuy, conforme a las especificaciones de los respectivos pliegos.\n  PRESUPUESTO OFICIAL: PESOS DOSCIENTOS SESENTA MILLONES ($260.000.000,00).\n  VALOR DEL PLIEGO: Sin costo.\n  GARANTÍA DE MANTENIMIENTO DE OFERTA: PESOS DOS MILLONES SEISCIENTOS MIL ($2.600.000,00),\nequivalente al 1 % del presupuesto oficial.\n  PRESENTACIÓN DE OFERTAS: Hasta el día 2 de febrero de 2027, a las 12:00 horas, en sobre cerrado, por\nMesa de Entradas de la Municipalidad de Ibicuy, sita en calle Belgrano Nº 846, Ibicuy, departamento Islas del\nIbicuy, provincia de Entre Ríos.\n  APERTURA DE OFERTAS: El día 2 de febrero de 2027, a las 12:00 horas, en la sede municipal.\n  CONSULTA Y RETIRO DE PLIEGOS: En la Municipalidad de Ibicuy, calle Belgrano Nº 846, o a través del correo\nelectrónico areadecomprasibicuy@hotmail.com.\n  INFORMES: Tel. 3446 251069.\n  Secretaria de Gobierno y Hacienda: Daiana Bernanda Villarroel - Presidente Municipal: Ezequiel Martin Maneiro.-"
+        },
+        "numero_procedimiento": {
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
+          "texto": "licitacion publica 5/2026"
+        },
+        "presupuesto": {
+          "texto": "presupuesto oficial ARS 260.000.000,00",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf"
+        },
+        "tipo_procedimiento": {
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
+          "texto": "licitacion publica 5/2026"
+        }
+      },
+      "fecha_apertura": "2027-02-02",
+      "fecha_apertura_texto": null,
+      "fecha_limite_presentacion": "2027-02-02",
+      "fecha_limite_presentacion_texto": "2027-02-02T12:00:00-03:00",
+      "fecha_publicacion": null,
+      "fuente": "https://www.entrerios.gov.ar/boletin/",
+      "hora_apertura": "12:00",
+      "hora_limite_presentacion": "12:00",
+      "localidad": "Ibicuy",
+      "modalidad_presentacion": [
+        "PRESENCIAL"
+      ],
+      "numero_oficial_sin_interpretar": "5/2026",
+      "numero_procedimiento": "5/2026",
+      "objeto": "ISLAS DEL IBICUY\n\n                                             MUNICIPALIDAD DE IBICUY\n                                            Li ci taci ón Pública Nº 05/2026\n                                                   Decreto Nº 270/2026\n OBJETO: Adquisición de un (1) camión nuevo, 0 km, sin uso, completo, carrozado y equipado con caja volcadora\ntipo trivuelco de ocho (8) a diez (10) m³ montada sobre el chasis, destinado al Área de Obras Públicas de la\nMunicipalidad de Ibicuy, conforme a las especificaciones de los respectivos pliegos.\n  PRESUPUESTO OFICIAL: PESOS DOSCIENTOS SESENTA MILLONES ($260.000.000,00).\n  VALOR DEL PLIEGO: Sin costo.\n  GARANTÍA DE MANTENIMIENTO DE OFERTA: PESOS DOS MILLONES SEISCIENTOS MIL ($2.600.000,00),\nequivalente al 1 % del presupuesto oficial.\n  PRESENTACIÓN DE OFERTAS: Hasta el día 2 de febrero de 2027, a las 12:00 horas, en sobre cerrado, por\nMesa de Entradas de la Municipalidad de Ibicuy, sita en calle Belgrano Nº 846, Ibicuy, departamento Islas del\nIbicuy, provincia de Entre Ríos.\n  APERTURA DE OFERTAS: El día 2 de febrero de 2027, a las 12:00 horas, en la sede municipal.\n  CONSULTA Y RETIRO DE PLIEGOS: En la Municipalidad de Ibicuy, calle Belgrano Nº 846, o a través del correo\nelectrónico areadecomprasibicuy@hotmail.com.\n  INFORMES: Tel. 3446 251069.\n  Secretaria de Gobierno y Hacienda: Daiana Bernanda Villarroel - Presidente Municipal: Ezequiel Martin Maneiro.-",
+      "organismo": "Municipalidad de Ibicuy",
+      "pago_evidencias": [],
+      "presupuesto": {
+        "importe": "260000000.00",
+        "moneda": "ARS"
+      },
+      "procedimiento": "licitacion publica 5/2026",
+      "provincia": "Entre Ríos",
+      "registro_estructurado": true,
+      "requiere_revalidacion": false,
+      "situacion_publicada": null,
+      "tipo_procedimiento": "licitacion publica",
+      "titulo": "licitacion publica 5/2026 ISLAS DEL IBICUY\n\n                                             MUNICIPALIDAD DE IBICUY\n                                            Li ci taci ón Pública Nº 05/2026\n                                                   Decreto Nº 270/2026\n OBJETO: Adquisición de un (1) camión nuevo, 0 km, sin uso, completo, carrozado y equipado con caja volcadora\ntipo trivuelco de ocho (8) a diez (10) m³ montada sobre el chasis, destinado al Área de Obras Públicas de la\nMunicipalidad de Ibicuy, conforme a las especificaciones de los respectivos pliegos.\n  PRESUPUESTO OFICIAL: PESOS DOSCIENTOS SESENTA MILLONES ($260.000.000,00).\n  VALOR DEL PLIEGO: Sin costo.\n  GARANTÍA DE MANTENIMIENTO DE OFERTA: PESOS DOS MILLONES SEISCIENTOS MIL ($2.600.000,00),\nequivalente al 1 % del presupuesto oficial.\n  PRESENTACIÓN DE OFERTAS: Hasta el día 2 de febrero de 2027, a las 12:00 horas, en sobre cerrado, por\nMesa de Entradas de la Municipalidad de Ibicuy, sita en calle Belgrano Nº 846, Ibicuy, departamento Islas del\nIbicuy, provincia de Entre Ríos.\n  APERTURA DE OFERTAS: El día 2 de febrero de 2027, a las 12:00 horas, en la sede municipal.\n  CONSULTA Y RETIRO DE PLIEGOS: En la Municipalidad de Ibicuy, calle Belgrano Nº 846, o a través del correo\nelectrónico areadecomprasibicuy@hotmail.com.\n  INFORMES: Tel. 3446 251069.\n  Secretaria de Gobierno y Hacienda: Daiana Bernanda Villarroel - Presidente Municipal: Ezequiel Martin Maneiro.-",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
+      "pago": {
+        "estado": "PENDIENTE",
+        "clasificacion": "NO_INFORMADO",
+        "etiqueta": "Pendiente de verificar",
+        "plazos_dias": [],
+        "hitos_inicio": [],
+        "documento_respaldo": null,
+        "documentos_respaldo": [],
+        "evidencias": [],
+        "prioritario": false,
+        "motivo": "SIN_CLAUSULA_COMPROBADA"
+      },
+      "condiciones_pago": "Pendiente de verificar",
+      "enlace_condiciones_pago": null,
+      "pago_prioritario": false,
+      "desierta": false,
+      "fracasada": false,
+      "segundo_llamado": false,
+      "reapertura": false,
+      "llamado_especial": false,
+      "procedimiento_canonico": "licitacion publica 5/2026",
+      "convocatoria": "1",
+      "clasificacion_registro": "PROCEDIMIENTO",
+      "fecha_hora_apertura": "2027-02-02T12:00:00-03:00",
+      "vigencia": "ABIERTA",
+      "fecha_hora_limite_presentacion": "2027-02-02T12:00:00-03:00",
+      "fecha_referencia_vencimiento": "2027-02-02",
+      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
+      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
+      "antiguedad_publicacion": "DESCONOCIDA",
+      "estimacion_comercial": null,
+      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
+      "campos_desconocidos": [
+        "fecha_publicacion",
+        "enlace_pliego"
+      ],
+      "id": "7abda955118888aaab83a41bc3c751d195f14c0fa5eade3ba1d5f52ca81b5d8b",
+      "primera_deteccion": "2026-12-24T14:42:55.892529-03:00",
+      "ultima_deteccion": "2026-12-24T14:42:55.892529-03:00",
+      "observada_esta_corrida": true,
+      "ids_historial": [
+        "7abda955118888aaab83a41bc3c751d195f14c0fa5eade3ba1d5f52ca81b5d8b"
+      ],
+      "variantes_historial": [
+        {
+          "id": "7abda955118888aaab83a41bc3c751d195f14c0fa5eade3ba1d5f52ca81b5d8b",
+          "numero_procedimiento": "5/2026",
+          "objeto": "ISLAS DEL IBICUY\n\n                                             MUNICIPALIDAD DE IBICUY\n                                            Li ci taci ón Pública Nº 05/2026\n                                                   Decreto Nº 270/2026\n OBJETO: Adquisición de un (1) camión nuevo, 0 km, sin uso, completo, carrozado y equipado con caja volcadora\ntipo trivuelco de ocho (8) a diez (10) m³ montada sobre el chasis, destinado al Área de Obras Públicas de la\nMunicipalidad de Ibicuy, conforme a las especificaciones de los respectivos pliegos.\n  PRESUPUESTO OFICIAL: PESOS DOSCIENTOS SESENTA MILLONES ($260.000.000,00).\n  VALOR DEL PLIEGO: Sin costo.\n  GARANTÍA DE MANTENIMIENTO DE OFERTA: PESOS DOS MILLONES SEISCIENTOS MIL ($2.600.000,00),\nequivalente al 1 % del presupuesto oficial.\n  PRESENTACIÓN DE OFERTAS: Hasta el día 2 de febrero de 2027, a las 12:00 horas, en sobre cerrado, por\nMesa de Entradas de la Municipalidad de Ibicuy, sita en calle Belgrano Nº 846, Ibicuy, departamento Islas del\nIbicuy, provincia de Entre Ríos.\n  APERTURA DE OFERTAS: El día 2 de febrero de 2027, a las 12:00 horas, en la sede municipal.\n  CONSULTA Y RETIRO DE PLIEGOS: En la Municipalidad de Ibicuy, calle Belgrano Nº 846, o a través del correo\nelectrónico areadecomprasibicuy@hotmail.com.\n  INFORMES: Tel. 3446 251069.\n  Secretaria de Gobierno y Hacienda: Daiana Bernanda Villarroel - Presidente Municipal: Ezequiel Martin Maneiro.-",
+          "fecha_apertura": "2027-02-02",
+          "fecha_limite_presentacion": "2027-02-02",
+          "evento_publicado": null,
+          "numero_convocatoria": null,
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
+          "documentos": [
+            {
+              "titulo": "Boletín complementario",
+              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf"
+            }
+          ]
+        }
+      ],
+      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
+      "estado_comercial": "VIGENTE_VERIFICADA",
+      "presentacion_verificada": true,
+      "motivo_comercial": "Plazo de presentación explícito y no vencido",
+      "limite_presentacion_comprobado": "2027-02-02T12:00:00-03:00"
     },
     {
       "detalle_completo": true,
@@ -792,7 +936,7 @@
       ],
       "id": "21cab8eabb1f2f74c0af20a898d568ad0a0a23fcd45b77b89731e4b4db9e951b",
       "primera_deteccion": "2026-12-16T02:08:30.882351-03:00",
-      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
+      "ultima_deteccion": "2026-12-24T14:42:55.892529-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "21cab8eabb1f2f74c0af20a898d568ad0a0a23fcd45b77b89731e4b4db9e951b"
@@ -935,7 +1079,7 @@
       ],
       "id": "0395ffa7b69aa921dbf95096594a682dae963de413a98dc7352f8ec931d45b10",
       "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
+      "ultima_deteccion": "2026-12-24T14:42:55.892529-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "0395ffa7b69aa921dbf95096594a682dae963de413a98dc7352f8ec931d45b10"
@@ -1078,7 +1222,7 @@
       ],
       "id": "23ae975fa24e620b911ddda15c9febd2c5c1692bd88bfe0effa5b016f9decd0e",
       "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
+      "ultima_deteccion": "2026-12-24T14:42:55.892529-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "23ae975fa24e620b911ddda15c9febd2c5c1692bd88bfe0effa5b016f9decd0e"
@@ -1449,7 +1593,7 @@
       ],
       "id": "d014db93230c56f3060f107841d4fd988519ca553821563eddcff0c830a0fdfc",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
+      "ultima_deteccion": "2026-12-24T14:42:55.892529-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "d014db93230c56f3060f107841d4fd988519ca553821563eddcff0c830a0fdfc"
@@ -1607,7 +1751,7 @@
       ],
       "id": "32cf07faecfdd5aca9af3c25d11a2d310e22138a08324af6278ca621646ec17d",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
+      "ultima_deteccion": "2026-12-24T14:42:55.892529-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "32cf07faecfdd5aca9af3c25d11a2d310e22138a08324af6278ca621646ec17d"
@@ -1907,7 +2051,7 @@
       ],
       "id": "6a3a0a33cf7f7acad14b994b303019ca63f505fd445272b4f46dc8623981f3e5",
       "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
+      "ultima_deteccion": "2026-12-24T14:42:55.892529-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "6a3a0a33cf7f7acad14b994b303019ca63f505fd445272b4f46dc8623981f3e5"
@@ -2062,7 +2206,7 @@
       ],
       "id": "663b21a7f3b060ea7bece93d7da1a1cab124272a5c51794616a6163581b7f564",
       "primera_deteccion": "2026-12-18T13:49:02.171506-03:00",
-      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
+      "ultima_deteccion": "2026-12-24T14:42:55.892529-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "663b21a7f3b060ea7bece93d7da1a1cab124272a5c51794616a6163581b7f564"
@@ -2090,7 +2234,6 @@
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -2206,7 +2349,7 @@
       ],
       "id": "31308b1adbac12cc957364dd66ef2ed4088387accc5d4e959c6a43d55c198bae",
       "primera_deteccion": "2026-12-18T13:49:02.171506-03:00",
-      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
+      "ultima_deteccion": "2026-12-24T14:42:55.892529-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "31308b1adbac12cc957364dd66ef2ed4088387accc5d4e959c6a43d55c198bae"
@@ -2234,7 +2377,6 @@
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -2250,30 +2392,34 @@
         {
           "titulo": "Boletín complementario",
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf"
+        },
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf"
         }
       ],
       "enlace_pliego": null,
       "evento_publicado": null,
-      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf",
+      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
       "evidencias_campos": {
         "fecha_apertura": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
           "texto": "el dia 18 de enero de 2027, a las 08:00 horas, en el departamento ejecutivo de la municipa"
         },
         "fecha_limite_presentacion": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
           "texto": "2027-01-17t12:00:00-03:00"
         },
         "modalidad_presentacion": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf",
-          "texto": "FEDERACION\n\n                                          MUNICIPALIDAD DE FEDERACIÓN\n                                       Llam ado a Licitación Pública Nº 14/2026\n                                                Decreto Nº 1048/2026\nOBJETO: Contratación de mano de obra y provisión de repuestos destinados a la reparación integral de seis (6)\nbombas sumergibles pertenecientes a diversas estaciones elevadoras de la ciudad de Federación.-\nPRESUPUESTO OFICIAL: PESOS SESENTA Y TRES MILLONES OCHOCIENTOS CINCUENTA Y DOS MIL\nNOVECIENTOS SETENTA Y DOS CON 81/100 ($ 63.852.972,81).-\nVALOR DEL PLIEGO: PESOS QUINCE MIL CON 00/100 ($ 15.000,00).-\nADQUISICIÓN DE PLIEGOS: En Tesorería de la Municipalidad de Federación (sita en Av. San Martín y Las\nHortensias, Federación, Entre Ríos), en días hábiles administrativos en el horario de 07:00 a 12:00 horas, hasta el\ndía hábil anterior a la fecha de apertura.-\nRECEPCIÓN DE OFERTAS: En Mesa de Entradas / Oficina de Compras y Suministros de la Municipalidad de\nFederación, hasta las 12:00 horas del día 17 de enero de 2027.-\nAPERTURA DE SOBRES: El día 18 de enero de 2027, a las 08:00 horas, en el Departamento Ejecutivo de la\nMunicipalidad de Federación.-\nFEDERACIÓN (Entre Ríos), 18 de diciembre de 2026.-"
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
+          "texto": "FEDERACION\n\n                                            MUNICIPALIDAD DE FEDERACIÓN\n                                        Llam ado a Licitación Pública Nº 14/2026\n                                                 Decreto Nº 1048/2026\n OBJETO: Contratación de mano de obra y provisión de repuestos destinados a la reparación integral de seis (6)\nbombas sumergibles pertenecientes a diversas estaciones elevadoras de la ciudad de Federación.-\n PRESUPUESTO OFICIAL: PESOS SESENTA Y TRES MILLONES OCHOCIENTOS CINCUENTA Y DOS MIL\nNOVECIENTOS SETENTA Y DOS CON 81/100 ($ 63.852.972,81).-\n VALOR DEL PLIEGO: PESOS QUINCE MIL CON 00/100 ($ 15.000,00).-\n ADQUISICIÓN DE PLIEGOS: En Tesorería de la Municipalidad de Federación (sita en Av. San Martín y Las\nHortensias, Federación, Entre Ríos), en días hábiles administrativos en el horario de 07:00 a 12:00 horas, hasta el\ndía hábil anterior a la fecha de apertura.-\n RECEPCIÓN DE OFERTAS: En Mesa de Entradas / Oficina de Compras y Suministros de la Municipalidad de\nFederación, hasta las 12:00 horas del día 17 de enero de 2027.-\n APERTURA DE SOBRES: El día 18 de enero de 2027, a las 08:00 horas, en el Departamento Ejecutivo de la\nMunicipalidad de Federación.-\n FEDERACIÓN (Entre Ríos), 18 de diciembre de 2026.-"
         },
         "numero_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
           "texto": "licitacion publica 14/2026"
         },
         "tipo_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
           "texto": "licitacion publica 14/2026"
         }
       },
@@ -2295,7 +2441,7 @@
       "numero_convocatoria": "1",
       "numero_oficial_sin_interpretar": "14/2026",
       "numero_procedimiento": "14/2026",
-      "objeto": "FEDERACION\n\n                                          MUNICIPALIDAD DE FEDERACIÓN\n                                       Llam ado a Licitación Pública Nº 14/2026\n                                                Decreto Nº 1048/2026\nOBJETO: Contratación de mano de obra y provisión de repuestos destinados a la reparación integral de seis (6)\nbombas sumergibles pertenecientes a diversas estaciones elevadoras de la ciudad de Federación.-\nPRESUPUESTO OFICIAL: PESOS SESENTA Y TRES MILLONES OCHOCIENTOS CINCUENTA Y DOS MIL\nNOVECIENTOS SETENTA Y DOS CON 81/100 ($ 63.852.972,81).-\nVALOR DEL PLIEGO: PESOS QUINCE MIL CON 00/100 ($ 15.000,00).-\nADQUISICIÓN DE PLIEGOS: En Tesorería de la Municipalidad de Federación (sita en Av. San Martín y Las\nHortensias, Federación, Entre Ríos), en días hábiles administrativos en el horario de 07:00 a 12:00 horas, hasta el\ndía hábil anterior a la fecha de apertura.-\nRECEPCIÓN DE OFERTAS: En Mesa de Entradas / Oficina de Compras y Suministros de la Municipalidad de\nFederación, hasta las 12:00 horas del día 17 de enero de 2027.-\nAPERTURA DE SOBRES: El día 18 de enero de 2027, a las 08:00 horas, en el Departamento Ejecutivo de la\nMunicipalidad de Federación.-\nFEDERACIÓN (Entre Ríos), 18 de diciembre de 2026.-",
+      "objeto": "FEDERACION\n\n                                            MUNICIPALIDAD DE FEDERACIÓN\n                                        Llam ado a Licitación Pública Nº 14/2026\n                                                 Decreto Nº 1048/2026\n OBJETO: Contratación de mano de obra y provisión de repuestos destinados a la reparación integral de seis (6)\nbombas sumergibles pertenecientes a diversas estaciones elevadoras de la ciudad de Federación.-\n PRESUPUESTO OFICIAL: PESOS SESENTA Y TRES MILLONES OCHOCIENTOS CINCUENTA Y DOS MIL\nNOVECIENTOS SETENTA Y DOS CON 81/100 ($ 63.852.972,81).-\n VALOR DEL PLIEGO: PESOS QUINCE MIL CON 00/100 ($ 15.000,00).-\n ADQUISICIÓN DE PLIEGOS: En Tesorería de la Municipalidad de Federación (sita en Av. San Martín y Las\nHortensias, Federación, Entre Ríos), en días hábiles administrativos en el horario de 07:00 a 12:00 horas, hasta el\ndía hábil anterior a la fecha de apertura.-\n RECEPCIÓN DE OFERTAS: En Mesa de Entradas / Oficina de Compras y Suministros de la Municipalidad de\nFederación, hasta las 12:00 horas del día 17 de enero de 2027.-\n APERTURA DE SOBRES: El día 18 de enero de 2027, a las 08:00 horas, en el Departamento Ejecutivo de la\nMunicipalidad de Federación.-\n FEDERACIÓN (Entre Ríos), 18 de diciembre de 2026.-",
       "organismo": "Municipalidad de Federación",
       "pago_evidencias": [],
       "presupuesto": null,
@@ -2305,11 +2451,12 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "licitacion publica 14/2026 FEDERACION\n\n                                          MUNICIPALIDAD DE FEDERACIÓN\n                                       Llam ado a Licitación Pública Nº 14/2026\n                                                Decreto Nº 1048/2026\nOBJETO: Contratación de mano de obra y provisión de repuestos destinados a la reparación integral de seis (6)\nbombas sumergibles pertenecientes a diversas estaciones elevadoras de la ciudad de Federación.-\nPRESUPUESTO OFICIAL: PESOS SESENTA Y TRES MILLONES OCHOCIENTOS CINCUENTA Y DOS MIL\nNOVECIENTOS SETENTA Y DOS CON 81/100 ($ 63.852.972,81).-\nVALOR DEL PLIEGO: PESOS QUINCE MIL CON 00/100 ($ 15.000,00).-\nADQUISICIÓN DE PLIEGOS: En Tesorería de la Municipalidad de Federación (sita en Av. San Martín y Las\nHortensias, Federación, Entre Ríos), en días hábiles administrativos en el horario de 07:00 a 12:00 horas, hasta el\ndía hábil anterior a la fecha de apertura.-\nRECEPCIÓN DE OFERTAS: En Mesa de Entradas / Oficina de Compras y Suministros de la Municipalidad de\nFederación, hasta las 12:00 horas del día 17 de enero de 2027.-\nAPERTURA DE SOBRES: El día 18 de enero de 2027, a las 08:00 horas, en el Departamento Ejecutivo de la\nMunicipalidad de Federación.-\nFEDERACIÓN (Entre Ríos), 18 de diciembre de 2026.-",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf",
+      "titulo": "licitacion publica 14/2026 FEDERACION\n\n                                            MUNICIPALIDAD DE FEDERACIÓN\n                                        Llam ado a Licitación Pública Nº 14/2026\n                                                 Decreto Nº 1048/2026\n OBJETO: Contratación de mano de obra y provisión de repuestos destinados a la reparación integral de seis (6)\nbombas sumergibles pertenecientes a diversas estaciones elevadoras de la ciudad de Federación.-\n PRESUPUESTO OFICIAL: PESOS SESENTA Y TRES MILLONES OCHOCIENTOS CINCUENTA Y DOS MIL\nNOVECIENTOS SETENTA Y DOS CON 81/100 ($ 63.852.972,81).-\n VALOR DEL PLIEGO: PESOS QUINCE MIL CON 00/100 ($ 15.000,00).-\n ADQUISICIÓN DE PLIEGOS: En Tesorería de la Municipalidad de Federación (sita en Av. San Martín y Las\nHortensias, Federación, Entre Ríos), en días hábiles administrativos en el horario de 07:00 a 12:00 horas, hasta el\ndía hábil anterior a la fecha de apertura.-\n RECEPCIÓN DE OFERTAS: En Mesa de Entradas / Oficina de Compras y Suministros de la Municipalidad de\nFederación, hasta las 12:00 horas del día 17 de enero de 2027.-\n APERTURA DE SOBRES: El día 18 de enero de 2027, a las 08:00 horas, en el Departamento Ejecutivo de la\nMunicipalidad de Federación.-\n FEDERACIÓN (Entre Ríos), 18 de diciembre de 2026.-",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
       "urls_publicacion": [
         "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/22-12-26.pdf",
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf"
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf",
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf"
       ],
       "pago": {
         "estado": "PENDIENTE",
@@ -2350,7 +2497,7 @@
       ],
       "id": "d2f8157eed6df269891f8753e1af6d0feefb42e0f2a768824e714191a2ade6c6",
       "primera_deteccion": "2026-12-22T15:03:26.801151-03:00",
-      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
+      "ultima_deteccion": "2026-12-24T14:42:55.892529-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "d2f8157eed6df269891f8753e1af6d0feefb42e0f2a768824e714191a2ade6c6"
@@ -2359,12 +2506,12 @@
         {
           "id": "d2f8157eed6df269891f8753e1af6d0feefb42e0f2a768824e714191a2ade6c6",
           "numero_procedimiento": "14/2026",
-          "objeto": "FEDERACION\n\n                                          MUNICIPALIDAD DE FEDERACIÓN\n                                       Llam ado a Licitación Pública Nº 14/2026\n                                                Decreto Nº 1048/2026\nOBJETO: Contratación de mano de obra y provisión de repuestos destinados a la reparación integral de seis (6)\nbombas sumergibles pertenecientes a diversas estaciones elevadoras de la ciudad de Federación.-\nPRESUPUESTO OFICIAL: PESOS SESENTA Y TRES MILLONES OCHOCIENTOS CINCUENTA Y DOS MIL\nNOVECIENTOS SETENTA Y DOS CON 81/100 ($ 63.852.972,81).-\nVALOR DEL PLIEGO: PESOS QUINCE MIL CON 00/100 ($ 15.000,00).-\nADQUISICIÓN DE PLIEGOS: En Tesorería de la Municipalidad de Federación (sita en Av. San Martín y Las\nHortensias, Federación, Entre Ríos), en días hábiles administrativos en el horario de 07:00 a 12:00 horas, hasta el\ndía hábil anterior a la fecha de apertura.-\nRECEPCIÓN DE OFERTAS: En Mesa de Entradas / Oficina de Compras y Suministros de la Municipalidad de\nFederación, hasta las 12:00 horas del día 17 de enero de 2027.-\nAPERTURA DE SOBRES: El día 18 de enero de 2027, a las 08:00 horas, en el Departamento Ejecutivo de la\nMunicipalidad de Federación.-\nFEDERACIÓN (Entre Ríos), 18 de diciembre de 2026.-",
+          "objeto": "FEDERACION\n\n                                            MUNICIPALIDAD DE FEDERACIÓN\n                                        Llam ado a Licitación Pública Nº 14/2026\n                                                 Decreto Nº 1048/2026\n OBJETO: Contratación de mano de obra y provisión de repuestos destinados a la reparación integral de seis (6)\nbombas sumergibles pertenecientes a diversas estaciones elevadoras de la ciudad de Federación.-\n PRESUPUESTO OFICIAL: PESOS SESENTA Y TRES MILLONES OCHOCIENTOS CINCUENTA Y DOS MIL\nNOVECIENTOS SETENTA Y DOS CON 81/100 ($ 63.852.972,81).-\n VALOR DEL PLIEGO: PESOS QUINCE MIL CON 00/100 ($ 15.000,00).-\n ADQUISICIÓN DE PLIEGOS: En Tesorería de la Municipalidad de Federación (sita en Av. San Martín y Las\nHortensias, Federación, Entre Ríos), en días hábiles administrativos en el horario de 07:00 a 12:00 horas, hasta el\ndía hábil anterior a la fecha de apertura.-\n RECEPCIÓN DE OFERTAS: En Mesa de Entradas / Oficina de Compras y Suministros de la Municipalidad de\nFederación, hasta las 12:00 horas del día 17 de enero de 2027.-\n APERTURA DE SOBRES: El día 18 de enero de 2027, a las 08:00 horas, en el Departamento Ejecutivo de la\nMunicipalidad de Federación.-\n FEDERACIÓN (Entre Ríos), 18 de diciembre de 2026.-",
           "fecha_apertura": "2027-01-18",
           "fecha_limite_presentacion": "2027-01-17",
           "evento_publicado": null,
           "numero_convocatoria": "1",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
           "documentos": [
             {
               "titulo": "Boletín complementario",
@@ -2373,6 +2520,10 @@
             {
               "titulo": "Boletín complementario",
               "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf"
+            },
+            {
+              "titulo": "Boletín complementario",
+              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf"
             }
           ]
         }
@@ -2441,7 +2592,7 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Pliego de concesión Mangrullo • 523 kB • 453 click 19 octubre, 2026 ANEXO I • 2 MB • 271 click 19 octubre, 2026 Anexo II • 112 kB • 224 click 19 octubre, 2026 Anexo III • 174 kB • 265 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 242 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 238 click 19 octubre, 2026",
+      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Pliego de concesión Mangrullo • 523 kB • 461 click 19 octubre, 2026 ANEXO I • 2 MB • 275 click 19 octubre, 2026 Anexo II • 112 kB • 227 click 19 octubre, 2026 Anexo III • 174 kB • 269 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 244 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 244 click 19 octubre, 2026",
       "url": "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
       "urls_publicacion": [
         "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
@@ -2486,7 +2637,7 @@
       ],
       "id": "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99",
       "primera_deteccion": "2026-10-28T09:35:53.101913-03:00",
-      "ultima_deteccion": "2026-12-23T14:57:15.868651-03:00",
+      "ultima_deteccion": "2026-12-24T14:42:55.892529-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99"

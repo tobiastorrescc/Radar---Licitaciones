@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-23T14:57:15.868651-03:00",
+  "fecha": "2026-12-24T14:42:55.892529-03:00",
   "pendientes": [
     {
       "id": "fff8b90ae9ecd95cc930087a2e3065cd613aea4dde21e1c151302c35e3d39611",
@@ -75,11 +75,25 @@
       ]
     },
     {
+      "id": "fc28924a2351a0b54c956ca406a53b25a279ac6a1404aa225c2960c3d1bb509a",
+      "organismo": "Municipalidad de Colón",
+      "numero_procedimiento": "15/2026",
+      "objeto": "-- -- --\n                                          MUNICIPALIDAD DE COLON\n                                    Llam ado a Licitación Pública Nº 15/2026\n                                             Decreto Nº 1100/2026\n OBJETO: “CONTRATACIÓN del SERVICIO DE ESCENARIO; SONIDO; ILUMINACIÓN Y PANTALLA LED,\nPARA LA 42º EDICIÓN DE LA FIESTA NACIONAL DE LA ARTESANÍA, A REALIZARSE ENTRE LOS DÍAS\nCOMPRENDIDOS DEL 04 AL 08 DE FEBRERO DE 2027”\n FECHA DE APERTURA: 19 de ENERO de 2027.- HORA: 11:00.-\n VALOR DEL PLIEGO: Sin Cargo.-\n - PRESUPUESTO OFICIAL: $ 125.000.000.-\n - MUNICIPALIDAD DE COLON - ENTRE RÍOS - 12 DE ABRIL 500- (3280) CEL: 3447640146 –\n E-MAIL: oficinacomprasmun@gmail.com\n Autoridad del Área: Pablo Daniel Covato – Sub-Secretario de Recursos Municipales.",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": [
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf"
+        }
+      ]
+    },
+    {
       "id": "60f623fe8bb5451919878c058266e92ddc2ffda12efdbf6c487a75d25a2e0751",
       "organismo": "Municipalidad de Hasenkamp",
       "numero_procedimiento": "1/2027",
       "objeto": "Adquisición de bienes de consumo para Carnavales de Hasenkamp Edición 2027. APERURA: 5 de enero de 2027.",
-      "url": "https://www.hasenkamp.gob.ar/wp-content/uploads/2026/12/LIC.-PUB.-2027.pdf",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": [
         {
@@ -89,6 +103,10 @@
         {
           "titulo": "Boletín complementario",
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf"
+        },
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf"
         }
       ]
     },
@@ -243,6 +261,20 @@
       ]
     },
     {
+      "id": "7abda955118888aaab83a41bc3c751d195f14c0fa5eade3ba1d5f52ca81b5d8b",
+      "organismo": "Municipalidad de Ibicuy",
+      "numero_procedimiento": "5/2026",
+      "objeto": "ISLAS DEL IBICUY\n\n                                             MUNICIPALIDAD DE IBICUY\n                                            Li ci taci ón Pública Nº 05/2026\n                                                   Decreto Nº 270/2026\n OBJETO: Adquisición de un (1) camión nuevo, 0 km, sin uso, completo, carrozado y equipado con caja volcadora\ntipo trivuelco de ocho (8) a diez (10) m³ montada sobre el chasis, destinado al Área de Obras Públicas de la\nMunicipalidad de Ibicuy, conforme a las especificaciones de los respectivos pliegos.\n  PRESUPUESTO OFICIAL: PESOS DOSCIENTOS SESENTA MILLONES ($260.000.000,00).\n  VALOR DEL PLIEGO: Sin costo.\n  GARANTÍA DE MANTENIMIENTO DE OFERTA: PESOS DOS MILLONES SEISCIENTOS MIL ($2.600.000,00),\nequivalente al 1 % del presupuesto oficial.\n  PRESENTACIÓN DE OFERTAS: Hasta el día 2 de febrero de 2027, a las 12:00 horas, en sobre cerrado, por\nMesa de Entradas de la Municipalidad de Ibicuy, sita en calle Belgrano Nº 846, Ibicuy, departamento Islas del\nIbicuy, provincia de Entre Ríos.\n  APERTURA DE OFERTAS: El día 2 de febrero de 2027, a las 12:00 horas, en la sede municipal.\n  CONSULTA Y RETIRO DE PLIEGOS: En la Municipalidad de Ibicuy, calle Belgrano Nº 846, o a través del correo\nelectrónico areadecomprasibicuy@hotmail.com.\n  INFORMES: Tel. 3446 251069.\n  Secretaria de Gobierno y Hacienda: Daiana Bernanda Villarroel - Presidente Municipal: Ezequiel Martin Maneiro.-",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": [
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf"
+        }
+      ]
+    },
+    {
       "id": "a7abb0e102a75bd4c0b83faf20093a220a56abcff390eb08f022eaa07c212a88",
       "organismo": "Municipalidad de Nogoyá",
       "numero_procedimiento": "5/2026",
@@ -261,6 +293,10 @@
         {
           "titulo": "Boletín complementario",
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf"
+        },
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf"
         }
       ]
     },
@@ -325,24 +361,6 @@
       ]
     },
     {
-      "id": "99f6555e2ce834240e7f76d3640e00407b1b5a55e23069dec892a87aeb4757bb",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "25465/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39223",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "1f65fab8a5065eec7d729b1e07021f6227b1619ba552da35a283b6a8e91fdaee",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "35/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39227",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
       "id": "89dd85a023dca0336357301d580b271e0112d9659876b17fd0dd7ebc9e01b8ae",
       "organismo": "Municipalidad de Rosario",
       "numero_procedimiento": "10320/2026",
@@ -380,6 +398,15 @@
           "url": "https://www.segui.gob.ar/sitio/wp-content/uploads/2025/01/Pliego-licitacion-publica-N%C2%B0-10-2026-1.pdf"
         }
       ]
+    },
+    {
+      "id": "b97ff84d48d3571f87e9ba8ec288621f4213338f38175d0d4e39696caf7b5da1",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "25535/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39261",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
     },
     {
       "id": "5d3f5fb638e8ead3fbdb25d2b190972c15ddf342797599aa63f08413adf836f7",
@@ -786,6 +813,15 @@
       "documentos": []
     },
     {
+      "id": "21feca05bd383b2a21c40520b07b2895c93af0cd6d316b45b1a212d553ce3f9c",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "81861/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39256",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
       "id": "8ad03510f7e61f52868bb30e80a5045c1334b6710e8cb6535de33989080d5564",
       "organismo": "CAFESG",
       "numero_procedimiento": "17/2026",
@@ -995,6 +1031,24 @@
       "documentos": []
     },
     {
+      "id": "705c2c5994e2f0de1fc4d8146a9135620d52df5e890e053ed1e2105964c7fc0c",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "43562/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39254",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "b156a0731cdb04eb661a13b02f90ded5e4011de4e9756c77f048c9bf00c06843",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "57/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39260",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
       "id": "535f383717097c2704e59efa71d696101eb60f5b42fef75f8c6d676d333fd3a9",
       "organismo": "CAFESG",
       "numero_procedimiento": "18/2026",
@@ -1054,6 +1108,15 @@
       "documentos": []
     },
     {
+      "id": "f81bb938d187e1a18c8d53e772cd4ca8d9fb8b649caa0ce07ff55068a7618d42",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "131711/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39257",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
       "id": "e295c589790e60aa9d5ff861920e8c0707121fbf2d99eebfdf16878c470e98fa",
       "organismo": "Municipalidad de Rosario",
       "numero_procedimiento": "111041/2026",
@@ -1095,6 +1158,15 @@
       "numero_procedimiento": "40635/2026",
       "objeto": null,
       "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39234",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "814df2ba0bbde6afd5bd4ff5ff0dce1467c1eceb0487bd66ac1d075ffb45d973",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "85646/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39259",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
@@ -1222,8 +1294,8 @@
       "id": "d2f8157eed6df269891f8753e1af6d0feefb42e0f2a768824e714191a2ade6c6",
       "organismo": "Municipalidad de Federación",
       "numero_procedimiento": "14/2026",
-      "objeto": "FEDERACION\n\n                                          MUNICIPALIDAD DE FEDERACIÓN\n                                       Llam ado a Licitación Pública Nº 14/2026\n                                                Decreto Nº 1048/2026\nOBJETO: Contratación de mano de obra y provisión de repuestos destinados a la reparación integral de seis (6)\nbombas sumergibles pertenecientes a diversas estaciones elevadoras de la ciudad de Federación.-\nPRESUPUESTO OFICIAL: PESOS SESENTA Y TRES MILLONES OCHOCIENTOS CINCUENTA Y DOS MIL\nNOVECIENTOS SETENTA Y DOS CON 81/100 ($ 63.852.972,81).-\nVALOR DEL PLIEGO: PESOS QUINCE MIL CON 00/100 ($ 15.000,00).-\nADQUISICIÓN DE PLIEGOS: En Tesorería de la Municipalidad de Federación (sita en Av. San Martín y Las\nHortensias, Federación, Entre Ríos), en días hábiles administrativos en el horario de 07:00 a 12:00 horas, hasta el\ndía hábil anterior a la fecha de apertura.-\nRECEPCIÓN DE OFERTAS: En Mesa de Entradas / Oficina de Compras y Suministros de la Municipalidad de\nFederación, hasta las 12:00 horas del día 17 de enero de 2027.-\nAPERTURA DE SOBRES: El día 18 de enero de 2027, a las 08:00 horas, en el Departamento Ejecutivo de la\nMunicipalidad de Federación.-\nFEDERACIÓN (Entre Ríos), 18 de diciembre de 2026.-",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf",
+      "objeto": "FEDERACION\n\n                                            MUNICIPALIDAD DE FEDERACIÓN\n                                        Llam ado a Licitación Pública Nº 14/2026\n                                                 Decreto Nº 1048/2026\n OBJETO: Contratación de mano de obra y provisión de repuestos destinados a la reparación integral de seis (6)\nbombas sumergibles pertenecientes a diversas estaciones elevadoras de la ciudad de Federación.-\n PRESUPUESTO OFICIAL: PESOS SESENTA Y TRES MILLONES OCHOCIENTOS CINCUENTA Y DOS MIL\nNOVECIENTOS SETENTA Y DOS CON 81/100 ($ 63.852.972,81).-\n VALOR DEL PLIEGO: PESOS QUINCE MIL CON 00/100 ($ 15.000,00).-\n ADQUISICIÓN DE PLIEGOS: En Tesorería de la Municipalidad de Federación (sita en Av. San Martín y Las\nHortensias, Federación, Entre Ríos), en días hábiles administrativos en el horario de 07:00 a 12:00 horas, hasta el\ndía hábil anterior a la fecha de apertura.-\n RECEPCIÓN DE OFERTAS: En Mesa de Entradas / Oficina de Compras y Suministros de la Municipalidad de\nFederación, hasta las 12:00 horas del día 17 de enero de 2027.-\n APERTURA DE SOBRES: El día 18 de enero de 2027, a las 08:00 horas, en el Departamento Ejecutivo de la\nMunicipalidad de Federación.-\n FEDERACIÓN (Entre Ríos), 18 de diciembre de 2026.-",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": [
         {
@@ -1233,6 +1305,10 @@
         {
           "titulo": "Boletín complementario",
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf"
+        },
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf"
         }
       ]
     },
@@ -1240,13 +1316,17 @@
       "id": "70db63210a8d5d573f2258f6df1421ab03b8e6d626469d93dcac92e300d1bbed",
       "organismo": "Comuna de Las Moscas",
       "numero_procedimiento": "1/2026",
-      "objeto": "URUGUAY\n\n                                              COMUNA LAS MOSCAS\n                                           Licitación Pública N° 01/2026\nOBJETO: Llamado a Licitación Pública N° 01/2026, dispuesta por Decreto N° 085/2026, con el objeto de ejecutar\nla obra denominada Playón deportivo - Plaza \"Malvinas Argentinas\" de la localidad de Las Moscas.\nCONSULTAS E INFORMES: Sede de la Comuna de Las Moscas, a partir del lunes 28 de diciembre de 2026 y\nhasta el día y hora prevista para el acto de apertura de sobres. Contactos: (03445) 15416335 /\nsuministroslasmoscas@gmail.com.\nADQUISICION DE LOS PLIEGOS: La adquisición de los Pliegos será gratuita y únicamente se podrán solicitar al\ncorreo electrónico: suministroslasmoscas@gmail.com.\nPRESUPUESTO OFICIAL: Pesos veintisiete millones quinientos seis mil novecientos noventa y siete con 96/100\n($27.506.997,96).\nLUGAR DE PRESENTACIÓN DE LAS OFERTAS: Mesa de Entradas, ubicada en la oficina Comunal de Las\nMoscas, Calle Publica s/n, de la localidad de Las Moscas, provincia de Entre Ríos, hasta el día y la hora dispuesta\npara la apertura de las mismas.\nAPERTURA DE LAS OFERTAS: 09:00 horas del martes 19 de enero de 2027 en la Oficina Comunal de las\nMoscas.\nLas Moscas, 21 de diciembre de 2026, Julio Cesar Schimpf, Presidente Comunal.",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf",
+      "objeto": "URUGUAY\n\n                                              COMUNA LAS MOSCAS\n                                           Licitación Pública N° 01/2026\n  OBJETO: Llamado a Licitación Pública N° 01/2026, dispuesta por Decreto N° 085/2026, con el objeto de ejecutar\nla obra denominada Playón deportivo - Plaza \"Malvinas Argentinas\" de la localidad de Las Moscas.\n  CONSULTAS E INFORMES: Sede de la Comuna de Las Moscas, a partir del lunes 28 de diciembre de 2026 y\nhasta el día y hora prevista para el acto de apertura de sobres. Contactos: (03445) 15416335 /\nsuministroslasmoscas@gmail.com.\n  ADQUISICION DE LOS PLIEGOS: La adquisición de los Pliegos será gratuita y únicamente se podrán solicitar al\ncorreo electrónico: suministroslasmoscas@gmail.com.\n  PRESUPUESTO OFICIAL: Pesos veintisiete millones quinientos seis mil novecientos noventa y siete con 96/100\n($ 27.506.997,96).\n  LUGAR DE PRESENTACIÓN DE LAS OFERTAS: Mesa de Entradas, ubicada en la oficina Comunal de Las\nMoscas, Calle Publica s/n, de la localidad de Las Moscas, provincia de Entre Ríos, hasta el día y la hora dispuesta\npara la apertura de las mismas.\n  APERTURA DE LAS OFERTAS: 09:00 horas del martes 19 de enero de 2027 en la Oficina Comunal de las\nMoscas.\n  Las Moscas, 21 de diciembre de 2026, Julio Cesar Schimpf, Presidente Comunal.",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": [
         {
           "titulo": "Boletín complementario",
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf"
+        },
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf"
         }
       ]
     },
