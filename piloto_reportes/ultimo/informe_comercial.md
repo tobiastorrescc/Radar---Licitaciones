@@ -1,11 +1,11 @@
 # Convocatorias con recepción vigente comprobada
 
-Fecha: 2026-12-24T14:42:55.892529-03:00. Total: 16. Sin recortes por rubro, monto ni pago.
+Fecha: 2026-12-25T14:41:09.877033-03:00. Total: 16. Sin recortes por rubro, monto ni pago.
 
 | organismo | provincia | localidad | numero | objeto | fecha_publicacion_comprobada | apertura | limite_presentacion | estado_vigencia | presupuesto | pago | modalidad_presentacion | url | pliego |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Universidad Nacional de Rosario | Santa Fe | Rosario | 6/2026 | 1 diciembre, 2026 Obra Pública Plaza de la Memoria – Facultad de Psicología – Área CUR. La Universidad Nacional de Rosario convoca a participar de la Licitación Pública N.º 6/2026, destinada a la ejecución de la obra “Plaza de la Memoria – Facultad de Psicología – Área CUR.”, en el marco de las acciones orientadas al fortalecimiento de la infraestructura universitaria y a la mejora de las condiciones de estudio y permanencia de la comunidad estudiantil. A continuación, se detallan las condiciones y especificaciones del llamado, así como los plazos, requisitos y procedimientos para la presentación de ofertas: PRESUPUESTO OFICIAL: $ 351.683.231,71 GARANTIA DE OFERTA: $ 3.516.832,32 PRINCIPALES REQUISITOS CALIFICATORIOS: Capacidad Requerida en el Registro de Constructores y Firmas Consultoras de Obras Consultoras: $ 527.524.847,57 PRESENTACIÓN DE OFERTAS: 15/01/2027 11 hs. Oficina 248 Maipú 1065 Rosario, Santa Fe. En el sobre deberá figurar número de expediente, tipo y numero de contratación, así como también fecha y horario de apertura. Las mismas serán recibidas hasta la hora fijada para la apertura. El oferente deberá remitir la póliza original de mantenimiento de oferta en formato digital, con firma certificada, dentro de las dos (2) horas contadas desde la presentación de ofertas, conforme lo dispuesto en el artículo 6°. FECHA APERTURA: 15/01/2027 – 11hs. ACTO DE APERTURA: Maipú 1065 – Rosario, Santa Fe. RETIRO DE PLIEGO: https://compras.unr.edu.ar/aplicacion.php?ah=st6b0ef58f21c040.56359701&ai=diaguita%7C%7C110000003&v=19322 Cualquier persona podrá tomar vista del la documentación en el Portal de Publicaciones de la UNR (https://compras.unr.edu.ar/). En oportunidad de descargar los pliegos en el mencionado portal, será obligación y responsabilidad pura del interesado, notificar a la Dirección de Contrataciones, vía mail obrapublica-dgc@unr.edu.ar, su nombre o razón social y dirección de correo electrónico en los que serán validas las comunicaciones que deban cursarse hasta el día de apertura de las ofertas. No será requisito para presentar ofertas, ni para la admisibilidad de las mismas, ni para contratar, haber recibido invitación directa a participar del procedimiento. No obstante, quienes los hubiesen retirado, descargado, comprado u obtenido de cualquier otro medio, no podrán alegar desconocimiento de las actuaciones que se hubieran producido hasta el día de la apertura de ofertas, quedando bajo su responsabilidad llevar adelante las gestiones necesarias para tomar conocimiento de aquellas. CONSULTAS SOBRE PLIEGO: obrapublica-dgc@unr.edu.ar / Teléfono: 4201200 interno 9248, en el horario de 9 a 15.00 horas de Lunes a Viernes. Solicitamos que cualquier consulta realizada sobre la presente en el asunto del mail se detalle número de expediente, tipo y número de contratación. La presentación de la oferta significará de parte del oferente el pleno conocimiento y aceptación de las normas y cláusulas que rijan el procedimiento de selección al que se presente, por lo que no será necesaria la presentación de pliegos firmados junto con la oferta económica. VISITA DE OBRA: Primera visita: 15/12/2026, a las 08:30 hs. Segunda visita: 22/12/2026, a las 08:30 hs. Lugar de encuentro: ingreso Facultad de Psicología. Riobamba 250 bis. Personal a cargo de la UNR: Arq. Maximiliano Sala. Pueden solicitar teléfono de contacto vía correo electrónico a la Dirección de Contrataciones. Los interesados deberán concurrir a, por lo menos, una de las visitas programadas, oportunidad en la cual se les extenderá el correspondiente Certificado de Visita de Obra, que deberá integrar la documentación de la oferta, conforme a lo establecido en el artículo 7° del presente pliego. Atento a la programación de las actividades de la Universidad Nacional de Rosario durante el período de receso de verano, las fechas y horarios establecidos para las visitas de obra tendrán carácter improrrogable, no previéndose la realización de visitas adicionales, salvo circunstancias excepcionales debidamente justificadas por la Universidad. Compartir Contenido Share on X (Opens in a new window) Share on Facebook (Opens in a new window) Share on LinkedIn (Opens in a new window) Share on WhatsApp (Opens in a new window) | 2026-12-01 | 2027-01-15 | 2027-01-15 | VIGENTE_CONFIRMADA | {"importe": "351683231.71", "moneda": null} | Pendiente de verificar | Pendiente de verificar | https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/ | Pendiente de verificar |
-| Municipalidad de Hasenkamp | Entre Ríos | Hasenkamp | 1/2027 | Adquisición de bienes de consumo para Carnavales de Hasenkamp Edición 2027. APERURA: 5 de enero de 2027. | Pendiente de verificar | 2027-01-05T11:00:00-03:00 | 2027-01-05T11:00:00-03:00 | VIGENTE_CONFIRMADA | {"importe": "58000000", "moneda": null} | Pendiente de verificar | Pendiente de verificar | https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf | Pendiente de verificar |
+| Municipalidad de Hasenkamp | Entre Ríos | Hasenkamp | 1/2027 | Adquisición de bienes de consumo para Carnavales de Hasenkamp Edición 2027. APERURA: 5 de enero de 2027. | Pendiente de verificar | 2027-01-05T11:00:00-03:00 | 2027-01-05T11:00:00-03:00 | VIGENTE_CONFIRMADA | {"importe": "58000000", "moneda": null} | Pendiente de verificar | Pendiente de verificar | https://www.hasenkamp.gob.ar/wp-content/uploads/2026/12/LIC.-PUB.-2027.pdf | Pendiente de verificar |
 | Municipalidad de Roldán | Santa Fe | Roldán | 6/2026 | LICITACIÓN PÚBLICA N° 006/2026 Home / Formularios y Descargas / “ADQUISICIÓN DE UNA CAMIONETA PARA LA PRESTACIÓN DE SERVICIOS PÚBLICOS” PRESUPUESTO OFICIAL: $53.000.000 (pesos cincuenta y tres millones) IVA incluido LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Secretaría Legal y Técnica lyt@roldan.gov.ar GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 06/01/2027, Hora: 10:00 FECHA Y HORA DE RECEPCIÓN DE OFERTAS: hasta las 9 h. 06/01/2027 Archivos adjuntos pliego locitacion 006_2026 File extension: pdf File size: 10 MB Licitación Pública N°006/26 | Pendiente de verificar | 2027-01-06T10:00:00-03:00 | 2027-01-06 | VIGENTE_CONFIRMADA | {"importe": "53000000", "moneda": null} | Pendiente de verificar | Pendiente de verificar | https://www.roldan.gov.ar/wp/document-category/licitacion-publica-n006-26/ | https://www.roldan.gov.ar/wp/wp-content/uploads/2026/12/pliego-locitacion-006_2026.pdf |
 | Municipalidad de Roldán | Santa Fe | Roldán | 2 | “ADQUISICIÓN DE UN TRACTOR” Presupuesto Oficial: $19.300.000 (pesos diecinueve millones trescientos mil) Lugar: Municipalidad de Roldán – Sargento Cabral N° 048 Consultas: Secretaría Legal y Técnica – lyt@roldan.gov.ar Fecha y hora de apertura: 29/12/2026a las 10 horas Recepción de Ofertas: 9 horas del día 29/12/2026 Garantía de la Oferta: 1% del presupuesto Oficial Archivos adjuntos Concurso de Precios N⁰002.2026 _Adquisición de un Tractor_ File extension: pdf File size: 7 MB | Pendiente de verificar | Pendiente de verificar | 2026-12-29 | VIGENTE_CONFIRMADA | {"importe": "19300000", "moneda": null} | Pendiente de verificar | Pendiente de verificar | https://www.roldan.gov.ar/wp/wp-content/uploads/2026/12/Concurso-de-Precios-N%E2%81%B0002.2026-_Adquisicion-de-un-Tractor_.pdf | Pendiente de verificar |
 | Municipalidad de Ibicuy | Entre Ríos | Ibicuy | 4/2026 | ISLAS DEL IBICUY                                                   MUNICIPALIDAD DE IBICUY                                                  Licitación Pública Nº 04/2026  Ibicuy, Entre Ríos, 10 de diciembre de 2026.-  Por Decreto Nº 264/2026, de fecha 10 de diciembre de 2026, la Municipalidad de Ibicuy llama a Licitación Pública Nº 04/2026 para la adquisición de una (1) motoniveladora nueva, 0 km, sin uso, destinada al fortalecimiento del parque de maquinaria vial municipal y al mejoramiento de calles y caminos.  Presupuesto Oficial: Pesos Doscientos Ochenta Millones ($ 280.000.000,00).  Garantía de Oferta: Uno por ciento (1%) del Presupuesto Oficial ($ 2.800.000,00).  Mantenimiento de Oferta: Treinta (30) días hábiles.  Retiro de Pliegos: Sin cargo, en Mesa de Entradas de la Municipalidad de Ibicuy, sita en Belgrano N.º 846, Ibicuy, Entre Ríos, de lunes a viernes de 07:00 a 13:00 horas, o mediante solicitud al correo electrónico areadecomprasibicuy@hotmail.com.  Presentación de Ofertas: Hasta las 10:00 horas del día 2 de febrero de 2027, en sobre cerrado, en Mesa de Entradas de la Municipalidad de Ibicuy, Belgrano N.º 846, Ibicuy, Entre Ríos.  Apertura de Sobres: El día 2 de febrero de 2027, a las 10:00 horas, en la Sala de Reuniones de la Municipalidad de Ibicuy, Belgrano Nº 846, Ibicuy, Entre Ríos.  Consultas: Tel. (03446) 251069. Correo electrónico: areadecomprasibicuy@hotmail.com.  PUBLICACIÓN POR DOS (2) DÍAS CONSECUTIVOS.  Ezequiel Martin Maneiro – Presidente Municipal, Daiana Bernarda Villarroel – Secretaria de Gobierno y Hacienda.- | Pendiente de verificar | 2027-02-02T10:00:00-03:00 | 2027-02-02T10:00:00-03:00 | VIGENTE_CONFIRMADA | {"importe": "280000000.00", "moneda": "ARS"} | Pendiente de verificar | PRESENCIAL | https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf | Pendiente de verificar |
@@ -23,70 +23,60 @@ Fecha: 2026-12-24T14:42:55.892529-03:00. Total: 16. Sin recortes por rubro, mont
 
 ## Fuentes que requieren revisión manual
 
+- [Municipalidad de Rosario](https://www.rosario.gob.ar/inicio/compras-y-licitaciones): TIEMPO_FUENTE
 - [Gobierno de Santa Fe](https://compras.santafe.gob.ar/): BLOQUEADA
 - [EPE](https://www.epe.santafe.gov.ar/app2/aperturas): BLOQUEADA
 - [UNR](https://compras.unr.edu.ar/): BLOQUEADA
 - [Poder Judicial de Santa Fe](https://www.justiciasantafe.gov.ar/index.php/poder-judicial/informacion-general/compras-y-licitaciones/): BLOQUEADA
 - [Aeropuerto Internacional Rosario](https://aeropuertorosario.com/institucional/licitaciones/): TIEMPO_FUENTE
-- [Municipalidad de Carcarañá](https://xn--carcaraa-j3a.gob.ar/): BLOQUEADA
+- [Municipalidad de Carcarañá](https://xn--carcaraa-j3a.gob.ar/): TIEMPO_FUENTE
 - [Municipalidad de Cañada de Gómez](https://cdg.gob.ar/transparencia/licitaciones-y-concursos/): BLOQUEADA
 - [Municipalidad de Armstrong](https://armstrong.gov.ar/index.php/transparencia): TIEMPO_FUENTE
 - [Municipalidad de Las Parejas](https://lasparejas.gov.ar/): PENDIENTE
 - [Municipalidad de Funes](https://funes.gob.ar/): PARCIAL
 - [Municipalidad de Roldán](https://www.roldan.gov.ar/wp/documents/licitaciones-y-contrataciones/): TIEMPO_FUENTE
 - [Municipalidad de Pérez](https://perez.opendata.junar.com/home/): BLOQUEADA
-- [Municipalidad de Santo Tomé](https://www.santotome.gob.ar/ciudadania/Informacion_Publica_y_Transparencia): PENDIENTE
+- [Municipalidad de Santo Tomé](https://www.santotome.gob.ar/ciudadania/Informacion_Publica_y_Transparencia): BLOQUEADA
 - [Municipalidad de Santa Fe](https://transparencia.santafeciudad.gov.ar/compras-y-contrataciones/): BLOQUEADA
 - [Municipalidad de Santa Fe](https://transparencia.santafeciudad.gov.ar/contrataciones-obra/): BLOQUEADA
 - [ENERSA](https://www.enersa.com.ar/area-proveedores/): BLOQUEADA
 - [Instituto Becario](https://institutobecario.gov.ar/licitaciones.php): BLOQUEADA
-- [Municipalidad de Victoria](https://victoria.gob.ar/web-compras/Invitaciones-Compras/concurso-de-precios/): BLOQUEADA
+- [Municipalidad de Victoria](https://victoria.gob.ar/web-compras/Invitaciones-Compras/concurso-de-precios/): PARCIAL
 - [Municipalidad de Colón](https://colon.gov.ar/compras-contratos-suministros/licitaciones/): PENDIENTE
 - [Municipalidad de Gualeguaychú](https://w3.gualeguaychu.gov.ar/tramites/compras-y-licitaciones/acceso-a-licitaciones-p%C3%BAblicas): BLOQUEADA
 - [Municipalidad de Crespo](https://www.crespo.gob.ar/category/licitacion-publica/): PARCIAL
 - [Municipalidad de Federación](https://www.federacion.gob.ar/licitaciones): BLOQUEADA
-- [Municipalidad de Villaguay](https://villaguay.gob.ar/boletindigital/): BLOQUEADA
+- [Municipalidad de Villaguay](https://villaguay.gob.ar/boletindigital/): PENDIENTE
 - [Municipalidad de Rosario del Tala](https://www.rosariodeltala.gob.ar/?q=licitaciones-publicas): PARCIAL
 - [Municipalidad de San Nicolás](https://www.sannicolasciudad.gob.ar/areas/economia-y-finanzas/licitacionesyconcursos): PARCIAL
 - [Municipalidad de San Pedro](https://sanpedro.net.ar/portal.php): PENDIENTE
 - [Municipalidad de Ramallo](https://ramallo.gob.ar/boletines): TIEMPO_FUENTE
 - [Municipalidad de Pergamino](https://compras.pergamino.gob.ar/): PENDIENTE
-- [Municipalidad de Arrecifes](https://arrecifes.gob.ar/informacion-publica/licitaciones/): BLOQUEADA
-- [Municipalidad de Alvear](https://alvear.gob.ar/index.php?anio=2025&pagina=licitaciones): BLOQUEADA
+- [Municipalidad de Alvear](https://alvear.gob.ar/index.php?anio=2025&pagina=licitaciones): PARCIAL
 - [Municipalidad de San Lorenzo](https://sanlorenzo.gob.ar/licitaciones/): PENDIENTE
 - [IAFAS](https://www.iafas.gov.ar/proveedores/licitaciones/): PARCIAL
 - [Universidad Nacional de Entre Ríos (UNER)](https://compras.uner.edu.ar/): BLOQUEADA
 - [Municipalidad de Colón](https://www.municipalidadcolonpba.gob.ar/licitaciones.php): PARCIAL
 - [Boletín Oficial de Santa Fe](https://www.santafe.gov.ar/boletinoficial/): BLOQUEADA
 - [Comuna de General Lagos](https://cglagos.gob.ar/comuna/compras-y-licitaciones): PENDIENTE
-- [Comuna de Arequito](https://comunaarequito.gob.ar/licitaciones/): BLOQUEADA
-- [Comuna de Chabás](https://chabas.gob.ar/descargas/92-licitaciones/129-licitaciones-2026/5002-licitacion-publica-01-2026): BLOQUEADA
-- [Gobierno de Timbúes](https://www.timbues.gob.ar/index.php?pagina=lista&sec=210): BLOQUEADA
-- [Municipalidad de Villa Elisa](https://villaelisa.gov.ar/transparencia/): BLOQUEADA
-- [Municipalidad de San Salvador](https://sansalvadorer.gob.ar/): BLOQUEADA
+- [Gobierno de Timbúes](https://www.timbues.gob.ar/index.php?pagina=lista&sec=210): TIEMPO_FUENTE
+- [Municipalidad de Villa Elisa](https://villaelisa.gov.ar/transparencia/): PARCIAL
+- [Municipalidad de General Ramírez](https://www.generalramirez.gob.ar/licitaciones-y-concursos/): TIEMPO_FUENTE
 - [Municipalidad de Junín](https://www.junin.gob.ar/servicio/licitaciones-y-concursos): TIEMPO_FUENTE
-- [Comuna de Humboldt](https://www.humboldt.gob.ar/): BLOQUEADA
 - [Universidad Nacional de Rosario](https://unr.edu.ar/obras-publicas/): TIEMPO_FUENTE
 - [Municipalidad de Viale](https://viale.gob.ar/pliegos/): TIEMPO_FUENTE
-- [Municipio de Oro Verde](https://oroverde.gob.ar/portal/secciones/licitaciones/): BLOQUEADA
+- [Municipio de Oro Verde](https://oroverde.gob.ar/portal/secciones/licitaciones/): TIEMPO_FUENTE
 - [Municipalidad de Seguí](https://www.segui.gob.ar/sitio/?cat=26): PARCIAL
-- [Municipalidad de Gualeguaychú](https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones): PARCIAL
+- [Municipalidad de Gualeguaychú](https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones): TIEMPO_FUENTE
 - [Municipalidad de Crespo](https://municrespo.gov.ar/digesto/consulta.php?s=consulta): TIEMPO_FUENTE
 - [Concejo Municipal de Rosario](https://www.concejorosario.gov.ar/compras/): TIEMPO_FUENTE
 - [Concejo Municipal de Rosario](https://compras.concejorosario.gov.ar/): PARCIAL
 - [Gobierno de Santa Fe - Gestiones de Compras](https://www.santafe.gob.ar/gestionesdecompras/site/index.php): BLOQUEADA
 - [Municipalidad de Suardi](https://www.suardiciudad.ar/): PARCIAL
 - [Ministerio Público de Buenos Aires](https://www.mpba.gov.ar/licitaciones): TIEMPO_FUENTE
-- [Municipalidad de Santa Ana](https://www.santaana.gob.ar/home/licitaciones/): BLOQUEADA
-- [Municipalidad de Ceres](https://ceres.gob.ar/compras/): BLOQUEADA
-- [Comuna de María Teresa](https://mariateresa.gob.ar/): BLOQUEADA
+- [Municipalidad de Santa Ana](https://www.santaana.gob.ar/home/licitaciones/): PARCIAL
+- [Municipalidad de Ceres](https://ceres.gob.ar/compras/): PARCIAL
 - [Municipalidad de Funes](https://funes.gob.ar/boletin_oficial): PARCIAL
-- [Municipalidad de El Trébol](https://eltrebol.gov.ar/tipo_licitaciones/licitacion-publica/): BLOQUEADA
-- [Municipalidad de El Trébol](https://eltrebol.gov.ar/licitaciones-y-contrataciones/): BLOQUEADA
-- [Municipalidad de Arrecifes](https://arrecifes.gob.ar/informacion-publica/boletin-oficial/): BLOQUEADA
-- [Municipalidad de Sastre y Ortiz](https://sastreciudad.gob.ar/intendencia/): BLOQUEADA
-- [Municipalidad de General Galarza](https://galarza.gov.ar/autoridades/): BLOQUEADA
-- [Municipalidad de Villa Cañás](https://www.muvc.gob.ar/licitaciones.php): BLOQUEADA
-- [Municipalidad de Hasenkamp](https://www.hasenkamp.gob.ar/licitaciones/): BLOQUEADA
-- [Municipalidad de Villa Cañás](https://www.muvc.gob.ar/): BLOQUEADA
-- [Municipalidad de Villa del Rosario](https://vrosario.gob.ar/): BLOQUEADA
+- [Municipalidad de Arrecifes](https://arrecifes.gob.ar/informacion-publica/boletin-oficial/): PENDIENTE
+- [Municipalidad de Sastre y Ortiz](https://sastreciudad.gob.ar/intendencia/): TIEMPO_FUENTE
+- [Municipalidad de General Galarza](https://galarza.gov.ar/autoridades/): PENDIENTE
