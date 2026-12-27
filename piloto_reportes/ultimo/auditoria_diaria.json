@@ -1,74 +1,40 @@
 {
-  "corrida_anterior": "20261225T173152-539a13a9",
-  "corrida_actual": "20261226T164832-89c2f388",
-  "fecha": "2026-12-26T13:58:16.628867-03:00",
+  "corrida_anterior": "20261226T164832-89c2f388",
+  "corrida_actual": "20261227T171803-2e776255",
+  "fecha": "2026-12-27T14:27:18.078366-03:00",
   "consulta_nueva_realizada": true,
   "estado": "AUDITADA",
-  "ids_anteriores": 8645,
-  "ids_actuales": 8653,
+  "ids_anteriores": 8653,
+  "ids_actuales": 8661,
   "ids_perdidos": [],
   "versiones_perdidas": [],
   "conteos": {
     "nuevas_confirmadas": 0,
-    "detecciones_sin_fecha_suficiente": 4,
-    "recuperaciones_historicas": 4,
-    "modificaciones": 42,
-    "datos_completados": 0
+    "detecciones_sin_fecha_suficiente": 0,
+    "recuperaciones_historicas": 8,
+    "modificaciones": 58,
+    "datos_completados": 2
   },
   "eventos": {
     "nuevas_confirmadas": [],
-    "detecciones_sin_fecha_suficiente": [
-      {
-        "id": "24c85453e21e25fcbdbe4fcaefbed5ceea2ce0bc9d7cac7971958422da7c7fe6",
-        "organismo": "Gobierno de Timbúes",
-        "numero_procedimiento": "21",
-        "objeto": "04- COMPUTO.pdf 03- PLANIMETRIA.pdf 02- PLIEGO DE ESPECIFICACIONES TÉCNICAS (1).pdf 01-LIC.PUB. 021 EJECUCIÓN VEREDAS PASEO A CIELO ABIERTO .pdf",
-        "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://timbues.gob.ar/archivos/1493_1798250456_04-COMPUTO.pdf",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "dd1ed8e18ef97c456aee388b448d9b01d6d7e459917bd70526a718c351d5680a",
-        "organismo": "Gobierno de Timbúes",
-        "numero_procedimiento": "21",
-        "objeto": "04- COMPUTO.pdf 03- PLANIMETRIA.pdf 02- PLIEGO DE ESPECIFICACIONES TÉCNICAS (1).pdf 01-LIC.PUB. 021 EJECUCIÓN VEREDAS PASEO A CIELO ABIERTO .pdf",
-        "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://www.timbues.gob.ar/archivos/1493_1798250456_04-COMPUTO.pdf",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "676560009cba4766c8f1fe2c949f2a86629e01a51d2543f741629a629a60f61c",
-        "organismo": "Gobierno de Timbúes",
-        "numero_procedimiento": "21/2026",
-        "objeto": "LICITACION PUBLICA Nº 21/2026 EJECUCIÓN VEREDAS CENTRO... I 21-12-2026 leer más...",
-        "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://www.timbues.gob.ar/index.php?pagina=detalle&idp=1493",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "6e860d897e5f155478fbae80371efa692a2f5199f446a7a7157e6010272dda97",
-        "organismo": "Gobierno de Timbúes",
-        "numero_procedimiento": "20/2026",
-        "objeto": "Planilla Cotizacion.pdf Detalles baranda, pasarela y mirador El Indio-02.pdf Detalles baranda, pasarela y mirador El Indio-01.pdf LIC PUB 020-26- PLIEGO DE ESPEC. TECNICAS PARTICULARES. CAMPING EL INDIO.pdf LIC PUB 020-26- PLIEGO CAMPING EL INDIO.PDF",
-        "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://www.timbues.gob.ar/archivos/1492_1798250287_PlanillaCotizacion.pdf",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      }
-    ],
+    "detecciones_sin_fecha_suficiente": [],
     "recuperaciones_historicas": [
       {
-        "id": "4bce02b00e72b001d7f168f571d54914515d47acf0d4edf5e016a7d127ef4d75",
+        "id": "861ca6384139345c5c9fcac6faa115d6557df6edd23b19f77cc4f8864079fbf5",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "20/2020",
+        "objeto": "15/20; Concurso de Precios Nº 20/20; Concurso de Precios Nº 21/20; Concurso de",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-054-2020-BAJA-concursos-y-licitaciones-abiertas-sin-adjudicar.pdf",
+        "clasificacion_novedad": "RECUPERACION_LINEA_BASE",
+        "campos_modificados": []
+      },
+      {
+        "id": "0e039652ee450073beb940b745df9273370a57275733f15111931e3ca3507ce6",
         "organismo": "Gobierno de Timbúes",
         "numero_procedimiento": "15",
-        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 450 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
+        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 457 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
         "fecha_publicacion": "2026-10-19",
         "fecha_apertura": null,
         "url": "https://www.timbues.gob.ar/archivos/1440_1796037119_Ordenanza1152026Licitacion152026PisosyZocalos.pdf",
@@ -76,10 +42,10 @@
         "campos_modificados": []
       },
       {
-        "id": "ff8d19d620a16b16b289ea3bf0dacb8c3eb3515dd43493c314ac8251d205e0d6",
+        "id": "779fff017d0cb4494e9c2f90ea9004ec1eacd71ec7d841f546580a9b4d6caf35",
         "organismo": "Gobierno de Timbúes",
         "numero_procedimiento": "15",
-        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 450 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
+        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 457 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
         "fecha_publicacion": "2026-10-19",
         "fecha_apertura": null,
         "url": "https://www.timbues.gob.ar/archivos/1440_1796037119_Ordenanza1152026Licitacion152026PisosyZocalos.pdf",
@@ -87,10 +53,10 @@
         "campos_modificados": []
       },
       {
-        "id": "2abd1d8a7e728628fe0077849a3fc379840c44ac35e91bde1308bdeee9eb2b43",
+        "id": "056f684743c5e872ebacf6a355bd93518b1af2e2c0fb6f08b108c0af6fc1bd03",
         "organismo": "Gobierno de Timbúes",
         "numero_procedimiento": "15",
-        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 451 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
+        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 458 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
         "fecha_publicacion": "2026-10-19",
         "fecha_apertura": null,
         "url": "https://timbues.gob.ar/archivos/1440_1796037119_Ordenanza1152026Licitacion152026PisosyZocalos.pdf",
@@ -98,18 +64,194 @@
         "campos_modificados": []
       },
       {
-        "id": "407765e5dd0da5b46de68a34305798fc086d1444f0f7826ed0ce1d2ea6807def",
+        "id": "0782a2f303f0d3a75de80b4ce1a445d64ed0166e8c144490a394ab4461330ef8",
         "organismo": "Gobierno de Timbúes",
         "numero_procedimiento": "15",
-        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 451 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
+        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 458 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
         "fecha_publicacion": "2026-10-19",
         "fecha_apertura": null,
         "url": "https://timbues.gob.ar/archivos/1440_1796037119_Ordenanza1152026Licitacion152026PisosyZocalos.pdf",
+        "clasificacion_novedad": "RECUPERACION_LINEA_BASE",
+        "campos_modificados": []
+      },
+      {
+        "id": "62e9cd27655eea057d38c01cb202958ab308a11b6fc11dde9eca80db1046754a",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "25/2020",
+        "objeto": "Concurso de Precios Nº 25/20, y   CONSIDERANDO :               Que la grave situación sanitaria y económica – financiera imperante en el ámbito del país a causa de la propagación de la enfermedad por el nuevo coronavirus “COVID 19”, repercute en forma directa en la administración y gestión institucional de la Municipalidad de Crespo.              Que una rápida evaluación de la situación, indica que como consecuencia de lo expresado, podrían quedar afectados tanto la prestación de los servicios a cargo del Municipio como el cumplimiento de los contratos destinados al funcionamiento del mismo, debido a la falta de medios y recursos económicos, técnicos, materiales, y humanos necesarios.-              Que las circunstancias apuntadas obligarán al Municipio, por un plazo determinado, a priorizar los denominados servicios básicos a la comunidad dejando de lado los que a criterio de la Administración Municipal no tengan tales características              Que correspondería dejar sin efecto la posible adjudicación y proceder al",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-054-2020-BAJA-concursos-y-licitaciones-abiertas-sin-adjudicar.pdf",
+        "clasificacion_novedad": "RECUPERACION_LINEA_BASE",
+        "campos_modificados": []
+      },
+      {
+        "id": "2f0955f2291a9ea11f8e0a218d3993f50c82e91a5bfda7f90e015c8e8ae22721",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "21/2020",
+        "objeto": "de Precios Nº 20/20; Concurso de Precios Nº 21/20; Concurso de Precios Nº 22/20;",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-054-2020-BAJA-concursos-y-licitaciones-abiertas-sin-adjudicar.pdf",
+        "clasificacion_novedad": "RECUPERACION_LINEA_BASE",
+        "campos_modificados": []
+      },
+      {
+        "id": "fb16b216046bf333ff63317b7547f664aefaa28a11cdd4183235fe6d4afbd445",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "23/2020",
+        "objeto": "Precios Nº 22/20; Concurso de Precios Nº 23/20; Concurso de Precios Nº 24/20 y",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-054-2020-BAJA-concursos-y-licitaciones-abiertas-sin-adjudicar.pdf",
         "clasificacion_novedad": "RECUPERACION_LINEA_BASE",
         "campos_modificados": []
       }
     ],
     "modificaciones": [
+      {
+        "id": "05275089c2580edc95f666e8e9872e076ac6ef30a137645767b853bda3ae958d",
+        "organismo": "Municipalidad de Viale",
+        "numero_procedimiento": "2536",
+        "objeto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2536\n                               9 de Julio y Estrada\n                         C.P. : (3109) - Viale - E.Ríos\n                       Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     02/11/2026 A Las 10.00 HS.\n                     IVA : Exento - CUIT : 30-99903611-9\n                      eMail : municipalidad@viale.gob.ar                      Objeto : ADQ. DE PRODUCTOS DE LIMPIEZA PARA SERVICIOS PUBLICOS\n                           WEB : www.viale.gob.ar\n\n\n\n                                                                                                                                           Viale 28 de octubre de 2026\n                                 Señor/es : - - (0)\n                                Domicilio : -\n                                Localidad : (0000) - -\n\n                             Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : POR FAVOR, INCLUIR EN EL PRESUPUESTO EL COSTO DE ENVÍO DETALLADO O INTEGRADO EN EL\n    PRECIO FINAL\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad           Unidad          Descripción                                                                                                P.Unitario      Precio Total\n\n   0        140,00                 L.            LAVANDINA LIQUIDA\n\n   1        160,00                 L.            DESODORANTE PARA PISO\n\n   2         40,00                 L             DETERGENTE\n\n   3         10,00                 L.            LIMPIA VIDRIOS LIQUIDO\n\n   4          5,00                 L.            JABON LIQUIDO PARA MANOS\n\n   5         10,00                U.             ESCOBA DE PALMA\n\n   6         10,00                U.             ESCOBILLAS PLASTICAS GRANDES PARA PASTO\n\n   7         10,00                 U             TRAPOS DE PISO\n\n   8         10,00             PARES             GUANTES DE LATEX\n\n   9         24,00                 U             INSECTICIDA AEROSOL\n\n   10        24,00                 U             DESINFECTANTE AEROSOL\n\n   11        10,00                 U             BALDES DE PLASTICO 12L.\n\n   12        10,00                 U             GOMAS DE PISO MEDIANAS\n\n   13        10,00                 U             ESCOBILLONES CHICOS\n\n   14         6,00             PACK              ROLLOS DE PAPEL HIGIENICO INDUSTRIAL X 8 UNIDADES\n\n   15         5,00             PACK              ROLLOS DE SERVILLETAS X 3 UNIDADES\n\n   16         5,00             PACK              ROLLOS PAPEL HIGIENICO X4X6 UNIDADES\n\n   17         6,00             CAJAS             SERVILLETAS INTERCALADAS\n\n   18        20,00         PAQUETES              BOLSA DE RESIDUOS 45X60\n\n   19        20,00         PAQUETES              BOLSAS DE RESIDUOS 90X120\n\n                                                                                                                                                        TOTAL $\n\n        Duración de la Oferta :\n             CONDICIONES DE PAGO : - CONTADO :\n                                     - FINANCIADO :\n              PLAZO DE ENTREGA DE MATERIALES :\n                        IMPORTA LA SUMA DE PESOS :\n\n                                                     OBSERVACIONES :\n\n                                         LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\f                  Municipio de Viale                                                         COTEJO DE PRECIOS Nro.2536\n                             9 de Julio y Estrada\n                       C.P. : (3109) - Viale - E.Ríos\n                     Tel. : (0343) - 4920011-4920135\n                                                                                                     Para El :     02/11/2026 A Las 10.00 HS.\n                   IVA : Exento - CUIT : 30-99903611-9\n                    eMail : municipalidad@viale.gob.ar                     Objeto : ADQ. DE PRODUCTOS DE LIMPIEZA PARA SERVICIOS PUBLICOS\n                         WEB : www.viale.gob.ar\n\n\n\n                                                                                                                 Viale 28 de octubre de 2026\n                               Señor/es : - - (0)\n                              Domicilio : -\n                              Localidad : (0000) - -\n\n                             Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : POR FAVOR, INCLUIR EN EL PRESUPUESTO EL COSTO DE ENVÍO DETALLADO O INTEGRADO EN EL\n    PRECIO FINAL\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                        Jefe de Compras\n Orden     Cantidad          Unidad          Descripción                                                                        P.Unitario        Precio Total\n\n\n Hoja : 2 de 2\n\narielm_130093_pc-168-093\n                                                                                                                                  Firma y Sello\n\f",
+        "fecha_publicacion": "2026-11-04",
+        "fecha_apertura": null,
+        "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2536.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "8b47a5ea538cf251506017a30a5b3de37cefb4ea565c4f392a38ff368960dd27",
+        "organismo": "Municipalidad de Viale",
+        "numero_procedimiento": "2537",
+        "objeto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2537\n                               9 de Julio y Estrada\n                         C.P. : (3109) - Viale - E.Ríos\n                       Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     04/11/2026 A Las 10.00 HS.\n                     IVA : Exento - CUIT : 30-99903611-9\n                      eMail : municipalidad@viale.gob.ar                                        Objeto : REPARACION DE GATERAS (HIPORECTA)\n                           WEB : www.viale.gob.ar\n\n\n\n                                                                                                                                           Viale 02 de noviembre de 2026\n                                 Señor/es : - - (0)\n                                Domicilio : -\n                                Localidad : (0000) - -\n\n                                                 Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : -\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad           Unidad          Descripción                                                                                                P.Unitario       Precio Total\n\n   0          1,00                  -            REPARACION DE 10 GATERAS, PUERTAS DELANTERAS Y TRASERAS\n                                                 MAS INCORPORACION DE DOS CUERPOS DE GATERA Y APERTURA Y\n                                                 CIERRE AUTOMATICO\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                     OBSERVACIONES :\n\n                                         LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f",
+        "fecha_publicacion": "2026-11-04",
+        "fecha_apertura": null,
+        "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2537.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "5c3deacf3f19e7bd44257e0273caab0fedc4a17c771a1d1f151b84fc2889b218",
+        "organismo": "Municipalidad de Viale",
+        "numero_procedimiento": "2538",
+        "objeto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2538\n                               9 de Julio y Estrada\n                         C.P. : (3109) - Viale - E.Ríos\n                       Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     05/11/2026 A Las 10.00 HS.\n                     IVA : Exento - CUIT : 30-99903611-9\n                      eMail : municipalidad@viale.gob.ar                           Objeto : MANO DE OBRA PARA CONSTRUCCION DE VIVIENDA Nº14\n                           WEB : www.viale.gob.ar\n                                                                                                SEGUN PLANOS -CIRCULO CERRADO-\n\n                                                                                                                                           Viale 03 de noviembre de 2026\n                                 Señor/es : - - (0)\n                                Domicilio : -\n                                Localidad : (0000) - -\n\n                              Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : SE PREVÉ ANTICIPO FINANCIERO\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad           Unidad          Descripción                                                                                                P.Unitario       Precio Total\n\n   0          1,00                  -            MANO DE OBRA\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                     OBSERVACIONES :\n\n                                         LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f",
+        "fecha_publicacion": "2026-11-04",
+        "fecha_apertura": null,
+        "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2538.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "5231a9468b54e221860f9af7e1adaa07efd7beef1de4f8bf63342e7ee6bdd1d3",
+        "organismo": "Municipalidad de Viale",
+        "numero_procedimiento": "2539",
+        "objeto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2539\n                               9 de Julio y Estrada\n                         C.P. : (3109) - Viale - E.Ríos\n                       Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     10/11/2026 A Las 10.00 HS.\n                     IVA : Exento - CUIT : 30-99903611-9\n                      eMail : municipalidad@viale.gob.ar                                          Objeto : ADQ. DE TANZA PARA MOTOGUADAÑA\n                           WEB : www.viale.gob.ar\n\n\n\n                                                                                                                                           Viale 04 de noviembre de 2026\n                                 Señor/es : - - (0)\n                                Domicilio : -\n                                Localidad : (0000) - -\n\n                             Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : POR FAVOR, INCLUIR EN EL PRESUPUESTO EL COSTO DE ENVÍO DETALLADO O INTEGRADO EN EL\n    PRECIO FINAL\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad           Unidad          Descripción                                                                                                P.Unitario       Precio Total\n\n   0         40,00           ROLLOS              TANZA 3MM CUADRADA POR ROLLO DE 1KG.\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                     OBSERVACIONES :\n\n                                         LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f",
+        "fecha_publicacion": "2026-11-05",
+        "fecha_apertura": null,
+        "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2539.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "06037342e04b42388b7586bfa2be51080b9cdaa68ce4d5a745a32e3b85160d24",
+        "organismo": "Municipalidad de Viale",
+        "numero_procedimiento": "2540",
+        "objeto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2540\n                               9 de Julio y Estrada\n                         C.P. : (3109) - Viale - E.Ríos\n                       Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     16/11/2026 A Las 10.00 HS.\n                     IVA : Exento - CUIT : 30-99903611-9\n                      eMail : municipalidad@viale.gob.ar                                          Objeto : ADQ. DE HORMIGON ELABORADO H21\n                           WEB : www.viale.gob.ar\n\n\n\n                                                                                                                                           Viale 12 de noviembre de 2026\n                                 Señor/es : - - (0)\n                                Domicilio : -\n                                Localidad : (0000) - -\n\n                                                 Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : -\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad           Unidad          Descripción                                                                                                P.Unitario       Precio Total\n\n   0         60,00                M3             HORMIGON ELABORADO H21\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                     OBSERVACIONES :\n\n                                         LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f",
+        "fecha_publicacion": "2026-11-12",
+        "fecha_apertura": null,
+        "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2540.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "e3292fede2648d992584c00e30c022f0c185b7b251274514b8898bfe815d4d03",
+        "organismo": "Municipalidad de Viale",
+        "numero_procedimiento": "2541",
+        "objeto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2541\n                               9 de Julio y Estrada\n                         C.P. : (3109) - Viale - E.Ríos\n                       Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     24/11/2026 A Las 10.00 HS.\n                     IVA : Exento - CUIT : 30-99903611-9\n                      eMail : municipalidad@viale.gob.ar                                            Objeto : ADQ.SONIDO FIESTA DEL DEPORTE\n                           WEB : www.viale.gob.ar\n\n\n\n                                                                                                                                           Viale 19 de noviembre de 2026\n                                 Señor/es : - - (0)\n                                Domicilio : -\n                                Localidad : (0000) - -\n\n                                                 Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : -\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad           Unidad          Descripción                                                                                                P.Unitario       Precio Total\n\n   0          0,00                 1             SONIDO: SISTEMA STS SONATA Y 4 SUB FUSIÓN FLOOR,\n                                                 AMPLIFICADORES POWERSOFT Y STANICH N12, 2 MONITORES DE PISO\n                                                 CON SUS RESPECTIVOS AMPLIFICADORES, CONSOLA DIGITAL Y\n                                                 CONSOLA DIGITAL\n\n   1          0,00                 1             ILUMIONACION: 4 PAR COB LED PARA ILUMINACIÓN DE FRENTE, 8 PAR\n                                                 LED BIGPAR 180, 8 ESTROBOS LED Y ESTRUCTURAS PARA MONTAGE\n                                                 DE ILUMINACIÓN COLGADA CON APAREJOS\n\n   2          1,00                U.             PANTALLA LED P3 8 M2(4M X 2M) PARA FONDO DE ESCENARIO\n\n   3          1,00                U.             PANTALLA LED P3 6 M2(3M X 2M) LATERAL PARA PROYECCIÓN DE\n                                                 IMÁGENES EN VIVO.\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                     OBSERVACIONES :\n\n                                         LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f",
+        "fecha_publicacion": "2026-11-24",
+        "fecha_apertura": null,
+        "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2541.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "df394a3dfa026d61e174a5d6bda5c7952706109f2da7d9bfc0919dc534e5d6c9",
+        "organismo": "Municipalidad de Viale",
+        "numero_procedimiento": "2542",
+        "objeto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2542\n                               9 de Julio y Estrada\n                         C.P. : (3109) - Viale - E.Ríos\n                       Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     24/11/2026 A Las 11.00 HS.\n                     IVA : Exento - CUIT : 30-99903611-9\n                      eMail : municipalidad@viale.gob.ar                              Objeto : REPARACION INTEGRAL DE LA CABINA DEL CAMION\n                           WEB : www.viale.gob.ar\n                                                                                                      MERCEDES BENZ AYO712\n\n                                                                                                                                           Viale 19 de noviembre de 2026\n                                 Señor/es : - - (0)\n                                Domicilio : -\n                                Localidad : (0000) - -\n\n                                                 Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : -\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad           Unidad          Descripción                                                                                                P.Unitario       Precio Total\n\n   0          1,00                U.             REPARACION INTEGRAL\n\n   1          1,00                U.             LIJADO Y PINTADO COMPLETO\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                     OBSERVACIONES :\n\n                                         LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f",
+        "fecha_publicacion": "2026-11-24",
+        "fecha_apertura": null,
+        "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2542.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "86bea9c240babed40a692ff5448888854a972af0fab429df850cd4143d97a541",
+        "organismo": "Municipalidad de Viale",
+        "numero_procedimiento": "2543",
+        "objeto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2543\n                               9 de Julio y Estrada\n                         C.P. : (3109) - Viale - E.Ríos\n                       Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     25/11/2026 A Las 10.00 HS.\n                     IVA : Exento - CUIT : 30-99903611-9\n                      eMail : municipalidad@viale.gob.ar                           Objeto : REPARAR CAJA VOLCADORA MERCEDES BENZ DOMINIO\n                           WEB : www.viale.gob.ar\n                                                                                                            AYO712\n\n                                                                                                                                           Viale 19 de noviembre de 2026\n                                 Señor/es : - - (0)\n                                Domicilio : -\n                                Localidad : (0000) - -\n\n                                                 Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : -\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad           Unidad          Descripción                                                                                                P.Unitario       Precio Total\n\n   0          1,00                U.             CAMBIO DE PISO, CHAPAS LATERALES Y REPARAR PUERTAS\n                                                 LATERALES Y TRASERA\n\n   1          1,00                 U             ARENADO Y PINTADO COMPLETO\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                     OBSERVACIONES :\n\n                                         LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f",
+        "fecha_publicacion": "2026-11-24",
+        "fecha_apertura": null,
+        "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2543.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "e4f8524dae83a5fdfe114a0a77cd2db98557974d6e0b9029cb458efdc84ee29b",
+        "organismo": "Municipalidad de Viale",
+        "numero_procedimiento": "2544",
+        "objeto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2544\n                               9 de Julio y Estrada\n                         C.P. : (3109) - Viale - E.Ríos\n                       Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     26/11/2026 A Las 10.00 HS.\n                     IVA : Exento - CUIT : 30-99903611-9\n                      eMail : municipalidad@viale.gob.ar                             Objeto : REPARACION Y MANTENIMIENTO PISCINA MUNICIPAL\n                           WEB : www.viale.gob.ar\n\n\n\n                                                                                                                                           Viale 24 de noviembre de 2026\n                                 Señor/es : - - (0)\n                                Domicilio : -\n                                Localidad : (0000) - -\n\n                                                 Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : -\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad           Unidad          Descripción                                                                                                P.Unitario       Precio Total\n\n   0          1,00                  -            EXTRACCION DE GRAVA FILTRANTE Y REPOSICION\n\n   1          2,00                U.             CAMBIO DE VALVULAS ESFERICAS Y REPARACION DE COLECTOR DE\n                                                 ASPIRACION DE BOMBA\n\n   2          1,00                U.             DESINTALAR BOMBA DE FILTRO DE PISCINA, REACONDICIONAR Y\n                                                 VOLVER A INSTALAR\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                     OBSERVACIONES :\n\n                                         LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f",
+        "fecha_publicacion": "2026-11-24",
+        "fecha_apertura": null,
+        "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2544.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "8d284872ed0bc0f58fae631085ff30996b37d35f30ed948b40b40851dfd81bfd",
+        "organismo": "Municipalidad de Viale",
+        "numero_procedimiento": "2545",
+        "objeto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2545\n                               9 de Julio y Estrada\n                         C.P. : (3109) - Viale - E.Ríos\n                       Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     27/11/2026 A Las 10.00 HS.\n                     IVA : Exento - CUIT : 30-99903611-9\n                      eMail : municipalidad@viale.gob.ar                                Objeto : ADQ. DE LUMINARIAS PARA ALUMBRADO PUBLICO\n                           WEB : www.viale.gob.ar\n\n\n\n                                                                                                                                           Viale 24 de noviembre de 2026\n                                 Señor/es : - - (0)\n                                Domicilio : -\n                                Localidad : (0000) - -\n\n                             Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : POR FAVOR, INCLUIR EN EL PRESUPUESTO EL COSTO DE ENVÍO DETALLADO O INTEGRADO EN EL\n    PRECIO FINAL\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad           Unidad          Descripción                                                                                                P.Unitario       Precio Total\n\n   0         20,00                U.             LUMINARIAS DE 180W\n\n   1         50,00                U.             LUMINARIAS DE 120W\n\n   2         10,00                U.             LUMINARIAS DE PLAZA 100 O 120W.\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                     OBSERVACIONES :\n\n                                         LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f",
+        "fecha_publicacion": "2026-11-24",
+        "fecha_apertura": null,
+        "url": "https://viale.gob.ar/wp-content/uploads/2026/11/2545.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "741244c3268e47aa387147bff98eeb42c74f225ca3678c16bd2ffb66fc17c727",
+        "organismo": "Municipalidad de Viale",
+        "numero_procedimiento": "14/2026",
+        "objeto": "                                               LICITACION PRIVADA Nº 14/26\n                                                  Decreto D.E.M. Nº 540/26\n                                         Objeto: Adquisición de materiales de\n                                         construcción - P.M. de Construcción de\n                                         Viviendas.\n                                         Lugar, fecha y hora de apertura: Sede\n                                         Municipal, 27/11/2026, a las 10:00 hs.\n                                         Presupuesto Estimativo: $ 15.000.000,00\n\n\nPLIEGO DE BASES Y CONDICIONES.-\n\nARTICULO 1º.- La Municipalidad de Viale, invita a las firmas interesadas a presentar\nofertas de materiales de construcción destinados a la construcción de la duodécima\nvivienda del Programa Municipal de Construcción de Viviendas, y que a continuación se\ndetallan:\n\n Ítem\n        Cantidad    Unidad                           Descripción\n   Nº\n                                           Rubro 1 - Materiales Gruesos\n  1.-      10      Kilogramo Alambre Negro Nº 9\n  2.-      20      Kilogramo Alambre de Atar Nº 16\n  3.-      10      Kilogramo Alambre de Atar Nº 12\n  4.-       3        Unidad    Clavo punta parís 2’’ bolsa por 100 unidades\n  5.-     350        Unidad    Cemento portland por bolsa de 25 kg.\n  6.-      25        Unidad    Fino a la Cal por bolsa de 30 kg.\n  7.-       5        Unidad    Hidrófugo por balde de 20 kg.\n  8.-      55        Unidad    Hierro Ø 10 por barras\n  9.-      40        Unidad    Hierro Ø 8 por barras\n 10.-      54        unidad    Hierro Ø 6 por barras\n 11.-     550        Unidad    Ladrillo Cerámico 12x18x33\n 12.-     1750       Unidad    Ladrillo Cerámico 18x18x33\n 13.-     250        Unidad    Ladrillos Comunes\n 14.-       7        Unidad    Malla Ø4,2 15x15 (por 5 metros)\n 15.-      30        Unidad    Pastina por kilogramos\n 16.-      27        Unidad    Pegamento para piso por bolsa de 30 kg.\n 17.-      60        Metro²    Piso Cerámico Esmaltada 35x35 cm.\n 18.-      24        Metro²    Revestimiento Cerámica Esmaltada 31x53\n 19.-       9        Unidad    Adictivo plastificante concentrado líquido por litro\n\f                                    Rubro 2 – Cubierta de Techo\n20.-    3     Unidad   Chapa Hº Gº Nº 25 Long. 7,00 metros lineales\n21.-    4     Unidad   Chapa Hº gº nº 25 Long. 9,00 metros lineales\n22.-    6     Unidad   Perfil “C” galvanizado por 12 metros – 100x1.6mm\n23.-    6     Unidad   Soporte Grampa Canaleta completo\n24.-    1     Unidad   Sellador Canaleta\n25.-   60     Metro²   Maya Plástica 1x1 Bajo Chapa\n26.-   30     Unidad   Remaches Pop 5x20\n27.-    2     Unidad   Tapa Ciega Galvanizada\n28.-    2     Unidad   Bajada De Chapa Galvanizada con tapa\n29.-   350    Unidad   Tornillos auto perforantes punta mecha p/chapa\n30.-    2     Unidad   Precintos 0,60 cm. en bolsa x100\n31.-    9     Unidad   Zingueria Cenefa 40 cm x 2m. de largo\n32.-    4     Unidad   Zingueria Canaleta Galvanizada 2,00 m. de largo\n33.-   80     Metros   Membrana aislante aluminizada bajo techo TBA10\n34.-    1     Unidad   Venda por 20 cm. de ancho por 25 metros por rollo\n35.-    2     Unidad   Pintura fibrada por balde de 10 litros\n                                        Rubro 3 - Cielorrasos\n36.-   25     Unidad   Perimetral 22x22x3000 m.m\n37.-    9     Unidad   Larguero 32x24x3660 m.m\n38.-   53     Unidad   Travesaño 26x24x1220 m.m\n39.-   85     Unidad   Travesaño 26x24x610 m.m\n40.-   138    Unidad   Placas Vinil 155 0.61x0.61x7 m.m (color blanco)\n41.-   250    Unidad   Tarugo Fischer 8m.m Ladrillo Hueco\n42.-   250    Unidad   Tornillo 10x1.3/4”\n43.-    4    Kilogramo Alambre Galvanizado Nº 16\n                              Rubro 4 - Instalación de Agua. Fusión\n44.-    1     Unidad   Bajada Tanque 2”\n45.-    4     Unidad   Buje F-F ¾” A ½”\n46.-    1     Unidad   Llave de paso esférica 2”\n47.-    2     Unidad   Entre rosca reducción 2” A ¾”\n48.-    1     Unidad   Te PP 2”\n\f49.-   1    Unidad   Canilla ½”\n50.-   7    Unidad   Caño Fusión 4 m x ½”\n51.-   5    Unidad   Caño Fusión 4 m x ¾”\n52.-   15   Unidad   Codo F-F ½”\n53.-   12   Unidad   Codo F-F ¾”\n54.-   2    Unidad   Codo fusión ¾” con R-M-H ½”\n55.-   12   Unidad   Codo R-M-H ½”\n56.-   1    Unidad   Flotante Para Tanque Completo Con Bolla\n57.-   2    Unidad   Entre Rosca PP 2”\n58.-   7    Unidad   Flexible mayado de 50cm\n59.-   5    Unidad   Inserto F – Rosca Metal Macho ½”\n60.-   2    Unidad   Inserto F – Rosca Metal Macho ¾”\n61.-   1    Unidad   Tanque de reserva 500 litros\n62.-   1    Unidad   Base de caño para tanque de reserva\n63.-   11   Unidad   Tapones PVC ½”\n64.-   4    Unidad   Te F – F ½” R-M-H\n65.-   2    Unidad   Llave de paso ¾” fusión\n66.-   1    Unidad   Llave de paso ½” fusión\n67.-   12   Unidad   Te F-F ½”\n68.-   9    Unidad   Cuplas F-F ½”\n69.-   9    Unidad   Cuplas F-F ¾”\n70.-   3    Unidad   Cuplas F- R-H ½”\n71.-   2    Unidad   Teflón ½”\n72.-   2    Unidad   Teflón ¾”\n73.-   1    Unidad   Sella rosca para agua 125cm3\n74.-   1    Unidad   Ventilación PVC tanque ¾”\n                                          Rubro 5 - Artefactos\n75.-   1    Unidad   Bidet de loza banco\n76.-   1    Unidad   Depósito de loza blanco\n77.-   1    Unidad   Grifería bidet\n78.-   1    Unidad   Grifería lavatorio\n79.-   1    Unidad   Grifería para ducha con transferencia\n\f80.-    1   Unidad   Inodoro pedestal loza blanca estándar\n81.-    1   Unidad   Lavatorio y pie de loza blanco chico\n82.-    1   Unidad   Mesada de granito reconstruida con bacha (1.20x0.60)\n83.-    1   Unidad   Mezcladora cocina cromada estándar\n84.-    4   Unidad   Tornillo inodoro completo\n85.-    1   Unidad   Tapa inodoro plástica\n                                Rubro 6 - Instalación Sanitaria\n86.-    1   Unidad   Cámara de inspección 60x60 pre moldeada\n87.-    6   Unidad   Caño PVC 110 Reforzado\n88.-    2   Unidad   Caño PVC 40\n89.-    2   Unidad   Caño PVC 63\n90.-    3   Unidad   Curva 63 a 45°\n91.-    3   Unidad   Codo 63 a 90º\n92.-    5   Unidad   Codo 110 a 90º\n93.-    5   Unidad   Curva 40 a 45º\n94.-    5   Unidad   Codo 40 a 90º\n95.-    1   Litros   Pegamento para PVC\n96.-    1   Unidad   Cartucho de silicona x 280 ml.\n97.-    1   Unidad   Pileta de Patio 15x15\n98.-    1   Unidad   Boca de acceso 50*63\n99.-    1   Unidad   Receptáculo ducha 10x10\n100.-   1   Unidad   Codo de 63º\n101.-   2   Unidad   Curva de 50º\n102.-   1   Unidad   Curva de 60º\n103.-   2   Unidad   Grampa soporte lavatorio + tornillos y tarugos 10m.m\n104.-   1   Unidad   Reducción de 60º a 40º\n105.-   1   Unidad   Sifón Simple\n106.-   1   Unidad   Goma base para inodoro\n107.-   1   Unidad   Sopapa para lavatorio 40º\n108.-   1   Unidad   Sopapa para pileta de cocina 40º\n109.-   1   Unidad   Desagüe extensible pileta lavatorio\n110.-   1   Unidad   Desagüe extensible bidet\n\f 111.-      1        Unidad    Ramal Y PVC 110º a 63º\n                                                  Rubro 7 - Pintura\n 112.-     80        Litros    Pintura Látex Interior – Exterior\n 113.-     40        Litros    Sellador Fijador al Agua\n                                               Rubro 8 - Electricidad\n 114.-     10        Metros    Cable subterráneo 2 x 4,00 m.m\n 115.-     85        Metros    Cable unipolar x 2,5 mm² (color celeste)\n 116.-     85        Metros    Cable unipolar x 2,5 mm² (color rojo)\n 117.-     85        Metros    Cable unipolar x 2,5 mm² (color verde-amarillo)\n 118.-     45        Metros    Cable unipolar x 2,5 mm² (color Blanco)\n 119.-     15        Unidad    Caja PVC rectangular plásticas\n 120.-      9        Unidad    Caja PVC octogonal plásticas\n 121.-      3         Rollo    Cinta aisladora de pvc rollo por 10 m.\n 122.-      1        Unidad    Llaves termo magnéticas bipolar x 25 amp.\n 123.-      1        Unidad    Laves termo magnéticas bipolar x 20amp.\n 124.-      1        Unidad    Caja de embutir para 12 módulos DIN\n 125.-      5        Unidad    Tapa ciega redonda chica\n 126.-     21        Unidad    Modulo toma\n 127.-     10        Unidad    Modulo punto\n 128.-     17        Unidad    Modulo Ciego\n                               Panel plafón cuadrado led 30*30 de embutir interno 12\n 129.-      3        Unidad\n                               w luz fría\n                               Panel plafón cuadrado led 20*20 de embutir interno 12\n 130.-      1        Unidad\n                               w luz fría\n 131.-      2        Unidad    Porta lámpara recto para pared\n 132.-      6        Unidad    Caño corrugado aprobado 7/8” rollo x 25 m.\n 133.-     15        Unidad    Unidad bastidores con tapa y tornillos\n 134.-      2        Unidad    Caño rígido de PVC 20 mm. (7/8) semi pesado por 4m.\n 135.-      3        Unidad    Curva PVC 22 mm (7/8)\n\nARTICULO 2º.- Los oferentes deberán presentar junto a la propuesta el Pliego de\nBases y condiciones firmado y Resolución que acredite su incorporación al Registro de\nProveedores de la Municipalidad, (Decreto Nº 670/16).-\n\nARTICULO 3º.- La Municipalidad de Viale, se reserva el derecho de adjudicar la oferta\nque mejor considere a sus intereses, como así también se reserva el derecho de\n\faumentar o disminuir la adquisición de la presente Licitación, conforme al artículo Nº 64\ndel Decreto Reglamentario Nº 795/96 de la ley Nº 5140 y sus modificaciones.-\n\nARTICULO 4º.- El elemento licitado, deberá cotizarse puesto en el Depósito Municipal,\nsito en Avda. San Martín s/Nº de la Ciudad de Viale, libre de fletes u otros gastos si los\nhubiere y será entregado en el mismo lugar de acuerdo a las necesidades del Municipio\ny en las cantidades que éste requiera.-\n\nARTICULO 5º.- El precio se indicará por unidad y/o en su totalidad, serán al\nconsumidor final con IVA incluido y otros impuestos si los hubiere. Dicha oferta se\nmantendrá por un plazo de treinta días. Se deja aclarado que en cualquiera de los\ncasos de las ofertas que se presenten, ya sea de pago contado o financiado, el pago se\nefectivizará contra entregas realizadas.-\n\nARTICULO 6º.- Será proponente toda persona física o jurídica que se presente a ésta\nLicitación. Los representantes de personas jurídicas deberán acompañar poder de\nrepresentación y/o acta de asamblea de designación, y/o Declaración Jurada\nmanifestando que dicha documental obra en el Legajo del Registro de Proveedores y\nque se encuentra vigente y sin modificaciones. Es condición ineludible para la\nadjudicación de la oferta que el proponente se encuentre inscripto en el Registro de\nProveedores de la Municipalidad de Viale.-\n\nARTICULO 7º.- Los Oferentes deberán presentar sus propuestas en sobre cerrado que\nexteriormente solo contendrá con caracteres bien visibles, la siguiente leyenda:\n               Municipio de Viale\n               9 de Julio y Estrada – Viale\n               Licitación Privada Nº 14/26\n               Apertura: 27/11/2026 ó su siguiente hábil\n               Hora: 10:00 hs.\n\nEl sobre contendrá los siguientes elementos:\n      a) El Pliego de Bases y Condiciones firmado y sellado en todas sus hojas;\n      b) Declaración Jurada aceptando la Jurisdicción de los Tribunales Ordinarios de\nla Ciudad de Paraná, para cualquier cuestión judicial que se suscite;\n      c) Oferta de la Licitación en original debidamente firmada;\n      d) Garantía de la oferta;\n      e) Constancia de Inscripción en A.T.E.R. o Convenio Multilateral y A.F.I.P.;\n      f) Constancia de Inscripción en el Registro de Proveedores Municipal;\n​\nARTICULO 8º.- Las Propuestas deberán presentarse:\n\n​       a) Personalmente o por Carta Certificada;\n​       b) En original en sobre cerrado sin membrete, dirigido a la Municipalidad de\nViale, estableciendo en forma clara y precisa el número de licitación, fecha y hora de\napertura.-\n\nARTICULO 9º.- La Comisión de compras abrirá los sobres en presencia de los\noferentes que deseen asistir al acto en el lugar, fecha y hora indicados para la apertura\nde la licitación. Los oferentes que asistan firmarán el acta de apertura para dejar\nconstancia de su presencia.\n\fARTICULO 10º.- A fin de facilitar el examen, evaluación y comparación de ofertas, la\nMunicipalidad podrá a su discreción, solicitar aclaración de oferta, siempre que ello no\nimplique modificación sustancial de la oferta original.\n\nARTICULO 11º.- La Municipalidad tendrá la facultad de prorrogar el plazo para la\npresentación de las ofertas, a fin de dar a los oferentes el tiempo razonable para la\npreparación de las mismas, en caso de realizarse enmiendas al Pliego que impliquen\nmodificaciones sustanciales.\n\nARTICULO 12º.- Todos los posibles oferentes serán notificados por escrito o mediante\nfax de las enmiendas que realice la Municipalidad, las que serán de cumplimiento\nobligatorio para los oferentes.\n\nARTICULO 13º.- Los oferentes se obligan a mantener sus propuestas por el lapso de\nTreinta días a partir de la fecha fijada para la apertura de sobres. El Municipio podrá\nprevio al vencimiento del plazo solicitar ampliación de validez, lo que deberá ser\nratificado por escrito por el proponente.\n\nARTICULO 14º.- La Municipalidad se reserva el derecho de rechazar toda o parte de\nlas propuestas, así como declarar desierta la licitación y rechazar todas las ofertas, sin\nque por ello incurra en responsabilidad alguna respecto de los oferentes afectados por\nésta decisión y sin obligación de comunicar los motivos de ella.\n\nARTICULO 15º.- La Garantía de Oferta será del UNO POR CIENTO (1%) del valor\nofertado. En caso de presentar alternativas, deberá tomarse la de mayor valor a fin de\ncalcular dicha garantía.\n\nARTICULO 16º.- La Garantía de Adjudicación será del CINCO POR CIENTO (5%) del\nmonto adjudicado, éste requisito se cumplimentará a los diez (10) días, contados a\npartir de la fecha de notificación al adjudicatario.\n\nARTICULO 17º.- Las Garantías deberán presentarse:\n​       a) En efectivo mediante depósito Municipal;\n​       b) En documento a la Vista, sobre plaza Viale, con el sellado de ley;\n​\nARTICULO 18º.- Por aplicación del Decreto Nº428/14 se ha dispuesto un beneficio a\nlos comerciantes de la Localidad de Viale y contribuyentes del Municipio que se\npresenten en licitaciones públicas y/o privadas, el que se eleva al Tres por Ciento (3%).\nDicho porcentaje será aplicado al precio final a contratar ofrecido por el comerciante\nlocal, el que será tenido en cuenta por la Comisión de Compras designada en el\nproceso licitatorio al momento de evaluar las propuestas y previo a la comparación con\notras propuestas efectuadas por oferentes que no pertenecen a la Localidad.-\n\nARTICULO 19º.- Con arreglo a la Ordenanza Nº 1649/16, se aplicará una alícuota del\nDOS POR CIENTO (2%) de retención en concepto de Tasa por Inspección Sanitaria,\nHigiene, Profilaxis y Seguridad, a los proveedores no locales no inscriptos en la misma,\nal momento de realizarse el pago.-\n\nARTICULO 20º.- Será desestimada cualquier oferta que no se ajuste al presente Pliego\nde Bases y Condiciones.-.\n\fARTICULO 21º.- En cumplimiento del Artículo 179 de la ley de Municipios, se\ntranscriben los artículos 176, 177 y 178 de dicho Cuerpo Legal:\n“ARTICULO 176 - Las Corporaciones Municipales como personas jurídicas, responden\nde sus obligaciones con todas sus rentas no afectadas a servicios públicos o en\ngarantía de una obligación. La afectación para ser válida será previa a la acción de los\nacreedores y sancionada por Ordenanza.\nARTICULO 177 - Los inmuebles de propiedad municipal afectado a un uso o servicio\npúblico o destinados a esos fines por ordenanzas o leyes no se considerarán prenda de\nlos acreedores de la Corporación ni podrán ser embargados.\nARTICULO 178 - Cuando las Corporaciones Municipales fueren condenadas al pago de\nuna suma de dinero, solo podrán ser ejecutadas y embargadas sus rentas hasta un\nveinte por ciento. Por Ordenanza podrá autorizarse un embargo mayor que no podrá\nsuperar el treinta y cinco por ciento de sus rentas”.-\n\n                                                       Viale, 13 de Noviembre de 2.026\n\f                             VIALE, ……….. de ………………………………….. de 2.026\n\n\n      En carácter de DECLARACION JURADA manifiesto que ACEPTO la Jurisdicción\nde los Tribunales Ordinarios de la Ciudad de Paraná, con renuncia expresa a todo otro\nfuero o jurisdicción que pudiera corresponderme, incluso el Federal, para cualquier\ncuestión judicial que se suscite.\n      Asimismo, en carácter de DECLARACION JURADA manifiesto que toda la\ndocumentación obrante en el Registro de Proveedores se encuentra vigente y sin\nmodificaciones.\n      Quedando cumplimentados de este modo los artículos 7º inciso B y 6º del Pliego\nde Bases y Condiciones.-\n\f",
+        "fecha_publicacion": "2026-11-16",
+        "fecha_apertura": "2026-11-27",
+        "url": "https://viale.gob.ar/wp-content/uploads/2026/11/14-26.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
       {
         "id": "f3b8b48e9fd135db87807a06e2e78a547479ea7eafca08b28ce0bb9473fa966c",
         "organismo": "Concejo Municipal de Rosario",
@@ -163,10 +305,24 @@
         ]
       },
       {
+        "id": "3b714cd854d85dcb1a814b3f5911937c3889c5e386418d229ea87fd72a9d2934",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "5/2020",
+        "objeto": "Precios Nº 25/20. Asimismo dejar sin efecto el llamado a Licitación Pública Nº 05/20.              Que el presente se dicta en uso de las facultades que la Constitución de Entre Ríos y la Ley 10.027 y sus modificatorias, otorgan al Departamento Ejecutivo Municipal.                              Por ello y en uso de sus facultades                      EL PRESIDENTE MUNICIPAL                                     D E C R E T A:  Art.1º.- Déjese sin efecto la posible adjudicación y procédase al cierre de la",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2020-03-27",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-054-2020-BAJA-concursos-y-licitaciones-abiertas-sin-adjudicar.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto",
+          "documentos"
+        ]
+      },
+      {
         "id": "7be9f266bce39f62ef5517df11432b38920fc3789dcc3ee9b5de201dc2036fbc",
         "organismo": "Municipalidad de El Trébol",
         "numero_procedimiento": "10/2015",
-        "objeto": "NewsPaper El Trébol NewsPaper the art of publishing 25.6 C El Trébol Estación Meteorológica Facebook Instagram X Licitaciones Reclamos La Ciudad Gobierno Gabinete Ejecutivo Informes de Gestión Reseña Histórica Ubicación Mapas de la Ciudad Organismos y Ámbitos Públicos Espacios Municipales Festejos Populares Concejo Municipal Banco de Ordenanzas Teléfonos Útiles El Trébol a Futuro Plan de Ordenamiento Urbano y Desarrollo Territorial 2009 Plan de ordenamiento urbano y desarrollo territorial 2019 Boletín Oficial Áreas Intendencia D. Humano y Acción Comunitaria Cultura y Comunicación Producción, Capac. y Empleo Hacienda y Finanzas Convivencia y Seguridad Gestión Urbana y Obras Públicas Servicios Públicos Desarrollo Educativo Ambiente Oficina Virtual Contacto Protección Civil LICITACIÓN PÚBLICA PARA LA GESTIÓN Y EL COBRO EXTRAJUDICIAL DE LAS DEUDAS DE PATENTE 23 de julio de 2015 Facebook X Pinterest WhatsApp El Gobierno de la ciudad comunica que a través de Licitación Nº 10/2015 se implementará la gestión y cobro extrajudicial de las deudas generadas por el impuesto provincial de patente única sobre vehículos. ADQUISICIÓN DEL PLIEGO: En la Administración de la Municipalidad de El Trébol, de 7.15 a 12.15, hasta el día 04/08/2015, a las 9.45 horas. VALOR DEL PLIEGO: $ 2000 (pesos dos mil) RECEPCIÓN DE OFERTAS: Hasta el 04/08/2015, a las 9.45 hs. Informes: Secretaría de Coordinación y Logística – Mail: produccion@eltrebol.gov.ar. Teléfonos: (03401) 422181 – 422271. DÍA DE APERTURA: 04/08/2015, a las 10 hs, en Salón Municipal, sito en Bv. América 1091 – El Trébol. Adjudicado Volver Francisco Díaz de Azevedo Corsaliniweb © Municipalidad de El Trébol - Todos los derechos reservados",
+        "objeto": "NewsPaper El Trébol NewsPaper the art of publishing 27.2 C El Trébol Estación Meteorológica Facebook Instagram X Licitaciones Reclamos La Ciudad Gobierno Gabinete Ejecutivo Informes de Gestión Reseña Histórica Ubicación Mapas de la Ciudad Organismos y Ámbitos Públicos Espacios Municipales Festejos Populares Concejo Municipal Banco de Ordenanzas Teléfonos Útiles El Trébol a Futuro Plan de Ordenamiento Urbano y Desarrollo Territorial 2009 Plan de ordenamiento urbano y desarrollo territorial 2019 Boletín Oficial Áreas Intendencia D. Humano y Acción Comunitaria Cultura y Comunicación Producción, Capac. y Empleo Hacienda y Finanzas Convivencia y Seguridad Gestión Urbana y Obras Públicas Servicios Públicos Desarrollo Educativo Ambiente Oficina Virtual Contacto Protección Civil LICITACIÓN PÚBLICA PARA LA GESTIÓN Y EL COBRO EXTRAJUDICIAL DE LAS DEUDAS DE PATENTE 23 de julio de 2015 Facebook X Pinterest WhatsApp El Gobierno de la ciudad comunica que a través de Licitación Nº 10/2015 se implementará la gestión y cobro extrajudicial de las deudas generadas por el impuesto provincial de patente única sobre vehículos. ADQUISICIÓN DEL PLIEGO: En la Administración de la Municipalidad de El Trébol, de 7.15 a 12.15, hasta el día 04/08/2015, a las 9.45 horas. VALOR DEL PLIEGO: $ 2000 (pesos dos mil) RECEPCIÓN DE OFERTAS: Hasta el 04/08/2015, a las 9.45 hs. Informes: Secretaría de Coordinación y Logística – Mail: produccion@eltrebol.gov.ar. Teléfonos: (03401) 422181 – 422271. DÍA DE APERTURA: 04/08/2015, a las 10 hs, en Salón Municipal, sito en Bv. América 1091 – El Trébol. Adjudicado Volver Francisco Díaz de Azevedo Corsaliniweb © Municipalidad de El Trébol - Todos los derechos reservados",
         "fecha_publicacion": null,
         "fecha_apertura": "2015-08-04",
         "url": "https://eltrebol.gov.ar/wp-content/uploads/2022/04/POUyDT-2009.pdf",
@@ -179,7 +335,7 @@
         "id": "585360f40fa26bfe5a70b8f644eca1f1d72b1d697d548b7aebc73f16b122d839",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "2/2023",
-        "objeto": "Concurso de Precios N°002/23 concurso002 File extension: pdf File size: 13 MB decretollamadoconcurso002 File extension: pdf File size: 3 MB",
+        "objeto": "CONCURSO DE PRECIOS Nº 002/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE CONTENEDORES PARA MEJORAR EL SERVICIO DE RECOLECCIÓN DE RSU DOMICILIARIOS” Presupuesto oficial:hasta $ 1.600.000 Fecha y Hora de apertura ofertas: 15/5/2023 a las 11 horas Lugar: Municipalidad de Roldán Sargento – Cabral N° 48 – Roldán. Consultas:Subsecretaría de Medio Ambiente E-mail: medioambiente@roldan.gov.ar Archivos adjuntos concurso002 File extension: pdf File size: 13 MB decretollamadoconcurso002 File extension: pdf File size: 3 MB Concurso de Precios N°002/23",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-05-15",
         "url": "https://www.roldan.gov.ar/wp/document-category/concurso-de-precios-n002-23/",
@@ -189,23 +345,10 @@
         ]
       },
       {
-        "id": "cdbea01dda00f76bfa9e0c16852afc00b975b9e1c14687e206010b7f4e88eccb",
-        "organismo": "Municipalidad de Roldán",
-        "numero_procedimiento": "5/2023",
-        "objeto": "Licitación Pública N°005/23 decretoLU00523 File extension: pdf File size: 2 MB licitacionpublica00523_2 File extension: pdf File size: 22 MB prorroga File extension: pdf File size: 276 kB",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2023-05-18",
-        "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-publica-n005-23/",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto"
-        ]
-      },
-      {
         "id": "4bf11ba4c88b7fb0fdfda36e04e21f33a003cba7ad34c95a8a75962778ec29ef",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "5/2023",
-        "objeto": "Licitación Privada N°005/23 Licitación Privada N°005/23 File extension: pdf File size: 15 MB",
+        "objeto": "LICITACION PRIVADA N° 005/2023 Home / Formularios y Descargas / “CONTRATACIÓN DE MAQUINARIA PARA REALIZAR OBRAS PÚBLICAS EN EL EJIDO URBANO” PRESUPUESTO OFICIAL: Hasta $ 2.200.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Secretaría de Obras Públicas. Email: obraspublicas@roldan.gov.ar GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 29/06/2023 – 10 horas Archivos adjuntos Licitación Privada N°005/23 File extension: pdf File size: 15 MB Licitación Privada N°005/23",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-06-29",
         "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-privada-n005-23/",
@@ -215,23 +358,10 @@
         ]
       },
       {
-        "id": "9a4c0401e08d466d4c31baaf67b4a74cd7771f47fef83c4fabd7d6dfb8a847db",
-        "organismo": "Municipalidad de Roldán",
-        "numero_procedimiento": "8/2023",
-        "objeto": "Licitación Pública N°008/23 Licitación Publica N_ 08_23 File extension: pdf File size: 13 MB CIRCULAR SIN CONSULTA Nº 01 File extension: pdf File size: 135 kB",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2023-07-10",
-        "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-publica-n008-23/",
-        "clasificacion_novedad": "MODIFICADO",
-        "campos_modificados": [
-          "objeto"
-        ]
-      },
-      {
         "id": "0643ee5de5310fd6be41a2b9ab0b18785c7bc55b45dc2fe359fb74e4a553c9c7",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "6/2023",
-        "objeto": "Concurso de Precios N°006/23 ConcursoPrecios006 File extension: pdf File size: 3 MB",
+        "objeto": "CONCURSO DE PRECIOS Nº 006/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE EQUIPO PARA SERVICIO DE MONITOREO” Presupuesto oficial: hasta $ 1.300.000 Fecha y Hora de apertura ofertas: 25/07/2023 a las 10 horas Lugar: Municipalidad de Roldán Sargento – Cabral N° 48 – Roldán. Consultas: Secretaría de Seguridad y Control seguridadycontrol@roldan.gov.ar Archivos adjuntos ConcursoPrecios006 File extension: pdf File size: 3 MB Concurso de Precios N°006/23",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-07-25",
         "url": "https://www.roldan.gov.ar/wp/document-category/concurso-de-precios-n006-23/",
@@ -244,7 +374,7 @@
         "id": "d566206f9a55b5d0b02aa561eba3a5239cb6fa30dda9be2e8717f896473454b6",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "7/2023",
-        "objeto": "Licitación Privada N°007/23 Licitación Privada N°007/23 File extension: pdf File size: 19 MB",
+        "objeto": "LICITACION PRIVADA N° 007/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE 2 MOTOCICLETAS DESTINADAS AL CONTROL DE LA SEGURIDAD PÚBLICA” PRESUPUESTO OFICIAL: Hasta $ 1.800.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Subsecretaría de Seguridad Pública y Control GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 04/10/2023 – 10 horas Archivos adjuntos Licitación Privada N°007/23 File extension: pdf File size: 19 MB Licitación Privada N°007/23",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-10-04",
         "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-privada-n007-23/",
@@ -257,7 +387,7 @@
         "id": "6b201c852f52ec0f7c1017cdc6c50368550b10aa9a0c5e10ea043b67fb51fa2d",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "9/2023",
-        "objeto": "Concurso de precios N°009/23 Concurso de precios N°009/23 File extension: pdf File size: 3 MB",
+        "objeto": "CONCURSO DE PRECIOS N°009/2023 Home / Formularios y Descargas / REPARTO DE TASA DE SERVICIOS PUBLICOS DE CONTRIBUYENTES CON DOMICILIO EN LA CIUDAD DE ROSARIO, VILLA GOBERNADOR GALVEZ Y PEREZ PRESUPUESTO OFICIAL: hasta $ 574.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Secretaría de Servicios Públicos GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 18/10/2023 10 horas. Archivos adjuntos Concurso de precios N°009/23 File extension: pdf File size: 3 MB Concurso de precios N°009/23",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-10-18",
         "url": "https://www.roldan.gov.ar/wp/document-category/concurso-de-precios-n009-23/",
@@ -270,7 +400,7 @@
         "id": "7343121cd8962ce6474438cafe453fd52fad229190d68ca71a00e9812d37849a",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "9/2023",
-        "objeto": "Licitación privada N°009/23 Pliego Licitación Privada N °9_2023 File extension: pdf File size: 5 MB",
+        "objeto": "LICITACIÓN PRIVADA N° 009/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE 4 MOTOGUADAÑAS PARA EL DESMALEZAMIENTO DE ESPACIO PÚBLICO” PRESUPUESTO OFICIAL: hasta $ 2.050.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Secretaría de Servicios Públicos GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 16/11/2023 10 horas. Archivos adjuntos Pliego Licitación Privada N °9_2023 File extension: pdf File size: 5 MB Licitación privada N°009/23",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-11-16",
         "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-privada-n009-23/",
@@ -283,7 +413,7 @@
         "id": "4a5e65d2decf0619128c783bd328dca1231ee4a99599133873b969cfd84e4cfe",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "8/2023",
-        "objeto": "Licitación Privada N°008/23 Licitación Privada N°008/23 File extension: pdf File size: 4 MB",
+        "objeto": "LICITACION PRIVADA N° 008/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE 2 MOTOCICLETAS DESTINADAS AL CONTROL DE LA SEGURIDAD PÚBLICA” PRESUPUESTO OFICIAL: Hasta $ 1.800.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Subsecretaría de Seguridad Pública y Control – lyt@roldan.gov.ar GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 17/11/2023 – 11 horas Archivos adjuntos Licitación Privada N°008/23 File extension: pdf File size: 4 MB Licitación Privada N°008/23",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-11-17",
         "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-privada-n008-23/",
@@ -296,7 +426,7 @@
         "id": "bba6506ff4eef2fd661abe33b7cf290a81338244497cd3f09ed7c01c54997e67",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "11/2023",
-        "objeto": "Concurso de Precios N°011/23 ConcursoDePrecios011 File extension: pdf File size: 10 MB",
+        "objeto": "CONCURSO DE PRECIOS N° 011/2023 Home / Formularios y Descargas / “CONTRATACIÓN DE PALA CARGADORA FRONTAL CON CHOFER PARA REALIZAR REPARACIONES EN LOS CAMINOS RURALES” PRESUPUESTO OFICIAL: Hasta $ 1.600.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: obraspublicas@roldan.gov.ar lyt@roldan.gov.ar GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 11/12/2023 a las 11 horas Archivos adjuntos ConcursoDePrecios011 File extension: pdf File size: 10 MB Concurso de Precios N°011/23",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-12-11",
         "url": "https://www.roldan.gov.ar/wp/document-category/concurso-de-precios-n011-23/",
@@ -309,7 +439,7 @@
         "id": "f448c5fae70660e97bc9fc0d426df5205d3cabde3a2a87d0d9fceaf4e862c3f7",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "10/2023",
-        "objeto": "Licitación Privada N°010/23 licitacionPrivada010_23 File extension: pdf File size: 10 MB",
+        "objeto": "LICITACION PRIVADA N° 010/2023 Home / Formularios y Descargas / “CONTRATACIÓN DE MOTONIVELADORA CON CHOFER PARA REALIZAR REPARACIONES EN LOS CAMINOS RURALES” PRESUPUESTO OFICIAL: Hasta $ 2.200.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: obraspublicas@roldan.gov.ar lyt@roldan.gov.ar GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 11/12/2023 a las 10 horas Archivos adjuntos licitacionPrivada010_23 File extension: pdf File size: 10 MB Licitación Privada N°010/23",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-12-11",
         "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-privada-n010-23/",
@@ -322,7 +452,7 @@
         "id": "893e25f47fe931c35bb67eea47249f8b4d352b5695a2d4c1a70d539cc5cc578b",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "11/2023",
-        "objeto": "Licitación Privada N°011/23 LicitacionPrivada011_23 File extension: pdf File size: 10 MB",
+        "objeto": "LICITACION PRIVADA N° 011/2023 Home / Formularios y Descargas / “CONTRATACIÓN DE RETROEXCAVADORA CON CHOFER PARA REALIZAR REPARACIONES EN LOS CAMINOS RURALES” PRESUPUESTO OFICIAL: Hasta $2.200.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: obraspublicas@roldan.gov.ar lyt@roldan.gov.ar GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 11/12/2023 A LAS 12 HORAS Archivos adjuntos LicitacionPrivada011_23 File extension: pdf File size: 10 MB Licitación Privada N°011/23",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-12-11",
         "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-privada-n011-23/",
@@ -335,7 +465,7 @@
         "id": "f335d9be6b472df7d55c9e7555c9417ac5354de81c2649db760bb51a85f2a761",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "12/2023",
-        "objeto": "Licitación Privada N°012/23 LicitaciónPrivada012_23 File extension: pdf File size: 10 MB",
+        "objeto": "LICITACION PRIVADA N° 012/2023 Home / Formularios y Descargas / “CONTRATACIÓN DE UN TRACTOR CON CHOFER PARA REALIZAR REPARACIONES EN LOS CAMINOS RURALES” PRESUPUESTO OFICIAL: Hasta $ 2.200.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: obraspublicas@roldan.gov.ar lyt@roldan.gov.ar GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 11/12/2023 A LAS 12.30 HORAS Archivos adjuntos LicitaciónPrivada012_23 File extension: pdf File size: 10 MB Licitación Privada N°012/23",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-12-11",
         "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-privada-n012-23/",
@@ -348,7 +478,7 @@
         "id": "9d6cbaee8ed98c38821f1fb25416500e4f1aa379217b180fe593073da8fa65d3",
         "organismo": "Concejo Municipal de Rosario",
         "numero_procedimiento": "6/2026",
-        "objeto": "Lic. Priv. 06/2026 Adquisición de artículos e insumos informáticos Tipo: Licitación Privada Apertura: 03/11/2026 06:00:00 Adjudicada Ver detalle",
+        "objeto": "Lic. Priv. 06/2026 Adquisición de artículos e insumos informáticos Tipo: Licitación Privada Apertura: 03/11/2026 08:00:00 Adjudicada Ver detalle",
         "fecha_publicacion": null,
         "fecha_apertura": "2026-11-03",
         "url": "https://compras.concejorosario.gov.ar/compras/3209",
@@ -362,7 +492,7 @@
         "id": "e7414e21b95f006aa752afd7d9d3a001fce1651bca564814f8f653a8f20feff3",
         "organismo": "Concejo Municipal de Rosario",
         "numero_procedimiento": "16/2026",
-        "objeto": "Compra ágil 16/2026 Contratación del servicio de \"Verificación anual de disyuntores, medición de puesta a tierra y continuidad de las masas\" en los edificios del Concejo Municipal de Rosario. Tipo: Compra Ágil Apertura: 25/11/2026 06:00:00 Adjudicada Ver detalle",
+        "objeto": "Compra ágil 16/2026 Contratación del servicio de \"Verificación anual de disyuntores, medición de puesta a tierra y continuidad de las masas\" en los edificios del Concejo Municipal de Rosario. Tipo: Compra Ágil Apertura: 25/11/2026 08:00:00 Adjudicada Ver detalle",
         "fecha_publicacion": null,
         "fecha_apertura": "2026-11-25",
         "url": "https://compras.concejorosario.gov.ar/compras/3281",
@@ -376,7 +506,7 @@
         "id": "eab397143963fa5d8227f92fd35a4980b5a94f6fc017e4c6709f6e1f46008525",
         "organismo": "Ente Administrador Puerto Rosario (ENAPRO)",
         "numero_procedimiento": "3/2026",
-        "objeto": "Cierre de presentación de ofertas: 04 de diciembre de 2026 a las 10:00hs Apertura de ofertas: 04 de diciembre de 2026 a las 11 hs. en la Sala de Directorio de ENAPRO, Av. Belgrano 341 de Rosario. Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Circular sin consulta nro 3 - Licitación 03-2026 • 159 kB • 156 click 2 diciembre, 2026 Circular sin consulta nro 2 - Licitación 03-2026 • 117 kB • 153 click 25 noviembre, 2026 LP N3-2026. circular aclaratoria nº1 • 468 kB • 172 click 12 noviembre, 2026 PBCGyP Bar Terminal Fluvial Puerto Rosario • 587 kB • 416 click 9 octubre, 2026 PET Bar Terminal Fluvial Puerto Rosario • 367 kB • 331 click 9 octubre, 2026 PET - Anexo I – Plano de uso de superficies general • 962 kB • 179 click 9 octubre, 2026 PET - Anexo II – Plano de uso de superficies particular • 789 kB • 184 click 9 octubre, 2026 PET - Anexo III - Anteproyecto de referencia • 4 MB • 192 click 9 octubre, 2026 PET - Anexo IV - Instalaciones existentes • 5 MB • 185 click 9 octubre, 2026",
+        "objeto": "Cierre de presentación de ofertas: 04 de diciembre de 2026 a las 10:00hs Apertura de ofertas: 04 de diciembre de 2026 a las 11 hs. en la Sala de Directorio de ENAPRO, Av. Belgrano 341 de Rosario. Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Circular sin consulta nro 3 - Licitación 03-2026 • 159 kB • 164 click 2 diciembre, 2026 Circular sin consulta nro 2 - Licitación 03-2026 • 117 kB • 157 click 25 noviembre, 2026 LP N3-2026. circular aclaratoria nº1 • 468 kB • 177 click 12 noviembre, 2026 PBCGyP Bar Terminal Fluvial Puerto Rosario • 587 kB • 422 click 9 octubre, 2026 PET Bar Terminal Fluvial Puerto Rosario • 367 kB • 337 click 9 octubre, 2026 PET - Anexo I – Plano de uso de superficies general • 962 kB • 182 click 9 octubre, 2026 PET - Anexo II – Plano de uso de superficies particular • 789 kB • 188 click 9 octubre, 2026 PET - Anexo III - Anteproyecto de referencia • 4 MB • 195 click 9 octubre, 2026 PET - Anexo IV - Instalaciones existentes • 5 MB • 188 click 9 octubre, 2026",
         "fecha_publicacion": null,
         "fecha_apertura": "2026-12-04",
         "url": "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3162",
@@ -389,7 +519,7 @@
         "id": "fd8ca304e8f73c5d2429bb69045d93d16e2e509f42bc830d9f8e18b67b972c1c",
         "organismo": "Concejo Municipal de Rosario",
         "numero_procedimiento": "21/2026",
-        "objeto": "Compra ágil 21/2026 Provisión de sillas rodantes y sillas de oficinas para el Concejo Municipal de Rosario y Anexo Alfredo Palacios Tipo: Compra Ágil Apertura: 21/12/2026 06:00:00 En evaluación Ver detalle",
+        "objeto": "Compra ágil 21/2026 Provisión de sillas rodantes y sillas de oficinas para el Concejo Municipal de Rosario y Anexo Alfredo Palacios Tipo: Compra Ágil Apertura: 21/12/2026 08:00:00 En evaluación Ver detalle",
         "fecha_publicacion": null,
         "fecha_apertura": "2026-12-21",
         "url": "https://compras.concejorosario.gov.ar/compras/3347",
@@ -400,10 +530,75 @@
         ]
       },
       {
+        "id": "ff350e43056acad03a85a2bef54c90c600a68d8b3d6db2d0fb2e43a6349568b4",
+        "organismo": "Municipalidad de Armstrong",
+        "numero_procedimiento": "6/2024",
+        "objeto": "Categoría: 2024 Visitas: 124 Licitación 06/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2006-2024.pdf\">Descargar PDF</a>",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-06-2024",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "fa9739df40e47a0149ba827bf78de11326ba0a4d47544d6a5a22d95ae8a23ae5",
+        "organismo": "Municipalidad de Armstrong",
+        "numero_procedimiento": "5/2024",
+        "objeto": "Categoría: 2024 Visitas: 125 Licitación 05/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2023/Licitacion%2005-2024.pdf\">Descargar PDF</a>",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-05-2024",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "42553197c53bb75f083ad27dc000f14e3f75e8509308760f9aa2ad233e5bb1dd",
+        "organismo": "Municipalidad de Armstrong",
+        "numero_procedimiento": "8/2024",
+        "objeto": "Categoría: 2024 Visitas: 125 Licitación 08/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2008-2024.pdf\">Descargar PDF</a>",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-08-2024",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "0f5d85c51eeeab1f3ad6494cc757aeb303d59e13b4c2495112c0c3e11c74bf79",
+        "organismo": "Municipalidad de Armstrong",
+        "numero_procedimiento": "9/2024",
+        "objeto": "Categoría: 2024 Visitas: 134 Licitación 09/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2009-2024.pdf\">Descargar PDF</a>",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-09-2024",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "01dcf24790c72cc8ec127de9c83f7ec92552d9ee605e970788ef78447e4f9f6e",
+        "organismo": "Municipalidad de Armstrong",
+        "numero_procedimiento": "7/2024",
+        "objeto": "Categoría: 2024 Visitas: 157 Licitación 07/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2007-2024.pdf\">Descargar PDF</a>",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-07-2024",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
         "id": "fe0138b0f2f7cd0425e623d5cc3778225248e452c60cc3e942d373fcf56e2411",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "1/2025",
-        "objeto": "Categoría: 2025 Visitas: 148 Licitación 01/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2001-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 151 Licitación 01/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2001-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-01-2025",
@@ -416,7 +611,7 @@
         "id": "fd50621fe4a0505b484ea95f665d0c8c3ab057d88d58bd0c220ec4f1eb2a77df",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "2/2025",
-        "objeto": "Categoría: 2025 Visitas: 167 Licitación 02/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2002-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 171 Licitación 02/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2002-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-02-2025",
@@ -429,7 +624,7 @@
         "id": "9652bec25a013f8a4c36a6615762b66b167bc7a8e711b54dbf1f920bb8c2551c",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "1/2026",
-        "objeto": "Categoría: 2026 Visitas: 234 Licitación 01/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2001-2026.pdf\">Descargar PDF</a> 1 2 Página 2 de 2",
+        "objeto": "Categoría: 2026 Visitas: 237 Licitación 01/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2001-2026.pdf\">Descargar PDF</a> 1 2 Página 2 de 2",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2026/licitacion-01-2026",
@@ -442,7 +637,7 @@
         "id": "2061bf5c684b468b31ba685c8c3d63897d015cacbb3ff641ccc101ffe368ceb4",
         "organismo": "Municipalidad de Seguí",
         "numero_procedimiento": "1/2021",
-        "objeto": "Home Licitaciones Apertura de sobres de la Licitación Pública Nº 01/2021 Licitaciones Noticias Apertura de sobres de la Licitación Pública Nº 01/2021 by arcast 11 febrero, 2021 0 320 0 En la mañana de hoy, el Presidente Municipal Dr. Gerardo Heberlein junto a su equipo de Gestión y titulares de empresas llevaron a cabo la apertura de sobres de la Licitación Pública Nº 01/2021 aprobada por Decreto Nº 001/2021 DEM en el Salón Auditorio Municipal.El objetivo de este proceso es adquirir los materiales para la ejecución de la obra denominada “Pavimentación con Hormigón Armado, Cordones Cuneta y Alumbrado Público en el Parque Industrial Seguí”. Gerardo Heberlein Municipalidad de Segui segui entre rios 0 previous post No Habrá recolección de Residuos next post Torneo de Golf Croquet y de Tejo",
+        "objeto": "Home Licitaciones Apertura de sobres de la Licitación Pública Nº 01/2021 Licitaciones Noticias Apertura de sobres de la Licitación Pública Nº 01/2021 by arcast 11 febrero, 2021 0 322 0 En la mañana de hoy, el Presidente Municipal Dr. Gerardo Heberlein junto a su equipo de Gestión y titulares de empresas llevaron a cabo la apertura de sobres de la Licitación Pública Nº 01/2021 aprobada por Decreto Nº 001/2021 DEM en el Salón Auditorio Municipal.El objetivo de este proceso es adquirir los materiales para la ejecución de la obra denominada “Pavimentación con Hormigón Armado, Cordones Cuneta y Alumbrado Público en el Parque Industrial Seguí”. Gerardo Heberlein Municipalidad de Segui segui entre rios 0 previous post No Habrá recolección de Residuos next post Torneo de Golf Croquet y de Tejo",
         "fecha_publicacion": "2021-02-11",
         "fecha_apertura": null,
         "url": "https://www.segui.gob.ar/sitio/?p=3668",
@@ -455,7 +650,7 @@
         "id": "a9ce14af685ba55e79c994bf6797bb9d977ef4db3ea6969a5a4926f0a6544088",
         "organismo": "Gobierno de Timbúes",
         "numero_procedimiento": "19/2026",
-        "objeto": "I LICITACIÓN PÚBLICA Nº 19/2026 JUEGOS... 16 de nov de 2026 222",
+        "objeto": "I LICITACIÓN PÚBLICA Nº 19/2026 JUEGOS... 16 de nov de 2026 232",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://www.timbues.gob.ar/index.php?pagina=detalle&idp=1482",
@@ -468,7 +663,7 @@
         "id": "251cb4878ef2a5726b13f2be1fc6e492cb7b577af913909e50cc5291895ee7d6",
         "organismo": "Municipalidad de Seguí",
         "numero_procedimiento": "1/2024",
-        "objeto": "Licitaciones Noticias Apertura de sobres – Solicitud de cotización N° 01/2024 by arcast 9 marzo, 2024 9 marzo, 2024 0 328 0 Objeto de la cotización: Adquisición de materiales con destino a la obra y mejora de la traza vial en el Barrio «Nuestra Señora de la Merced» de la localidad de Seguí. 0",
+        "objeto": "Licitaciones Noticias Apertura de sobres – Solicitud de cotización N° 01/2024 by arcast 9 marzo, 2024 9 marzo, 2024 0 330 0 Objeto de la cotización: Adquisición de materiales con destino a la obra y mejora de la traza vial en el Barrio «Nuestra Señora de la Merced» de la localidad de Seguí. 0",
         "fecha_publicacion": "2024-03-09",
         "fecha_apertura": null,
         "url": "https://www.segui.gob.ar/sitio/?p=7537",
@@ -481,7 +676,7 @@
         "id": "39aff9c4a272aaf527dded724f257a5844a3ccb0d652e64487f103dd7a99b79d",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "7/2026",
-        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 178 Licitación 07/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2007-2026.pdf\">Descargar PDF</a>",
+        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 182 Licitación 07/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2007-2026.pdf\">Descargar PDF</a>",
         "fecha_publicacion": "2026-09-18",
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2026/licitacion-07-2026",
@@ -494,7 +689,7 @@
         "id": "7387eff03513bd9fa3afe8cafcc8755c5cfdce9f6b34847aba191b25ad6c8394",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "8/2025",
-        "objeto": "Categoría: 2025 Visitas: 200 Licitación 08/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2008-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 205 Licitación 08/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2008-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-08-2025",
@@ -507,7 +702,7 @@
         "id": "d5051ec19f2759ccc49da0e0791fbe9cf4632a150c0906faa9a5f509953d2d17",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "8/2026",
-        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 191 Licitación 08/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2008-2026.pdf\">Descargar PDF</a>",
+        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 197 Licitación 08/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2008-2026.pdf\">Descargar PDF</a>",
         "fecha_publicacion": "2026-09-18",
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2026/licitacion-08-2026",
@@ -520,7 +715,7 @@
         "id": "23f6dbc388e198f56fb0b34ca214a74647e7cb9ca867853434f3dfc49bf6d35d",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "9/2025",
-        "objeto": "Categoría: 2025 Visitas: 208 Licitación 09/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2009-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 212 Licitación 09/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2009-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-09-2025",
@@ -533,7 +728,7 @@
         "id": "81097874d56937bc864c41d112b4b20f23744c678504d49634c55eb4681bfb05",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "9/2026",
-        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 234 Licitación 09/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2009-2026.pdf\">Descargar PDF</a>",
+        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 239 Licitación 09/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2009-2026.pdf\">Descargar PDF</a>",
         "fecha_publicacion": "2026-09-18",
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2026/licitacion-09-2026",
@@ -546,7 +741,7 @@
         "id": "cb8c41c08c9e95fe7f9769c6887b1fbda110280b6e247a6f8506f616d96a05eb",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "10/2025",
-        "objeto": "Categoría: 2025 Visitas: 211 Licitación 10/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2010-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 213 Licitación 10/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2010-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-10-2025",
@@ -559,7 +754,7 @@
         "id": "dce25b6f40beea4a6744b1eb443316f97d503ee9555326aabd44c4f259dc6094",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "11/2025",
-        "objeto": "Categoría: 2025 Visitas: 202 Licitación 11/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2011-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 205 Licitación 11/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2011-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-11-2025",
@@ -572,7 +767,7 @@
         "id": "dbcfba2063658ee1c370eee9efa36dd11a9ee6c79ce85b30fe439a92c2361745",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "12/2025",
-        "objeto": "Categoría: 2025 Visitas: 230 Licitación 12/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2012-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 233 Licitación 12/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2012-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-12-2025",
@@ -585,7 +780,7 @@
         "id": "3d22048c5737561acf91741e71c9427a8456e9dd5c8e2dfdfc1c39d854e48f5b",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "13/2023",
-        "objeto": "Categoría: 2023 Visitas: 206 Licitación 13/2023 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2023/Licitacion%2013-2023.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2023 Visitas: 208 Licitación 13/2023 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2023/Licitacion%2013-2023.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2023/licitacion-13-2023",
@@ -598,7 +793,7 @@
         "id": "4dd5c8af943b52125e8a9939de3583370f54684c463918c64c3f6b1f9510dfa2",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "15/2024",
-        "objeto": "Categoría: 2024 Visitas: 216 Licitación 15/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2015-2024.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2024 Visitas: 219 Licitación 15/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2015-2024.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-15-2024",
@@ -611,7 +806,7 @@
         "id": "70cc8f504c1117c4ad84b152794f61f13837f72d2f60f5f82c64b1a5d7970978",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "16/2024",
-        "objeto": "Categoría: 2024 Visitas: 193 Licitación 16/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2016-2024.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2024 Visitas: 195 Licitación 16/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2016-2024.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-16-2024",
@@ -624,7 +819,7 @@
         "id": "f4bea3988861ef33db56983d68770c7361ab1b82b8b48ca6d09ed99a5744b158",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "17/2024",
-        "objeto": "Categoría: 2024 Visitas: 208 Licitación 17/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2017-2024.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2024 Visitas: 209 Licitación 17/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2017-2024.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-17-2024",
@@ -637,7 +832,7 @@
         "id": "029b5818f67a34ada9b2ee7252c2a3c59618e08a850169652a0899cccc1978c7",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "18/2024",
-        "objeto": "Categoría: 2024 Visitas: 193 Licitación 18/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2018-2024.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2024 Visitas: 195 Licitación 18/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2018-2024.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-18-2024",
@@ -650,7 +845,7 @@
         "id": "5d2a9feba100a0057e1ebbb0a5fa3c4464594e0a055b98140962da60ba6b1de7",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "19/2024",
-        "objeto": "Categoría: 2024 Visitas: 181 Licitación 19/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2019-2024.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2024 Visitas: 184 Licitación 19/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2019-2024.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-19-2024",
@@ -658,9 +853,50 @@
         "campos_modificados": [
           "objeto"
         ]
+      },
+      {
+        "id": "e600104357f78bd0dc3a54641a905db3059e4a2832d90152a736e8e7a684c1e8",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "4/2020",
+        "objeto": "licitación Privada Nº 04/20; Licitación Pública Nº 05/20; el Concurso de Precios Nº",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-054-2020-BAJA-concursos-y-licitaciones-abiertas-sin-adjudicar.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto",
+          "documentos"
+        ]
       }
     ],
-    "datos_completados": []
+    "datos_completados": [
+      {
+        "id": "d9030f579c6c60ff40c8a80e3b32794542b405f89b07754aeb2ca9e46619559d",
+        "organismo": "Gobierno de Timbúes",
+        "numero_procedimiento": "6/2022",
+        "objeto": "LLAMADO A LICITACIÓN PÚBLICA N° 6/2022 PROVISIÓN DE 50 CONTENEDORES PLASTICOS PARA RESIDUOS SOLIDOS URBANOS",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "https://timbues.gob.ar/index.php?pagina=detalle&idp=262",
+        "clasificacion_novedad": "DATOS_COMPLETADOS",
+        "campos_modificados": [
+          "presupuesto"
+        ]
+      },
+      {
+        "id": "89dd85a023dca0336357301d580b271e0112d9659876b17fd0dd7ebc9e01b8ae",
+        "organismo": "Municipalidad de Rosario",
+        "numero_procedimiento": "10320/2026",
+        "objeto": null,
+        "fecha_publicacion": null,
+        "fecha_apertura": "2026-12-27",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39105",
+        "clasificacion_novedad": "DATOS_COMPLETADOS",
+        "campos_modificados": [
+          "situacion_publicada"
+        ]
+      }
+    ]
   },
   "cobertura_por_organismo": [
     {
@@ -752,10 +988,10 @@
       "organismo": "Municipalidad de Crespo",
       "provincia": "Entre Ríos",
       "localidad": "Crespo",
-      "procedimientos": 173,
+      "procedimientos": 166,
       "abiertas": 0,
       "proximas_a_vencer": 0,
-      "pagos_verificados": 2,
+      "pagos_verificados": 1,
       "unificaciones_revision": 0,
       "url": "https://www.crespo.gob.ar/category/licitacion-publica/",
       "estado_anterior": "PARCIAL",
@@ -991,12 +1227,20 @@
       "estado_actual": "PARCIAL",
       "errores": [
         {
-          "categoria": "RED",
-          "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "DESCARGA",
-          "timeout": true,
-          "tipo": "TIEMPO_FUENTE",
-          "causa": "TIEMPO_ESPERA",
+          "categoria": "EXTRACCION",
+          "error": "Fichas o datos complementarios pendientes; se conservan los campos comprobados del aviso",
+          "publicaciones": [
+            "df9d31691a9f3885fb699c6ceab22e42b5cef7cec8c54a5e4c82f2b5ed1ad57a",
+            "887c41fe8a1ff44ba1d1f5a80a6b5e9da79f5e6afa0ce4d0794622e37c3b594a",
+            "e8e1f139f4235932f565f889a825fe76f0630c17d0d97923a823ae7548b8dabc",
+            "e278b589075da0bb4bd471040f7cb9ebb52749d8bd3ef4fa869b2191743c68dd",
+            "d9eb8c9b5c688f46882cabeb2384a706b803b8bf4a78fc451bc902f94112f4f5",
+            "6354c5c61bae9e69f509df791aabbec2c8a0d7ba84aa4d0d7a044ba1730fcb48"
+          ],
+          "timeout": false,
+          "tipo": "DetalleIncompleto",
+          "url": "https://alvear.gob.ar/index.php?anio=2025&pagina=licitaciones",
+          "causa": "ERROR_EXTRACCION",
           "restriccion_acceso_comprobada": false,
           "permanencia": "NO_DETERMINADA"
         }
@@ -1023,7 +1267,7 @@
       "provincia": "Santa Fe",
       "localidad": "Rosario",
       "procedimientos": 643,
-      "abiertas": 73,
+      "abiertas": 72,
       "proximas_a_vencer": 0,
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
@@ -1031,17 +1275,6 @@
       "estado_anterior": "PARCIAL",
       "estado_actual": "PARCIAL",
       "errores": [
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "reintento_diferido": true,
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?recomendada=apertura&tipoRecomendada=1"
-        },
         {
           "categoria": "RED",
           "causa": "TIEMPO_ESPERA",
@@ -1086,7 +1319,6 @@
           "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=1"
         },
         {
-          "acceso_recuperado": true,
           "categoria": "RED",
           "causa": "TIEMPO_ESPERA",
           "error": "<urlopen error timed out>",
@@ -1105,7 +1337,28 @@
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?recomendada=apertura&tipoRecomendada=1"
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=2"
+        },
+        {
+          "categoria": "RED",
+          "causa": "TIEMPO_ESPERA",
+          "error": "<urlopen error timed out>",
+          "permanencia": "NO_DETERMINADA",
+          "reintento_diferido": true,
+          "restriccion_acceso_comprobada": false,
+          "timeout": true,
+          "tipo": "URLError",
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5"
+        },
+        {
+          "categoria": "RED",
+          "causa": "TIEMPO_ESPERA",
+          "error": "<urlopen error timed out>",
+          "permanencia": "NO_DETERMINADA",
+          "restriccion_acceso_comprobada": false,
+          "timeout": true,
+          "tipo": "URLError",
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5"
         },
         {
           "categoria": "RED",
@@ -1128,6 +1381,7 @@
           "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?recomendada=apertura&tipoRecomendada=5"
         },
         {
+          "acceso_recuperado": true,
           "categoria": "RED",
           "causa": "TIEMPO_ESPERA",
           "error": "<urlopen error timed out>",
@@ -1136,17 +1390,7 @@
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5"
-        },
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5"
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=1&page=2"
         },
         {
           "acceso_recuperado": true,
@@ -1158,30 +1402,10 @@
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=1"
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=2"
         },
         {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "reintento_diferido": true,
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=1&page=2"
-        },
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=1&page=2"
-        },
-        {
+          "acceso_recuperado": true,
           "categoria": "RED",
           "causa": "TIEMPO_ESPERA",
           "error": "<urlopen error timed out>",
@@ -1197,13 +1421,13 @@
           "causa": "TIEMPO_ESPERA",
           "error": "<urlopen error timed out>",
           "permanencia": "NO_DETERMINADA",
+          "reintento_diferido": true,
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5"
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=2"
         },
         {
-          "acceso_recuperado": true,
           "categoria": "RED",
           "causa": "TIEMPO_ESPERA",
           "error": "<urlopen error timed out>",
@@ -1219,11 +1443,31 @@
           "causa": "TIEMPO_ESPERA",
           "error": "<urlopen error timed out>",
           "permanencia": "NO_DETERMINADA",
+          "restriccion_acceso_comprobada": false,
+          "timeout": true,
+          "tipo": "URLError",
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1"
+        },
+        {
+          "categoria": "RED",
+          "causa": "TIEMPO_ESPERA",
+          "error": "<urlopen error timed out>",
+          "permanencia": "NO_DETERMINADA",
           "reintento_diferido": true,
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&page=2&situacionApertura=apertura"
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=2"
+        },
+        {
+          "categoria": "RED",
+          "causa": "TIEMPO_ESPERA",
+          "error": "<urlopen error timed out>",
+          "permanencia": "NO_DETERMINADA",
+          "restriccion_acceso_comprobada": false,
+          "timeout": true,
+          "tipo": "URLError",
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=2"
         },
         {
           "categoria": "RED",
@@ -1257,7 +1501,7 @@
       "organismo": "Gobierno de Timbúes",
       "provincia": "Santa Fe",
       "localidad": "Timbúes",
-      "procedimientos": 255,
+      "procedimientos": 259,
       "abiertas": 0,
       "proximas_a_vencer": 0,
       "pagos_verificados": 1,
@@ -1319,7 +1563,7 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://www.generalramirez.gob.ar/licitaciones-y-concursos/",
-      "estado_anterior": "PARCIAL",
+      "estado_anterior": "OPERATIVA",
       "estado_actual": "OPERATIVA",
       "errores": [],
       "consultada_esta_corrida": true
@@ -1434,20 +1678,9 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://mariateresa.gob.ar/",
-      "estado_anterior": "OPERATIVA",
-      "estado_actual": "PARCIAL",
-      "errores": [
-        {
-          "categoria": "RED",
-          "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "DESCARGA",
-          "timeout": true,
-          "tipo": "TIEMPO_FUENTE",
-          "causa": "TIEMPO_ESPERA",
-          "restriccion_acceso_comprobada": false,
-          "permanencia": "NO_DETERMINADA"
-        }
-      ],
+      "estado_anterior": "PARCIAL",
+      "estado_actual": "OPERATIVA",
+      "errores": [],
       "consultada_esta_corrida": true
     },
     {
@@ -1484,10 +1717,10 @@
       "organismo": "Municipalidad de Crespo",
       "provincia": "Entre Ríos",
       "localidad": "Crespo",
-      "procedimientos": 710,
+      "procedimientos": 725,
       "abiertas": 0,
       "proximas_a_vencer": 0,
-      "pagos_verificados": 3,
+      "pagos_verificados": 8,
       "unificaciones_revision": 0,
       "url": "https://municrespo.gov.ar/digesto/consulta.php?s=consulta",
       "estado_anterior": "PARCIAL",
@@ -2046,8 +2279,8 @@
       "proximas_a_vencer": 0,
       "pagos_verificados": 7,
       "unificaciones_revision": 0,
-      "url": "https://funes.gob.ar/boletin_oficial",
-      "estado_anterior": "PARCIAL",
+      "url": "https://funes.gob.ar/",
+      "estado_anterior": "BLOQUEADA",
       "estado_actual": "PARCIAL",
       "errores": [
         {
@@ -2068,7 +2301,7 @@
           ],
           "timeout": false,
           "tipo": "DetalleIncompleto",
-          "url": "https://funes.gob.ar/boletin_oficial",
+          "url": "https://funes.gob.ar/",
           "causa": "ERROR_EXTRACCION",
           "restriccion_acceso_comprobada": false,
           "permanencia": "NO_DETERMINADA"
@@ -2273,6 +2506,26 @@
           "url": "https://armstrong.gov.ar/index.php/licitaciones/2025?format=feed&type=rss"
         },
         {
+          "categoria": "EXTRACCION",
+          "causa": "ERROR_EXTRACCION",
+          "error": "Formato de documento no admitido: application/atom+xml; charset=utf-8",
+          "permanencia": "NO_DETERMINADA",
+          "restriccion_acceso_comprobada": false,
+          "timeout": false,
+          "tipo": "ValueError",
+          "url": "https://armstrong.gov.ar/index.php/licitaciones/2024?format=feed&type=atom"
+        },
+        {
+          "categoria": "EXTRACCION",
+          "causa": "ERROR_EXTRACCION",
+          "error": "Formato de documento no admitido: application/rss+xml; charset=utf-8",
+          "permanencia": "NO_DETERMINADA",
+          "restriccion_acceso_comprobada": false,
+          "timeout": false,
+          "tipo": "ValueError",
+          "url": "https://armstrong.gov.ar/index.php/licitaciones/2024?format=feed&type=rss"
+        },
+        {
           "categoria": "RED",
           "error": "Plazo agotado; se conserva lo extraído",
           "fase": "DESCARGA",
@@ -2318,10 +2571,10 @@
       "organismo": "Municipalidad de Crespo",
       "provincia": "Entre Ríos",
       "localidad": "Crespo",
-      "procedimientos": 6,
+      "procedimientos": 2,
       "abiertas": 0,
       "proximas_a_vencer": 0,
-      "pagos_verificados": 6,
+      "pagos_verificados": 2,
       "unificaciones_revision": 0,
       "url": "https://www.crespo.gob.ar/licitaciones-privadas-2026/",
       "estado_anterior": "OPERATIVA",
@@ -2484,8 +2737,19 @@
       "unificaciones_revision": 0,
       "url": "https://arrecifes.gob.ar/informacion-publica/licitaciones/",
       "estado_anterior": "OPERATIVA",
-      "estado_actual": "OPERATIVA",
-      "errores": [],
+      "estado_actual": "PENDIENTE",
+      "errores": [
+        {
+          "categoria": "EXTRACCION",
+          "error": "Listado no reconocido; no se declara vacío",
+          "timeout": false,
+          "tipo": "SinPublicacionesDetectadas",
+          "url": "https://arrecifes.gob.ar/informacion-publica/licitaciones/",
+          "causa": "ERROR_EXTRACCION",
+          "restriccion_acceso_comprobada": false,
+          "permanencia": "NO_DETERMINADA"
+        }
+      ],
       "consultada_esta_corrida": true
     },
     {
@@ -2671,26 +2935,21 @@
       "errores": [
         {
           "categoria": "RED",
-          "causa": "LIMITE_SOLICITUDES_TEMPORAL",
-          "error": "HTTP Error 429: Too Many Requests",
-          "http_status": 429,
+          "causa": "TIEMPO_ESPERA",
+          "error": "The read operation timed out",
           "permanencia": "NO_DETERMINADA",
           "restriccion_acceso_comprobada": false,
-          "timeout": false,
-          "tipo": "HTTPError",
-          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones&tags=Licitaciones&tags=Licitacion&tags=licitacion"
+          "timeout": true,
+          "tipo": "TimeoutError",
+          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones&page=9"
         },
         {
-          "categoria": "EXTRACCION",
-          "error": "Fichas o datos complementarios pendientes; se conservan los campos comprobados del aviso",
-          "publicaciones": [
-            "54fb0be29330d12c52b333ad3151df4e2d1b6b4cd803c827ee2cf3b45a54e6cd",
-            "5c6e75cd34a7b7bea4a1f952ec6175ca757f0c3ef40f0610e8d301a7f5c903be"
-          ],
-          "timeout": false,
-          "tipo": "DetalleIncompleto",
-          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
-          "causa": "ERROR_EXTRACCION",
+          "categoria": "RED",
+          "error": "Plazo agotado; se conserva lo extraído",
+          "fase": "DESCARGA",
+          "timeout": true,
+          "tipo": "TIEMPO_FUENTE",
+          "causa": "TIEMPO_ESPERA",
           "restriccion_acceso_comprobada": false,
           "permanencia": "NO_DETERMINADA"
         }
@@ -2707,19 +2966,18 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://arrecifes.gob.ar/informacion-publica/boletin-oficial/",
-      "estado_anterior": "PENDIENTE",
-      "estado_actual": "PARCIAL",
+      "estado_anterior": "PARCIAL",
+      "estado_actual": "PENDIENTE",
       "errores": [
         {
-          "categoria": "RED",
-          "causa": "LIMITE_SOLICITUDES_TEMPORAL",
-          "error": "HTTP Error 429: Too Many Requests",
-          "http_status": 429,
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
+          "categoria": "EXTRACCION",
+          "error": "Listado no reconocido; no se declara vacío",
           "timeout": false,
-          "tipo": "HTTPError",
-          "url": "https://arrecifes.gob.ar/llamado-a-licitacion-publica/"
+          "tipo": "SinPublicacionesDetectadas",
+          "url": "https://arrecifes.gob.ar/informacion-publica/boletin-oficial/",
+          "causa": "ERROR_EXTRACCION",
+          "restriccion_acceso_comprobada": false,
+          "permanencia": "NO_DETERMINADA"
         }
       ],
       "consultada_esta_corrida": true
@@ -2789,9 +3047,9 @@
       "estado_actual": "PARCIAL",
       "errores": [
         {
-          "categoria": "EXTRACCION",
+          "categoria": "RED",
           "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "EXTRACCION",
+          "fase": "DESCARGA",
           "timeout": true,
           "tipo": "TIEMPO_FUENTE",
           "causa": "TIEMPO_ESPERA",
@@ -2983,20 +3241,9 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://venadotuerto.gob.ar/licitaciones/",
-      "estado_anterior": "OPERATIVA",
-      "estado_actual": "BLOQUEADA",
-      "errores": [
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "The read operation timed out",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "TimeoutError",
-          "url": "https://venadotuerto.gob.ar/licitaciones/"
-        }
-      ],
+      "estado_anterior": "BLOQUEADA",
+      "estado_actual": "OPERATIVA",
+      "errores": [],
       "consultada_esta_corrida": true
     },
     {
@@ -3444,19 +3691,32 @@
       "pagos_verificados": 0,
       "localidad": "Funes",
       "provincia": "Santa Fe",
-      "url": "https://funes.gob.ar/",
+      "url": "https://funes.gob.ar/boletin_oficial",
       "estado_anterior": "PARCIAL",
-      "estado_actual": "BLOQUEADA",
+      "estado_actual": "PARCIAL",
       "errores": [
         {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "The read operation timed out",
+          "categoria": "EXTRACCION",
+          "causa": "ERROR_EXTRACCION",
+          "error": "PDF sin texto: requiere OCR; no se declara vacío",
           "permanencia": "NO_DETERMINADA",
           "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "TimeoutError",
-          "url": "https://funes.gob.ar/"
+          "timeout": false,
+          "tipo": "ValueError",
+          "url": "https://funes.gob.ar/views/assets/pdfs/licitaciones/9/adjudicacion_concurso_013-2025_68f0fd3535f647.49634384.pdf"
+        },
+        {
+          "categoria": "EXTRACCION",
+          "error": "Fichas o datos complementarios pendientes; se conservan los campos comprobados del aviso",
+          "publicaciones": [
+            "84f2c93e63a50f41711c10d866ba8d3de9a2448464aa76f7cb85b1af5d056855"
+          ],
+          "timeout": false,
+          "tipo": "DetalleIncompleto",
+          "url": "https://funes.gob.ar/boletin_oficial",
+          "causa": "ERROR_EXTRACCION",
+          "restriccion_acceso_comprobada": false,
+          "permanencia": "NO_DETERMINADA"
         }
       ],
       "consultada_esta_corrida": true
@@ -3518,7 +3778,7 @@
       "provincia": "Santa Fe",
       "url": "https://perez.opendata.junar.com/home/",
       "estado_anterior": "BLOQUEADA",
-      "estado_actual": "BLOQUEADA",
+      "estado_actual": "PENDIENTE",
       "errores": [
         {
           "categoria": "RED",
@@ -3528,7 +3788,27 @@
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "TimeoutError",
-          "url": "https://perez.opendata.junar.com/home/"
+          "url": "https://perez.opendata.junar.com/dataviews/259577/listados-de-licitaciones-publicas-2021/"
+        },
+        {
+          "categoria": "EXTRACCION",
+          "causa": "ERROR_EXTRACCION",
+          "error": "Redirección fuera de dominios oficiales declarados",
+          "permanencia": "NO_DETERMINADA",
+          "restriccion_acceso_comprobada": false,
+          "timeout": false,
+          "tipo": "ValueError",
+          "url": "https://perez.opendata.junar.com/datasets/199847-listados-de-licitaciones-publicas-2024.download/"
+        },
+        {
+          "categoria": "RED",
+          "error": "Plazo agotado; se conserva lo extraído",
+          "fase": "DESCARGA",
+          "timeout": true,
+          "tipo": "TIEMPO_FUENTE",
+          "causa": "TIEMPO_ESPERA",
+          "restriccion_acceso_comprobada": false,
+          "permanencia": "NO_DETERMINADA"
         }
       ],
       "consultada_esta_corrida": true
@@ -3798,7 +4078,7 @@
       "localidad": "Santo Tomé",
       "provincia": "Santa Fe",
       "url": "https://www.santotome.gob.ar/ciudadania/Informacion_Publica_y_Transparencia",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "PENDIENTE",
       "estado_actual": "PENDIENTE",
       "errores": [
         {
@@ -3877,12 +4157,12 @@
   ],
   "estado_ejecucion": "COMPLETA_CON_INCIDENCIAS",
   "cobertura_estricta": {
-    "PARCIAL": 32,
-    "BLOQUEADA": 17,
-    "OPERATIVA": 47,
-    "PENDIENTE": 9,
+    "PARCIAL": 31,
+    "BLOQUEADA": 14,
+    "OPERATIVA": 48,
+    "PENDIENTE": 12,
     "SIN_PUBLICACIONES_CONFIRMADO": 2
   },
-  "abiertas": 110,
-  "proximas_a_vencer": 80
+  "abiertas": 109,
+  "proximas_a_vencer": 79
 }

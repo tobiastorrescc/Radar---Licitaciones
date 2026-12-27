@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-26T13:58:16.628867-03:00",
+  "fecha": "2026-12-27T14:27:18.078366-03:00",
   "pendientes": [
     {
       "id": "fff8b90ae9ecd95cc930087a2e3065cd613aea4dde21e1c151302c35e3d39611",
@@ -359,15 +359,6 @@
           "url": "https://aeropuertorosario.com/wp-content/uploads/2026/11/DO-2026-00016316-APPSF-ODAeroRos-401.pdf"
         }
       ]
-    },
-    {
-      "id": "89dd85a023dca0336357301d580b271e0112d9659876b17fd0dd7ebc9e01b8ae",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "10320/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39105",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
     },
     {
       "id": "60c9d99b7352f11942e938570390f378d8ff3189a3594d237df980320165d5c0",
