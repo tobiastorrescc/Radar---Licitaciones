@@ -1,6 +1,6 @@
 # Fichas completas de oportunidades abiertas
 
-Vigencia calculada a 2026-12-27T14:27:18.078366-03:00. Los datos pendientes no se completan por suposición.
+Vigencia calculada a 2026-12-28T18:33:59.770720-03:00. Los datos pendientes no se completan por suposición.
 
 ## Municipalidad de Colón — 12/2026
 
@@ -17,6 +17,57 @@ Vigencia calculada a 2026-12-27T14:27:18.078366-03:00. Los datos pendientes no s
   Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf; página no identificada.
 - **Hora apertura**: 11:00 (VERIFICADO).
   Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Poder Judicial de Entre Ríos — 308/2026
+
+[Publicación oficial](https://www.jusentrerios.gov.ar/compras/solicitud-de-cotizacion-no-308-26-segundo-llamado-servicio-de-conexion-a-internet-por-fibra-optica-de-300mb-o-superior-con-router-que-incluya-4-salidas-rj45-para-red-interna-y-conectividad-w/)
+
+- **Objeto**: Contrataciones Solicitud de Cotización Nº 308/26 SEGUNDO LLAMADO: “Servicio de conexión a internet por fibra óptica de 300mb o superior con router que incluya 4 salidas RJ45 para red interna y conectividad Wi-Fi de 100mb o superior para ser destinado a dependencias del Dispositivo de Entrevista Testimonial Video Gravada (DETVG) de la ciudad de Villaguay situadas en “Centro la Delfina” ubicado en calles Mosconi y Paraguay” PODER JUDICIAL DE ENTRE RIOS SUPERIOR TRIBUNAL DE JUSTICIA SOLICITUD DE COTIZACIÓN Nº 308/26 – SEGUNDO LLAMADO – De conformidad a lo dispuesto por el Excmo. Superior Tribunal de Justicia de Entre Ríos, llámese a Solicitud de Cotización Nº 308/26 SEGUNDO LLAMADO: “Servicio de conexión a internet por fibra óptica de 300mb o superior con router que incluya 4 salidas RJ45 para red interna y conectividad Wi-Fi de 100mb o superior para ser destinado a dependencias del Dispositivo de Entrevista Testimonial Video Gravada (DETVG) de la ciudad de Villaguay situadas en “Centro la Delfina” ubicado en calles Mosconi y Paraguay”. PROVISIÓN DE PLIEGOS : por consultas dirigirse a la Oficina de Compras y Asesoramiento del Poder Judicial sita en planta baja del Edificio Tribunales de Paraná calle Laprida Nº 251 en el horario de Lunes a Viernes de 7.00 hs a 13.00 hs. Tel: (0343) 4206100 int. 6306. VALOR DEL PLIEGO : sin costo. LUGAR DE PRESENTACIÓN DE LAS OFERTAS : en la Oficina de Compras y Asesoramiento del Poder Judicial – Planta baja – Edificio Tribunales – Paraná – Entre Ríos. APERTURA DE LAS PROPUESTAS : 13 de enero de 2027 a las 10:30 horas en el Superior Tribunal de Justicia – Oficina de Compras y Asesoramiento – Planta Baja – Paraná – Entre Ríos. DESCARGAS : SC 308-26 SEGUNDO LLAMADO Descargar Imprmir (VERIFICADO).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-13 (VERIFICADO).
+  Respaldo: https://www.jusentrerios.gov.ar/compras/solicitud-de-cotizacion-no-308-26-segundo-llamado-servicio-de-conexion-a-internet-por-fibra-optica-de-300mb-o-superior-con-router-que-incluya-4-salidas-rj45-para-red-interna-y-conectividad-w/; página no identificada.
+- **Hora apertura**: 10:30 (VERIFICADO).
+  Respaldo: https://www.jusentrerios.gov.ar/compras/solicitud-de-cotizacion-no-308-26-segundo-llamado-servicio-de-conexion-a-internet-por-fibra-optica-de-300mb-o-superior-con-router-que-incluya-4-salidas-rj45-para-red-interna-y-conectividad-w/; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Municipalidad De Santo Tome — 2/2027
+
+[Publicación oficial](https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html)
+
+- **Objeto**: LICITACION PUBLICA N° 02/2027 Llámese a Licitación Pública Nº 02/2027, para la Obra : “Pavimentación calle Hipólito Irigoyen entre López y Planes y Alberdi, según detalles del Pliego General de Bases y Condiciones, Pliego de Condiciones Particulares y demás documentación. Fecha de Apertura:14 de Enero de 2027 – 10 horas Lugar de Apertura: Dirección de Compras y Suministros Venta de pliegos: Dirección de Compras y Suministros Valor del Pliego: $ 400.000 Presupuesto oficial: $ 418.164.877,36 $ 180 572719 Dic. 28 Dic. 29 _______________________________________ (VERIFICADO).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: {"importe": "418164877.36", "moneda": null} (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html; página no identificada.
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-14 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html; página no identificada.
+- **Hora apertura**: Pendiente de verificar (PENDIENTE).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -57,6 +108,84 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 
 Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
 
+## Hospital Prov. Del Centenario — 1/2027
+
+[Publicación oficial](https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html)
+
+- **Objeto**: licitacion publica no 01/2027 expte no4326 /2026 apertura: 14/01/2027 hora: 09:30 hs ctro de pedido: farmacia -. insumos de nutricion parenteral por el termino de 12 meses con entregas segun necesidad de servicio forma de pago: 90 dias con presentacion de factura y conformidad definitiva presupuesto oficial: $246.303.955 doscientos cuarenta y seis millones trecientos tres mil novecientos cincuenta y cinco.- son con 00/100. valor del pliego: no aplica segun decreto n° 1605/2024 destino: hospital provincial centenario de rosario. para tener acceso al pliego de bases y condiciones; remitirse a la pagina oficial de la provincia: http://www.santafe.gov.ar/index.php/web/guia/compras lugar a realizar la apertura e informes: oficinas de compras -hospital provincial centenario - urquiza 3101.-2000-rosario- horario 9 a 13:00 hs. de lunes a viernes – tel 4724649 int 193. // 0341 – 4306595.- e-mail: comprashpc@santafe.gov.ar rosario, 21/12/2026 consejo de administracion s/c 50815 dic. 28 dic. 29 _______________________________________ ministerio publico de la defensa  (VERIFICADO).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: {"importe": "246303955", "moneda": null} (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html; página no identificada.
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-14 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html; página no identificada.
+- **Hora apertura**: 09:30 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Municipalidad De Santo Tome — 1/2027
+
+[Publicación oficial](https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html)
+
+- **Objeto**: LICITACIÓN PUBLICA N° 01/2027 Llámese a Licitación Pública Nº 01/2027, para la Obra : “Repavimentación Parcial Acceso Norte – Sector República de Chile, según detalles del Pliego General de Bases y Condiciones, Pliego de Condiciones Particulares y demás documentación. Fecha de Apertura: 8 de Enero de 2027 – 10 horas Lugar de Apertura: Dirección de Compras y Suministros Venta de pliegos: Dirección de Compras y Suministros Valor del Pliego: $ 200.000 Presupuesto oficial: $ 235.405.442,14 $ 180 572718 Dic. 28 Dic. 29 _______________________________________ (VERIFICADO).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: {"importe": "235405442.14", "moneda": null} (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html; página no identificada.
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-08 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html; página no identificada.
+- **Hora apertura**: Pendiente de verificar (PENDIENTE).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Municipalidad De La Ciudad — 28
+
+[Publicación oficial](https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html)
+
+- **Objeto**: DE SANTA FE DE LA VERA CRUZ LICITACIÓN PÚBLICA Nº 28-SGUA-26 (Resolución 364/2026) MOTIVO: Adquisición de tambores de emulsión asfáltica tixotropica modificada con polímeros S.I.S., según especificaciones técnicas. PRESUPUESTO OFICIAL: $ 197.893.080,00 COSTO DEL PLIEGO DE BASES Y CONDICIONES: SIN COSTO. ENTREGA DEL PLIEGO: disponible en la página oficial del municipio. (https://santafeciudad.gov.ar/transparencia/acceso-compras/) FECHA Y HORA DE APERTURA: 07 de enero de 2027 a las 10:00 hs. (o primer día hábil posterior, si este no lo fuera). RECEPCIÓN DE OFERTAS: Hasta la fecha y hora de apertura de sobres, en la Dirección de Compras (Palacio Municipal, 1 º piso, Salta 2951, Santa Fe de la Vera Cruz). LUGAR DE ACTO DE APERTURA: Dirección de Compras (o lugar a designar). CONSULTAS: mail: licitaciones@santafeciudad.gov.ar / Tel: 0342-4508174 $ 150 572568 Dic. 23 Dic. 29 (VERIFICADO).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: {"importe": "197893080.00", "moneda": null} (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html; página no identificada.
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-07 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html; página no identificada.
+- **Hora apertura**: 10:00 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
 ## Aeropuerto Internacional Rosario — LPU-2026-00000006-APPSF-OD
 
 [Publicación oficial](https://aeropuertorosario.com/licitaciones/lpu-2026-00000006-appsf-odaeroroscom-con-air-ros/)
@@ -85,19 +214,19 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 
 ## Municipalidad de Colón — 15/2026
 
-[Publicación oficial](https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf)
+[Publicación oficial](https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/28-12-26.pdf)
 
-- **Objeto**: -- -- --                                           MUNICIPALIDAD DE COLON                                     Llam ado a Licitación Pública Nº 15/2026                                              Decreto Nº 1100/2026  OBJETO: “CONTRATACIÓN del SERVICIO DE ESCENARIO; SONIDO; ILUMINACIÓN Y PANTALLA LED, PARA LA 42º EDICIÓN DE LA FIESTA NACIONAL DE LA ARTESANÍA, A REALIZARSE ENTRE LOS DÍAS COMPRENDIDOS DEL 04 AL 08 DE FEBRERO DE 2027”  FECHA DE APERTURA: 19 de ENERO de 2027.- HORA: 11:00.-  VALOR DEL PLIEGO: Sin Cargo.-  - PRESUPUESTO OFICIAL: $ 125.000.000.-  - MUNICIPALIDAD DE COLON - ENTRE RÍOS - 12 DE ABRIL 500- (3280) CEL: 3447640146 –  E-MAIL: oficinacomprasmun@gmail.com  Autoridad del Área: Pablo Daniel Covato – Sub-Secretario de Recursos Municipales. (VERIFICADO).
+- **Objeto**: -- -- --                                           MUNICIPALIDAD DE COLON                                     Llam ado a Licitación Pública Nº 15/2026                                              Decreto Nº 1100/2026  OBJETO: “CONTRATACIÓN del SERVICIO DE ESCENARIO; SONIDO; ILUMINACIÓN Y PANTALLA LED, PARA LA 42º EDICIÓN DE LA FIESTA NACIONAL DE LA ARTESANÍA, A REALIZARSE ENTRE LOS DÍAS COMPRENDIDOS DEL 04 AL 08 DE FEBRERO DE 2027”  FECHA DE APERTURA: 19 de ENERO de 2027.- HORA: 11:00.-  VALOR DEL PLIEGO: Sin Cargo.-  - PRESUPUESTO OFICIAL: $ 125.000.000.-  - MUNICIPALIDAD DE COLON - ENTRE RÍOS - 12 DE ABRIL 500- (3280) CEL: 3447640146 - E-MAIL: oficinacomprasmun@gmail.com  Autoridad del Área: Pablo Daniel Covato – Sub-Secretario de Recursos Municipales. (VERIFICADO).
 - **Productos alternativos**: Pendiente de verificar (PENDIENTE).
 - **Presupuesto**: {"importe": "125000000", "moneda": null} (VERIFICADO).
-  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf; página no identificada.
+  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/28-12-26.pdf; página no identificada.
 - **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2027-01-19 (VERIFICADO).
-  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf; página no identificada.
+  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/28-12-26.pdf; página no identificada.
 - **Hora apertura**: 11:00 (VERIFICADO).
-  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf; página no identificada.
+  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/28-12-26.pdf; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -180,6 +309,34 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
   Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf; página no identificada.
 - **Hora apertura**: Pendiente de verificar (PENDIENTE).
   Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/23-12-26.pdf; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Comuna De Lucio V. López — 8/2026
+
+[Publicación oficial](https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html)
+
+- **Objeto**: La Comuna de Lucio V. López, departamento Iriondo, provincia de Santa Fe, llama a Licitación Pública Nacional Nº 08/2026 para la contratación de mano de obra y provisión de materiales para la construcción y terminación integral del vaso de una piscina semiolímpica de 25,00 metros de largo por 12,50 metros de ancho, con profundidad variable de 0,90 a 1,60 metros, incluyendo la ejecución de la estructura, albañilería, impermeabilización, revoques, pintura e instalación de cañerías y accesorios incorporados al vaso, conforme a los planos y al Pliego de Especificaciones Técnicas Particulares que integran el Anexo I del Pliego de Bases y Condiciones. (VERIFICADO).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: {"importe": "29000000.00", "moneda": null} (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html; página no identificada.
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: 2027-01-04 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html; página no identificada.
+- **Hora limite presentacion**: 09:30 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html; página no identificada.
+- **Fecha apertura**: 2027-01-04 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html; página no identificada.
+- **Hora apertura**: 10:00 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -295,6 +452,32 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 
 Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
 
+## Aeropuerto Internacional Rosario — 64/2026
+
+[Publicación oficial](https://aeropuertorosario.com/licitaciones/contratacion-directa-no-64-2026/)
+
+- **Objeto**: Servicio de alquiler por un mes de generador de 500kva para sala de máquinas (VERIFICADO).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: {"importe": "5700000", "moneda": null} (VERIFICADO).
+  Respaldo: https://aeropuertorosario.com/licitaciones/contratacion-directa-no-64-2026/; página no identificada.
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-05 (VERIFICADO).
+  Respaldo: https://aeropuertorosario.com/licitaciones/contratacion-directa-no-64-2026/; página no identificada.
+- **Hora apertura**: 11:00 (VERIFICADO).
+  Respaldo: https://aeropuertorosario.com/licitaciones/contratacion-directa-no-64-2026/; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
 ## Municipalidad de Ibicuy — 4/2026
 
 [Publicación oficial](https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf)
@@ -326,26 +509,26 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 
 ## Municipalidad de Ibicuy — 5/2026
 
-[Publicación oficial](https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf)
+[Publicación oficial](https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/28-12-26.pdf)
 
-- **Objeto**: ISLAS DEL IBICUY                                               MUNICIPALIDAD DE IBICUY                                             Li ci taci ón Pública Nº 05/2026                                                    Decreto Nº 270/2026  OBJETO: Adquisición de un (1) camión nuevo, 0 km, sin uso, completo, carrozado y equipado con caja volcadora tipo trivuelco de ocho (8) a diez (10) m³ montada sobre el chasis, destinado al Área de Obras Públicas de la Municipalidad de Ibicuy, conforme a las especificaciones de los respectivos pliegos.   PRESUPUESTO OFICIAL: PESOS DOSCIENTOS SESENTA MILLONES ($260.000.000,00).   VALOR DEL PLIEGO: Sin costo.   GARANTÍA DE MANTENIMIENTO DE OFERTA: PESOS DOS MILLONES SEISCIENTOS MIL ($2.600.000,00), equivalente al 1 % del presupuesto oficial.   PRESENTACIÓN DE OFERTAS: Hasta el día 2 de febrero de 2027, a las 12:00 horas, en sobre cerrado, por Mesa de Entradas de la Municipalidad de Ibicuy, sita en calle Belgrano Nº 846, Ibicuy, departamento Islas del Ibicuy, provincia de Entre Ríos.   APERTURA DE OFERTAS: El día 2 de febrero de 2027, a las 12:00 horas, en la sede municipal.   CONSULTA Y RETIRO DE PLIEGOS: En la Municipalidad de Ibicuy, calle Belgrano Nº 846, o a través del correo electrónico areadecomprasibicuy@hotmail.com.   INFORMES: Tel. 3446 251069.   Secretaria de Gobierno y Hacienda: Daiana Bernanda Villarroel - Presidente Municipal: Ezequiel Martin Maneiro.- (VERIFICADO).
+- **Objeto**: ISLAS DEL IBICUY                                              MUNICIPALIDAD DE IBICUY                                             Li ci taci ón Pública N° 5/ 2026                                                   Decreto Nº 270/2026   OBJETO: Adquisición de un (1) camión nuevo, 0 km, sin uso, completo, carrozado y equipado con caja volcadora tipo trivuelco de ocho (8) a diez (10) m³ montada sobre el chasis, destinado al Área de Obras Públicas de la Municipalidad de Ibicuy, conforme a las especificaciones de los respectivos pliegos.   PRESUPUESTO OFICIAL: PESOS DOSCIENTOS SESENTA MILLONES ($ 260.000.000, 00).   VALOR DEL PLIEGO: Sin costo.   GARANTÍA DE MANTENIMIENTO DE OFERTA: PESOS DOS MILLONES SEISCIENTOS MIL ($2.600.000,00), equivalente al 1 % del presupuesto oficial.   PRESENTACIÓN DE OFERTAS: Hasta el día 2 de febrero de 2027, a las 12:00 horas, en sobre cerrado, por Mesa de Entradas de la Municipalidad de Ibicuy, sita en calle Belgrano Nº 846, Ibicuy, departamento Islas del Ibicuy, provincia de Entre Ríos.   APERTURA DE OFERTAS: El día 2 de febrero de 2027, a las 12:00 horas, en la sede municipal.   CONSULTA Y RETIRO DE PLIEGOS: En la Municipalidad de Ibicuy, calle Belgrano Nº 846, o a través del correo electrónico areadecomprasibicuy@hotmail.com. INFORMES: Tel. 3446 251069.   Secretaria de gobierno y Hacienda: Daiana Bernanda Villarroel - Presidente Municipal: Ezequiel Martin Maneiro.- (VERIFICADO).
 - **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: {"importe": "260000000.00", "moneda": "ARS"} (VERIFICADO).
-  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf; página no identificada.
+- **Presupuesto**: {"importe": "260000000", "moneda": "ARS"} (VERIFICADO).
+  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/28-12-26.pdf; página no identificada.
 - **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha limite presentacion**: 2027-02-02 (VERIFICADO).
-  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf; página no identificada.
+  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/28-12-26.pdf; página no identificada.
 - **Hora limite presentacion**: 12:00 (VERIFICADO).
-  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf; página no identificada.
+  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/28-12-26.pdf; página no identificada.
 - **Fecha apertura**: 2027-02-02 (VERIFICADO).
-  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf; página no identificada.
+  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/28-12-26.pdf; página no identificada.
 - **Hora apertura**: 12:00 (VERIFICADO).
-  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf; página no identificada.
+  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/28-12-26.pdf; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
 - **Modalidad presentacion**: ["PRESENCIAL"] (VERIFICADO).
-  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf; página no identificada.
+  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/28-12-26.pdf; página no identificada.
 - **Garantias**: Pendiente de verificar (PENDIENTE).
 - **Requisitos**: Pendiente de verificar (PENDIENTE).
 - **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
@@ -433,787 +616,6 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 
 Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
 
-## Municipalidad de Seguí — 10/2026
-
-[Publicación oficial](https://www.segui.gob.ar/sitio/wp-content/uploads/2025/01/Pliego-licitacion-publica-N%C2%B0-10-2026-1.pdf)
-
-- **Objeto**:                      LICITACIÓN PUBLICA N° 10 / 2026                          Decreto N° 354 / 2026 D.E.M.             Acto de apertura: 28 de Diciembre de 2026 — Hora: 08:00    TÍTULO I — ÁMBITO DE APLICACIÓN Y MARCO NORMATIVO Artículo 1°.- ÁMBITO DE APLICACIÓN: El presente Pliego de Bases y Condiciones Generales rige todos los llamados a Licitación Pública, Licitación Privada, Concurso de Precios (Solicitud de Cotización), que efectúe la Municipalidad de Seguí para la adquisición de bienes, contratación de servicios, consultorías, compraventa de bienes nuevos y usados, locaciones y obras públicas, con excepción de las contrataciones de personal financiadas con la partida presupuestaria establecida a tal fin (Art. 30° Ordenanza N° 34/2026).  Artículo 2°.- MARCO NORMATIVO APLICABLE: Los procedimientos regulados por este Pliego se rigen, por su orden de prelación, por:     a) La Ordenanza N° 34/2026 (Organiza la Contabilidad Municipal), en especial    su Título IV “De las Contrataciones”;    b) La Ordenanza N° 30/2026 (Organiza la Obra Pública Municipal), cuando el    objeto de la contratación sea una obra pública o la adquisición de materiales,    insumos o equipos destinados a ella;    c) La Ley Provincial N° 10.027 (Régimen Municipal) y sus modificatorias, en    especial el Art. 159° (texto según Ley N° 10.893/2021);    d) Supletoria y complementariamente, la Ley Provincial N° 5.140 de    Contabilidad Pública y el Decreto Provincial N° 795/96 MEOSP (modificado    por Decreto N° 1328/2024) sobre Régimen de Contrataciones del Estado, y los    principios generales del derecho administrativo (Art. 3° Ordenanza N°    34/2026);    e) El presente Pliego de Bases y Condiciones Generales y el Pliego de Bases y    Condiciones Particulares de cada convocatoria, que prevalece sobre aquel en    caso de disposiciones específicas y no contradictorias.  TÍTULO II — REQUISITOS Y ADMISIBILIDAD DE LOS OFERENTES Artículo 3°.- SUJETOS HABILITADOS: Podrán intervenir en las convocatorias todos los interesados mayores de edad, hábiles para disponer, con domicilio legal en la Provincia de Entre Ríos o constituido al efecto en la misma, sean personas físicas o jurídicas.  Artículo 4°.- INCOMPATIBILIDADES: No podrán contratar con el municipio:     a) El Presidente Municipal, los Concejales y los funcionarios municipales con    nivel de Subsecretario o superior;    b) Los agentes municipales que intervengan directamente en el procedimiento    de contratación;    c) Las personas inhabilitadas por resolución judicial;    d) Los cónyuges y parientes hasta el segundo grado de consanguinidad o    afinidad de las personas indicadas en los incisos a) y b) incluidas sus formas    asociativas (Art. 62° Ordenanza N° 34/2026).    e) Proveedores inhabilitados (art. 104 Ordenanza N° 34/2026).-  TÍTULO III — REQUISITOS Y PRESENTACIÓN DE LAS OFERTAS Artículo 5°.- PRECIO DE LA OFERTA: Las ofertas especificarán el precio unitario y total, fijo y cierto, en números, con referencia a la unidad solicitada, determinando además el total general de la propuesta en letras y números. El precio cotizado deberá incluir el I.V.A-. (Impuesto al Valor Agregado) considerando a la Municipalidad como Sujeto exento.-  Artículo 6°.- MONEDA: Las ofertas serán presentadas en moneda argentina.  Artículo 7°.- PRESENTACIÓN DE LAS OFERTAS: Las ofertas podrán presentarse:     a) EN FORMATO FÍSICO: en sobre cerrado en Mesa de Entradas Municipal,    consignándose en la cubierta la clase y número de licitación objeto del llamado,    fecha y hora de apertura;    b) EN FORMATO ELECTRÓNICO: a través de la plataforma digital habilitada    por el municipio, o mediante la casilla de correo electrónico oficial    contrataciones@segui.gob.ar, utilizando firma digital o mecanismos de    autenticación que garanticen la identidad del oferente y la integridad de la    información, con la misma validez legal que la presentación física. Artículo 8°.- DEPÓSITO DE SOBRES: Para el depósito de los sobres que se entreguen antes de la hora de apertura, se habilitará su depósito en carácter de “Expediente” en Mesa de Entradas Municipal, con el número de convocatoria correspondiente. Una vez depositados, los interesados no podrán solicitar su devolución.  Artículo 9°.- CONTENIDO DEL SOBRE: El sobre (o el envío electrónico) contendrá:     a) Constancia de inscripción vigente en el Registro Municipal de Proveedores;       es requisito de admisibilidad de las ofertas que el oferente se encuentre       inscripto en el Registro Municipal de Proveedores;    b) Comprobante de cumplimiento de la Garantía de Oferta (Título VIII);    c) El Pliego de Bases y Condiciones Generales y Particulares firmados por el       proponente, y la oferta técnica y económica presentada conforme las       especificaciones del Pliego Particular.  Artículo 10°.- RASPADURAS Y ENMIENDAS: Las raspaduras y enmiendas en partes esenciales de la oferta deberán ser salvadas por el oferente.  Artículo 11°.- FORMULACIÓN POR RENGLÓN: Las propuestas deberán formularse por la totalidad o parte de la mercadería licitada, pero siempre por el total del renglón. Podrán también cotizarse algunos renglones, si así fuere previsto en el Pliego de Condiciones Particulares, conforme las modalidades de adjudicación por renglón o en forma total previstas en el Art. 46° de la Ordenanza N° 34/2026.  Artículo 12°.- DEFECTOS DE FORMA: Cuando en las ofertas se observaren defectos de forma que, a juicio de la Comisión Evaluadora de Ofertas, no se refieran a la esencia de la propuesta y no impidan la comparación con las demás, se podrá requerir su cumplimiento o perfeccionamiento dentro de un plazo perentorio no mayor de cinco (5) días hábiles, siempre que no signifique una modificación a las cláusulas que expresamente determinen las condiciones estipuladas en el Pliego.  Artículo 13°.- PRÓRROGA O SUSPENSIÓN: La Municipalidad se reserva el derecho de prorrogar o suspender la convocatoria si lo considera conveniente, debiendo publicar la novedad por los mismos medios utilizados para el llamado original.  Artículo 14°.- ACEPTACIÓN DE LAS CONDICIONES: La sola presentación de oferta significa la aceptación lisa y llana de todas las estipulaciones que rigen la contratación, aún cuando este Pliego o el de Condiciones Particulares no se acompañen de la oferta o no estén firmados por el oferente.  Artículo 15°.- CAPACIDAD TÉCNICA Y ANTECEDENTES: Los proponentes deben acreditar su capacidad técnica y antecedente, pudiendo la Municipalidad recabarlos directamente, aún respecto de su solvencia moral.  TÍTULO IV — VIGENCIA Y MANTENIMIENTO DE LAS OFERTAS Artículo 16°.- PLAZO DE MANTENIMIENTO: Los proponentes se obligarán a mantener sus ofertas por el término de treinta (30) días calendario a contar de la fecha del acto de apertura, salvo que el Pliego de Condiciones Particulares indique expresamente otro plazo. El Presidente Municipal podrá prorrogar este plazo por hasta treinta (30) días adicionales, mediante decreto fundado, por razones de evaluación técnica, ajustes presupuestarios u otras causas de conveniencia administrativa que deberán constar expresamente en el decreto (Art. 42° Ordenanza N° 34/2026).  TÍTULO V — APERTURA DE LAS OFERTAS Y COMISIÓN EVALUADORA Artículo 17°.- ACTO DE APERTURA: En la fecha y hora determinadas en el llamado o el día hábil siguiente, a la misma hora, si resultare feriado o se decretare asueto, se procederá a la apertura pública de los sobres recibidos, en presencia del Jefe del Área de Suministro, el Contador Municipal y el Asesor Legal, o quienes los reemplacen, y los proponentes que concurran al acto. Abierto el primer sobre no se permitirá la presentación de nuevas ofertas, ni aun existiendo causas fortuitas o de fuerza mayor.  Artículo 18°.- ACTA DE APERTURA: Efectuada la apertura se procederá a labrar acta correspondiente, que deberá reflejar fielmente el proceso e incidencias del acto licitatorio, especificando: a) número de ofertas o propuestas presentadas; b) nombre completo de las firmas oferentes; c) importe total de cada cotización,  consignándose en caso de alternativas el importe mayor; d) documentación agregada a las propuestas; e) importe de la garantía, o constancia de que no ha sido presentada; y f) observaciones formuladas, si las hubiera. En caso de ofertas electrónicas, se dejará constancia del medio tecnológico utilizado, incorporándose al expediente el respaldo digital correspondiente (Art. 43° Ordenanza N° 34/2026).  Artículo 19°.- COMISIÓN EVALUADORA DE OFERTAS: El Presidente Municipal designará una Comisión Evaluadora integrada por al menos tres (3) miembros, que analizará las ofertas y emitirá dictamen técnico-económico previo a toda adjudicación. Podrá constituirse como Comisión Evaluadora Permanente, integrada por funcionarios y técnicos del municipio, o como Comisión Evaluadora Particular, designada para un procedimiento determinado, integrada por funcionarios de nivel jerárquico apropiado y, cuando corresponda, técnicos o consultores especializados en la materia (Art. 44° Ordenanza N° 34/2026).  Artículo 20°.- OFERTAS FUERA DE TÉRMINO: Cuando llegare una oferta fuera de término, se procederá a: a) si fue entregada en forma personal, se firmará en el reverso del sobre por la persona que entrega y el empleado que recibe, dejándose constancia del día y hora de recepción; b) si fue recibida por correo u otro medio, se dejarán las mismas constancias, firmando el empleado receptor; c) las ofertas serán abiertas por la misma autoridad que efectuó la apertura del acto principal y volcadas en un acta de “Propuestas Recibidas Fuera de Término”, confeccionada dentro de las 48 horas de finalizada la apertura principal. Esta documentación se agregará a las actuaciones, y a los interesados se les comunicará mediante nota que su propuesta no fue considerada por haberse recibido con posterioridad a la hora fijada para la apertura.  TÍTULO VI — MUESTRAS Artículo 21°.- PRESENTACIÓN DE MUESTRAS: Los proponentes deberán acompañar muestras de los artículos licitados cuando el Pliego de Condiciones Particulares lo establezca expresamente, no siendo considerada la propuesta en el renglón respectivo que no cumpla tal requisito.  Artículo 22°.- TAMAÑO Y CARACTERÍSTICAS: Las muestras se exigirán en un tamaño adecuado para los análisis o experiencias a que se las someta, según lo determine el Pliego de Condiciones Particulares.  Artículo 23°.- IDENTIFICACIÓN DE LAS MUESTRAS: Las muestras deberán presentarse con un rótulo en lugar visible, asegurado mediante precinto o lacre sellado, con el número de la muestra, del renglón correspondiente y de la licitación, datos que deberán figurar también en la propuesta.  Artículo 24°.- RETIRO Y DISPOSICIÓN DE LAS MUESTRAS: Las muestras correspondientes a ofertas rechazadas quedarán a disposición de los proponentes para su retiro hasta treinta (30) días hábiles después de resuelta la adjudicación. Vencido este plazo, pasarán a ser propiedad de la Municipalidad. Los oferentes no tendrán derecho a reclamo por los deterioros provenientes de los análisis o ensayos a que se las someta.  TÍTULO VII — EVALUACIÓN Y ADJUDICACIÓN  Artículo 25°.- CRITERIOS DE EVALUACIÓN: Se adjudicará a la oferta más conveniente para el municipio, considerando: precio; calidad del bien o servicio  ofrecido; condiciones de pago; plazo de entrega o ejecución; antecedentes del oferente; garantías ofrecidas; capacidad técnica y financiera; y todo otro aspecto establecido en el Pliego de Condiciones Particulares. No será obligatorio adjudicar a la oferta de menor precio si existen razones técnicas o de conveniencia fundadas (Art. 45° Ordenanza N° 34/2026).  Artículo 26°.- INSPECCIÓN DE LOS ELEMENTOS A ADQUIRIR: A efectos de que los elementos a adquirir sean inspeccionados por personal especializado de la Municipalidad, los proponentes deberán determinar el lugar donde se encuentren los mismos.  Artículo 27°.- MODALIDADES DE ADJUDICACIÓN: Cuando el Pliego contemple distintos renglones, ítems o lotes, la adjudicación podrá otorgarse por renglón a diferentes oferentes, o en forma total a un único oferente cuando resulte más beneficioso para el municipio por economía de escala, simplificación administrativa, compatibilidad técnica u otra razón de conveniencia fundada (Art. 46° Ordenanza N° 34/2026).  Artículo 28°.- OFERTAS IGUALMENTE CONVENIENTES: Cuando se presenten dos o más ofertas igualmente convenientes, la Municipalidad podrá llamar a quienes se encuentren en tales condiciones a mejorar su oferta bajo sobre cerrado, dentro de las 48 horas posteriores al acto de apertura. En caso de subsistir la igualdad, se procederá a un sorteo.  Artículo 29°.- ACTO DE ADJUDICACIÓN: La adjudicación se efectuará mediante decreto fundado del Presidente Municipal, dentro de los treinta (30) días de la apertura de ofertas, previo dictamen de la Comisión Evaluadora, y podrá efectuarse aunque se hubiere presentado una sola oferta válida. El plazo podrá prorrogarse por hasta treinta (30) días adicionales mediante decreto fundado, por razones de evaluación técnica, ajustes presupuestarios u otras causas de conveniencia administrativa que deberán constar expresamente en el decreto (Art. 47° Ordenanza N° 34/2026).  Artículo 30°.- OFERTAS DESESTIMADAS: Podrán desestimarse todas las ofertas cuando existan razones de interés público debidamente fundadas o se compruebe la existencia de vicios en el procedimiento, sin que ello genere derecho a reclamo o indemnización a favor de los oferentes (Art. 64° Ordenanza N° 34/2026).  Artículo 31°.- DESISTIMIENTO POR PARTE DEL MUNICIPIO: El municipio podrá desistir del procedimiento de contratación en cualquier etapa previa a la adjudicación, sin que ello genere derecho a indemnización para los oferentes. Efectuada la adjudicación, el municipio sólo podrá revocar el acto por causas de ilegitimidad o de oportunidad, mérito o conveniencia, debiendo en tal caso indemnizar los daños causados (Art. 63° Ordenanza N° 34/2026).  TÍTULO VIII — GARANTÍAS Artículo 32°.- GARANTÍA DE OFERTA: El oferente deberá constituir garantía equivalente al uno por ciento (1%) del monto total de su propuesta, que será devuelta de oficio y bajo constancia a los no adjudicatarios una vez perfeccionado el contrato con el adjudicatario. Cuando la convocatoria tenga por objeto la venta de bienes municipales, la garantía de oferta será del cinco por ciento (5%) sobre el valor de la propuesta (Art. 48° inc. a) Ordenanza N° 34/2026). El comprobante de la garantía será adjuntado a la propuesta.  Artículo 33°.- GARANTÍA DE CUMPLIMIENTO DE CONTRATO: El adjudicatario deberá constituir garantía equivalente al cinco por ciento (5%) del monto adjudicado, que será devuelta una vez cumplidas todas las obligaciones contractuales. Podrá prescindirse de esta garantía cuando el cumplimiento de las obligaciones contractuales sea inmediato, o en los casos que determine la Administración (Art. 48° inc. b) Ordenanza N° 34/2026).  Artículo 34°.- FORMAS DE CONSTITUCIÓN: Las garantías podrán presentarse en las siguientes formas: a) en efectivo, mediante ingreso a la Tesorería Municipal, depósito bancario o transferencia a la orden de la Municipalidad de Seguí, cuya boleta deberá acompañar a la propuesta; b) en documento a la vista, extendido o endosado a favor de la Municipalidad de Seguí, con sellado de ley; c) mediante cheque certificado extendido a la orden de la Municipalidad de Seguí; o d) mediante póliza de seguro de caución.  Artículo 35°.- SUBSANACIÓN DE DEFECTOS FORMALES: Cuando en el cumplimiento de las formas de garantía se observare falta de endoso y/o sellado de los documentos, error en su confección, o falta de aval bancario cuando corresponda, el Área de Suministro requerirá su subsanación dentro de un plazo de cinco (5) días hábiles de la fecha de apertura, que el interesado deberá cumplimentar en los cinco (5) días hábiles siguientes. El incumplimiento podrá ser pasible de sanciones, o de la cancelación de la inscripción en el Registro de Proveedores, sin perjuicio de las acciones que en derecho correspondan.  TÍTULO IX — FIRMA, EJECUCIÓN Y RECEPCIÓN DEL CONTRATO Artículo 36°.- FIRMA DEL CONTRATO: El proponente que resulte adjudicatario será notificado de ello y deberá presentarse a firmar el contrato de compraventa o de locación correspondiente dentro de los cinco (5) días hábiles administrativos de recibida la notificación, previa constitución de la Garantía de Cumplimiento de Contrato cuando corresponda. Cuando el oferente sea persona jurídica, deberá acreditar los extremos de su existencia jurídica, el instrumento de designación de su representante legal y el acto administrativo o societario que lo autorice a suscribir el contrato.  Artículo 37°.- MODIFICACIÓN DE CONTRATOS: Los contratos podrán ampliarse, reducirse o modificarse por mutuo acuerdo entre las partes, hasta un máximo del treinta por ciento (30%) del monto contratado, mediante decreto fundado del Presidente Municipal. Las modificaciones que impliquen aumento de precio no podrán superar el veinte por ciento (20%) del monto original, salvo causas excepcionales debidamente justificadas y con autorización del Concejo Deliberante (Art. 65° Ordenanza N° 34/2026).  Artículo 38°.- SUBCONTRATACIÓN Y CESIÓN: El contratista no podrá subcontratar total o parcialmente el objeto del contrato sin autorización expresa del municipio, lo que no lo libera de sus obligaciones contractuales. La cesión de contratos requiere autorización previa mediante decreto fundado, verificando que el cesionario reúna las mismas condiciones técnicas, económicas y financieras que el cedente (Arts. 69° y 70° Ordenanza N° 34/2026).  TÍTULO X — ENTREGA Y PAGO Artículo 39°.- RECEPCIÓN: Los bienes, servicios u obras contratados serán recepcionados por el área requirente o el Área de Suministro mediante factura  conformada, remito o formulario de recepción. En la contratación para la realización de obras públicas se labrará acta de recepción provisoria y definitiva, conforme la Ordenanza N° 30/2026 (Art. 68° Ordenanza N° 34/2026).  Artículo 40°.- GASTOS DE ENTREGA: Serán a cargo del adjudicatario todos los gastos que se originen por flete, acarreo, carga y descarga para la entrega de la mercadería en el lugar que establezca el Pliego de Condiciones Particulares.  Artículo 41°.- FORMA DE PAGO: El pago de las mercaderías provistas, trabajos o servicios realizados, se abonará contra presentación de las facturas correspondientes, previa recepción de conformidad, pudiendo efectuarse entregas parciales o pago contra entrega cuando sea conveniente a los intereses de la Municipalidad, o cuando el Pliego de Condiciones Particulares prevea una forma distinta.  TÍTULO XI — PENALIDADES E INHABILITACIÓN Artículo 42°.- RESCISIÓN DE CONTRATOS: Los contratos podrán rescindirse por incumplimiento del contratista, por imposibilidad de ejecución, por mutuo acuerdo o por decisión unilateral del municipio fundada en razones de interés público. La rescisión se dispondrá por decreto fundado, previo informe del área técnica y dictamen legal (Art. 66° Ordenanza N° 34/2026).  Artículo 43°.- PENALIDADES: El incumplimiento de las obligaciones contractuales podrá dar lugar a: a) pérdida del depósito de garantía de oferta, en favor del municipio, si el proponente desistiera de su oferta dentro del plazo de mantenimiento sin mediar notificación anterior; b) multas por mora en el cumplimiento; c) ejecución de garantías; d) rescisión del contrato; y e) inhabilitación para contratar con el municipio por el plazo que se establezca (Art. 67° Ordenanza N° 34/2026).  Artículo 44°.- INHABILITACIÓN DE PROVEEDORES: Los proveedores que incurran en incumplimientos graves o reiterados podrán ser inhabilitados para contratar con el municipio por el plazo que determine el Presidente Municipal mediante decreto fundado, sin perjuicio de las penalidades contractuales aplicables (Art. 104° Ordenanza N° 34/2026).  Artículo 45°.- MORA AUTOMÁTICA: Se entenderá por “mercadería no entregada” también aquella que fuera entregada y rechazada por no ajustarse a las condiciones de la Orden de Compra, considerándose producida la mora automáticamente por el simple vencimiento del plazo contractual, sin necesidad de interpelación judicial o extrajudicial.  TÍTULO XII — IMPUGNACIONES Artículo 46°.- IMPUGNACIONES: Para impugnar los informes técnico- administrativos que se realicen con motivo de la adjudicación, el impugnante deberá depositar previamente en la Tesorería Municipal la suma del diez por ciento (10%) del valor de la oferta. Si la impugnación fuera rechazada por resolución del Departamento Ejecutivo Municipal, quedará finalizada la instancia y la suma depositada ingresará definitivamente al Patrimonio Municipal, sin derecho a reclamo alguno, en concepto de compensación de gastos de actuación administrativa.  TÍTULO XIII — DISPOSICIONES FINALES Artículo 47°.- DOMICILIO Y JURISDICCIÓN: Los proponentes deberán constituir domicilio especial en la Provincia de Entre Ríos a los efectos judiciales o extrajudiciales pertinentes, sometiéndose a la jurisdicción de los Tribunales en lo Contencioso Administrativo de la ciudad de Paraná, con renuncia a cualquier otro fuero, incluso el federal.  Artículo 48°.- DÍAS: Donde en este Pliego se mencionen “días” sin otra aclaración, se entenderá que son días hábiles administrativos para la Administración Municipal (Art. 110° Ordenanza N° 34/2026).  DEPARTAMENTO EJECUTIVO MUNICIPAL, DICIEMBRE, 04 de 2026.-  (VERIFICADO).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.segui.gob.ar/sitio/wp-content/uploads/2025/01/Pliego-licitacion-publica-N%C2%B0-10-2026-1.pdf; página no identificada.
-- **Hora apertura**: 08:00 (VERIFICADO).
-  Respaldo: https://www.segui.gob.ar/sitio/wp-content/uploads/2025/01/Pliego-licitacion-publica-N%C2%B0-10-2026-1.pdf; página no identificada.
-- **Condiciones pago**: Pago mixto (VERIFICADO).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: ["PRESENCIAL"] (VERIFICADO).
-  Respaldo: https://www.segui.gob.ar/sitio/wp-content/uploads/2025/01/Pliego-licitacion-publica-N%C2%B0-10-2026-1.pdf; página no identificada.
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 25535/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39261)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Hora apertura**: 09:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 5/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39239)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Hora apertura**: 09:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 10330
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39182)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Hora apertura**: 09:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 40643/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39138)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Hora apertura**: 09:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 41535/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39209)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Hora apertura**: 09:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 11371/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39243)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Hora apertura**: 09:30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 11271/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39092)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 121071/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39245)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 131691/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39192)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 41866/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39217)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 81851/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39232)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Gualeguaychú — 28/2026
-
-[Publicación oficial](https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-28-2026)
-
-- **Objeto**: LICITACIÓN PÚBLICA Nº 28/2026 SECRETARÍA DE DESARROLLO HUMANO CONTRATACIÓN DEL SERVICIO de QUINIENTOS SESENTA Y UN (561) TRASLADOS EN TRANSPORTE -ida y vuelta- para las diferentes actividades organizadas por la Municipalidad de San José de Gualeguaychú... pdf (VERIFICADO).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones; página no identificada.
-- **Hora limite presentacion**: 10:00 (VERIFICADO).
-  Respaldo: https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones; página no identificada.
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones; página no identificada.
-- **Hora apertura**: 11:00 (VERIFICADO).
-  Respaldo: https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Gualeguaychú — 29/2026
-
-[Publicación oficial](https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-29-2026)
-
-- **Objeto**: LICITACIÓN PÚBLICA Nº 29/2026 SECRETARÍA DE DESARROLLO TERRITORIAL E INFRAESTRUCTURA ADQUISICIÓN de DOS (2) QUEMADORES, destinados a la prestación de servicio en las tareas de pavimentación que lleva adelante la Secretaría de Desarrollo Territorial e Infraestructura de la Municipalidad... pdf (VERIFICADO).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones; página no identificada.
-- **Hora limite presentacion**: 10:00 (VERIFICADO).
-  Respaldo: https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones; página no identificada.
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones; página no identificada.
-- **Hora apertura**: 11:00 (VERIFICADO).
-  Respaldo: https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 110510/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39158)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 20310/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39167)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 37879/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39089)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Seguí — 11/2026
-
-[Publicación oficial](https://www.segui.gob.ar/sitio/wp-content/uploads/2025/01/Pliego-licitacion-publica-N%C2%B0-11-2026-SUBIR.pdf)
-
-- **Objeto**:                      LICITACIÓN PÚBLICA N° 11 / 2026                          Decreto N° 355 / 2026 D.E.M.             Acto de apertura: 28 de Diciembre de 2026 — Hora: 10:00    TÍTULO I — ÁMBITO DE APLICACIÓN Y MARCO NORMATIVO  Artículo 1°.- ÁMBITO DE APLICACIÓN: El presente Pliego de Bases y Condiciones Generales rige todos los llamados a Licitación Pública, Licitación Privada, Concurso de Precios (Solicitud de Cotización), que efectúe la Municipalidad de Seguí para la adquisición de bienes, contratación de servicios, consultorías, compraventa de bienes nuevos y usados, locaciones y obras públicas, con excepción de las contrataciones de personal financiadas con la partida presupuestaria establecida a tal fin (Art. 30° Ordenanza N° 34/2026).  Artículo 2°.- MARCO NORMATIVO APLICABLE: Los procedimientos regulados por este Pliego se rigen, por su orden de prelación, por:     a) La Ordenanza N° 34/2026 (Organiza la Contabilidad Municipal), en especial    su Título IV “De las Contrataciones”;    b) La Ordenanza N° 30/2026 (Organiza la Obra Pública Municipal), cuando el    objeto de la contratación sea una obra pública o la adquisición de materiales,    insumos o equipos destinados a ella;    c) La Ley Provincial N° 10.027 (Régimen Municipal) y sus modificatorias, en    especial el Art. 159° (texto según Ley N° 10.893/2021);    d) Supletoria y complementariamente, la Ley Provincial N° 5.140 de    Contabilidad Pública y el Decreto Provincial N° 795/96 MEOSP (modificado    por Decreto N° 1328/2024) sobre Régimen de Contrataciones del Estado, y los    principios generales del derecho administrativo (Art. 3° Ordenanza N°    34/2026);    e) El presente Pliego de Bases y Condiciones Generales y el Pliego de Bases y    Condiciones Particulares de cada convocatoria, que prevalece sobre aquel en    caso de disposiciones específicas y no contradictorias.  TÍTULO II — REQUISITOS Y ADMISIBILIDAD DE LOS OFERENTES Artículo 3°.- SUJETOS HABILITADOS: Podrán intervenir en las convocatorias todos los interesados mayores de edad, hábiles para disponer, con domicilio legal en la Provincia de Entre Ríos o constituido al efecto en la misma, sean personas físicas o jurídicas.  Artículo 4°.- INCOMPATIBILIDADES: No podrán contratar con el municipio:     a) El Presidente Municipal, los Concejales y los funcionarios municipales con    nivel de Subsecretario o superior;    b) Los agentes municipales que intervengan directamente en el procedimiento    de contratación;     c) Las personas inhabilitadas por resolución judicial;    d) Los cónyuges y parientes hasta el segundo grado de consanguinidad o    afinidad de las personas indicadas en los incisos a) y b) incluidas sus formas    asociativas (Art. 62° Ordenanza N° 34/2026).    e) Proveedores inhabilitados (art. 104 Ordenanza N° 34/2026).-  TÍTULO III — REQUISITOS Y PRESENTACIÓN DE LAS OFERTAS Artículo 5°.- PRECIO DE LA OFERTA: Las ofertas especificarán el precio unitario y total, fijo y cierto, en números, con referencia a la unidad solicitada, determinando además el total general de la propuesta en letras y números. El precio cotizado deberá incluir el I.V.A-. (Impuesto al Valor Agregado) considerando a la Municipalidad como Sujeto exento.-  Artículo 6°.- MONEDA: Las ofertas serán presentadas en moneda argentina.  Artículo 7°.- PRESENTACIÓN DE LAS OFERTAS: Las ofertas podrán presentarse:     a) EN FORMATO FÍSICO: en sobre cerrado en Mesa de Entradas Municipal,    consignándose en la cubierta la clase y número de licitación objeto del llamado,    fecha y hora de apertura;    b) EN FORMATO ELECTRÓNICO: a través de la plataforma digital habilitada    por el municipio, o mediante la casilla de correo electrónico oficial    contrataciones@segui.gob.ar, utilizando firma digital o mecanismos de    autenticación que garanticen la identidad del oferente y la integridad de la    información, con la misma validez legal que la presentación física. Artículo 8°.- DEPÓSITO DE SOBRES: Para el depósito de los sobres que se entreguen antes de la hora de apertura, se habilitará su depósito en carácter de “Expediente” en Mesa de Entradas Municipal, con el número de convocatoria correspondiente. Una vez depositados, los interesados no podrán solicitar su devolución.  Artículo 9°.- CONTENIDO DEL SOBRE: El sobre (o el envío electrónico) contendrá:     a) Constancia de inscripción vigente en el Registro Municipal de Proveedores;       es requisito de admisibilidad de las ofertas que el oferente se encuentre       inscripto en el Registro Municipal de Proveedores;    b) Comprobante de cumplimiento de la Garantía de Oferta (Título VIII);    c) El Pliego de Bases y Condiciones Generales y Particulares firmados por el       proponente, y la oferta técnica y económica presentada conforme las       especificaciones del Pliego Particular.  Artículo 10°.- RASPADURAS Y ENMIENDAS: Las raspaduras y enmiendas en partes esenciales de la oferta deberán ser salvadas por el oferente.  Artículo 11°.- FORMULACIÓN POR RENGLÓN: Las propuestas deberán formularse por la totalidad o parte de la mercadería licitada, pero siempre por el total del renglón. Podrán también cotizarse algunos renglones, si así fuere previsto en el Pliego de Condiciones Particulares, conforme las modalidades de adjudicación por renglón o en forma total previstas en el Art. 46° de la Ordenanza N° 34/2026.  Artículo 12°.- DEFECTOS DE FORMA: Cuando en las ofertas se observaren defectos de forma que, a juicio de la Comisión Evaluadora de Ofertas, no se refieran a la esencia de la propuesta y no impidan la comparación con las demás, se podrá requerir su cumplimiento o perfeccionamiento dentro de un plazo perentorio no mayor de cinco (5) días hábiles, siempre que no signifique una modificación a las cláusulas que expresamente determinen las condiciones estipuladas en el Pliego.  Artículo 13°.- PRÓRROGA O SUSPENSIÓN: La Municipalidad se reserva el derecho de prorrogar o suspender la convocatoria si lo considera conveniente, debiendo publicar la novedad por los mismos medios utilizados para el llamado original.  Artículo 14°.- ACEPTACIÓN DE LAS CONDICIONES: La sola presentación de oferta significa la aceptación lisa y llana de todas las estipulaciones que rigen la contratación, aún cuando este Pliego o el de Condiciones Particulares no se acompañen de la oferta o no estén firmados por el oferente.  Artículo 15°.- CAPACIDAD TÉCNICA Y ANTECEDENTES: Los proponentes deben acreditar su capacidad técnica y antecedente, pudiendo la Municipalidad recabarlos directamente, aún respecto de su solvencia moral.  TÍTULO IV — VIGENCIA Y MANTENIMIENTO DE LAS OFERTAS Artículo 16°.- PLAZO DE MANTENIMIENTO: Los proponentes se obligarán a mantener sus ofertas por el término de treinta (30) días calendario a contar de la fecha del acto de apertura, salvo que el Pliego de Condiciones Particulares indique expresamente otro plazo. El Presidente Municipal podrá prorrogar este plazo por hasta treinta (30) días adicionales, mediante decreto fundado, por razones de evaluación técnica, ajustes presupuestarios u otras causas de conveniencia administrativa que deberán constar expresamente en el decreto (Art. 42° Ordenanza N° 34/2026).  TÍTULO V — APERTURA DE LAS OFERTAS Y COMISIÓN EVALUADORA Artículo 17°.- ACTO DE APERTURA: En la fecha y hora determinadas en el llamado o el día hábil siguiente, a la misma hora, si resultare feriado o se decretare asueto, se procederá a la apertura pública de los sobres recibidos, en presencia del Jefe del Área de Suministro, el Contador Municipal y el Asesor Legal, o quienes los reemplacen, y los proponentes que concurran al acto. Abierto el primer sobre no se permitirá la presentación de nuevas ofertas, ni aun existiendo causas fortuitas o de fuerza mayor.  Artículo 18°.- ACTA DE APERTURA: Efectuada la apertura se procederá a labrar acta correspondiente, que deberá reflejar fielmente el proceso e incidencias del acto licitatorio, especificando: a) número de ofertas o propuestas presentadas; b) nombre completo de las firmas oferentes; c) importe total de cada cotización, consignándose en caso de alternativas el importe mayor; d) documentación agregada a las propuestas; e) importe de la garantía, o constancia de que no ha sido presentada; y f) observaciones formuladas, si las hubiera. En caso de ofertas electrónicas, se dejará constancia del medio tecnológico utilizado, incorporándose al expediente el respaldo digital correspondiente (Art. 43° Ordenanza N° 34/2026).  Artículo 19°.- COMISIÓN EVALUADORA DE OFERTAS: El Presidente Municipal designará una Comisión Evaluadora integrada por al menos tres (3) miembros, que analizará las ofertas y emitirá dictamen técnico-económico previo a toda adjudicación. Podrá constituirse como Comisión Evaluadora Permanente, integrada por funcionarios y técnicos del municipio, o como Comisión Evaluadora Particular, designada para un procedimiento determinado, integrada por funcionarios de nivel jerárquico apropiado y, cuando corresponda, técnicos o consultores especializados en la materia (Art. 44° Ordenanza N° 34/2026).  Artículo 20°.- OFERTAS FUERA DE TÉRMINO: Cuando llegare una oferta fuera de término, se procederá a: a) si fue entregada en forma personal, se firmará en el reverso del sobre por la persona que entrega y el empleado que recibe, dejándose constancia del día y hora de recepción; b) si fue recibida por correo u otro medio, se dejarán las mismas constancias, firmando el empleado receptor; c) las ofertas serán abiertas por la misma autoridad que efectuó la apertura del acto principal y volcadas en un acta de “Propuestas Recibidas Fuera de Término”, confeccionada dentro de las 48 horas de finalizada la apertura principal. Esta documentación se agregará a las actuaciones, y a los interesados se les comunicará mediante nota que su propuesta no fue considerada por haberse recibido con posterioridad a la hora fijada para la apertura.  TÍTULO VI — MUESTRAS Artículo 21°.- PRESENTACIÓN DE MUESTRAS: Los proponentes deberán acompañar muestras de los artículos licitados cuando el Pliego de Condiciones Particulares lo establezca expresamente, no siendo considerada la propuesta en el renglón respectivo que no cumpla tal requisito.  Artículo 22°.- TAMAÑO Y CARACTERÍSTICAS: Las muestras se exigirán en un tamaño adecuado para los análisis o experiencias a que se las someta, según lo determine el Pliego de Condiciones Particulares.  Artículo 23°.- IDENTIFICACIÓN DE LAS MUESTRAS: Las muestras deberán presentarse con un rótulo en lugar visible, asegurado mediante precinto o lacre sellado, con el número de la muestra, del renglón correspondiente y de la licitación, datos que deberán figurar también en la propuesta.  Artículo 24°.- RETIRO Y DISPOSICIÓN DE LAS MUESTRAS: Las muestras correspondientes a ofertas rechazadas quedarán a disposición de los proponentes para su retiro hasta treinta (30) días hábiles después de resuelta la adjudicación. Vencido este plazo, pasarán a ser propiedad de la Municipalidad. Los oferentes no tendrán derecho a reclamo por los deterioros provenientes de los análisis o ensayos a que se las someta.  TÍTULO VII — EVALUACIÓN Y ADJUDICACIÓN Artículo 25°.- CRITERIOS DE EVALUACIÓN: Se adjudicará a la oferta más conveniente para el municipio, considerando: precio; calidad del bien o servicio ofrecido; condiciones de pago; plazo de entrega o ejecución; antecedentes del oferente; garantías ofrecidas; capacidad técnica y financiera; y todo otro aspecto establecido en el Pliego de Condiciones Particulares. No será obligatorio adjudicar a la oferta de menor precio si existen razones técnicas o de conveniencia fundadas (Art. 45° Ordenanza N° 34/2026).  Artículo 26°.- INSPECCIÓN DE LOS ELEMENTOS A ADQUIRIR: A efectos de que los elementos a adquirir sean inspeccionados por personal especializado de la Municipalidad, los proponentes deberán determinar el lugar donde se encuentren los mismos.  Artículo 27°.- MODALIDADES DE ADJUDICACIÓN: Cuando el Pliego contemple distintos renglones, ítems o lotes, la adjudicación podrá otorgarse por renglón a diferentes oferentes, o en forma total a un único oferente cuando resulte más beneficioso para el municipio por economía de escala, simplificación administrativa, compatibilidad técnica u otra razón de conveniencia fundada (Art. 46° Ordenanza N° 34/2026).  Artículo 28°.- OFERTAS IGUALMENTE CONVENIENTES: Cuando se presenten dos o más ofertas igualmente convenientes, la Municipalidad podrá llamar a quienes se encuentren en tales condiciones a mejorar su oferta bajo sobre cerrado, dentro de las 48 horas posteriores al acto de apertura. En caso de subsistir la igualdad, se procederá a un sorteo.  Artículo 29°.- ACTO DE ADJUDICACIÓN: La adjudicación se efectuará mediante decreto fundado del Presidente Municipal, dentro de los treinta (30) días de la apertura de ofertas, previo dictamen de la Comisión Evaluadora, y podrá efectuarse aunque se hubiere presentado una sola oferta válida. El plazo podrá prorrogarse por hasta treinta (30) días adicionales mediante decreto fundado, por razones de evaluación técnica, ajustes presupuestarios u otras causas de conveniencia administrativa que deberán constar expresamente en el decreto (Art. 47° Ordenanza N° 34/2026).  Artículo 30°.- OFERTAS DESESTIMADAS: Podrán desestimarse todas las ofertas cuando existan razones de interés público debidamente fundadas o se compruebe la existencia de vicios en el procedimiento, sin que ello genere derecho a reclamo o indemnización a favor de los oferentes (Art. 64° Ordenanza N° 34/2026).  Artículo 31°.- DESISTIMIENTO POR PARTE DEL MUNICIPIO: El municipio podrá desistir del procedimiento de contratación en cualquier etapa previa a la adjudicación, sin que ello genere derecho a indemnización para los oferentes. Efectuada la adjudicación, el municipio sólo podrá revocar el acto por causas de ilegitimidad o de oportunidad, mérito o conveniencia, debiendo en tal caso indemnizar los daños causados (Art. 63° Ordenanza N° 34/2026).  TÍTULO VIII — GARANTÍAS Artículo 32°.- GARANTÍA DE OFERTA: El oferente deberá constituir garantía equivalente al uno por ciento (1%) del monto total de su propuesta, que será devuelta de oficio y bajo constancia a los no adjudicatarios una vez perfeccionado el contrato con el adjudicatario. Cuando la convocatoria tenga por objeto la venta de bienes municipales, la garantía de oferta será del cinco por ciento (5%) sobre el valor de la propuesta (Art. 48° inc. a) Ordenanza N° 34/2026). El comprobante de la garantía será adjuntado a la propuesta.  Artículo 33°.- GARANTÍA DE CUMPLIMIENTO DE CONTRATO: El adjudicatario deberá constituir garantía equivalente al cinco por ciento (5%) del monto adjudicado, que será devuelta una vez cumplidas todas las obligaciones contractuales. Podrá prescindirse de esta garantía cuando el cumplimiento de las  obligaciones contractuales sea inmediato, o en los casos que determine la Administración (Art. 48° inc. b) Ordenanza N° 34/2026).  Artículo 34°.- FORMAS DE CONSTITUCIÓN: Las garantías podrán presentarse en las siguientes formas: a) en efectivo, mediante ingreso a la Tesorería Municipal, depósito bancario o transferencia a la orden de la Municipalidad de Seguí, cuya boleta deberá acompañar a la propuesta; b) en documento a la vista, extendido o endosado a favor de la Municipalidad de Seguí, con sellado de ley; c) mediante cheque certificado extendido a la orden de la Municipalidad de Seguí; o d) mediante póliza de seguro de caución.  Artículo 35°.- SUBSANACIÓN DE DEFECTOS FORMALES: Cuando en el cumplimiento de las formas de garantía se observare falta de endoso y/o sellado de los documentos, error en su confección, o falta de aval bancario cuando corresponda, el Área de Suministro requerirá su subsanación dentro de un plazo de cinco (5) días hábiles de la fecha de apertura, que el interesado deberá cumplimentar en los cinco (5) días hábiles siguientes. El incumplimiento podrá ser pasible de sanciones, o de la cancelación de la inscripción en el Registro de Proveedores, sin perjuicio de las acciones que en derecho correspondan.  TÍTULO IX — FIRMA, EJECUCIÓN Y RECEPCIÓN DEL CONTRATO Artículo 36°.- FIRMA DEL CONTRATO: El proponente que resulte adjudicatario será notificado de ello y deberá presentarse a firmar el contrato de compraventa o de locación correspondiente dentro de los cinco (5) días hábiles administrativos de recibida la notificación, previa constitución de la Garantía de Cumplimiento de Contrato cuando corresponda. Cuando el oferente sea persona jurídica, deberá acreditar los extremos de su existencia jurídica, el instrumento de designación de su representante legal y el acto administrativo o societario que lo autorice a suscribir el contrato.  Artículo 37°.- MODIFICACIÓN DE CONTRATOS: Los contratos podrán ampliarse, reducirse o modificarse por mutuo acuerdo entre las partes, hasta un máximo del treinta por ciento (30%) del monto contratado, mediante decreto fundado del Presidente Municipal. Las modificaciones que impliquen aumento de precio no podrán superar el veinte por ciento (20%) del monto original, salvo causas excepcionales debidamente justificadas y con autorización del Concejo Deliberante (Art. 65° Ordenanza N° 34/2026).  Artículo 38°.- SUBCONTRATACIÓN Y CESIÓN: El contratista no podrá subcontratar total o parcialmente el objeto del contrato sin autorización expresa del municipio, lo que no lo libera de sus obligaciones contractuales. La cesión de contratos requiere autorización previa mediante decreto fundado, verificando que el cesionario reúna las mismas condiciones técnicas, económicas y financieras que el cedente (Arts. 69° y 70° Ordenanza N° 34/2026).  TÍTULO X — ENTREGA Y PAGO Artículo 39°.- RECEPCIÓN: Los bienes, servicios u obras contratados serán recepcionados por el área requirente o el Área de Suministro mediante factura conformada, remito o formulario de recepción. En la contratación para la realización de obras públicas se labrará acta de recepción provisoria y definitiva, conforme la Ordenanza N° 30/2026 (Art. 68° Ordenanza N° 34/2026).  Artículo 40°.- GASTOS DE ENTREGA: Serán a cargo del adjudicatario todos los gastos que se originen por flete, acarreo, carga y descarga para la entrega de la mercadería en el lugar que establezca el Pliego de Condiciones Particulares.  Artículo 41°.- FORMA DE PAGO: El pago de las mercaderías provistas, trabajos o servicios realizados, se abonará contra presentación de las facturas correspondientes, previa recepción de conformidad, pudiendo efectuarse entregas parciales o pago contra entrega cuando sea conveniente a los intereses de la Municipalidad, o cuando el Pliego de Condiciones Particulares prevea una forma distinta.  TÍTULO XI — PENALIDADES E INHABILITACIÓN Artículo 42°.- RESCISIÓN DE CONTRATOS: Los contratos podrán rescindirse por incumplimiento del contratista, por imposibilidad de ejecución, por mutuo acuerdo o por decisión unilateral del municipio fundada en razones de interés público. La rescisión se dispondrá por decreto fundado, previo informe del área técnica y dictamen legal (Art. 66° Ordenanza N° 34/2026).  Artículo 43°.- PENALIDADES: El incumplimiento de las obligaciones contractuales podrá dar lugar a: a) pérdida del depósito de garantía de oferta, en favor del municipio, si el proponente desistiera de su oferta dentro del plazo de mantenimiento sin mediar notificación anterior; b) multas por mora en el cumplimiento; c) ejecución de garantías; d) rescisión del contrato; y e) inhabilitación para contratar con el municipio por el plazo que se establezca (Art. 67° Ordenanza N° 34/2026).  Artículo 44°.- INHABILITACIÓN DE PROVEEDORES: Los proveedores que incurran en incumplimientos graves o reiterados podrán ser inhabilitados para contratar con el municipio por el plazo que determine el Presidente Municipal mediante decreto fundado, sin perjuicio de las penalidades contractuales aplicables (Art. 104° Ordenanza N° 34/2026).  Artículo 45°.- MORA AUTOMÁTICA: Se entenderá por “mercadería no entregada” también aquella que fuera entregada y rechazada por no ajustarse a las condiciones de la Orden de Compra, considerándose producida la mora automáticamente por el simple vencimiento del plazo contractual, sin necesidad de interpelación judicial o extrajudicial.  TÍTULO XII — IMPUGNACIONES  Artículo 46°.- IMPUGNACIONES: Para impugnar los informes técnico- administrativos que se realicen con motivo de la adjudicación, el impugnante deberá depositar previamente en la Tesorería Municipal la suma del diez por ciento (10%) del valor de la oferta. Si la impugnación fuera rechazada por resolución del Departamento Ejecutivo Municipal, quedará finalizada la instancia y la suma depositada ingresará definitivamente al Patrimonio Municipal, sin derecho a reclamo alguno, en concepto de compensación de gastos de actuación administrativa.  TÍTULO XIII — DISPOSICIONES FINALES Artículo 47°.- DOMICILIO Y JURISDICCIÓN: Los proponentes deberán constituir domicilio especial en la Provincia de Entre Ríos a los efectos judiciales o  extrajudiciales pertinentes, sometiéndose a la jurisdicción de los Tribunales en lo Contencioso Administrativo de la ciudad de Paraná, con renuncia a cualquier otro fuero, incluso el federal.  Artículo 48°.- DÍAS: Donde en este Pliego se mencionen “días” sin otra aclaración, se entenderá que son días hábiles administrativos para la Administración Municipal (Art. 110° Ordenanza N° 34/2026).  DEPARTAMENTO EJECUTIVO MUNICIPAL, DICIEMBRE, 04 de 2026.-  (VERIFICADO).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.segui.gob.ar/sitio/wp-content/uploads/2025/01/Pliego-licitacion-publica-N%C2%B0-11-2026-SUBIR.pdf; página no identificada.
-- **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.segui.gob.ar/sitio/wp-content/uploads/2025/01/Pliego-licitacion-publica-N%C2%B0-11-2026-SUBIR.pdf; página no identificada.
-- **Condiciones pago**: Pago mixto (VERIFICADO).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: ["PRESENCIAL"] (VERIFICADO).
-  Respaldo: https://www.segui.gob.ar/sitio/wp-content/uploads/2025/01/Pliego-licitacion-publica-N%C2%B0-11-2026-SUBIR.pdf; página no identificada.
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 71361/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39183)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Hora apertura**: 10:15 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 11301/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39090)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Hora apertura**: 10:30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 131701/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39193)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Hora apertura**: 10:30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 25485/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39248)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5; página no identificada.
-- **Hora apertura**: 10:30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 71381/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39220)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Hora apertura**: 10:30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 101471/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39224)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Hora apertura**: 11:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 11311/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39093)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Hora apertura**: 11:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 25425/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39197)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Hora apertura**: 11:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 40741/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39236)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Hora apertura**: 11:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 71391/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39221)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Hora apertura**: 11:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 4/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39175)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
-- **Hora apertura**: 11:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 101481/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39225)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Hora apertura**: 11:30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 25475/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39226)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-28 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Hora apertura**: 11:30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
 ## Municipalidad de Rosario — 81841/2026
 
 [Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39216)
@@ -1225,9 +627,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2026-12-29 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&situacionApertura=apertura&page=2; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Hora apertura**: 09:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&situacionApertura=apertura&page=2; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1300,9 +702,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2026-12-29 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Hora apertura**: 09:30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1325,9 +727,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2026-12-29 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Hora apertura**: 09:30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1350,9 +752,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2026-12-29 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&situacionApertura=apertura&page=2; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=2; página no identificada.
 - **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&situacionApertura=apertura&page=2; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=2; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1375,9 +777,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2026-12-29 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&situacionApertura=apertura&page=2; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=2; página no identificada.
 - **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&situacionApertura=apertura&page=2; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=2; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1400,9 +802,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2026-12-29 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1425,9 +827,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2026-12-29 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1450,9 +852,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2026-12-29 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&situacionApertura=apertura&page=2; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=3; página no identificada.
 - **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&situacionApertura=apertura&page=2; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=3; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1475,9 +877,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2026-12-29 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=2; página no identificada.
 - **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=2; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1500,9 +902,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2026-12-29 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&situacionApertura=apertura&page=2; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=2; página no identificada.
 - **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&situacionApertura=apertura&page=2; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=2; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1525,9 +927,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2026-12-29 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1575,9 +977,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2026-12-29 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1600,9 +1002,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2026-12-29 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1716,6 +1118,31 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 
 Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
 
+## Municipalidad De Esperanza — 31898/2026
+
+[Publicación oficial](https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html)
+
+- **Objeto**: LICITACIÓN PÚBLICA Nº 31898/26 DECRETO Nº 20.444 - EXPEDIENTE Nº 283.069-C-2026 Para la adquisición de materiales de PVC y Hierro Dúctil para Obra Cloacas, según especificaciones técnicas de la Secretaría de Obras e Infraestructura Pública. APERTURA DE PROPUESTAS: En el Salón Blanco Municipal, el día 29-12-2026, a las 10:00. INFORMES Y ADQUISICIÓN DE PLIEGOS: Dirección de Contrataciones, días hábiles de 07:00 a 13.00 - Tel. 03496 – 436100 internos: 120, 225 y 227. ESPERANZA, 17 de diciembre de 2026. $ 100 572490 Dic. 23 Dic. 28 ______________________________________ (VERIFICADO).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2026-12-29 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html; página no identificada.
+- **Hora apertura**: 10:00 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
 ## Municipalidad de Rosario — 101461/2026
 
 [Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39203)
@@ -1727,9 +1154,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2026-12-29 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&situacionApertura=apertura&page=2; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=3; página no identificada.
 - **Hora apertura**: 11:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&situacionApertura=apertura&page=2; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=3; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1777,9 +1204,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2026-12-29 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&situacionApertura=apertura&page=2; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=2; página no identificada.
 - **Hora apertura**: 11:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&situacionApertura=apertura&page=2; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=2; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1827,9 +1254,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2026-12-29 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Hora apertura**: 11:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1877,9 +1304,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2026-12-29 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&situacionApertura=apertura&page=2; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=2; página no identificada.
 - **Hora apertura**: 11:30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?verTipo=5&situacionApertura=apertura&page=2; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=2; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1905,6 +1332,31 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
   Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Hora apertura**: 09:00 (VERIFICADO).
   Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Municipalidad de Rosario — 11634/2026
+
+[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39276)
+
+- **Objeto**: Pendiente de verificar (PENDIENTE).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2026-12-30 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5; página no identificada.
+- **Hora apertura**: 09:30 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -2102,9 +1554,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2026-12-30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -2277,9 +1729,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2026-12-30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=2; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Hora apertura**: 11:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=2; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -2291,9 +1743,61 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 
 Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
 
-## Municipalidad de Rosario — 41721/2026
+## Vialidad Entre Ríos — 90
 
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39211)
+[Publicación oficial](https://aplicaciones.vialidadentrerios.gob.ar/api/contrataciones-licitaciones/541/adjunto)
+
+- **Objeto**: ADQUISICIÓN DE RESMAS A4 (VERIFICADO).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2026-12-30 (VERIFICADO).
+  Respaldo: https://aplicaciones.vialidadentrerios.gob.ar/contrataciones-licitaciones; página no identificada.
+- **Hora apertura**: 11:00 (VERIFICADO).
+  Respaldo: https://aplicaciones.vialidadentrerios.gob.ar/contrataciones-licitaciones; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Ministerio De Gobierno E Innovación Pública — LPU-2026-00000011-APPSF-PE
+
+[Publicación oficial](https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html)
+
+- **Objeto**: lpu-2026-00000011-appsf-pe#mgeip#scayf-lic objeto del llamado: venta del contenido existente como chatarra y rezagos de vehiculos alojados en predios y depositos policiales de distintas localidades de la provincia de santa fe, resultante del servicio de descontaminacion, compactacion y disposicion final de los mismos, con destino a la agencia provincial de registro, administracion y destino de bienes y derechos patrimoniales (aprad), dependiente del ministerio de gobierno e innovacion publica fecha limite y lugar de presentacion de las ofertas: las ofertas deberan realizarse ingresando al link https://gestionvirtual.santafe.gob.ar, antes del dia y hora fijado para la apertura de las ofertas. fecha de apertura de ofertas: se efectuara el dia 11 de enero de 2027 a las 10:00 horas. fecha limite para realizar consultas: podran realizarse hasta 30 de diciembre de 2026 a las 23:59 horas. importante: todas las instancias de la presente gestion pueden ser consultadas en el sitio de internet del gobierno de santa fe www.santafe.gov.ar o http://www.santafe.gov.ar/gestionesdecompras/site/ s/c 50840 dic. 28 dic. 29 _______________________________________ (VERIFICADO).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: 2026-12-30 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html; página no identificada.
+- **Hora limite presentacion**: 23:59 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html; página no identificada.
+- **Fecha apertura**: 2027-01-11 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html; página no identificada.
+- **Hora apertura**: 10:00 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Municipalidad de Rosario — 11380/2026
+
+[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39264)
 
 - **Objeto**: Pendiente de verificar (PENDIENTE).
 - **Productos alternativos**: Pendiente de verificar (PENDIENTE).
@@ -2301,10 +1805,85 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=2; página no identificada.
-- **Hora apertura**: 11:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=2; página no identificada.
+- **Fecha apertura**: 2027-01-04 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
+- **Hora apertura**: 09:00 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Municipalidad de Rosario — 101501/2026
+
+[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39263)
+
+- **Objeto**: Pendiente de verificar (PENDIENTE).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-04 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+- **Hora apertura**: 10:00 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Municipalidad de Rosario — 11391/2026
+
+[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39273)
+
+- **Objeto**: Pendiente de verificar (PENDIENTE).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-04 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+- **Hora apertura**: 10:00 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Municipalidad de Rosario — 20025/2027
+
+[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39272)
+
+- **Objeto**: Pendiente de verificar (PENDIENTE).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-04 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
+- **Hora apertura**: 10:00 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -2329,6 +1908,56 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha apertura**: 2027-01-04 (VERIFICADO).
   Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
 - **Hora apertura**: 10:00 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Municipalidad de Rosario — 20035/2027
+
+[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39274)
+
+- **Objeto**: Pendiente de verificar (PENDIENTE).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-04 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
+- **Hora apertura**: 10:30 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Municipalidad de Rosario — 20045/2027
+
+[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39275)
+
+- **Objeto**: Pendiente de verificar (PENDIENTE).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-04 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
+- **Hora apertura**: 11:00 (VERIFICADO).
   Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
@@ -2366,6 +1995,31 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 
 Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
 
+## Municipalidad de Rosario — 85994/2026
+
+[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39258)
+
+- **Objeto**: Pendiente de verificar (PENDIENTE).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-05 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+- **Hora apertura**: 09:30 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
 ## Municipalidad de Rosario — 35023/2026
 
 [Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39233)
@@ -2380,6 +2034,56 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
   Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
 - **Hora apertura**: 09:30 (VERIFICADO).
   Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Municipalidad de Rosario — 10011/2026
+
+[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39266)
+
+- **Objeto**: Pendiente de verificar (PENDIENTE).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-05 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+- **Hora apertura**: 10:00 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Municipalidad de Rosario — 15/2026
+
+[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39267)
+
+- **Objeto**: Pendiente de verificar (PENDIENTE).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-05 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+- **Hora apertura**: 10:00 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -2497,6 +2201,33 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 
 Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
 
+## Comuna De Sanford — 4/2026
+
+[Publicación oficial](https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html)
+
+- **Objeto**: LICITACIÓN PÚBLICA Nº04/2026 OBJETO: VENTA DE BIENES Y LUMINARIA EN DESUSO: Lote 1: Automóvil Chevrolet modelo Astra GL DI 16V /2001, Dominio DPE769. Lote 2: Tractor FIAT 500, sin Dominio. BIENES EN DESUSO: Lote 3: Pala Frontal marca YALE, modelo 134-A, motor Perkins Nº 79938, sin dominio. Lote 4: Motoniveladora marca Siam Warco 440, modelo 4057-C, motor Perkins, sin dominio. Lote 5: Rodado Hyundai modelo H-1, Dominio IBJ078. Las unidades se pueden ver en la Comuna, de Lunes a viernes de 6 a 12 Hs. Presentación de ofertas: hasta el 6 de enero de 2027 a las 10.30 Apertura de sobres: 6 de enero de 2027 a las 11.00 hs. Lugar: Sede Comunal, Dr. Juan D´Aloisio Nº 550 Sandford, Santa Fe. Teléfono: 496135 Mail comunadesanford@gmail.com $ 1500 572657 Dic. 28 Dic. 30 (VERIFICADO).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: 2027-01-06 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html; página no identificada.
+- **Hora limite presentacion**: 10:30 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html; página no identificada.
+- **Fecha apertura**: 2027-01-06 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html; página no identificada.
+- **Hora apertura**: 11:00 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
 ## Municipalidad de Rosario — 40160/2026
 
 [Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39208)
@@ -2522,6 +2253,131 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 
 Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
 
+## Poder Judicial de Entre Ríos — 1/2027
+
+[Publicación oficial](https://www.jusentrerios.gov.ar/compras/licitacion-privada-no01-27-provision-envio-y-o-instalacion-de-mobiliario-silloneria-y-accesorios-para-ser-destinado-a-las-oficinas-de-la-procuracion-general-de-la-provincia-de-entre-rios/)
+
+- **Objeto**: De conformidad a lo dispuesto por el Procurador General de la Provincia de Entre Ríos, por Resolución Nº 242/2026 P.G.-C, llámese a Licitación Privada Nº01/27: “Provisión, envío y/o instalación de mobiliario, silloneria y accesorios para ser destinado a las Oficinas de la Procuración General de la Provincia de Entre Ríos “ (VERIFICADO).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-07 (VERIFICADO).
+  Respaldo: https://www.jusentrerios.gov.ar/compras/licitacion-privada-no01-27-provision-envio-y-o-instalacion-de-mobiliario-silloneria-y-accesorios-para-ser-destinado-a-las-oficinas-de-la-procuracion-general-de-la-provincia-de-entre-rios/; página no identificada.
+- **Hora apertura**: 10:00 (VERIFICADO).
+  Respaldo: https://www.jusentrerios.gov.ar/compras/licitacion-privada-no01-27-provision-envio-y-o-instalacion-de-mobiliario-silloneria-y-accesorios-para-ser-destinado-a-las-oficinas-de-la-procuracion-general-de-la-provincia-de-entre-rios/; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Municipalidad de Rosario — 43925/2026
+
+[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39268)
+
+- **Objeto**: Pendiente de verificar (PENDIENTE).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-07 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
+- **Hora apertura**: 10:00 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Municipalidad de Rosario — 43922/2026
+
+[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39269)
+
+- **Objeto**: Pendiente de verificar (PENDIENTE).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-07 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
+- **Hora apertura**: 11:00 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Municipalidad de Rosario — 41721/2026
+
+[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39211)
+
+- **Objeto**: Pendiente de verificar (PENDIENTE).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-08 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
+- **Hora apertura**: 09:00 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Municipalidad de Rosario — 35153/2026
+
+[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39271)
+
+- **Objeto**: Pendiente de verificar (PENDIENTE).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-08 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
+- **Hora apertura**: 10:00 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
 ## Municipalidad de Rosario — 11/2026
 
 [Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39218)
@@ -2533,9 +2389,59 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2027-01-08 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
 - **Hora apertura**: 11:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Municipalidad de Rosario — 43924/2026
+
+[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39270)
+
+- **Objeto**: Pendiente de verificar (PENDIENTE).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-08 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
+- **Hora apertura**: 11:00 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Hospital Central De Reconquista — 30/2026
+
+[Publicación oficial](https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html)
+
+- **Objeto**: LICITACIÓN ACELERADA Nº 030/2026 Llámese a Licitación Acelerada Nº 030/2026 Expediente Nº Co 1851/2026 EE-2026-00167208-APPSF-PE Apertura: 11/01/2027 Hora: 09:00hs. Objeto: ADQUISICIÓN DE MEDICAMENTOS Imputación Preventiva: $ 72.472.972,65 Fecha Límite y Lugar de presentación de las ofertas: Las ofertas deberán realizarse ingresando al link https://gestionvirtual.santafe.gob.ar, antes del día y hora fijado para la apertura de las ofertas Fecha de Apertura: se efectuará el día 11/01/2026 Email: Licitaciones.hcr@santafe.gov.ar Compras.hcr@santafe.gov.ar Valor del pliego: NO APLICA DECRETO N° 1605/2024 S/C 50837 Dic. 28 Dic. 29 _______________________________________ (VERIFICADO).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-11 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html; página no identificada.
+- **Hora apertura**: 09:00 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -2644,6 +2550,31 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
 - **Modalidad presentacion**: ["PRESENCIAL"] (VERIFICADO).
   Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf; página no identificada.
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Ministerio De Cultura — 8/2026
+
+[Publicación oficial](https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html)
+
+- **Objeto**: LICITACIÓN PÚBLICA N° 08 / 26 OBJETO DEL LLAMADO: “SERVICIO DE LIMPIEZA CON DESTINO A LA PLATAFORMA LAVARDEN EN LA CIUDAD DE ROSARIO, DE DEPENDIENTE DEL MINISTERIO DE CULTURA”.- FECHA LÍMITE Y LUGAR DE PRESENTACIÓN DE LAS OFERTAS: Las ofertas deberán realizarse ingresando al link https://gestionvirtual.santafe.gob.ar, antes del día y hora fijado para la apertura de las ofertas. FECHA DE APERTURA DE OFERTAS: Se efectuará el día 20 de ENERO de 2027 a las 90:00 horas. IMPORTANTE: Los requerimientos para la presente gestión pueden ser consultados en el sitio de INTERNET del Gobierno de Santa Fe: www.santafe.gov.ar. División de Compras y Contrataciones - Departamento Contabilidad - Ministerio de Cultura S/C 50806 Dic. 28 Dic. 29 _______________________________________ (VERIFICADO).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-20 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html; página no identificada.
+- **Hora apertura**: Pendiente de verificar (PENDIENTE).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
 - **Garantias**: Pendiente de verificar (PENDIENTE).
 - **Requisitos**: Pendiente de verificar (PENDIENTE).
 - **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).

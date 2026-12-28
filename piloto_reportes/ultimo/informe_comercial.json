@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-27T14:27:18.078366-03:00",
+  "fecha": "2026-12-28T18:33:59.770720-03:00",
   "total": 16,
   "oportunidades": [
     {
@@ -106,7 +106,7 @@
       ],
       "id": "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a",
       "primera_deteccion": "2026-12-02T05:42:56.711983-03:00",
-      "ultima_deteccion": "2026-12-27T14:27:18.078366-03:00",
+      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a"
@@ -129,6 +129,118 @@
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
       "limite_presentacion_comprobado": "2027-01-15"
+    },
+    {
+      "detalle_completo": true,
+      "documentos": [],
+      "enlace_pliego": null,
+      "evento_publicado": null,
+      "evidencia_url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
+      "evidencias_campos": {
+        "fecha_apertura": {
+          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
+          "texto": "07 de enero de 2027 a las 10:00 hs. (o primer dia habil posterior, si este no lo fuera). r"
+        },
+        "numero_procedimiento": {
+          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
+          "texto": "licitacion publica 28"
+        },
+        "presupuesto": {
+          "texto": "presupuesto oficial: $ 197.893.080,00",
+          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html"
+        },
+        "tipo_procedimiento": {
+          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
+          "texto": "licitacion publica 28"
+        }
+      },
+      "fecha_apertura": "2027-01-07",
+      "fecha_limite_presentacion": null,
+      "fecha_publicacion": null,
+      "fecha_publicacion_texto": null,
+      "fuente": "https://www.santafe.gov.ar/boletinoficial/",
+      "hora_apertura": "10:00",
+      "hora_limite_presentacion": null,
+      "localidad": "La Ciudad",
+      "modalidad_presentacion": [],
+      "numero_procedimiento": "28",
+      "objeto": "DE SANTA FE DE LA VERA CRUZ\nLICITACIÓN PÚBLICA Nº 28-SGUA-26\n(Resolución 364/2026)\nMOTIVO: Adquisición de tambores de emulsión asfáltica tixotropica modificada con polímeros S.I.S., según especificaciones técnicas.\nPRESUPUESTO OFICIAL: $ 197.893.080,00\nCOSTO DEL PLIEGO DE BASES Y CONDICIONES: SIN COSTO.\nENTREGA DEL PLIEGO: disponible en la página oficial del municipio. (https://santafeciudad.gov.ar/transparencia/acceso-compras/)\nFECHA Y HORA DE APERTURA: 07 de enero de 2027 a las 10:00 hs. (o primer día hábil posterior, si este no lo fuera).\nRECEPCIÓN DE OFERTAS: Hasta la fecha y hora de apertura de sobres, en la Dirección de Compras (Palacio Municipal, 1 º piso, Salta 2951, Santa Fe de la Vera Cruz).\nLUGAR DE ACTO DE APERTURA: Dirección de Compras (o lugar a designar).\nCONSULTAS: mail: licitaciones@santafeciudad.gov.ar / Tel: 0342-4508174\n$ 150 572568 Dic. 23 Dic. 29",
+      "organismo": "Municipalidad De La Ciudad",
+      "presupuesto": {
+        "importe": "197893080.00",
+        "moneda": null
+      },
+      "procedimiento": "licitacion publica 28",
+      "provincia": "Santa Fe",
+      "rango_evidencia": 1,
+      "registro_estructurado": true,
+      "requiere_revalidacion": false,
+      "situacion_publicada": null,
+      "tipo_procedimiento": "licitacion publica",
+      "titulo": "licitacion publica 28 DE SANTA FE DE LA VERA CRUZ\nLICITACIÓN PÚBLICA Nº 28-SGUA-26\n(Resolución 364/2026)\nMOTIVO: Adquisición de tambores de emulsión asfáltica tixotropica modificada con polímeros S.I.S., según especificaciones técnicas.\nPRESUPUESTO OFICIAL: $ 197.893.080,00\nCOSTO DEL PLIEGO DE BASES Y CONDICIONES: SIN COSTO.\nENTREGA DEL PLIEGO: disponible en la página oficial del municipio. (https://santafeciudad.gov.ar/transparencia/acceso-compras/)\nFECHA Y HORA DE APERTURA: 07 de enero de 2027 a las 10:00 hs. (o primer día hábil posterior, si este no lo fuera).\nRECEPCIÓN DE OFERTAS: Hasta la fecha y hora de apertura de sobres, en la Dirección de Compras (Palacio Municipal, 1 º piso, Salta 2951, Santa Fe de la Vera Cruz).\nLUGAR DE ACTO DE APERTURA: Dirección de Compras (o lugar a designar).\nCONSULTAS: mail: licitaciones@santafeciudad.gov.ar / Tel: 0342-4508174\n$ 150 572568 Dic. 23 Dic. 29",
+      "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
+      "pago": {
+        "estado": "PENDIENTE",
+        "clasificacion": "NO_INFORMADO",
+        "etiqueta": "Pendiente de verificar",
+        "plazos_dias": [],
+        "hitos_inicio": [],
+        "documento_respaldo": null,
+        "documentos_respaldo": [],
+        "evidencias": [],
+        "prioritario": false,
+        "motivo": "SIN_CLAUSULA_COMPROBADA"
+      },
+      "condiciones_pago": "Pendiente de verificar",
+      "enlace_condiciones_pago": null,
+      "pago_prioritario": false,
+      "desierta": false,
+      "fracasada": false,
+      "segundo_llamado": false,
+      "reapertura": false,
+      "llamado_especial": false,
+      "procedimiento_canonico": null,
+      "convocatoria": "1",
+      "clasificacion_registro": "PROCEDIMIENTO",
+      "fecha_hora_apertura": "2027-01-07T10:00:00-03:00",
+      "vigencia": "ABIERTA",
+      "fecha_hora_limite_presentacion": null,
+      "fecha_referencia_vencimiento": "2027-01-07",
+      "tipo_fecha_vencimiento": "APERTURA_REFERENCIAL",
+      "motivo_vigencia": "APERTURA_FUTURA",
+      "antiguedad_publicacion": "DESCONOCIDA",
+      "estimacion_comercial": null,
+      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
+      "campos_desconocidos": [
+        "fecha_publicacion",
+        "enlace_pliego"
+      ],
+      "id": "8be24c4297fca1cd6259a829eaa74cfb56573d0170249930b2025293cb7e634d",
+      "primera_deteccion": "2026-12-28T18:33:59.770720-03:00",
+      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
+      "observada_esta_corrida": true,
+      "ids_historial": [
+        "8be24c4297fca1cd6259a829eaa74cfb56573d0170249930b2025293cb7e634d"
+      ],
+      "variantes_historial": [
+        {
+          "id": "8be24c4297fca1cd6259a829eaa74cfb56573d0170249930b2025293cb7e634d",
+          "numero_procedimiento": "28",
+          "objeto": "DE SANTA FE DE LA VERA CRUZ\nLICITACIÓN PÚBLICA Nº 28-SGUA-26\n(Resolución 364/2026)\nMOTIVO: Adquisición de tambores de emulsión asfáltica tixotropica modificada con polímeros S.I.S., según especificaciones técnicas.\nPRESUPUESTO OFICIAL: $ 197.893.080,00\nCOSTO DEL PLIEGO DE BASES Y CONDICIONES: SIN COSTO.\nENTREGA DEL PLIEGO: disponible en la página oficial del municipio. (https://santafeciudad.gov.ar/transparencia/acceso-compras/)\nFECHA Y HORA DE APERTURA: 07 de enero de 2027 a las 10:00 hs. (o primer día hábil posterior, si este no lo fuera).\nRECEPCIÓN DE OFERTAS: Hasta la fecha y hora de apertura de sobres, en la Dirección de Compras (Palacio Municipal, 1 º piso, Salta 2951, Santa Fe de la Vera Cruz).\nLUGAR DE ACTO DE APERTURA: Dirección de Compras (o lugar a designar).\nCONSULTAS: mail: licitaciones@santafeciudad.gov.ar / Tel: 0342-4508174\n$ 150 572568 Dic. 23 Dic. 29",
+          "fecha_apertura": "2027-01-07",
+          "fecha_limite_presentacion": null,
+          "evento_publicado": null,
+          "numero_convocatoria": null,
+          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
+          "documentos": []
+        }
+      ],
+      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
+      "estado_comercial": "VIGENTE_VERIFICADA",
+      "presentacion_verificada": true,
+      "motivo_comercial": "El aviso permite recepción hasta la fecha y hora de apertura",
+      "limite_presentacion_comprobado": "2027-01-07T10:00:00-03:00"
     },
     {
       "detalle_completo": true,
@@ -248,7 +360,7 @@
       ],
       "id": "60f623fe8bb5451919878c058266e92ddc2ffda12efdbf6c487a75d25a2e0751",
       "primera_deteccion": "2026-12-22T15:03:26.801151-03:00",
-      "ultima_deteccion": "2026-12-27T14:27:18.078366-03:00",
+      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "60f623fe8bb5451919878c058266e92ddc2ffda12efdbf6c487a75d25a2e0751"
@@ -391,7 +503,7 @@
       ],
       "id": "031257c14339cc5b4949d4865aff6ac597bf5647bb6eba0b38dea299134ca495",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-27T14:27:18.078366-03:00",
+      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "031257c14339cc5b4949d4865aff6ac597bf5647bb6eba0b38dea299134ca495"
@@ -419,6 +531,122 @@
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
       "limite_presentacion_comprobado": "2027-01-06"
+    },
+    {
+      "detalle_completo": true,
+      "documentos": [],
+      "enlace_pliego": null,
+      "evento_publicado": null,
+      "evidencia_url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
+      "evidencias_campos": {
+        "fecha_apertura": {
+          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
+          "texto": "4 de enero de 2027, a las 10:00 horas, en la sede de la comuna de lucio v. lopez, sita en"
+        },
+        "fecha_limite_presentacion": {
+          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
+          "texto": "las 9:30 horas del dia 4 de enero de 2027, en la sede de la comuna de lucio v. lopez, sita"
+        },
+        "numero_procedimiento": {
+          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
+          "texto": "licitacion publica 8/2026"
+        },
+        "presupuesto": {
+          "texto": "presupuesto oficial: $29.000.000,00",
+          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html"
+        },
+        "tipo_procedimiento": {
+          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
+          "texto": "licitacion publica 8/2026"
+        }
+      },
+      "fecha_apertura": "2027-01-04",
+      "fecha_limite_presentacion": "2027-01-04",
+      "fecha_publicacion": null,
+      "fecha_publicacion_texto": null,
+      "fuente": "https://www.santafe.gov.ar/boletinoficial/",
+      "hora_apertura": "10:00",
+      "hora_limite_presentacion": "09:30",
+      "localidad": "Lucio V. López",
+      "modalidad_presentacion": [],
+      "numero_procedimiento": "8/2026",
+      "objeto": "La Comuna de Lucio V. López, departamento Iriondo, provincia de Santa Fe, llama a Licitación Pública Nacional Nº 08/2026 para la contratación de mano de obra y provisión de materiales para la construcción y terminación integral del vaso de una piscina semiolímpica de 25,00 metros de largo por 12,50 metros de ancho, con profundidad variable de 0,90 a 1,60 metros, incluyendo la ejecución de la estructura, albañilería, impermeabilización, revoques, pintura e instalación de cañerías y accesorios incorporados al vaso, conforme a los planos y al Pliego de Especificaciones Técnicas Particulares que integran el Anexo I del Pliego de Bases y Condiciones.",
+      "organismo": "Comuna De Lucio V. López",
+      "presupuesto": {
+        "importe": "29000000.00",
+        "moneda": null
+      },
+      "procedimiento": "licitacion publica 8/2026",
+      "provincia": "Santa Fe",
+      "rango_evidencia": 1,
+      "registro_estructurado": true,
+      "requiere_revalidacion": false,
+      "situacion_publicada": null,
+      "tipo_procedimiento": "licitacion publica",
+      "titulo": "licitacion publica 8/2026 LICITACIÓN PÚBLICA NACIONAL Nº 08/2026.\nObjeto: La Comuna de Lucio V. López, departamento Iriondo, provincia de Santa Fe, llama a Licitación Pública Nacional Nº 08/2026 para la contratación de mano de obra y provisión de materiales para la construcción y terminación integral del vaso de una piscina semiolímpica de 25,00 metros de largo por 12,50 metros de ancho, con profundidad variable de 0,90 a 1,60 metros, incluyendo la ejecución de la estructura, albañilería, impermeabilización, revoques, pintura e instalación de cañerías y accesorios incorporados al vaso, conforme a los planos y al Pliego de Especificaciones Técnicas Particulares que integran el Anexo I del Pliego de Bases y Condiciones.\nPresupuesto oficial: $29.000.000,00 (pesos veintinueve millones), IVA incluido.\nPliego de Bases y Condiciones: podrá solicitarse sin cargo en la sede de la Comuna de Lucio V. López, sita en Av. San Martín Nº 343, de lunes a viernes de 8 a 12 horas, o por correo electrónico a comunalvlopez@yahoo.com.ar.\nRecepción de ofertas: hasta las 9:30 horas del día 4 de enero de 2027, en la sede de la Comuna de Lucio V. López, sita en Av. San Martín Nº 343.\nFecha, hora y lugar de apertura de ofertas: 4 de enero de 2027, a las 10:00 horas, en la sede de la Comuna de Lucio V. López, sita en Av. San Martín Nº 343.\nConsultas e informes: teléfono 3476-588823, correo electrónico comunalvlopez@yahoo.com.ar.\n$ 100 572699 Dic. 23",
+      "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
+      "pago": {
+        "estado": "PENDIENTE",
+        "clasificacion": "NO_INFORMADO",
+        "etiqueta": "Pendiente de verificar",
+        "plazos_dias": [],
+        "hitos_inicio": [],
+        "documento_respaldo": null,
+        "documentos_respaldo": [],
+        "evidencias": [],
+        "prioritario": false,
+        "motivo": "SIN_CLAUSULA_COMPROBADA"
+      },
+      "condiciones_pago": "Pendiente de verificar",
+      "enlace_condiciones_pago": null,
+      "pago_prioritario": false,
+      "desierta": false,
+      "fracasada": false,
+      "segundo_llamado": false,
+      "reapertura": false,
+      "llamado_especial": false,
+      "procedimiento_canonico": "licitacion publica 8/2026",
+      "convocatoria": "1",
+      "clasificacion_registro": "PROCEDIMIENTO",
+      "fecha_hora_apertura": "2027-01-04T10:00:00-03:00",
+      "vigencia": "ABIERTA",
+      "fecha_hora_limite_presentacion": "2027-01-04T09:30:00-03:00",
+      "fecha_referencia_vencimiento": "2027-01-04",
+      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
+      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
+      "antiguedad_publicacion": "DESCONOCIDA",
+      "estimacion_comercial": null,
+      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
+      "campos_desconocidos": [
+        "fecha_publicacion",
+        "enlace_pliego"
+      ],
+      "id": "6c60aef88adf1e817b558b1058c3cee4dfc7e47dfeb8f4da1c8d5a418e061622",
+      "primera_deteccion": "2026-12-28T18:33:59.770720-03:00",
+      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
+      "observada_esta_corrida": true,
+      "ids_historial": [
+        "6c60aef88adf1e817b558b1058c3cee4dfc7e47dfeb8f4da1c8d5a418e061622"
+      ],
+      "variantes_historial": [
+        {
+          "id": "6c60aef88adf1e817b558b1058c3cee4dfc7e47dfeb8f4da1c8d5a418e061622",
+          "numero_procedimiento": "8/2026",
+          "objeto": "La Comuna de Lucio V. López, departamento Iriondo, provincia de Santa Fe, llama a Licitación Pública Nacional Nº 08/2026 para la contratación de mano de obra y provisión de materiales para la construcción y terminación integral del vaso de una piscina semiolímpica de 25,00 metros de largo por 12,50 metros de ancho, con profundidad variable de 0,90 a 1,60 metros, incluyendo la ejecución de la estructura, albañilería, impermeabilización, revoques, pintura e instalación de cañerías y accesorios incorporados al vaso, conforme a los planos y al Pliego de Especificaciones Técnicas Particulares que integran el Anexo I del Pliego de Bases y Condiciones.",
+          "fecha_apertura": "2027-01-04",
+          "fecha_limite_presentacion": "2027-01-04",
+          "evento_publicado": null,
+          "numero_convocatoria": null,
+          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
+          "documentos": []
+        }
+      ],
+      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
+      "estado_comercial": "VIGENTE_VERIFICADA",
+      "presentacion_verificada": true,
+      "motivo_comercial": "Plazo de presentación explícito y no vencido",
+      "limite_presentacion_comprobado": "2027-01-04T09:30:00-03:00"
     },
     {
       "detalle_completo": true,
@@ -514,7 +742,7 @@
       ],
       "id": "74e84ad78b1aff708a51b45e8aa88e76f39be81c5ac19276e3cf92ee2968394d",
       "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-27T14:27:18.078366-03:00",
+      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "74e84ad78b1aff708a51b45e8aa88e76f39be81c5ac19276e3cf92ee2968394d"
@@ -659,7 +887,7 @@
       ],
       "id": "e54a631375bb6be76b343f61fddc7f3028a8ec7b15b29c3ad4d4cb263f06baab",
       "primera_deteccion": "2026-12-16T02:08:30.882351-03:00",
-      "ultima_deteccion": "2026-12-27T14:27:18.078366-03:00",
+      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "e54a631375bb6be76b343f61fddc7f3028a8ec7b15b29c3ad4d4cb263f06baab"
@@ -698,34 +926,38 @@
         {
           "titulo": "Boletín complementario",
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf"
+        },
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/28-12-26.pdf"
         }
       ],
       "enlace_pliego": null,
       "evento_publicado": null,
-      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
+      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/28-12-26.pdf",
       "evidencias_campos": {
         "fecha_apertura": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/28-12-26.pdf",
           "texto": "el dia 2 de febrero de 2027, a las 12:00 horas, en la sede municipal. consulta y retiro de"
         },
         "fecha_limite_presentacion": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/28-12-26.pdf",
           "texto": "2027-02-02t12:00:00-03:00"
         },
         "modalidad_presentacion": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
-          "texto": "ISLAS DEL IBICUY\n\n                                             MUNICIPALIDAD DE IBICUY\n                                            Li ci taci ón Pública Nº 05/2026\n                                                   Decreto Nº 270/2026\n OBJETO: Adquisición de un (1) camión nuevo, 0 km, sin uso, completo, carrozado y equipado con caja volcadora\ntipo trivuelco de ocho (8) a diez (10) m³ montada sobre el chasis, destinado al Área de Obras Públicas de la\nMunicipalidad de Ibicuy, conforme a las especificaciones de los respectivos pliegos.\n  PRESUPUESTO OFICIAL: PESOS DOSCIENTOS SESENTA MILLONES ($260.000.000,00).\n  VALOR DEL PLIEGO: Sin costo.\n  GARANTÍA DE MANTENIMIENTO DE OFERTA: PESOS DOS MILLONES SEISCIENTOS MIL ($2.600.000,00),\nequivalente al 1 % del presupuesto oficial.\n  PRESENTACIÓN DE OFERTAS: Hasta el día 2 de febrero de 2027, a las 12:00 horas, en sobre cerrado, por\nMesa de Entradas de la Municipalidad de Ibicuy, sita en calle Belgrano Nº 846, Ibicuy, departamento Islas del\nIbicuy, provincia de Entre Ríos.\n  APERTURA DE OFERTAS: El día 2 de febrero de 2027, a las 12:00 horas, en la sede municipal.\n  CONSULTA Y RETIRO DE PLIEGOS: En la Municipalidad de Ibicuy, calle Belgrano Nº 846, o a través del correo\nelectrónico areadecomprasibicuy@hotmail.com.\n  INFORMES: Tel. 3446 251069.\n  Secretaria de Gobierno y Hacienda: Daiana Bernanda Villarroel - Presidente Municipal: Ezequiel Martin Maneiro.-"
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/28-12-26.pdf",
+          "texto": "ISLAS DEL IBICUY\n\n                                            MUNICIPALIDAD DE IBICUY\n                                            Li ci taci ón Pública N° 5/ 2026\n                                                  Decreto Nº 270/2026\n  OBJETO: Adquisición de un (1) camión nuevo, 0 km, sin uso, completo, carrozado y equipado con caja volcadora\ntipo trivuelco de ocho (8) a diez (10) m³ montada sobre el chasis, destinado al Área de Obras Públicas de la\nMunicipalidad de Ibicuy, conforme a las especificaciones de los respectivos pliegos.\n  PRESUPUESTO OFICIAL: PESOS DOSCIENTOS SESENTA MILLONES ($ 260.000.000, 00).\n  VALOR DEL PLIEGO: Sin costo.\n  GARANTÍA DE MANTENIMIENTO DE OFERTA: PESOS DOS MILLONES SEISCIENTOS MIL ($2.600.000,00),\nequivalente al 1 % del presupuesto oficial.\n  PRESENTACIÓN DE OFERTAS: Hasta el día 2 de febrero de 2027, a las 12:00 horas, en sobre cerrado, por\nMesa de Entradas de la Municipalidad de Ibicuy, sita en calle Belgrano Nº 846, Ibicuy, departamento Islas del\nIbicuy, provincia de Entre Ríos.\n  APERTURA DE OFERTAS: El día 2 de febrero de 2027, a las 12:00 horas, en la sede municipal.\n  CONSULTA Y RETIRO DE PLIEGOS: En la Municipalidad de Ibicuy, calle Belgrano Nº 846, o a través del correo\nelectrónico areadecomprasibicuy@hotmail.com. INFORMES: Tel. 3446 251069.\n  Secretaria de gobierno y Hacienda: Daiana Bernanda Villarroel - Presidente Municipal: Ezequiel Martin Maneiro.-"
         },
         "numero_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/28-12-26.pdf",
           "texto": "licitacion publica 5/2026"
         },
         "presupuesto": {
-          "texto": "presupuesto oficial ARS 260.000.000,00",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf"
+          "texto": "presupuesto oficial ARS 260.000.000,",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/28-12-26.pdf"
         },
         "tipo_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/28-12-26.pdf",
           "texto": "licitacion publica 5/2026"
         }
       },
@@ -735,6 +967,9 @@
       "fecha_limite_presentacion_texto": "2027-02-02T12:00:00-03:00",
       "fecha_publicacion": null,
       "fuente": "https://www.entrerios.gov.ar/boletin/",
+      "fuentes_observadas": [
+        "https://www.entrerios.gov.ar/boletin/"
+      ],
       "hora_apertura": "12:00",
       "hora_limite_presentacion": "12:00",
       "localidad": "Ibicuy",
@@ -744,11 +979,11 @@
       "numero_convocatoria": "1",
       "numero_oficial_sin_interpretar": "5/2026",
       "numero_procedimiento": "5/2026",
-      "objeto": "ISLAS DEL IBICUY\n\n                                             MUNICIPALIDAD DE IBICUY\n                                            Li ci taci ón Pública Nº 05/2026\n                                                   Decreto Nº 270/2026\n OBJETO: Adquisición de un (1) camión nuevo, 0 km, sin uso, completo, carrozado y equipado con caja volcadora\ntipo trivuelco de ocho (8) a diez (10) m³ montada sobre el chasis, destinado al Área de Obras Públicas de la\nMunicipalidad de Ibicuy, conforme a las especificaciones de los respectivos pliegos.\n  PRESUPUESTO OFICIAL: PESOS DOSCIENTOS SESENTA MILLONES ($260.000.000,00).\n  VALOR DEL PLIEGO: Sin costo.\n  GARANTÍA DE MANTENIMIENTO DE OFERTA: PESOS DOS MILLONES SEISCIENTOS MIL ($2.600.000,00),\nequivalente al 1 % del presupuesto oficial.\n  PRESENTACIÓN DE OFERTAS: Hasta el día 2 de febrero de 2027, a las 12:00 horas, en sobre cerrado, por\nMesa de Entradas de la Municipalidad de Ibicuy, sita en calle Belgrano Nº 846, Ibicuy, departamento Islas del\nIbicuy, provincia de Entre Ríos.\n  APERTURA DE OFERTAS: El día 2 de febrero de 2027, a las 12:00 horas, en la sede municipal.\n  CONSULTA Y RETIRO DE PLIEGOS: En la Municipalidad de Ibicuy, calle Belgrano Nº 846, o a través del correo\nelectrónico areadecomprasibicuy@hotmail.com.\n  INFORMES: Tel. 3446 251069.\n  Secretaria de Gobierno y Hacienda: Daiana Bernanda Villarroel - Presidente Municipal: Ezequiel Martin Maneiro.-",
+      "objeto": "ISLAS DEL IBICUY\n\n                                            MUNICIPALIDAD DE IBICUY\n                                            Li ci taci ón Pública N° 5/ 2026\n                                                  Decreto Nº 270/2026\n  OBJETO: Adquisición de un (1) camión nuevo, 0 km, sin uso, completo, carrozado y equipado con caja volcadora\ntipo trivuelco de ocho (8) a diez (10) m³ montada sobre el chasis, destinado al Área de Obras Públicas de la\nMunicipalidad de Ibicuy, conforme a las especificaciones de los respectivos pliegos.\n  PRESUPUESTO OFICIAL: PESOS DOSCIENTOS SESENTA MILLONES ($ 260.000.000, 00).\n  VALOR DEL PLIEGO: Sin costo.\n  GARANTÍA DE MANTENIMIENTO DE OFERTA: PESOS DOS MILLONES SEISCIENTOS MIL ($2.600.000,00),\nequivalente al 1 % del presupuesto oficial.\n  PRESENTACIÓN DE OFERTAS: Hasta el día 2 de febrero de 2027, a las 12:00 horas, en sobre cerrado, por\nMesa de Entradas de la Municipalidad de Ibicuy, sita en calle Belgrano Nº 846, Ibicuy, departamento Islas del\nIbicuy, provincia de Entre Ríos.\n  APERTURA DE OFERTAS: El día 2 de febrero de 2027, a las 12:00 horas, en la sede municipal.\n  CONSULTA Y RETIRO DE PLIEGOS: En la Municipalidad de Ibicuy, calle Belgrano Nº 846, o a través del correo\nelectrónico areadecomprasibicuy@hotmail.com. INFORMES: Tel. 3446 251069.\n  Secretaria de gobierno y Hacienda: Daiana Bernanda Villarroel - Presidente Municipal: Ezequiel Martin Maneiro.-",
       "organismo": "Municipalidad de Ibicuy",
       "pago_evidencias": [],
       "presupuesto": {
-        "importe": "260000000.00",
+        "importe": "260000000",
         "moneda": "ARS"
       },
       "procedimiento": "licitacion publica 5/2026",
@@ -757,8 +992,12 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "licitacion publica 5/2026 ISLAS DEL IBICUY\n\n                                             MUNICIPALIDAD DE IBICUY\n                                            Li ci taci ón Pública Nº 05/2026\n                                                   Decreto Nº 270/2026\n OBJETO: Adquisición de un (1) camión nuevo, 0 km, sin uso, completo, carrozado y equipado con caja volcadora\ntipo trivuelco de ocho (8) a diez (10) m³ montada sobre el chasis, destinado al Área de Obras Públicas de la\nMunicipalidad de Ibicuy, conforme a las especificaciones de los respectivos pliegos.\n  PRESUPUESTO OFICIAL: PESOS DOSCIENTOS SESENTA MILLONES ($260.000.000,00).\n  VALOR DEL PLIEGO: Sin costo.\n  GARANTÍA DE MANTENIMIENTO DE OFERTA: PESOS DOS MILLONES SEISCIENTOS MIL ($2.600.000,00),\nequivalente al 1 % del presupuesto oficial.\n  PRESENTACIÓN DE OFERTAS: Hasta el día 2 de febrero de 2027, a las 12:00 horas, en sobre cerrado, por\nMesa de Entradas de la Municipalidad de Ibicuy, sita en calle Belgrano Nº 846, Ibicuy, departamento Islas del\nIbicuy, provincia de Entre Ríos.\n  APERTURA DE OFERTAS: El día 2 de febrero de 2027, a las 12:00 horas, en la sede municipal.\n  CONSULTA Y RETIRO DE PLIEGOS: En la Municipalidad de Ibicuy, calle Belgrano Nº 846, o a través del correo\nelectrónico areadecomprasibicuy@hotmail.com.\n  INFORMES: Tel. 3446 251069.\n  Secretaria de Gobierno y Hacienda: Daiana Bernanda Villarroel - Presidente Municipal: Ezequiel Martin Maneiro.-",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
+      "titulo": "licitacion publica 5/2026 ISLAS DEL IBICUY\n\n                                            MUNICIPALIDAD DE IBICUY\n                                            Li ci taci ón Pública N° 5/ 2026\n                                                  Decreto Nº 270/2026\n  OBJETO: Adquisición de un (1) camión nuevo, 0 km, sin uso, completo, carrozado y equipado con caja volcadora\ntipo trivuelco de ocho (8) a diez (10) m³ montada sobre el chasis, destinado al Área de Obras Públicas de la\nMunicipalidad de Ibicuy, conforme a las especificaciones de los respectivos pliegos.\n  PRESUPUESTO OFICIAL: PESOS DOSCIENTOS SESENTA MILLONES ($ 260.000.000, 00).\n  VALOR DEL PLIEGO: Sin costo.\n  GARANTÍA DE MANTENIMIENTO DE OFERTA: PESOS DOS MILLONES SEISCIENTOS MIL ($2.600.000,00),\nequivalente al 1 % del presupuesto oficial.\n  PRESENTACIÓN DE OFERTAS: Hasta el día 2 de febrero de 2027, a las 12:00 horas, en sobre cerrado, por\nMesa de Entradas de la Municipalidad de Ibicuy, sita en calle Belgrano Nº 846, Ibicuy, departamento Islas del\nIbicuy, provincia de Entre Ríos.\n  APERTURA DE OFERTAS: El día 2 de febrero de 2027, a las 12:00 horas, en la sede municipal.\n  CONSULTA Y RETIRO DE PLIEGOS: En la Municipalidad de Ibicuy, calle Belgrano Nº 846, o a través del correo\nelectrónico areadecomprasibicuy@hotmail.com. INFORMES: Tel. 3446 251069.\n  Secretaria de gobierno y Hacienda: Daiana Bernanda Villarroel - Presidente Municipal: Ezequiel Martin Maneiro.-",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/28-12-26.pdf",
+      "urls_publicacion": [
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
+        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/28-12-26.pdf"
+      ],
       "pago": {
         "estado": "PENDIENTE",
         "clasificacion": "NO_INFORMADO",
@@ -797,7 +1036,7 @@
       ],
       "id": "7abda955118888aaab83a41bc3c751d195f14c0fa5eade3ba1d5f52ca81b5d8b",
       "primera_deteccion": "2026-12-24T14:42:55.892529-03:00",
-      "ultima_deteccion": "2026-12-27T14:27:18.078366-03:00",
+      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "7abda955118888aaab83a41bc3c751d195f14c0fa5eade3ba1d5f52ca81b5d8b"
@@ -806,21 +1045,26 @@
         {
           "id": "7abda955118888aaab83a41bc3c751d195f14c0fa5eade3ba1d5f52ca81b5d8b",
           "numero_procedimiento": "5/2026",
-          "objeto": "ISLAS DEL IBICUY\n\n                                             MUNICIPALIDAD DE IBICUY\n                                            Li ci taci ón Pública Nº 05/2026\n                                                   Decreto Nº 270/2026\n OBJETO: Adquisición de un (1) camión nuevo, 0 km, sin uso, completo, carrozado y equipado con caja volcadora\ntipo trivuelco de ocho (8) a diez (10) m³ montada sobre el chasis, destinado al Área de Obras Públicas de la\nMunicipalidad de Ibicuy, conforme a las especificaciones de los respectivos pliegos.\n  PRESUPUESTO OFICIAL: PESOS DOSCIENTOS SESENTA MILLONES ($260.000.000,00).\n  VALOR DEL PLIEGO: Sin costo.\n  GARANTÍA DE MANTENIMIENTO DE OFERTA: PESOS DOS MILLONES SEISCIENTOS MIL ($2.600.000,00),\nequivalente al 1 % del presupuesto oficial.\n  PRESENTACIÓN DE OFERTAS: Hasta el día 2 de febrero de 2027, a las 12:00 horas, en sobre cerrado, por\nMesa de Entradas de la Municipalidad de Ibicuy, sita en calle Belgrano Nº 846, Ibicuy, departamento Islas del\nIbicuy, provincia de Entre Ríos.\n  APERTURA DE OFERTAS: El día 2 de febrero de 2027, a las 12:00 horas, en la sede municipal.\n  CONSULTA Y RETIRO DE PLIEGOS: En la Municipalidad de Ibicuy, calle Belgrano Nº 846, o a través del correo\nelectrónico areadecomprasibicuy@hotmail.com.\n  INFORMES: Tel. 3446 251069.\n  Secretaria de Gobierno y Hacienda: Daiana Bernanda Villarroel - Presidente Municipal: Ezequiel Martin Maneiro.-",
+          "objeto": "ISLAS DEL IBICUY\n\n                                            MUNICIPALIDAD DE IBICUY\n                                            Li ci taci ón Pública N° 5/ 2026\n                                                  Decreto Nº 270/2026\n  OBJETO: Adquisición de un (1) camión nuevo, 0 km, sin uso, completo, carrozado y equipado con caja volcadora\ntipo trivuelco de ocho (8) a diez (10) m³ montada sobre el chasis, destinado al Área de Obras Públicas de la\nMunicipalidad de Ibicuy, conforme a las especificaciones de los respectivos pliegos.\n  PRESUPUESTO OFICIAL: PESOS DOSCIENTOS SESENTA MILLONES ($ 260.000.000, 00).\n  VALOR DEL PLIEGO: Sin costo.\n  GARANTÍA DE MANTENIMIENTO DE OFERTA: PESOS DOS MILLONES SEISCIENTOS MIL ($2.600.000,00),\nequivalente al 1 % del presupuesto oficial.\n  PRESENTACIÓN DE OFERTAS: Hasta el día 2 de febrero de 2027, a las 12:00 horas, en sobre cerrado, por\nMesa de Entradas de la Municipalidad de Ibicuy, sita en calle Belgrano Nº 846, Ibicuy, departamento Islas del\nIbicuy, provincia de Entre Ríos.\n  APERTURA DE OFERTAS: El día 2 de febrero de 2027, a las 12:00 horas, en la sede municipal.\n  CONSULTA Y RETIRO DE PLIEGOS: En la Municipalidad de Ibicuy, calle Belgrano Nº 846, o a través del correo\nelectrónico areadecomprasibicuy@hotmail.com. INFORMES: Tel. 3446 251069.\n  Secretaria de gobierno y Hacienda: Daiana Bernanda Villarroel - Presidente Municipal: Ezequiel Martin Maneiro.-",
           "fecha_apertura": "2027-02-02",
           "fecha_limite_presentacion": "2027-02-02",
           "evento_publicado": null,
           "numero_convocatoria": "1",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/28-12-26.pdf",
           "documentos": [
             {
               "titulo": "Boletín complementario",
               "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/24-12-26.pdf"
+            },
+            {
+              "titulo": "Boletín complementario",
+              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/28-12-26.pdf"
             }
           ]
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
+      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -935,7 +1179,7 @@
       ],
       "id": "21cab8eabb1f2f74c0af20a898d568ad0a0a23fcd45b77b89731e4b4db9e951b",
       "primera_deteccion": "2026-12-16T02:08:30.882351-03:00",
-      "ultima_deteccion": "2026-12-27T14:27:18.078366-03:00",
+      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "21cab8eabb1f2f74c0af20a898d568ad0a0a23fcd45b77b89731e4b4db9e951b"
@@ -967,292 +1211,6 @@
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
       "limite_presentacion_comprobado": "2027-01-08T10:50:00-03:00"
-    },
-    {
-      "detalle_completo": true,
-      "documentos": [
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf"
-        },
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf"
-        }
-      ],
-      "enlace_pliego": null,
-      "evento_publicado": null,
-      "evidencia_url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
-      "evidencias_campos": {
-        "fecha_apertura": {
-          "texto": "el dia 28 de diciembre del ano 2026 a las 11:00 horas. ",
-          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones"
-        },
-        "fecha_limite_presentacion": {
-          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
-          "texto": "2026-12-28t10:00:00-03:00"
-        },
-        "numero_procedimiento": {
-          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
-          "texto": "licitacion publica 28/2026"
-        },
-        "tipo_procedimiento": {
-          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
-          "texto": "licitacion publica 28/2026"
-        }
-      },
-      "fecha_apertura": "2026-12-28",
-      "fecha_apertura_texto": null,
-      "fecha_limite_presentacion": "2026-12-28",
-      "fecha_limite_presentacion_texto": "2026-12-28T10:00:00-03:00",
-      "fecha_publicacion": null,
-      "fecha_publicacion_texto": null,
-      "fuente": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
-      "fuentes_observadas": [
-        "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
-        "https://www.entrerios.gov.ar/boletin/"
-      ],
-      "hora_apertura": "11:00",
-      "hora_limite_presentacion": "10:00",
-      "localidad": "Gualeguaychú",
-      "modalidad_presentacion": [],
-      "numero_convocatoria": "1",
-      "numero_oficial_sin_interpretar": "28/2026",
-      "numero_procedimiento": "28/2026",
-      "objeto": "LICITACIÓN PÚBLICA Nº 28/2026 SECRETARÍA DE DESARROLLO HUMANO CONTRATACIÓN DEL SERVICIO de QUINIENTOS SESENTA Y UN (561) TRASLADOS EN TRANSPORTE -ida y vuelta- para las diferentes actividades organizadas por la Municipalidad de San José de Gualeguaychú... pdf",
-      "organismo": "Municipalidad de Gualeguaychú",
-      "pago_evidencias": [],
-      "presupuesto": null,
-      "procedimiento": "licitacion publica 28/2026",
-      "provincia": "Entre Ríos",
-      "rango_evidencia": 1,
-      "registro_estructurado": false,
-      "requiere_revalidacion": false,
-      "situacion_publicada": null,
-      "tipo_procedimiento": "licitacion publica",
-      "titulo": "LICITACIÓN PÚBLICA Nº 28/2026 SECRETARÍA DE DESARROLLO HUMANO CONTRATACIÓN DEL SERVICIO de QUINIENTOS SESENTA Y UN (561) TRASLADOS EN TRANSPORTE -ida y vuelta- para las diferentes actividades organizadas por la Municipalidad de San José de Gualeguaychú... pdf",
-      "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-28-2026",
-      "urls_publicacion": [
-        "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-28-2026",
-        "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
-        "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones&page=1",
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf",
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf"
-      ],
-      "pago": {
-        "estado": "PENDIENTE",
-        "clasificacion": "NO_INFORMADO",
-        "etiqueta": "Pendiente de verificar",
-        "plazos_dias": [],
-        "hitos_inicio": [],
-        "documento_respaldo": null,
-        "documentos_respaldo": [],
-        "evidencias": [],
-        "prioritario": false,
-        "motivo": "SIN_CLAUSULA_COMPROBADA"
-      },
-      "condiciones_pago": "Pendiente de verificar",
-      "enlace_condiciones_pago": null,
-      "pago_prioritario": false,
-      "desierta": false,
-      "fracasada": false,
-      "segundo_llamado": false,
-      "reapertura": false,
-      "llamado_especial": false,
-      "procedimiento_canonico": "licitacion publica 28/2026",
-      "convocatoria": "1",
-      "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": "2026-12-28T11:00:00-03:00",
-      "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": "2026-12-28T10:00:00-03:00",
-      "fecha_referencia_vencimiento": "2026-12-28",
-      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
-      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
-      "antiguedad_publicacion": "DESCONOCIDA",
-      "estimacion_comercial": null,
-      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
-      "campos_desconocidos": [
-        "presupuesto",
-        "fecha_publicacion",
-        "enlace_pliego"
-      ],
-      "id": "0395ffa7b69aa921dbf95096594a682dae963de413a98dc7352f8ec931d45b10",
-      "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-27T14:27:18.078366-03:00",
-      "observada_esta_corrida": true,
-      "ids_historial": [
-        "0395ffa7b69aa921dbf95096594a682dae963de413a98dc7352f8ec931d45b10"
-      ],
-      "variantes_historial": [
-        {
-          "id": "0395ffa7b69aa921dbf95096594a682dae963de413a98dc7352f8ec931d45b10",
-          "numero_procedimiento": "28/2026",
-          "objeto": "LICITACIÓN PÚBLICA Nº 28/2026 SECRETARÍA DE DESARROLLO HUMANO CONTRATACIÓN DEL SERVICIO de QUINIENTOS SESENTA Y UN (561) TRASLADOS EN TRANSPORTE -ida y vuelta- para las diferentes actividades organizadas por la Municipalidad de San José de Gualeguaychú... pdf",
-          "fecha_apertura": "2026-12-28",
-          "fecha_limite_presentacion": "2026-12-28",
-          "evento_publicado": null,
-          "numero_convocatoria": "1",
-          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-28-2026",
-          "documentos": [
-            {
-              "titulo": "Boletín complementario",
-              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf"
-            },
-            {
-              "titulo": "Boletín complementario",
-              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf"
-            }
-          ]
-        }
-      ],
-      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "estado_comercial": "VIGENTE_VERIFICADA",
-      "presentacion_verificada": true,
-      "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-28T10:00:00-03:00"
-    },
-    {
-      "detalle_completo": true,
-      "documentos": [
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf"
-        },
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf"
-        }
-      ],
-      "enlace_pliego": null,
-      "evento_publicado": null,
-      "evidencia_url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
-      "evidencias_campos": {
-        "fecha_apertura": {
-          "texto": "el dia 28 de diciembre del ano 2026 a las 11:00 horas. ",
-          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones"
-        },
-        "fecha_limite_presentacion": {
-          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
-          "texto": "2026-12-28t10:00:00-03:00"
-        },
-        "numero_procedimiento": {
-          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
-          "texto": "licitacion publica 29/2026"
-        },
-        "tipo_procedimiento": {
-          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
-          "texto": "licitacion publica 29/2026"
-        }
-      },
-      "fecha_apertura": "2026-12-28",
-      "fecha_apertura_texto": null,
-      "fecha_limite_presentacion": "2026-12-28",
-      "fecha_limite_presentacion_texto": "2026-12-28T10:00:00-03:00",
-      "fecha_publicacion": null,
-      "fecha_publicacion_texto": null,
-      "fuente": "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
-      "fuentes_observadas": [
-        "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
-        "https://www.entrerios.gov.ar/boletin/"
-      ],
-      "hora_apertura": "11:00",
-      "hora_limite_presentacion": "10:00",
-      "localidad": "Gualeguaychú",
-      "modalidad_presentacion": [],
-      "numero_convocatoria": "1",
-      "numero_oficial_sin_interpretar": "29/2026",
-      "numero_procedimiento": "29/2026",
-      "objeto": "LICITACIÓN PÚBLICA Nº 29/2026 SECRETARÍA DE DESARROLLO TERRITORIAL E INFRAESTRUCTURA ADQUISICIÓN de DOS (2) QUEMADORES, destinados a la prestación de servicio en las tareas de pavimentación que lleva adelante la Secretaría de Desarrollo Territorial e Infraestructura de la Municipalidad... pdf",
-      "organismo": "Municipalidad de Gualeguaychú",
-      "pago_evidencias": [],
-      "presupuesto": null,
-      "procedimiento": "licitacion publica 29/2026",
-      "provincia": "Entre Ríos",
-      "rango_evidencia": 1,
-      "registro_estructurado": false,
-      "requiere_revalidacion": false,
-      "situacion_publicada": null,
-      "tipo_procedimiento": "licitacion publica",
-      "titulo": "LICITACIÓN PÚBLICA Nº 29/2026 SECRETARÍA DE DESARROLLO TERRITORIAL E INFRAESTRUCTURA ADQUISICIÓN de DOS (2) QUEMADORES, destinados a la prestación de servicio en las tareas de pavimentación que lleva adelante la Secretaría de Desarrollo Territorial e Infraestructura de la Municipalidad... pdf",
-      "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-29-2026",
-      "urls_publicacion": [
-        "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-29-2026",
-        "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones",
-        "https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones&page=1",
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf",
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf"
-      ],
-      "pago": {
-        "estado": "PENDIENTE",
-        "clasificacion": "NO_INFORMADO",
-        "etiqueta": "Pendiente de verificar",
-        "plazos_dias": [],
-        "hitos_inicio": [],
-        "documento_respaldo": null,
-        "documentos_respaldo": [],
-        "evidencias": [],
-        "prioritario": false,
-        "motivo": "SIN_CLAUSULA_COMPROBADA"
-      },
-      "condiciones_pago": "Pendiente de verificar",
-      "enlace_condiciones_pago": null,
-      "pago_prioritario": false,
-      "desierta": false,
-      "fracasada": false,
-      "segundo_llamado": false,
-      "reapertura": false,
-      "llamado_especial": false,
-      "procedimiento_canonico": "licitacion publica 29/2026",
-      "convocatoria": "1",
-      "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": "2026-12-28T11:00:00-03:00",
-      "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": "2026-12-28T10:00:00-03:00",
-      "fecha_referencia_vencimiento": "2026-12-28",
-      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
-      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
-      "antiguedad_publicacion": "DESCONOCIDA",
-      "estimacion_comercial": null,
-      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
-      "campos_desconocidos": [
-        "presupuesto",
-        "fecha_publicacion",
-        "enlace_pliego"
-      ],
-      "id": "23ae975fa24e620b911ddda15c9febd2c5c1692bd88bfe0effa5b016f9decd0e",
-      "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-27T14:27:18.078366-03:00",
-      "observada_esta_corrida": true,
-      "ids_historial": [
-        "23ae975fa24e620b911ddda15c9febd2c5c1692bd88bfe0effa5b016f9decd0e"
-      ],
-      "variantes_historial": [
-        {
-          "id": "23ae975fa24e620b911ddda15c9febd2c5c1692bd88bfe0effa5b016f9decd0e",
-          "numero_procedimiento": "29/2026",
-          "objeto": "LICITACIÓN PÚBLICA Nº 29/2026 SECRETARÍA DE DESARROLLO TERRITORIAL E INFRAESTRUCTURA ADQUISICIÓN de DOS (2) QUEMADORES, destinados a la prestación de servicio en las tareas de pavimentación que lleva adelante la Secretaría de Desarrollo Territorial e Infraestructura de la Municipalidad... pdf",
-          "fecha_apertura": "2026-12-28",
-          "fecha_limite_presentacion": "2026-12-28",
-          "evento_publicado": null,
-          "numero_convocatoria": "1",
-          "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-29-2026",
-          "documentos": [
-            {
-              "titulo": "Boletín complementario",
-              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/18-12-26.pdf"
-            },
-            {
-              "titulo": "Boletín complementario",
-              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/21-12-26.pdf"
-            }
-          ]
-        }
-      ],
-      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "estado_comercial": "VIGENTE_VERIFICADA",
-      "presentacion_verificada": true,
-      "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-28T10:00:00-03:00"
     },
     {
       "campos_oficiales": {
@@ -1592,7 +1550,7 @@
       ],
       "id": "d014db93230c56f3060f107841d4fd988519ca553821563eddcff0c830a0fdfc",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-27T14:27:18.078366-03:00",
+      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "d014db93230c56f3060f107841d4fd988519ca553821563eddcff0c830a0fdfc"
@@ -1750,7 +1708,7 @@
       ],
       "id": "32cf07faecfdd5aca9af3c25d11a2d310e22138a08324af6278ca621646ec17d",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-27T14:27:18.078366-03:00",
+      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "32cf07faecfdd5aca9af3c25d11a2d310e22138a08324af6278ca621646ec17d"
@@ -1804,7 +1762,21 @@
           "nombreCategoria": "Bienes",
           "uuid": "801b7a815bdb4b458d71352f08d507f5"
         },
-        "circulares": [],
+        "circulares": [
+          {
+            "adjuntos": [
+              {
+                "nombre": "Circular 1 con consulta-Licitación 1281.pdf",
+                "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/6d5b7264-ba58-41a8-98f8-beb21a65fe9d.pdf"
+              }
+            ],
+            "descripcion": "",
+            "documentoAdjuntoUrl": null,
+            "estado": "ESTADO_APROBADA",
+            "fechaCircular": "2026-12-28T00:00:00Z",
+            "uuid": "7e392fba425749ebbdce1da72d66986a"
+          }
+        ],
         "consideracionesGenerales": null,
         "contactosAdministrativos": [
           {
@@ -2050,7 +2022,7 @@
       ],
       "id": "6a3a0a33cf7f7acad14b994b303019ca63f505fd445272b4f46dc8623981f3e5",
       "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-27T14:27:18.078366-03:00",
+      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "6a3a0a33cf7f7acad14b994b303019ca63f505fd445272b4f46dc8623981f3e5"
@@ -2205,7 +2177,7 @@
       ],
       "id": "663b21a7f3b060ea7bece93d7da1a1cab124272a5c51794616a6163581b7f564",
       "primera_deteccion": "2026-12-18T13:49:02.171506-03:00",
-      "ultima_deteccion": "2026-12-27T14:27:18.078366-03:00",
+      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "663b21a7f3b060ea7bece93d7da1a1cab124272a5c51794616a6163581b7f564"
@@ -2348,7 +2320,7 @@
       ],
       "id": "31308b1adbac12cc957364dd66ef2ed4088387accc5d4e959c6a43d55c198bae",
       "primera_deteccion": "2026-12-18T13:49:02.171506-03:00",
-      "ultima_deteccion": "2026-12-27T14:27:18.078366-03:00",
+      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "31308b1adbac12cc957364dd66ef2ed4088387accc5d4e959c6a43d55c198bae"
@@ -2496,7 +2468,7 @@
       ],
       "id": "d2f8157eed6df269891f8753e1af6d0feefb42e0f2a768824e714191a2ade6c6",
       "primera_deteccion": "2026-12-22T15:03:26.801151-03:00",
-      "ultima_deteccion": "2026-12-27T14:27:18.078366-03:00",
+      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "d2f8157eed6df269891f8753e1af6d0feefb42e0f2a768824e714191a2ade6c6"
@@ -2590,7 +2562,7 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Pliego de concesión Mangrullo • 523 kB • 481 click 19 octubre, 2026 ANEXO I • 2 MB • 288 click 19 octubre, 2026 Anexo II • 112 kB • 238 click 19 octubre, 2026 Anexo III • 174 kB • 288 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 253 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 252 click 19 octubre, 2026",
+      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Pliego de concesión Mangrullo • 523 kB • 493 click 19 octubre, 2026 ANEXO I • 2 MB • 295 click 19 octubre, 2026 Anexo II • 112 kB • 242 click 19 octubre, 2026 Anexo III • 174 kB • 295 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 258 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 258 click 19 octubre, 2026",
       "url": "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
       "urls_publicacion": [
         "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
@@ -2635,7 +2607,7 @@
       ],
       "id": "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99",
       "primera_deteccion": "2026-10-28T09:35:53.101913-03:00",
-      "ultima_deteccion": "2026-12-27T14:27:18.078366-03:00",
+      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99"
