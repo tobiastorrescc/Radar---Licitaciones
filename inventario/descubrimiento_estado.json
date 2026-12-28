@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "busquedas": {
-    "reparar:fuente-004": "2026-10-27T23:13:42.954528+00:00",
+    "reparar:fuente-004": "2026-12-28T21:37:59.011981+00:00",
     "sector:Santa Fe:hospital SAMCo": "2026-10-27T23:13:42.954528+00:00",
-    "reparar:fuente-005": "2026-10-27T23:13:42.954528+00:00",
+    "reparar:fuente-005": "2026-12-28T21:37:59.011981+00:00",
     "territorio:060021": "2026-11-20T12:02:55.811059+00:00",
-    "reparar:fuente-009": "2026-10-27T23:13:42.954528+00:00",
+    "reparar:fuente-009": "2026-12-28T21:37:59.011981+00:00",
     "sector:Santa Fe:universidad nacional": "2026-10-27T23:13:42.954528+00:00",
     "reparar:fuente-012": "2026-10-27T23:13:42.954528+00:00",
     "territorio:060112": "2026-11-23T22:41:25.297940+00:00",
@@ -21,16 +21,16 @@
     "sector:Entre Ríos:universidad nacional": "2026-10-27T23:13:42.954528+00:00",
     "reparar:fuente-034": "2026-12-25T17:44:51.389756+00:00",
     "territorio:060161": "2026-11-27T20:02:47.788622+00:00",
-    "reparar:fuente-036": "2026-10-27T23:13:42.954528+00:00",
+    "reparar:fuente-036": "2026-12-28T21:37:59.011981+00:00",
     "sector:Entre Ríos:empresa pública ente puerto vialidad": "2026-10-27T23:13:42.954528+00:00",
-    "reparar:fuente-040": "2026-10-27T23:13:42.954528+00:00",
+    "reparar:fuente-040": "2026-12-28T21:37:59.011981+00:00",
     "territorio:060210": "2026-11-27T20:02:47.788622+00:00",
     "directorio:fuente-004": "2026-10-27T23:19:30.751151+00:00",
     "directorio:fuente-005": "2026-10-27T23:19:30.751151+00:00",
     "territorio:822574": "2026-10-27T23:19:30.751151+00:00",
     "directorio:fuente-009": "2026-10-27T23:19:30.751151+00:00",
     "directorio:fuente-012": "2026-10-27T23:19:30.751151+00:00",
-    "territorio:300437": "2026-10-27T23:19:30.751151+00:00",
+    "territorio:300437": "2026-12-28T21:37:59.011981+00:00",
     "directorio:fuente-013": "2026-10-27T23:19:30.751151+00:00",
     "directorio:fuente-015": "2026-10-27T23:19:30.751151+00:00",
     "directorio:fuente-023": "2026-10-27T23:19:30.751151+00:00",
@@ -129,13 +129,13 @@
     "sector:Entre Ríos:(empresa pública OR ente descentralizado OR puerto OR vialidad)": "2026-10-27T23:37:27.076662+00:00",
     "sector:Buenos Aires:(hospital OR SAMCo)": "2026-12-25T17:44:51.389756+00:00",
     "sector:Buenos Aires:(universidad nacional OR universidad provincial)": "2026-12-25T17:44:51.389756+00:00",
-    "sector:Buenos Aires:(empresa pública OR ente descentralizado OR puerto OR vialidad)": "2026-10-27T23:37:27.076662+00:00",
+    "sector:Buenos Aires:(empresa pública OR ente descentralizado OR puerto OR vialidad)": "2026-12-28T21:37:59.011981+00:00",
     "territorio:822119": "2026-10-27T23:37:27.076662+00:00",
     "territorio:309605": "2026-10-27T23:37:27.076662+00:00",
-    "territorio:060427": "2026-10-27T23:37:27.076662+00:00",
+    "territorio:060427": "2026-12-28T21:37:59.011981+00:00",
     "territorio:822126": "2026-10-27T23:37:27.076662+00:00",
     "territorio:300266": "2026-10-27T23:37:27.076662+00:00",
-    "territorio:060462": "2026-10-27T23:37:27.076662+00:00",
+    "territorio:060462": "2026-12-28T21:37:59.011981+00:00",
     "territorio:820091": "2026-10-27T23:37:27.076662+00:00",
     "territorio:302007": "2026-10-27T23:37:27.076662+00:00",
     "territorio:060469": "2026-10-27T23:37:27.076662+00:00",
@@ -836,7 +836,10 @@
     "territorio:822399": "2026-12-25T17:44:51.389756+00:00",
     "territorio:822756": "2026-12-25T17:44:51.389756+00:00",
     "territorio:823463": "2026-12-25T17:44:51.389756+00:00",
-    "territorio:822406": "2026-12-25T17:44:51.389756+00:00"
+    "territorio:822406": "2026-12-25T17:44:51.389756+00:00",
+    "territorio:823365": "2026-12-28T21:37:59.011981+00:00",
+    "territorio:823624": "2026-12-28T21:37:59.011981+00:00",
+    "territorio:sin-codigo:adf06cc71418a8155b14": "2026-12-28T21:37:59.011981+00:00"
   },
   "candidatos": {
     "inventario-fuente-034": {
@@ -11425,16 +11428,16 @@
           "nombre_publicado": true,
           "jurisdiccion_publicada": true,
           "url": "https://baigorria.gob.ar/compras/",
-          "sha256": "3f147b09b61d7c3abd0b00d114da6d70614f862e327f3971b9ff5253f352135e",
+          "sha256": "f10f03bbee51805dd8fa78c9a862e5d4e9dd0657da19fc89c39ad5c5a11e09ec",
           "cabecera": "▷ Compras | Municipalidad de Granadero Baigorria  COMPRAS",
           "motivo": null
         },
         "procedimientos_con_objeto": 0,
-        "fecha": "2026-12-18T16:53:53.679708+00:00",
+        "fecha": "2026-12-28T21:38:50.183859+00:00",
         "motivo": "Extracción incompleta, sin procedimiento/objeto comprobado o con incidencias",
         "ejemplos": []
       },
-      "ultima_revision": "2026-12-18T16:53:04.480133+00:00",
+      "ultima_revision": "2026-12-28T21:37:59.011981+00:00",
       "version_verificador": 4,
       "errores": [
         {
@@ -11445,7 +11448,7 @@
           "error": "Listado no reconocido; no se declara vacío"
         }
       ],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261218T165317-44a3485c/0004.json",
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261228T213813-82952f15/0005.json",
       "prioridad_rapida": {
         "puntos": 9,
         "razones": [
@@ -11470,10 +11473,10 @@
           "historial_convocatorias",
           "documentos_publicados"
         ],
-        "distancia_geodesica_km": 12.29,
-        "ultima_revision": null
+        "distancia_geodesica_km": null,
+        "ultima_revision": "2026-12-18T16:53:04.480133+00:00"
       },
-      "ultima_exploracion_rapida": "2026-12-18T16:53:04.480133+00:00",
+      "ultima_exploracion_rapida": "2026-12-28T21:37:59.011981+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
     },
     "contraste-d7fcb0585e932c70f66c": {
@@ -15806,8 +15809,8 @@
         "desconocidos": [
           "publicacion_ultimos_7_dias"
         ],
-        "distancia_geodesica_km": null,
-        "ultima_revision": "2026-12-15T08:32:11.640334+00:00"
+        "distancia_geodesica_km": 153.62,
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-25T17:44:51.389756+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
@@ -15871,8 +15874,8 @@
         "desconocidos": [
           "publicacion_ultimos_7_dias"
         ],
-        "distancia_geodesica_km": null,
-        "ultima_revision": "2026-12-15T08:32:11.640334+00:00"
+        "distancia_geodesica_km": 153.62,
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-25T17:44:51.389756+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
@@ -15936,8 +15939,8 @@
         "desconocidos": [
           "publicacion_ultimos_7_dias"
         ],
-        "distancia_geodesica_km": null,
-        "ultima_revision": "2026-12-15T08:32:11.640334+00:00"
+        "distancia_geodesica_km": 153.62,
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-25T17:44:51.389756+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
@@ -15997,7 +16000,7 @@
         "estado": "PENDIENTE",
         "motivo": "Plazo agotado o worker incompleto; resultados parciales conservados"
       },
-      "ultima_revision": "2026-12-18T16:53:04.480133+00:00",
+      "ultima_revision": "2026-12-28T21:37:59.011981+00:00",
       "version_verificador": 4,
       "errores": [
         {
@@ -16011,14 +16014,14 @@
           "permanencia": "NO_DETERMINADA"
         },
         {
-          "categoria": "EXTRACCION",
+          "categoria": "RED",
           "tipo": "TIEMPO_FUENTE",
           "timeout": true,
           "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "EXTRACCION"
+          "fase": "DESCARGA"
         }
       ],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261218T165317-44a3485c/0000.json",
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261228T213813-82952f15/0000.json",
       "prioridad_rapida": {
         "puntos": 11,
         "razones": [
@@ -16047,10 +16050,10 @@
           "publicacion_ultimos_7_dias",
           "documentos_publicados"
         ],
-        "distancia_geodesica_km": 165.34,
-        "ultima_revision": null
+        "distancia_geodesica_km": null,
+        "ultima_revision": "2026-12-18T16:53:04.480133+00:00"
       },
-      "ultima_exploracion_rapida": "2026-12-18T16:53:04.480133+00:00",
+      "ultima_exploracion_rapida": "2026-12-28T21:37:59.011981+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
     },
     "contraste-31a38639b6e55f3e5ebf": {
@@ -18263,22 +18266,22 @@
       "fecha_descubrimiento": "2026-11-09T13:28:17.622625+00:00",
       "validacion": {
         "estado": "PENDIENTE",
-        "motivo": "Nivel rápido sin identidad/señales suficientes; no acredita ausencia de compras"
+        "motivo": "Plazo agotado o worker incompleto; resultados parciales conservados"
       },
-      "ultima_revision": "2026-12-18T16:53:04.480133+00:00",
+      "ultima_revision": "2026-12-28T21:37:59.011981+00:00",
       "version_verificador": 4,
       "errores": [
         {
-          "categoria": "RED",
+          "categoria": "EXTRACCION",
           "tipo": "TIEMPO_FUENTE",
           "timeout": true,
           "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "DESCARGA"
+          "fase": "EXTRACCION"
         }
       ],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261204T195207-e309e94d/0000.json",
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261228T213813-82952f15/0006.json",
       "prioridad_rapida": {
-        "puntos": 9,
+        "puntos": 11,
         "razones": [
           {
             "criterio": "identidad_verificada",
@@ -18291,6 +18294,11 @@
             "evidencia": true
           },
           {
+            "criterio": "historial_convocatorias",
+            "peso": 2,
+            "evidencia": true
+          },
+          {
             "criterio": "accesible",
             "peso": 1,
             "evidencia": true
@@ -18298,14 +18306,13 @@
         ],
         "desconocidos": [
           "publicacion_ultimos_7_dias",
-          "historial_convocatorias",
           "documentos_publicados"
         ],
-        "distancia_geodesica_km": 159.04,
-        "ultima_revision": null
+        "distancia_geodesica_km": null,
+        "ultima_revision": "2026-12-18T16:53:04.480133+00:00"
       },
-      "ultima_exploracion_rapida": "2026-12-18T16:53:04.480133+00:00",
-      "estado_nivel1": "PENDIENTE_IDENTIDAD_O_CONVOCATORIAS"
+      "ultima_exploracion_rapida": "2026-12-28T21:37:59.011981+00:00",
+      "estado_nivel1": "CANDIDATA_CON_SENALES"
     },
     "contraste-571baa3d5dc65fe9ebd7": {
       "url": "https://ceres.gob.ar/",
@@ -18400,8 +18407,8 @@
         "desconocidos": [
           "publicacion_ultimos_7_dias"
         ],
-        "distancia_geodesica_km": null,
-        "ultima_revision": "2026-12-15T08:32:11.640334+00:00"
+        "distancia_geodesica_km": 153.62,
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-25T17:44:51.389756+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
@@ -18467,7 +18474,7 @@
         "estado": "PENDIENTE",
         "motivo": "Plazo agotado o worker incompleto; resultados parciales conservados"
       },
-      "ultima_revision": "2026-12-18T16:53:04.480133+00:00",
+      "ultima_revision": "2026-12-28T21:37:59.011981+00:00",
       "version_verificador": 4,
       "errores": [
         {
@@ -18488,7 +18495,7 @@
           "fase": "DESCARGA"
         }
       ],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261218T165317-44a3485c/0001.json",
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261228T213813-82952f15/0001.json",
       "prioridad_rapida": {
         "puntos": 11,
         "razones": [
@@ -18517,10 +18524,10 @@
           "publicacion_ultimos_7_dias",
           "documentos_publicados"
         ],
-        "distancia_geodesica_km": 165.34,
-        "ultima_revision": null
+        "distancia_geodesica_km": null,
+        "ultima_revision": "2026-12-18T16:53:04.480133+00:00"
       },
-      "ultima_exploracion_rapida": "2026-12-18T16:53:04.480133+00:00",
+      "ultima_exploracion_rapida": "2026-12-28T21:37:59.011981+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES"
     },
     "contraste-51829e55452257e786a9": {
@@ -19863,11 +19870,11 @@
           "historial_convocatorias"
         ],
         "distancia_geodesica_km": 46.32,
-        "ultima_revision": null
+        "ultima_revision": "2026-12-18T16:53:04.480133+00:00"
       },
-      "ultima_exploracion_rapida": "2026-12-18T16:53:04.480133+00:00",
+      "ultima_exploracion_rapida": "2026-12-28T21:37:59.011981+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES",
-      "ultima_revision": "2026-12-18T16:53:04.480133+00:00",
+      "ultima_revision": "2026-12-28T21:37:59.011981+00:00",
       "version_verificador": 4,
       "errores": [
         {
@@ -19878,7 +19885,7 @@
           "fase": "DESCARGA"
         }
       ],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261218T165317-44a3485c/0002.json"
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261228T213813-82952f15/0002.json"
     },
     "contraste-ee6b40d3593487020036": {
       "localidad": "Máximo Paz",
@@ -20180,7 +20187,9 @@
       "fecha_descubrimiento": "2026-11-13T11:58:54.416318+00:00",
       "validacion": {
         "estado": "PENDIENTE",
-        "motivo": "Nivel rápido sin identidad/señales suficientes; no acredita ausencia de compras"
+        "motivo": "HTTP Error 429: Too Many Requests",
+        "identidad_verificada": false,
+        "procedimientos_con_objeto": 0
       },
       "prioridad_rapida": {
         "puntos": 10,
@@ -20211,11 +20220,11 @@
           "historial_convocatorias"
         ],
         "distancia_geodesica_km": 52.97,
-        "ultima_revision": null
+        "ultima_revision": "2026-12-18T16:53:04.480133+00:00"
       },
-      "ultima_exploracion_rapida": "2026-12-18T16:53:04.480133+00:00",
-      "estado_nivel1": "PENDIENTE_IDENTIDAD_O_CONVOCATORIAS",
-      "ultima_revision": "2026-12-18T16:53:04.480133+00:00",
+      "ultima_exploracion_rapida": "2026-12-28T21:37:59.011981+00:00",
+      "estado_nivel1": "CANDIDATA_CON_SENALES",
+      "ultima_revision": "2026-12-28T21:37:59.011981+00:00",
       "version_verificador": 4,
       "errores": [
         {
@@ -20229,7 +20238,7 @@
           "permanencia": "NO_DETERMINADA"
         }
       ],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261211T042412-3ab7af03/0004.json"
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261228T213813-82952f15/0004.json"
     },
     "contraste-3e822485e7900ba1d0ec": {
       "localidad": "Serodino",
@@ -20319,7 +20328,7 @@
           "publicacion_ultimos_7_dias"
         ],
         "distancia_geodesica_km": 175.67,
-        "ultima_revision": "2026-12-15T08:32:11.640334+00:00"
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-25T17:44:51.389756+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES",
@@ -20660,11 +20669,11 @@
           "documentos_publicados"
         ],
         "distancia_geodesica_km": 128.95,
-        "ultima_revision": null
+        "ultima_revision": "2026-12-18T16:53:04.480133+00:00"
       },
-      "ultima_exploracion_rapida": "2026-12-18T16:53:04.480133+00:00",
+      "ultima_exploracion_rapida": "2026-12-28T21:37:59.011981+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES",
-      "ultima_revision": "2026-12-18T16:53:04.480133+00:00",
+      "ultima_revision": "2026-12-28T21:37:59.011981+00:00",
       "version_verificador": 4,
       "errores": [
         {
@@ -20686,7 +20695,7 @@
           "fase": "DESCARGA"
         }
       ],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261218T165317-44a3485c/0003.json"
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261228T213813-82952f15/0007.json"
     },
     "contraste-3d5a78314c2b71afbe38": {
       "id": "auto-contraste-3d5a78314c2b71afbe38",
@@ -20788,7 +20797,7 @@
           "publicacion_ultimos_7_dias"
         ],
         "distancia_geodesica_km": 177.18,
-        "ultima_revision": "2026-12-15T08:32:11.640334+00:00"
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-25T17:44:51.389756+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES",
@@ -20822,7 +20831,7 @@
         "motivo": "Plazo agotado o worker incompleto; resultados parciales conservados"
       },
       "prioridad_rapida": {
-        "puntos": 9,
+        "puntos": 12,
         "razones": [
           {
             "criterio": "identidad_verificada",
@@ -20835,18 +20844,22 @@
             "evidencia": true
           },
           {
+            "criterio": "publicacion_ultimos_7_dias",
+            "peso": 3,
+            "evidencia": true
+          },
+          {
             "criterio": "accesible",
             "peso": 1,
             "evidencia": true
           }
         ],
         "desconocidos": [
-          "publicacion_ultimos_7_dias",
           "historial_convocatorias",
           "documentos_publicados"
         ],
         "distancia_geodesica_km": 145.62,
-        "ultima_revision": "2026-12-15T08:32:11.640334+00:00"
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-25T17:44:51.389756+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES",
@@ -20944,8 +20957,49 @@
       "origen": "INVESTIGACION_AGENTE",
       "fecha_descubrimiento": "2026-11-13T11:58:54.416318+00:00",
       "validacion": {
-        "estado": "PENDIENTE",
-        "motivo": "Nivel rápido sin identidad/señales suficientes; no acredita ausencia de compras"
+        "estado": "VALIDADA",
+        "identidad_verificada": true,
+        "identidad": {
+          "verificada": true,
+          "organismo": "Municipalidad de Villa del Rosario",
+          "localidad": "Villa del Rosario",
+          "ubicacion": {
+            "verificado": true,
+            "criterio": "PROVINCIA_DENTRO_DEL_ALCANCE"
+          },
+          "dominio_oficial": true,
+          "nombre_publicado": true,
+          "jurisdiccion_publicada": true,
+          "url": "https://vrosario.gob.ar/",
+          "sha256": "2c6d33214235a3bcd4961c5065bed8efe29baf81d41dbfd52dc9ee4a8cfb681d",
+          "cabecera": "Municipio Villa del Rosario | COMUNICADO IMPORTANTE C.I.C. ASUETO ADMINISTRATIVO CRONOGRAMA RECOLECCIÓN DE RESIDUOS RECONOCIMIENTO PARA NUESTROS DEPORTISTAS LA FERIA NAVIDEÑA SE VIVIÓ CON MUCHA ALEGRÍA CORALIA NAVIDEÑA BRINDÓ UN SHOW ESPECIAL EL TEATRO BRILLÓ EN VILLA DEL ROSARIO GESTIONES ANTE CAFESG POR OBRAS Y PROYECTOS RECONOCIMIENTO QUE FORTALECE EL TRABAJO POR LA EDUCACIÓN MAS SERVICOS TRÁMITES TELÉFONOS ÚTILES",
+          "motivo": null
+        },
+        "procedimientos_con_objeto": 2,
+        "fecha": "2026-12-28T21:39:12.390374+00:00",
+        "motivo": null,
+        "ejemplos": [
+          {
+            "organismo": "Municipalidad de Villa del Rosario",
+            "numero_procedimiento": "4/2025",
+            "objeto": "Facebook instagram youtube INICIO CIUDAD AUTORIDADES Gabinete de Gobierno Concejo Deliberante Organigrama Municipal NORMATIVAS D. Ejecutivo D. Legislativo REPARTICIONES Gobierno y Hacienda Secretaría Municipal Obras Públicas Cultura Deportes Salud Turismo DEPENDENCIAS Acción Social Discapacidad Familia Catastro Planeamiento Liquidaciones Compras y Contrataciones CONTACTOS PORTAL ACCESO Seleccionar página LLAMADO A LICITACIÓN PARA LA COMPRA DE MOTONIVELADORA OKM por Prensa Municipal | Jun 13, 2025 (𝗜𝗺𝗮𝗴𝗲𝗻 𝗶𝗹𝘂𝘀𝘁𝗿𝗮𝘁𝗶𝘃𝗮) La Municipalidad de Villa del Rosario llama a Licitación Pública Nº 04/2025, a fines de adquirir una Motoniveladora nueva OKm. PRESUPUESTO OFICIAL: $350.000.000,00 (pesos trescientos cincuenta millones con 00/100).- VALOR DEL PLIEGO: pesos cero ($ 0,00) sin costo.- APERTURA DE OFERTAS: La apertura de ofertas será el 25 de Junio de 2025, a la hora 10.00, en la sala Lorenzo Malgarín del Honorable Concejo Deliberante de la Municipalidad de Villa del Rosario, Entre Ríos. CONSULTAS Y ENTREGA DE PLIEGOS: Oficina de Compras Municipal (Tratado del Pilar 334) Tel. 03456 491000/491090) E-mail: compras@vrosario.gob.ar Facebook instagram youtube Todos Los Derechos Municipalidad de Villa del Rosario 2024 Desarrollo | Consultora Pautas",
+            "fecha_apertura": "2025-06-25",
+            "fecha_publicacion": "2025-06-26",
+            "vigencia": "VENCIDA",
+            "url": "https://vrosario.gob.ar/Organigrama.pdf",
+            "evidencia_url": "https://vrosario.gob.ar/?p=1241"
+          },
+          {
+            "organismo": "Municipalidad de Villa del Rosario",
+            "numero_procedimiento": null,
+            "objeto": "LLAMADO A LICITACIÓN PARA LA COMPRA DE MOTONIVELADORA OKM",
+            "fecha_apertura": null,
+            "fecha_publicacion": null,
+            "vigencia": "DESCONOCIDA",
+            "url": "https://vrosario.gob.ar/?p=1241",
+            "evidencia_url": "https://vrosario.gob.ar/?s=compra"
+          }
+        ]
       },
       "prioridad_rapida": {
         "puntos": 10,
@@ -20976,14 +21030,14 @@
           "historial_convocatorias"
         ],
         "distancia_geodesica_km": 354.1,
-        "ultima_revision": null
+        "ultima_revision": "2026-12-18T16:53:04.480133+00:00"
       },
-      "ultima_exploracion_rapida": "2026-12-18T16:53:04.480133+00:00",
-      "estado_nivel1": "PENDIENTE_IDENTIDAD_O_CONVOCATORIAS",
-      "ultima_revision": "2026-12-18T16:53:04.480133+00:00",
+      "ultima_exploracion_rapida": "2026-12-28T21:37:59.011981+00:00",
+      "estado_nivel1": "CANDIDATA_CON_SENALES",
+      "ultima_revision": "2026-12-28T21:37:59.011981+00:00",
       "version_verificador": 4,
       "errores": [],
-      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261211T042412-3ab7af03/0003.json"
+      "resultado_archivo": "/home/runner/work/Radar---Licitaciones/Radar---Licitaciones/work/descubrimiento-piloto/verificacion_ejecuciones/20261228T213813-82952f15/0003.json"
     },
     "contraste-356aef1e689182cc8043": {
       "id": "auto-contraste-356aef1e689182cc8043",
@@ -21325,7 +21379,7 @@
           "publicacion_ultimos_7_dias"
         ],
         "distancia_geodesica_km": 149.14,
-        "ultima_revision": "2026-12-15T08:32:11.640334+00:00"
+        "ultima_revision": null
       },
       "ultima_exploracion_rapida": "2026-12-25T17:44:51.389756+00:00",
       "estado_nivel1": "CANDIDATA_CON_SENALES",
@@ -21860,7 +21914,147 @@
       "evidencia_enlace": "https://municrespo.gov.ar/",
       "busqueda_url": "https://municrespo.gov.ar/",
       "fecha_descubrimiento": "2026-12-01T00:08:12.316342+00:00"
+    },
+    "ada9103e45bf9e689a4c": {
+      "clave": "reparar:fuente-004",
+      "tipo": "SECTORIAL",
+      "organismo": "ASSA",
+      "localidad": "Rosario",
+      "provincia": "Santa Fe",
+      "consulta": "\"ASSA\" \"Santa Fe\" compras licitaciones sitio oficial",
+      "id": "auto-ada9103e45bf9e689a4c",
+      "url": "https://www.sanisidro.gob.ar/",
+      "titulo": "Municipio de San Isidro | Trámites, novedades y servicios",
+      "descripcion": "Sitio oficial del Municipio de San Isidro. Trámites, turnos, novedades y servicios para vecinos.",
+      "busqueda_url": "https://www.bing.com/search?q=%22ASSA%22+%22Santa+Fe%22+compras+licitaciones+sitio+oficial&format=rss&setlang=es&cc=ar",
+      "fecha_descubrimiento": "2026-12-28T21:37:59.011981+00:00"
+    },
+    "d863be20dc8f85c1bb4f": {
+      "clave": "reparar:fuente-004",
+      "tipo": "SECTORIAL",
+      "organismo": "ASSA",
+      "localidad": "Rosario",
+      "provincia": "Santa Fe",
+      "consulta": "\"ASSA\" \"Santa Fe\" compras licitaciones sitio oficial",
+      "id": "auto-d863be20dc8f85c1bb4f",
+      "url": "https://www.sanisidro.gob.ar/tramites/pago-de-tasas-y-abl",
+      "titulo": "ABL Y TASAS | San Isidro",
+      "descripcion": "Delegaciones Enlaces fáciles © 2025 Municipalidad de San Isidro. Todos los derechos reservados.",
+      "busqueda_url": "https://www.bing.com/search?q=%22ASSA%22+%22Santa+Fe%22+compras+licitaciones+sitio+oficial&format=rss&setlang=es&cc=ar",
+      "fecha_descubrimiento": "2026-12-28T21:37:59.011981+00:00"
+    },
+    "e0ebb9f03c3590cdf7f3": {
+      "clave": "reparar:fuente-004",
+      "tipo": "SECTORIAL",
+      "organismo": "ASSA",
+      "localidad": "Rosario",
+      "provincia": "Santa Fe",
+      "consulta": "\"ASSA\" \"Santa Fe\" compras licitaciones sitio oficial",
+      "id": "auto-e0ebb9f03c3590cdf7f3",
+      "url": "https://proveedores.sanisidro.gob.ar/",
+      "titulo": "Portal de Proveedores",
+      "descripcion": "Portal de Proveedores Verificando con los servidores de AFIP",
+      "busqueda_url": "https://www.bing.com/search?q=%22ASSA%22+%22Santa+Fe%22+compras+licitaciones+sitio+oficial&format=rss&setlang=es&cc=ar",
+      "fecha_descubrimiento": "2026-12-28T21:37:59.011981+00:00"
+    },
+    "39120c72369f749d6f7e": {
+      "clave": "reparar:fuente-004",
+      "tipo": "SECTORIAL",
+      "organismo": "ASSA",
+      "localidad": "Rosario",
+      "provincia": "Santa Fe",
+      "consulta": "\"ASSA\" \"Santa Fe\" compras licitaciones sitio oficial",
+      "id": "auto-39120c72369f749d6f7e",
+      "url": "https://tesi.sanisidro.gob.ar/",
+      "titulo": "TESI San Isidro | Ingresar",
+      "descripcion": "Municipalidad de San Isidro Te damos la bienvenida a TESI La plataforma digital del Municipio para gestionar trámites de manera ágil, sencilla y segura.",
+      "busqueda_url": "https://www.bing.com/search?q=%22ASSA%22+%22Santa+Fe%22+compras+licitaciones+sitio+oficial&format=rss&setlang=es&cc=ar",
+      "fecha_descubrimiento": "2026-12-28T21:37:59.011981+00:00"
+    },
+    "11e5340878431504c029": {
+      "clave": "reparar:fuente-004",
+      "tipo": "SECTORIAL",
+      "organismo": "ASSA",
+      "localidad": "Rosario",
+      "provincia": "Santa Fe",
+      "consulta": "\"ASSA\" \"Santa Fe\" compras licitaciones sitio oficial",
+      "id": "auto-11e5340878431504c029",
+      "url": "https://hcd.sanisidro.gob.ar/",
+      "titulo": "Inicio - Honorable Concejo Deliberante de San Isidro",
+      "descripcion": "ACCESIBILIDAD MIGUEL WERNER PRESENTARÁ EN SAN ISIDRO SU LIBRO SOBRE LA PAZ El encuentro, gratuito y abierto a la comunidad, se realizará el viernes 30 de octubre, a las 18:30, en el Concejo Deliberante de San Isidro (25 de Mayo 459). El libro, “Dolores de Parto. Perspectivas de Paz: Particular y Universal”, invita a reflexionar sobre la ...",
+      "busqueda_url": "https://www.bing.com/search?q=%22ASSA%22+%22Santa+Fe%22+compras+licitaciones+sitio+oficial&format=rss&setlang=es&cc=ar",
+      "fecha_descubrimiento": "2026-12-28T21:37:59.011981+00:00"
+    },
+    "bd8b43db6a8c48df7e51": {
+      "clave": "reparar:fuente-004",
+      "tipo": "SECTORIAL",
+      "organismo": "ASSA",
+      "localidad": "Rosario",
+      "provincia": "Santa Fe",
+      "consulta": "\"ASSA\" \"Santa Fe\" compras licitaciones sitio oficial",
+      "id": "auto-bd8b43db6a8c48df7e51",
+      "url": "https://empleoycomercio.sanisidro.gob.ar/",
+      "titulo": "Empleo y Comercio San Isidro",
+      "descripcion": "Portal San Isidro: Empleo y Comercio Local Conectando a los vecinos con oportunidades de trabajo y con los comercios de nuestra comunidad.",
+      "busqueda_url": "https://www.bing.com/search?q=%22ASSA%22+%22Santa+Fe%22+compras+licitaciones+sitio+oficial&format=rss&setlang=es&cc=ar",
+      "fecha_descubrimiento": "2026-12-28T21:37:59.011981+00:00"
+    },
+    "c18a52a85f58afa5bddb": {
+      "clave": "reparar:fuente-004",
+      "tipo": "SECTORIAL",
+      "organismo": "ASSA",
+      "localidad": "Rosario",
+      "provincia": "Santa Fe",
+      "consulta": "\"ASSA\" \"Santa Fe\" compras licitaciones sitio oficial",
+      "id": "auto-c18a52a85f58afa5bddb",
+      "url": "https://boletines.sanisidro.gob.ar/boletin",
+      "titulo": "Dirección de Boletín Oficial - San Isidro",
+      "descripcion": "Dirección General de Despacho y Legislación 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 2002",
+      "busqueda_url": "https://www.bing.com/search?q=%22ASSA%22+%22Santa+Fe%22+compras+licitaciones+sitio+oficial&format=rss&setlang=es&cc=ar",
+      "fecha_descubrimiento": "2026-12-28T21:37:59.011981+00:00"
+    },
+    "e647024273903102f1c0": {
+      "clave": "reparar:fuente-004",
+      "tipo": "SECTORIAL",
+      "organismo": "ASSA",
+      "localidad": "Rosario",
+      "provincia": "Santa Fe",
+      "consulta": "\"ASSA\" \"Santa Fe\" compras licitaciones sitio oficial",
+      "id": "auto-e647024273903102f1c0",
+      "url": "https://mi.sanisidro.gob.ar/",
+      "titulo": "Ingresar · Intranet San Isidro",
+      "descripcion": "Accede a la Intranet de San Isidro para gestionar trámites municipales, consultar información y realizar pagos de manera eficiente y segura.",
+      "busqueda_url": "https://www.bing.com/search?q=%22ASSA%22+%22Santa+Fe%22+compras+licitaciones+sitio+oficial&format=rss&setlang=es&cc=ar",
+      "fecha_descubrimiento": "2026-12-28T21:37:59.011981+00:00"
+    },
+    "c2f8c77138da0fedbdd3": {
+      "clave": "reparar:fuente-004",
+      "tipo": "SECTORIAL",
+      "organismo": "ASSA",
+      "localidad": "Rosario",
+      "provincia": "Santa Fe",
+      "consulta": "\"ASSA\" \"Santa Fe\" compras licitaciones sitio oficial",
+      "id": "auto-c2f8c77138da0fedbdd3",
+      "url": "https://boletines.sanisidro.gob.ar/uploads/boletin/BOLETIN_EXTRA_1173_TEXTO_ORDENADO_DEL_CODIGO_DEL_ORDENAMIENTO_URBANO.pdf",
+      "titulo": "San Isidro",
+      "descripcion": "San Isidro",
+      "busqueda_url": "https://www.bing.com/search?q=%22ASSA%22+%22Santa+Fe%22+compras+licitaciones+sitio+oficial&format=rss&setlang=es&cc=ar",
+      "fecha_descubrimiento": "2026-12-28T21:37:59.011981+00:00"
+    },
+    "17f26ab58bf8d3984bd6": {
+      "clave": "reparar:fuente-004",
+      "tipo": "SECTORIAL",
+      "organismo": "ASSA",
+      "localidad": "Rosario",
+      "provincia": "Santa Fe",
+      "consulta": "\"ASSA\" \"Santa Fe\" compras licitaciones sitio oficial",
+      "id": "auto-17f26ab58bf8d3984bd6",
+      "url": "https://hcd.sanisidro.gob.ar/index.php/cultura-hcdsanisidro/",
+      "titulo": "Cultura HCD de San Isidro - Honorable Concejo Deliberante de San Isidro",
+      "descripcion": "Las actividades culturales organizadas por el Concejo Deliberante de San Isidro son gratuitas y no se necesita retiro de entradas o reservas previas. El HCD de San Isidro garantiza la igualdad de acceso a este recinto. El hall de exposiciones podrá ser visitado, con acceso libre y gratuito, de lunes a viernes de 8 a 16.",
+      "busqueda_url": "https://www.bing.com/search?q=%22ASSA%22+%22Santa+Fe%22+compras+licitaciones+sitio+oficial&format=rss&setlang=es&cc=ar",
+      "fecha_descubrimiento": "2026-12-28T21:37:59.011981+00:00"
     }
   },
-  "ultima_ejecucion": "2026-12-25T17:44:51.389756+00:00"
+  "ultima_ejecucion": "2026-12-28T21:37:59.011981+00:00"
 }
