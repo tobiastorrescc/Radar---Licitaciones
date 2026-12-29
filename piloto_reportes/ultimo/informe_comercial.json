@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-28T18:33:59.770720-03:00",
-  "total": 16,
+  "fecha": "2026-12-29T15:41:31.261188-03:00",
+  "total": 11,
   "oportunidades": [
     {
       "detalle_completo": true,
@@ -106,7 +106,7 @@
       ],
       "id": "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a",
       "primera_deteccion": "2026-12-02T05:42:56.711983-03:00",
-      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
+      "ultima_deteccion": "2026-12-29T15:41:31.261188-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a"
@@ -129,118 +129,6 @@
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
       "limite_presentacion_comprobado": "2027-01-15"
-    },
-    {
-      "detalle_completo": true,
-      "documentos": [],
-      "enlace_pliego": null,
-      "evento_publicado": null,
-      "evidencia_url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
-      "evidencias_campos": {
-        "fecha_apertura": {
-          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
-          "texto": "07 de enero de 2027 a las 10:00 hs. (o primer dia habil posterior, si este no lo fuera). r"
-        },
-        "numero_procedimiento": {
-          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
-          "texto": "licitacion publica 28"
-        },
-        "presupuesto": {
-          "texto": "presupuesto oficial: $ 197.893.080,00",
-          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html"
-        },
-        "tipo_procedimiento": {
-          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
-          "texto": "licitacion publica 28"
-        }
-      },
-      "fecha_apertura": "2027-01-07",
-      "fecha_limite_presentacion": null,
-      "fecha_publicacion": null,
-      "fecha_publicacion_texto": null,
-      "fuente": "https://www.santafe.gov.ar/boletinoficial/",
-      "hora_apertura": "10:00",
-      "hora_limite_presentacion": null,
-      "localidad": "La Ciudad",
-      "modalidad_presentacion": [],
-      "numero_procedimiento": "28",
-      "objeto": "DE SANTA FE DE LA VERA CRUZ\nLICITACIÓN PÚBLICA Nº 28-SGUA-26\n(Resolución 364/2026)\nMOTIVO: Adquisición de tambores de emulsión asfáltica tixotropica modificada con polímeros S.I.S., según especificaciones técnicas.\nPRESUPUESTO OFICIAL: $ 197.893.080,00\nCOSTO DEL PLIEGO DE BASES Y CONDICIONES: SIN COSTO.\nENTREGA DEL PLIEGO: disponible en la página oficial del municipio. (https://santafeciudad.gov.ar/transparencia/acceso-compras/)\nFECHA Y HORA DE APERTURA: 07 de enero de 2027 a las 10:00 hs. (o primer día hábil posterior, si este no lo fuera).\nRECEPCIÓN DE OFERTAS: Hasta la fecha y hora de apertura de sobres, en la Dirección de Compras (Palacio Municipal, 1 º piso, Salta 2951, Santa Fe de la Vera Cruz).\nLUGAR DE ACTO DE APERTURA: Dirección de Compras (o lugar a designar).\nCONSULTAS: mail: licitaciones@santafeciudad.gov.ar / Tel: 0342-4508174\n$ 150 572568 Dic. 23 Dic. 29",
-      "organismo": "Municipalidad De La Ciudad",
-      "presupuesto": {
-        "importe": "197893080.00",
-        "moneda": null
-      },
-      "procedimiento": "licitacion publica 28",
-      "provincia": "Santa Fe",
-      "rango_evidencia": 1,
-      "registro_estructurado": true,
-      "requiere_revalidacion": false,
-      "situacion_publicada": null,
-      "tipo_procedimiento": "licitacion publica",
-      "titulo": "licitacion publica 28 DE SANTA FE DE LA VERA CRUZ\nLICITACIÓN PÚBLICA Nº 28-SGUA-26\n(Resolución 364/2026)\nMOTIVO: Adquisición de tambores de emulsión asfáltica tixotropica modificada con polímeros S.I.S., según especificaciones técnicas.\nPRESUPUESTO OFICIAL: $ 197.893.080,00\nCOSTO DEL PLIEGO DE BASES Y CONDICIONES: SIN COSTO.\nENTREGA DEL PLIEGO: disponible en la página oficial del municipio. (https://santafeciudad.gov.ar/transparencia/acceso-compras/)\nFECHA Y HORA DE APERTURA: 07 de enero de 2027 a las 10:00 hs. (o primer día hábil posterior, si este no lo fuera).\nRECEPCIÓN DE OFERTAS: Hasta la fecha y hora de apertura de sobres, en la Dirección de Compras (Palacio Municipal, 1 º piso, Salta 2951, Santa Fe de la Vera Cruz).\nLUGAR DE ACTO DE APERTURA: Dirección de Compras (o lugar a designar).\nCONSULTAS: mail: licitaciones@santafeciudad.gov.ar / Tel: 0342-4508174\n$ 150 572568 Dic. 23 Dic. 29",
-      "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
-      "pago": {
-        "estado": "PENDIENTE",
-        "clasificacion": "NO_INFORMADO",
-        "etiqueta": "Pendiente de verificar",
-        "plazos_dias": [],
-        "hitos_inicio": [],
-        "documento_respaldo": null,
-        "documentos_respaldo": [],
-        "evidencias": [],
-        "prioritario": false,
-        "motivo": "SIN_CLAUSULA_COMPROBADA"
-      },
-      "condiciones_pago": "Pendiente de verificar",
-      "enlace_condiciones_pago": null,
-      "pago_prioritario": false,
-      "desierta": false,
-      "fracasada": false,
-      "segundo_llamado": false,
-      "reapertura": false,
-      "llamado_especial": false,
-      "procedimiento_canonico": null,
-      "convocatoria": "1",
-      "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": "2027-01-07T10:00:00-03:00",
-      "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": null,
-      "fecha_referencia_vencimiento": "2027-01-07",
-      "tipo_fecha_vencimiento": "APERTURA_REFERENCIAL",
-      "motivo_vigencia": "APERTURA_FUTURA",
-      "antiguedad_publicacion": "DESCONOCIDA",
-      "estimacion_comercial": null,
-      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
-      "campos_desconocidos": [
-        "fecha_publicacion",
-        "enlace_pliego"
-      ],
-      "id": "8be24c4297fca1cd6259a829eaa74cfb56573d0170249930b2025293cb7e634d",
-      "primera_deteccion": "2026-12-28T18:33:59.770720-03:00",
-      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
-      "observada_esta_corrida": true,
-      "ids_historial": [
-        "8be24c4297fca1cd6259a829eaa74cfb56573d0170249930b2025293cb7e634d"
-      ],
-      "variantes_historial": [
-        {
-          "id": "8be24c4297fca1cd6259a829eaa74cfb56573d0170249930b2025293cb7e634d",
-          "numero_procedimiento": "28",
-          "objeto": "DE SANTA FE DE LA VERA CRUZ\nLICITACIÓN PÚBLICA Nº 28-SGUA-26\n(Resolución 364/2026)\nMOTIVO: Adquisición de tambores de emulsión asfáltica tixotropica modificada con polímeros S.I.S., según especificaciones técnicas.\nPRESUPUESTO OFICIAL: $ 197.893.080,00\nCOSTO DEL PLIEGO DE BASES Y CONDICIONES: SIN COSTO.\nENTREGA DEL PLIEGO: disponible en la página oficial del municipio. (https://santafeciudad.gov.ar/transparencia/acceso-compras/)\nFECHA Y HORA DE APERTURA: 07 de enero de 2027 a las 10:00 hs. (o primer día hábil posterior, si este no lo fuera).\nRECEPCIÓN DE OFERTAS: Hasta la fecha y hora de apertura de sobres, en la Dirección de Compras (Palacio Municipal, 1 º piso, Salta 2951, Santa Fe de la Vera Cruz).\nLUGAR DE ACTO DE APERTURA: Dirección de Compras (o lugar a designar).\nCONSULTAS: mail: licitaciones@santafeciudad.gov.ar / Tel: 0342-4508174\n$ 150 572568 Dic. 23 Dic. 29",
-          "fecha_apertura": "2027-01-07",
-          "fecha_limite_presentacion": null,
-          "evento_publicado": null,
-          "numero_convocatoria": null,
-          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
-          "documentos": []
-        }
-      ],
-      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-      "estado_comercial": "VIGENTE_VERIFICADA",
-      "presentacion_verificada": true,
-      "motivo_comercial": "El aviso permite recepción hasta la fecha y hora de apertura",
-      "limite_presentacion_comprobado": "2027-01-07T10:00:00-03:00"
     },
     {
       "detalle_completo": true,
@@ -360,7 +248,7 @@
       ],
       "id": "60f623fe8bb5451919878c058266e92ddc2ffda12efdbf6c487a75d25a2e0751",
       "primera_deteccion": "2026-12-22T15:03:26.801151-03:00",
-      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
+      "ultima_deteccion": "2026-12-29T15:41:31.261188-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "60f623fe8bb5451919878c058266e92ddc2ffda12efdbf6c487a75d25a2e0751"
@@ -503,7 +391,7 @@
       ],
       "id": "031257c14339cc5b4949d4865aff6ac597bf5647bb6eba0b38dea299134ca495",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
+      "ultima_deteccion": "2026-12-29T15:41:31.261188-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "031257c14339cc5b4949d4865aff6ac597bf5647bb6eba0b38dea299134ca495"
@@ -531,245 +419,6 @@
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
       "limite_presentacion_comprobado": "2027-01-06"
-    },
-    {
-      "detalle_completo": true,
-      "documentos": [],
-      "enlace_pliego": null,
-      "evento_publicado": null,
-      "evidencia_url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
-      "evidencias_campos": {
-        "fecha_apertura": {
-          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
-          "texto": "4 de enero de 2027, a las 10:00 horas, en la sede de la comuna de lucio v. lopez, sita en"
-        },
-        "fecha_limite_presentacion": {
-          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
-          "texto": "las 9:30 horas del dia 4 de enero de 2027, en la sede de la comuna de lucio v. lopez, sita"
-        },
-        "numero_procedimiento": {
-          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
-          "texto": "licitacion publica 8/2026"
-        },
-        "presupuesto": {
-          "texto": "presupuesto oficial: $29.000.000,00",
-          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html"
-        },
-        "tipo_procedimiento": {
-          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
-          "texto": "licitacion publica 8/2026"
-        }
-      },
-      "fecha_apertura": "2027-01-04",
-      "fecha_limite_presentacion": "2027-01-04",
-      "fecha_publicacion": null,
-      "fecha_publicacion_texto": null,
-      "fuente": "https://www.santafe.gov.ar/boletinoficial/",
-      "hora_apertura": "10:00",
-      "hora_limite_presentacion": "09:30",
-      "localidad": "Lucio V. López",
-      "modalidad_presentacion": [],
-      "numero_procedimiento": "8/2026",
-      "objeto": "La Comuna de Lucio V. López, departamento Iriondo, provincia de Santa Fe, llama a Licitación Pública Nacional Nº 08/2026 para la contratación de mano de obra y provisión de materiales para la construcción y terminación integral del vaso de una piscina semiolímpica de 25,00 metros de largo por 12,50 metros de ancho, con profundidad variable de 0,90 a 1,60 metros, incluyendo la ejecución de la estructura, albañilería, impermeabilización, revoques, pintura e instalación de cañerías y accesorios incorporados al vaso, conforme a los planos y al Pliego de Especificaciones Técnicas Particulares que integran el Anexo I del Pliego de Bases y Condiciones.",
-      "organismo": "Comuna De Lucio V. López",
-      "presupuesto": {
-        "importe": "29000000.00",
-        "moneda": null
-      },
-      "procedimiento": "licitacion publica 8/2026",
-      "provincia": "Santa Fe",
-      "rango_evidencia": 1,
-      "registro_estructurado": true,
-      "requiere_revalidacion": false,
-      "situacion_publicada": null,
-      "tipo_procedimiento": "licitacion publica",
-      "titulo": "licitacion publica 8/2026 LICITACIÓN PÚBLICA NACIONAL Nº 08/2026.\nObjeto: La Comuna de Lucio V. López, departamento Iriondo, provincia de Santa Fe, llama a Licitación Pública Nacional Nº 08/2026 para la contratación de mano de obra y provisión de materiales para la construcción y terminación integral del vaso de una piscina semiolímpica de 25,00 metros de largo por 12,50 metros de ancho, con profundidad variable de 0,90 a 1,60 metros, incluyendo la ejecución de la estructura, albañilería, impermeabilización, revoques, pintura e instalación de cañerías y accesorios incorporados al vaso, conforme a los planos y al Pliego de Especificaciones Técnicas Particulares que integran el Anexo I del Pliego de Bases y Condiciones.\nPresupuesto oficial: $29.000.000,00 (pesos veintinueve millones), IVA incluido.\nPliego de Bases y Condiciones: podrá solicitarse sin cargo en la sede de la Comuna de Lucio V. López, sita en Av. San Martín Nº 343, de lunes a viernes de 8 a 12 horas, o por correo electrónico a comunalvlopez@yahoo.com.ar.\nRecepción de ofertas: hasta las 9:30 horas del día 4 de enero de 2027, en la sede de la Comuna de Lucio V. López, sita en Av. San Martín Nº 343.\nFecha, hora y lugar de apertura de ofertas: 4 de enero de 2027, a las 10:00 horas, en la sede de la Comuna de Lucio V. López, sita en Av. San Martín Nº 343.\nConsultas e informes: teléfono 3476-588823, correo electrónico comunalvlopez@yahoo.com.ar.\n$ 100 572699 Dic. 23",
-      "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
-      "pago": {
-        "estado": "PENDIENTE",
-        "clasificacion": "NO_INFORMADO",
-        "etiqueta": "Pendiente de verificar",
-        "plazos_dias": [],
-        "hitos_inicio": [],
-        "documento_respaldo": null,
-        "documentos_respaldo": [],
-        "evidencias": [],
-        "prioritario": false,
-        "motivo": "SIN_CLAUSULA_COMPROBADA"
-      },
-      "condiciones_pago": "Pendiente de verificar",
-      "enlace_condiciones_pago": null,
-      "pago_prioritario": false,
-      "desierta": false,
-      "fracasada": false,
-      "segundo_llamado": false,
-      "reapertura": false,
-      "llamado_especial": false,
-      "procedimiento_canonico": "licitacion publica 8/2026",
-      "convocatoria": "1",
-      "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": "2027-01-04T10:00:00-03:00",
-      "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": "2027-01-04T09:30:00-03:00",
-      "fecha_referencia_vencimiento": "2027-01-04",
-      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
-      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
-      "antiguedad_publicacion": "DESCONOCIDA",
-      "estimacion_comercial": null,
-      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
-      "campos_desconocidos": [
-        "fecha_publicacion",
-        "enlace_pliego"
-      ],
-      "id": "6c60aef88adf1e817b558b1058c3cee4dfc7e47dfeb8f4da1c8d5a418e061622",
-      "primera_deteccion": "2026-12-28T18:33:59.770720-03:00",
-      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
-      "observada_esta_corrida": true,
-      "ids_historial": [
-        "6c60aef88adf1e817b558b1058c3cee4dfc7e47dfeb8f4da1c8d5a418e061622"
-      ],
-      "variantes_historial": [
-        {
-          "id": "6c60aef88adf1e817b558b1058c3cee4dfc7e47dfeb8f4da1c8d5a418e061622",
-          "numero_procedimiento": "8/2026",
-          "objeto": "La Comuna de Lucio V. López, departamento Iriondo, provincia de Santa Fe, llama a Licitación Pública Nacional Nº 08/2026 para la contratación de mano de obra y provisión de materiales para la construcción y terminación integral del vaso de una piscina semiolímpica de 25,00 metros de largo por 12,50 metros de ancho, con profundidad variable de 0,90 a 1,60 metros, incluyendo la ejecución de la estructura, albañilería, impermeabilización, revoques, pintura e instalación de cañerías y accesorios incorporados al vaso, conforme a los planos y al Pliego de Especificaciones Técnicas Particulares que integran el Anexo I del Pliego de Bases y Condiciones.",
-          "fecha_apertura": "2027-01-04",
-          "fecha_limite_presentacion": "2027-01-04",
-          "evento_publicado": null,
-          "numero_convocatoria": null,
-          "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
-          "documentos": []
-        }
-      ],
-      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-      "estado_comercial": "VIGENTE_VERIFICADA",
-      "presentacion_verificada": true,
-      "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2027-01-04T09:30:00-03:00"
-    },
-    {
-      "detalle_completo": true,
-      "documentos": [
-        {
-          "titulo": "Concurso de Precios N⁰002.2026 _Adquisición de un Tractor_",
-          "url": "https://www.roldan.gov.ar/wp/wp-content/uploads/2026/12/Concurso-de-Precios-N%E2%81%B0002.2026-_Adquisicion-de-un-Tractor_.pdf"
-        }
-      ],
-      "enlace_pliego": null,
-      "evento_publicado": null,
-      "evidencia_url": "https://www.roldan.gov.ar/wp/documents/concurso-de-precios-n-002-2026/",
-      "evidencias_campos": {
-        "fecha_limite_presentacion": {
-          "url": "https://www.roldan.gov.ar/wp/documents/concurso-de-precios-n-002-2026/",
-          "texto": "9 horas del dia 29/12/2026 garantia de la oferta: 1% del "
-        },
-        "numero_procedimiento": {
-          "url": "https://www.roldan.gov.ar/wp/documents/concurso-de-precios-n-002-2026/",
-          "texto": "concurso de precios 2"
-        },
-        "presupuesto": {
-          "texto": "presupuesto oficial: $19.300.000",
-          "url": "https://www.roldan.gov.ar/wp/documents/concurso-de-precios-n-002-2026/"
-        },
-        "tipo_procedimiento": {
-          "url": "https://www.roldan.gov.ar/wp/documents/concurso-de-precios-n-002-2026/",
-          "texto": "concurso de precios 2"
-        }
-      },
-      "fecha_apertura": null,
-      "fecha_apertura_texto": null,
-      "fecha_limite_presentacion": "2026-12-29",
-      "fecha_publicacion": null,
-      "fecha_publicacion_texto": null,
-      "fuente": "https://www.roldan.gov.ar/wp/documents/licitaciones-y-contrataciones/",
-      "hora_apertura": null,
-      "hora_limite_presentacion": null,
-      "localidad": "Roldán",
-      "modalidad_presentacion": [],
-      "numero_procedimiento": "2",
-      "objeto": "“ADQUISICIÓN DE UN TRACTOR” Presupuesto Oficial: $19.300.000 (pesos diecinueve millones trescientos mil) Lugar: Municipalidad de Roldán – Sargento Cabral N° 048 Consultas: Secretaría Legal y Técnica – lyt@roldan.gov.ar Fecha y hora de apertura: 29/12/2026a las 10 horas Recepción de Ofertas: 9 horas del día 29/12/2026 Garantía de la Oferta: 1% del presupuesto Oficial Archivos adjuntos Concurso de Precios N⁰002.2026 _Adquisición de un Tractor_ File extension: pdf File size: 7 MB",
-      "organismo": "Municipalidad de Roldán",
-      "presupuesto": {
-        "importe": "19300000",
-        "moneda": null
-      },
-      "procedimiento": "concurso de precios 2",
-      "provincia": "Santa Fe",
-      "rango_evidencia": 1,
-      "registro_estructurado": false,
-      "requiere_revalidacion": false,
-      "situacion_publicada": null,
-      "tipo_procedimiento": "concurso de precios",
-      "titulo": "“ADQUISICIÓN DE UN TRACTOR” Presupuesto Oficial: $19.300.000 (pesos diecinueve millones trescientos mil) Lugar: Municipalidad de Roldán – Sargento Cabral N° 048 Consultas: Secretaría Legal y Técnica – lyt@roldan.gov.ar Fecha y hora de apertura: 29/12/2026a las 10 horas Recepción de Ofertas: 9 horas del día 29/12/2026 Garantía de la Oferta: 1% del presupuesto Oficial Archivos adjuntos Concurso de Precios N⁰002.2026 _Adquisición de un Tractor_ File extension: pdf File size: 7 MB",
-      "url": "https://www.roldan.gov.ar/wp/wp-content/uploads/2026/12/Concurso-de-Precios-N%E2%81%B0002.2026-_Adquisicion-de-un-Tractor_.pdf",
-      "pago": {
-        "estado": "PENDIENTE",
-        "clasificacion": "NO_INFORMADO",
-        "etiqueta": "Pendiente de verificar",
-        "plazos_dias": [],
-        "hitos_inicio": [],
-        "documento_respaldo": null,
-        "documentos_respaldo": [],
-        "evidencias": [],
-        "prioritario": false,
-        "motivo": "SIN_CLAUSULA_COMPROBADA"
-      },
-      "condiciones_pago": "Pendiente de verificar",
-      "enlace_condiciones_pago": null,
-      "pago_prioritario": false,
-      "desierta": false,
-      "fracasada": false,
-      "segundo_llamado": false,
-      "reapertura": false,
-      "llamado_especial": false,
-      "procedimiento_canonico": null,
-      "convocatoria": "1",
-      "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": null,
-      "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": null,
-      "fecha_referencia_vencimiento": "2026-12-29",
-      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
-      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
-      "antiguedad_publicacion": "DESCONOCIDA",
-      "estimacion_comercial": null,
-      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
-      "campos_desconocidos": [
-        "fecha_apertura",
-        "fecha_publicacion",
-        "enlace_pliego"
-      ],
-      "id": "74e84ad78b1aff708a51b45e8aa88e76f39be81c5ac19276e3cf92ee2968394d",
-      "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
-      "observada_esta_corrida": true,
-      "ids_historial": [
-        "74e84ad78b1aff708a51b45e8aa88e76f39be81c5ac19276e3cf92ee2968394d"
-      ],
-      "variantes_historial": [
-        {
-          "id": "74e84ad78b1aff708a51b45e8aa88e76f39be81c5ac19276e3cf92ee2968394d",
-          "numero_procedimiento": "2",
-          "objeto": "“ADQUISICIÓN DE UN TRACTOR” Presupuesto Oficial: $19.300.000 (pesos diecinueve millones trescientos mil) Lugar: Municipalidad de Roldán – Sargento Cabral N° 048 Consultas: Secretaría Legal y Técnica – lyt@roldan.gov.ar Fecha y hora de apertura: 29/12/2026a las 10 horas Recepción de Ofertas: 9 horas del día 29/12/2026 Garantía de la Oferta: 1% del presupuesto Oficial Archivos adjuntos Concurso de Precios N⁰002.2026 _Adquisición de un Tractor_ File extension: pdf File size: 7 MB",
-          "fecha_apertura": null,
-          "fecha_limite_presentacion": "2026-12-29",
-          "evento_publicado": null,
-          "numero_convocatoria": null,
-          "url": "https://www.roldan.gov.ar/wp/wp-content/uploads/2026/12/Concurso-de-Precios-N%E2%81%B0002.2026-_Adquisicion-de-un-Tractor_.pdf",
-          "documentos": [
-            {
-              "titulo": "Concurso de Precios N⁰002.2026 _Adquisición de un Tractor_",
-              "url": "https://www.roldan.gov.ar/wp/wp-content/uploads/2026/12/Concurso-de-Precios-N%E2%81%B0002.2026-_Adquisicion-de-un-Tractor_.pdf"
-            }
-          ]
-        }
-      ],
-      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "estado_comercial": "VIGENTE_VERIFICADA",
-      "presentacion_verificada": true,
-      "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-29"
     },
     {
       "detalle_completo": true,
@@ -887,7 +536,7 @@
       ],
       "id": "e54a631375bb6be76b343f61fddc7f3028a8ec7b15b29c3ad4d4cb263f06baab",
       "primera_deteccion": "2026-12-16T02:08:30.882351-03:00",
-      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
+      "ultima_deteccion": "2026-12-29T15:41:31.261188-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "e54a631375bb6be76b343f61fddc7f3028a8ec7b15b29c3ad4d4cb263f06baab"
@@ -1036,7 +685,7 @@
       ],
       "id": "7abda955118888aaab83a41bc3c751d195f14c0fa5eade3ba1d5f52ca81b5d8b",
       "primera_deteccion": "2026-12-24T14:42:55.892529-03:00",
-      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
+      "ultima_deteccion": "2026-12-29T15:41:31.261188-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "7abda955118888aaab83a41bc3c751d195f14c0fa5eade3ba1d5f52ca81b5d8b"
@@ -1064,7 +713,6 @@
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "MODIFICADO",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -1179,7 +827,7 @@
       ],
       "id": "21cab8eabb1f2f74c0af20a898d568ad0a0a23fcd45b77b89731e4b4db9e951b",
       "primera_deteccion": "2026-12-16T02:08:30.882351-03:00",
-      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
+      "ultima_deteccion": "2026-12-29T15:41:31.261188-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "21cab8eabb1f2f74c0af20a898d568ad0a0a23fcd45b77b89731e4b4db9e951b"
@@ -1211,535 +859,6 @@
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
       "limite_presentacion_comprobado": "2027-01-08T10:50:00-03:00"
-    },
-    {
-      "campos_oficiales": {
-        "actas": [],
-        "aperturasSobre": [
-          {
-            "contactoEntrega": null,
-            "fechaApertura": "2026-12-29T13:00:00Z",
-            "noEsSede": false,
-            "numeroSobre": 1,
-            "oficina": {
-              "direccion": null,
-              "nombreOficina": "Dpto. Licitaciones y Compras Centralizadas - Ituzaingo 1501- SANTA FE.",
-              "uuid": "4c6af17c086d4ffdb84e9ac0e38cb4e0"
-            },
-            "uuid": "2fb6fdda068244f4a9913f5d7994ca85"
-          }
-        ],
-        "categoria": {
-          "nombreCategoria": "Bienes",
-          "uuid": "801b7a815bdb4b458d71352f08d507f5"
-        },
-        "circulares": [
-          {
-            "adjuntos": [
-              {
-                "nombre": "Circular Sin Consulta Nº 1  Lic. Pública Nº 1736.pdf",
-                "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/062e85a7-5dcc-4c66-94eb-60d8f5d72ca9.pdf"
-              }
-            ],
-            "descripcion": "",
-            "documentoAdjuntoUrl": null,
-            "estado": "ESTADO_APROBADA",
-            "fechaCircular": "2026-12-14T00:00:00Z",
-            "uuid": "96f1567ee8c74f15a4a2d1b5ca21a0ac"
-          },
-          {
-            "adjuntos": [
-              {
-                "nombre": "Circular Con Consulta Nº 2  Lic. Pública Nº 1736.pdf",
-                "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/df37a466-e7e4-41ac-ade6-f8e728cd852a.pdf"
-              }
-            ],
-            "descripcion": "",
-            "documentoAdjuntoUrl": null,
-            "estado": "ESTADO_APROBADA",
-            "fechaCircular": "2026-12-14T00:00:00Z",
-            "uuid": "da91ab9c8fc1406bbfe1ae35d05f2efc"
-          }
-        ],
-        "consideracionesGenerales": null,
-        "contactosAdministrativos": [
-          {
-            "apellido": "RAMIREZ",
-            "email": "cecilia.ramirez@aguassantafesinas.com.ar",
-            "nombre": "CECILIA",
-            "sector": "Compras ",
-            "telefono": "342-4504507",
-            "uuid": "b892dae1b3df48a3adb46fea3ca24526"
-          }
-        ],
-        "contactosEntrega": [],
-        "contactosTecnicos": [
-          {
-            "apellido": "MAGLIANESI",
-            "email": "dante.maglianesi@aguassantafesinas.com.ar",
-            "nombre": "DANTE ANTONIO",
-            "sector": null,
-            "sede": "Santa Fe - Ituzaingo 1501     ",
-            "telefono": "3424504548",
-            "uuid": "2885e33c2aae43babcf93a46a13004d1"
-          },
-          {
-            "apellido": "CINI",
-            "email": "luciano.cini@aguassantafesinas.com.ar",
-            "nombre": "LUCIANO HERNAN",
-            "sector": null,
-            "sede": "Rosario - Echeverria y French",
-            "telefono": "3414378525",
-            "uuid": "6d0ad4a0e94341798f6a963dcc6d297f"
-          }
-        ],
-        "documentosAdjuntos": [
-          {
-            "generico": false,
-            "mostrarPublico": false,
-            "nombreDocumento": "ANEXOS",
-            "tipoDocumento": "",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/d46fa2b4-9eca-44a3-a4c2-50042b460bd2.pdf",
-            "uuid": "58b156d795fa4ad98df972c5421389e5"
-          },
-          {
-            "generico": false,
-            "mostrarPublico": false,
-            "nombreDocumento": "EETT AC. DESVIO ARIJON",
-            "tipoDocumento": "",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/2cd88a19-6f3c-4b40-aec5-a9b8998904a5.pdf",
-            "uuid": "a11b9cd5a9dc47da8eb066e62aea67bb"
-          },
-          {
-            "generico": false,
-            "mostrarPublico": false,
-            "nombreDocumento": "EETT AC. RECONQUISTA",
-            "tipoDocumento": "",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/4d1faff1-aad8-4729-9315-457a727bd6b9.pdf",
-            "uuid": "506bd1e1ee4847d09280e543438d8977"
-          },
-          {
-            "generico": false,
-            "mostrarPublico": false,
-            "nombreDocumento": "EETT P. BAIGORRIA",
-            "tipoDocumento": "",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/aa55e768-7e9e-4213-a519-f7a71cd9c0ac.pdf",
-            "uuid": "75b6538caf70425fa72bff117034e216"
-          },
-          {
-            "generico": false,
-            "mostrarPublico": false,
-            "nombreDocumento": "EETT ROSARIO",
-            "tipoDocumento": "",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/955cc420-9bd0-4cfc-864d-3dbbbaaed83c.pdf",
-            "uuid": "9df6d2668d3f46febe05515dece802bb"
-          },
-          {
-            "generico": false,
-            "mostrarPublico": false,
-            "nombreDocumento": "PLIEGO PARTICULAR",
-            "tipoDocumento": "",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/0c12df7a-a195-441d-9240-cda210b85a30.pdf",
-            "uuid": "431e986445eb427fa0ba88995f4f7760"
-          }
-        ],
-        "documentosGenericos": [
-          {
-            "generico": true,
-            "mostrarPublico": true,
-            "nombreDocumento": "LEY COMPRE SANTAFESINO",
-            "tipoDocumento": "Legal",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/2339de25-7826-4855-a013-79d1f9bdfd22.pdf",
-            "uuid": "8e4adb5e52f4425fac32828607b38485"
-          },
-          {
-            "generico": true,
-            "mostrarPublico": true,
-            "nombreDocumento": "Pliego Único de Bases y Condiciones Generales para la adquisición de bienes y contratación de Servicios",
-            "tipoDocumento": "Pliego General Bienes y Servicios",
-            "urlDocumento": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/764e3ab9-4e6e-4fd9-add9-63af11119baa.pdf",
-            "uuid": "a575c746c661471087e92ec82040d9fa"
-          }
-        ],
-        "estado": "ESTADO_APROBADO",
-        "fecha": "2026-12-09T03:00:00Z",
-        "fechaLimiteEntregaOfertasDesde": "2026-12-10T13:00:00Z",
-        "fechaLimiteEntregaOfertasHasta": "2026-12-29T13:00:00Z",
-        "fechaLimiteOferta": "2026-12-29T13:00:00Z",
-        "fechaSugeridaPublicacion": "2026-12-10T03:00:00Z",
-        "informacionGarantia": "",
-        "informacionPresupuestaria": "3330158085",
-        "localidades": [
-          {
-            "descripcion": "Gdro Baigorria",
-            "uuid": "f808d3b8bd55489e855f71921978bb46"
-          },
-          {
-            "descripcion": "Reconquista                   ",
-            "uuid": "c15f0f0776194bb89f8c2f25249104fe"
-          },
-          {
-            "descripcion": "Rosario",
-            "uuid": "a4ade3c5e3b9449e8a286f280584ca73"
-          }
-        ],
-        "mediosComunicacion": [
-          {
-            "descripcion": "El Ciudadano (Rosario)",
-            "uuid": "b33da770-c5ac-496e-b877-a0fc4af0ac16"
-          },
-          {
-            "descripcion": "El Litoral (Sta Fe)",
-            "uuid": "9fdb6c62-85bf-4f1d-8b20-40fef03805d6"
-          }
-        ],
-        "numeroPliego": "1736",
-        "numeroSolicitud": "10028806-10028822-10028839-10028842",
-        "objetoLicitacion": "<p>PROVISION DE CAL HIDRATADA EN BIG BAG</p>",
-        "otrasPresentaciones": null,
-        "rubros": [
-          {
-            "nombre": "Bienes",
-            "uuid": "1a3f4ba2-ad92-4b3b-85f7-fce1e20380ba"
-          }
-        ],
-        "soloPaginaWeb": true,
-        "subrubros": [
-          {
-            "nombreSubrubro": "Insumos quimicos",
-            "uuid": "6fd532511d30477da41d1c77d17cb390"
-          }
-        ],
-        "tipoPliego": {
-          "nombreTipo": "Licitación pública",
-          "uuid": "17ab2090bc784629ac594a81cb65349e"
-        },
-        "titulo": "PROVISION DE CAL HIDRATADA EN BIG BAG",
-        "usuarioModificador": null,
-        "uuid": "783ca2b102a54cde9408e5f8b0d33b4d"
-      },
-      "detalle_completo": true,
-      "documentos": [
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/d46fa2b4-9eca-44a3-a4c2-50042b460bd2.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/2cd88a19-6f3c-4b40-aec5-a9b8998904a5.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/4d1faff1-aad8-4729-9315-457a727bd6b9.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/aa55e768-7e9e-4213-a519-f7a71cd9c0ac.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/955cc420-9bd0-4cfc-864d-3dbbbaaed83c.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/0c12df7a-a195-441d-9240-cda210b85a30.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/2339de25-7826-4855-a013-79d1f9bdfd22.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/764e3ab9-4e6e-4fd9-add9-63af11119baa.pdf"
-        }
-      ],
-      "enlace_pliego": null,
-      "evento_publicado": null,
-      "evidencia_url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/783ca2b102a54cde9408e5f8b0d33b4d",
-      "evidencias_campos": {
-        "fecha_apertura": {
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/783ca2b102a54cde9408e5f8b0d33b4d",
-          "texto": "2026-12-29 10:00"
-        },
-        "fecha_limite_presentacion": {
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/783ca2b102a54cde9408e5f8b0d33b4d",
-          "texto": "2026-12-29 10:00"
-        },
-        "localidad": {
-          "texto": "API: localidades=[]; localidad del procedimiento desconocida",
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/783ca2b102a54cde9408e5f8b0d33b4d"
-        },
-        "numero_procedimiento": {
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/783ca2b102a54cde9408e5f8b0d33b4d",
-          "texto": "licitacion publica no 1736"
-        },
-        "tipo_procedimiento": {
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/783ca2b102a54cde9408e5f8b0d33b4d",
-          "texto": "licitacion publica no 1736"
-        }
-      },
-      "fecha_apertura": "2026-12-29",
-      "fecha_apertura_texto": "2026-12-29 10:00",
-      "fecha_limite_presentacion": "2026-12-29",
-      "fecha_limite_presentacion_texto": "2026-12-29 10:00",
-      "fecha_publicacion": null,
-      "fuente": "https://www.aguassantafesinas.com.ar/portal/licitaciones",
-      "fuentes_observadas": [
-        "https://www.aguassantafesinas.com.ar/portal/licitaciones"
-      ],
-      "hora_apertura": "10:00",
-      "hora_limite_presentacion": "10:00",
-      "id_origen": "783ca2b102a54cde9408e5f8b0d33b4d",
-      "identidad_ambito": "783ca2b102a54cde9408e5f8b0d33b4d",
-      "localidad": "Rosario",
-      "modalidad_presentacion": [],
-      "numero_oficial_sin_interpretar": "1736",
-      "numero_procedimiento": "1736",
-      "objeto": "PROVISION DE CAL HIDRATADA EN BIG BAG",
-      "organismo": "ASSA",
-      "pago_evidencias": [],
-      "presupuesto": null,
-      "procedimiento": "licitacion publica no 1736",
-      "provincia": "Santa Fe",
-      "rango_evidencia": 3,
-      "registro_estructurado": true,
-      "requiere_revalidacion": false,
-      "situacion_publicada": null,
-      "tipo_procedimiento": "licitacion publica",
-      "titulo": "Licitación pública Nº 1736 — PROVISION DE CAL HIDRATADA EN BIG BAG",
-      "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/783ca2b102a54cde9408e5f8b0d33b4d",
-      "urls_publicacion": [
-        "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/783ca2b102a54cde9408e5f8b0d33b4d"
-      ],
-      "pago": {
-        "estado": "PENDIENTE",
-        "clasificacion": "NO_INFORMADO",
-        "etiqueta": "Pendiente de verificar",
-        "plazos_dias": [],
-        "hitos_inicio": [],
-        "documento_respaldo": null,
-        "documentos_respaldo": [],
-        "evidencias": [],
-        "prioritario": false,
-        "motivo": "SIN_CLAUSULA_COMPROBADA"
-      },
-      "condiciones_pago": "Pendiente de verificar",
-      "enlace_condiciones_pago": null,
-      "pago_prioritario": false,
-      "desierta": false,
-      "fracasada": false,
-      "segundo_llamado": false,
-      "reapertura": false,
-      "llamado_especial": false,
-      "procedimiento_canonico": "licitacion publica ASSA-1736",
-      "convocatoria": "1",
-      "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": "2026-12-29T10:00:00-03:00",
-      "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": "2026-12-29T10:00:00-03:00",
-      "fecha_referencia_vencimiento": "2026-12-29",
-      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
-      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
-      "antiguedad_publicacion": "DESCONOCIDA",
-      "estimacion_comercial": null,
-      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
-      "campos_desconocidos": [
-        "presupuesto",
-        "fecha_publicacion",
-        "enlace_pliego"
-      ],
-      "id": "d014db93230c56f3060f107841d4fd988519ca553821563eddcff0c830a0fdfc",
-      "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
-      "observada_esta_corrida": true,
-      "ids_historial": [
-        "d014db93230c56f3060f107841d4fd988519ca553821563eddcff0c830a0fdfc"
-      ],
-      "variantes_historial": [
-        {
-          "id": "d014db93230c56f3060f107841d4fd988519ca553821563eddcff0c830a0fdfc",
-          "numero_procedimiento": "1736",
-          "objeto": "PROVISION DE CAL HIDRATADA EN BIG BAG",
-          "fecha_apertura": "2026-12-29",
-          "fecha_limite_presentacion": "2026-12-29",
-          "evento_publicado": null,
-          "numero_convocatoria": null,
-          "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/783ca2b102a54cde9408e5f8b0d33b4d",
-          "documentos": [
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/d46fa2b4-9eca-44a3-a4c2-50042b460bd2.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/2cd88a19-6f3c-4b40-aec5-a9b8998904a5.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/4d1faff1-aad8-4729-9315-457a727bd6b9.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/aa55e768-7e9e-4213-a519-f7a71cd9c0ac.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/955cc420-9bd0-4cfc-864d-3dbbbaaed83c.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/0c12df7a-a195-441d-9240-cda210b85a30.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/2339de25-7826-4855-a013-79d1f9bdfd22.pdf"
-            },
-            {
-              "titulo": "Adjunto oficial",
-              "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/764e3ab9-4e6e-4fd9-add9-63af11119baa.pdf"
-            }
-          ]
-        }
-      ],
-      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "estado_comercial": "VIGENTE_VERIFICADA",
-      "presentacion_verificada": true,
-      "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-29T10:00:00-03:00"
-    },
-    {
-      "detalle_completo": true,
-      "documentos": [
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf"
-        },
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf"
-        }
-      ],
-      "enlace_pliego": null,
-      "evento_publicado": null,
-      "evidencia_url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf",
-      "evidencias_campos": {
-        "fecha_limite_presentacion": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf",
-          "texto": "2026-12-29t10:00:00-03:00"
-        },
-        "numero_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf",
-          "texto": "licitacion publica 2026-1829"
-        },
-        "tipo_procedimiento": {
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf",
-          "texto": "licitacion publica 2026-1829"
-        }
-      },
-      "fecha_apertura": null,
-      "fecha_apertura_texto": null,
-      "fecha_limite_presentacion": "2026-12-29",
-      "fecha_limite_presentacion_texto": "2026-12-29T10:00:00-03:00",
-      "fecha_publicacion": null,
-      "fuente": "https://www.entrerios.gov.ar/boletin/",
-      "fuentes_observadas": [
-        "https://www.entrerios.gov.ar/boletin/"
-      ],
-      "hora_apertura": null,
-      "hora_limite_presentacion": "10:00",
-      "localidad": null,
-      "modalidad_presentacion": [],
-      "numero_oficial_sin_interpretar": "2026-1829",
-      "numero_procedimiento": "2026-1829",
-      "objeto": "                                              Licitación N.º 2026-1829\n                         \"Adquisición de transformadores de potencia 132/34,5/13,86 kV”\n  ENERSA convoca a la Licitación N.º 2026-1829 con el objeto de la adquisición de dos transformadores de\n132/34,5/13,86 kV y potencia de 40/40/40 MVA con conmutador bajo carga en el arrollamiento de 132 kV y\nconmutador sin tensión en el arrollamiento de 34,5 kV, que deberán cumplir con la Especificación Técnica Gl-200-\nC)01 de ENERSA, Planilla de Datos Técnicos adjunta y demás documentación complementaria.\n  Los interesados en participar podrán acceder y descargar gratuitamente el Pliego de Bases y Condiciones y la\ndocumentación complementaria desde la página web oficial de ENERSA. Todo el material estará disponible de\nmanera pública y permanente.\n  La presentación de ofertas podrá realizarse hasta el 29 de diciembre de 2026 a las 10:00 horas, en Buenos\nAires 87, ciudad de Paraná, Provincia de Entre Ríos, Mesa de Entradas.\n  Para consultar las condiciones completas y demás requisitos, dirigirse a: www.enersa.com.ar\n  licitaciones@enersa.com.ar\n  Energía de Entre Ríos S.A. - Sede Social: Buenos Aires 87 (E3100 BQA) Paraná - Entre Ríos Inscripción: Reg.\nPco. Com. - DIPJ E.R. Nro. 1858 Secc. Legajo Social\n  Rubén D. Clivio Coordinador de Compras ENERSA.-",
-      "organismo": "ENERSA (Energía de Entre Ríos S.A.)",
-      "pago_evidencias": [],
-      "presupuesto": null,
-      "procedimiento": "licitacion publica 2026-1829",
-      "provincia": "Entre Ríos",
-      "registro_estructurado": true,
-      "requiere_revalidacion": false,
-      "situacion_publicada": null,
-      "tipo_procedimiento": "licitacion publica",
-      "titulo": "licitacion publica 2026-1829                                               Licitación N.º 2026-1829\n                         \"Adquisición de transformadores de potencia 132/34,5/13,86 kV”\n  ENERSA convoca a la Licitación N.º 2026-1829 con el objeto de la adquisición de dos transformadores de\n132/34,5/13,86 kV y potencia de 40/40/40 MVA con conmutador bajo carga en el arrollamiento de 132 kV y\nconmutador sin tensión en el arrollamiento de 34,5 kV, que deberán cumplir con la Especificación Técnica Gl-200-\nC)01 de ENERSA, Planilla de Datos Técnicos adjunta y demás documentación complementaria.\n  Los interesados en participar podrán acceder y descargar gratuitamente el Pliego de Bases y Condiciones y la\ndocumentación complementaria desde la página web oficial de ENERSA. Todo el material estará disponible de\nmanera pública y permanente.\n  La presentación de ofertas podrá realizarse hasta el 29 de diciembre de 2026 a las 10:00 horas, en Buenos\nAires 87, ciudad de Paraná, Provincia de Entre Ríos, Mesa de Entradas.\n  Para consultar las condiciones completas y demás requisitos, dirigirse a: www.enersa.com.ar\n  licitaciones@enersa.com.ar\n  Energía de Entre Ríos S.A. - Sede Social: Buenos Aires 87 (E3100 BQA) Paraná - Entre Ríos Inscripción: Reg.\nPco. Com. - DIPJ E.R. Nro. 1858 Secc. Legajo Social\n  Rubén D. Clivio Coordinador de Compras ENERSA.-",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf",
-      "urls_publicacion": [
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf",
-        "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf"
-      ],
-      "pago": {
-        "estado": "PENDIENTE",
-        "clasificacion": "NO_INFORMADO",
-        "etiqueta": "Pendiente de verificar",
-        "plazos_dias": [],
-        "hitos_inicio": [],
-        "documento_respaldo": null,
-        "documentos_respaldo": [],
-        "evidencias": [],
-        "prioritario": false,
-        "motivo": "SIN_CLAUSULA_COMPROBADA"
-      },
-      "condiciones_pago": "Pendiente de verificar",
-      "enlace_condiciones_pago": null,
-      "pago_prioritario": false,
-      "desierta": false,
-      "fracasada": false,
-      "segundo_llamado": false,
-      "reapertura": false,
-      "llamado_especial": false,
-      "procedimiento_canonico": "licitacion publica ENERSA-2026-1829",
-      "convocatoria": "1",
-      "clasificacion_registro": "PROCEDIMIENTO",
-      "fecha_hora_apertura": null,
-      "vigencia": "ABIERTA",
-      "fecha_hora_limite_presentacion": "2026-12-29T10:00:00-03:00",
-      "fecha_referencia_vencimiento": "2026-12-29",
-      "tipo_fecha_vencimiento": "LIMITE_PRESENTACION",
-      "motivo_vigencia": "LIMITE_PRESENTACION_ABIERTA",
-      "antiguedad_publicacion": "DESCONOCIDA",
-      "estimacion_comercial": null,
-      "motivo_sin_estimacion": "No hay costos propios, cantidades y precio de venta comprobables para estimar margen",
-      "campos_desconocidos": [
-        "localidad",
-        "presupuesto",
-        "fecha_apertura",
-        "fecha_publicacion",
-        "enlace_pliego"
-      ],
-      "id": "32cf07faecfdd5aca9af3c25d11a2d310e22138a08324af6278ca621646ec17d",
-      "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
-      "observada_esta_corrida": true,
-      "ids_historial": [
-        "32cf07faecfdd5aca9af3c25d11a2d310e22138a08324af6278ca621646ec17d"
-      ],
-      "variantes_historial": [
-        {
-          "id": "32cf07faecfdd5aca9af3c25d11a2d310e22138a08324af6278ca621646ec17d",
-          "numero_procedimiento": "2026-1829",
-          "objeto": "                                              Licitación N.º 2026-1829\n                         \"Adquisición de transformadores de potencia 132/34,5/13,86 kV”\n  ENERSA convoca a la Licitación N.º 2026-1829 con el objeto de la adquisición de dos transformadores de\n132/34,5/13,86 kV y potencia de 40/40/40 MVA con conmutador bajo carga en el arrollamiento de 132 kV y\nconmutador sin tensión en el arrollamiento de 34,5 kV, que deberán cumplir con la Especificación Técnica Gl-200-\nC)01 de ENERSA, Planilla de Datos Técnicos adjunta y demás documentación complementaria.\n  Los interesados en participar podrán acceder y descargar gratuitamente el Pliego de Bases y Condiciones y la\ndocumentación complementaria desde la página web oficial de ENERSA. Todo el material estará disponible de\nmanera pública y permanente.\n  La presentación de ofertas podrá realizarse hasta el 29 de diciembre de 2026 a las 10:00 horas, en Buenos\nAires 87, ciudad de Paraná, Provincia de Entre Ríos, Mesa de Entradas.\n  Para consultar las condiciones completas y demás requisitos, dirigirse a: www.enersa.com.ar\n  licitaciones@enersa.com.ar\n  Energía de Entre Ríos S.A. - Sede Social: Buenos Aires 87 (E3100 BQA) Paraná - Entre Ríos Inscripción: Reg.\nPco. Com. - DIPJ E.R. Nro. 1858 Secc. Legajo Social\n  Rubén D. Clivio Coordinador de Compras ENERSA.-",
-          "fecha_apertura": null,
-          "fecha_limite_presentacion": "2026-12-29",
-          "evento_publicado": null,
-          "numero_convocatoria": null,
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf",
-          "documentos": [
-            {
-              "titulo": "Boletín complementario",
-              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf"
-            },
-            {
-              "titulo": "Boletín complementario",
-              "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf"
-            }
-          ]
-        }
-      ],
-      "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "estado_comercial": "VIGENTE_VERIFICADA",
-      "presentacion_verificada": true,
-      "motivo_comercial": "Plazo de presentación explícito y no vencido",
-      "limite_presentacion_comprobado": "2026-12-29T10:00:00-03:00"
     },
     {
       "campos_oficiales": {
@@ -2022,7 +1141,7 @@
       ],
       "id": "6a3a0a33cf7f7acad14b994b303019ca63f505fd445272b4f46dc8623981f3e5",
       "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
+      "ultima_deteccion": "2026-12-29T15:41:31.261188-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "6a3a0a33cf7f7acad14b994b303019ca63f505fd445272b4f46dc8623981f3e5"
@@ -2177,7 +1296,7 @@
       ],
       "id": "663b21a7f3b060ea7bece93d7da1a1cab124272a5c51794616a6163581b7f564",
       "primera_deteccion": "2026-12-18T13:49:02.171506-03:00",
-      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
+      "ultima_deteccion": "2026-12-29T15:41:31.261188-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "663b21a7f3b060ea7bece93d7da1a1cab124272a5c51794616a6163581b7f564"
@@ -2320,7 +1439,7 @@
       ],
       "id": "31308b1adbac12cc957364dd66ef2ed4088387accc5d4e959c6a43d55c198bae",
       "primera_deteccion": "2026-12-18T13:49:02.171506-03:00",
-      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
+      "ultima_deteccion": "2026-12-29T15:41:31.261188-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "31308b1adbac12cc957364dd66ef2ed4088387accc5d4e959c6a43d55c198bae"
@@ -2468,7 +1587,7 @@
       ],
       "id": "d2f8157eed6df269891f8753e1af6d0feefb42e0f2a768824e714191a2ade6c6",
       "primera_deteccion": "2026-12-22T15:03:26.801151-03:00",
-      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
+      "ultima_deteccion": "2026-12-29T15:41:31.261188-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "d2f8157eed6df269891f8753e1af6d0feefb42e0f2a768824e714191a2ade6c6"
@@ -2562,7 +1681,7 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Pliego de concesión Mangrullo • 523 kB • 493 click 19 octubre, 2026 ANEXO I • 2 MB • 295 click 19 octubre, 2026 Anexo II • 112 kB • 242 click 19 octubre, 2026 Anexo III • 174 kB • 295 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 258 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 258 click 19 octubre, 2026",
+      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Galería del predio Acceso por calle Gutiérrez Conexión con Circunvalación Hacé clic en las imágenes para ampliarlas. Descargas Pliego de concesión Mangrullo • 523 kB • 503 click 19 octubre, 2026 ANEXO I • 2 MB • 302 click 19 octubre, 2026 Anexo II • 112 kB • 246 click 19 octubre, 2026 Anexo III • 174 kB • 299 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 262 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 261 click 19 octubre, 2026",
       "url": "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
       "urls_publicacion": [
         "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
@@ -2607,7 +1726,7 @@
       ],
       "id": "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99",
       "primera_deteccion": "2026-10-28T09:35:53.101913-03:00",
-      "ultima_deteccion": "2026-12-28T18:33:59.770720-03:00",
+      "ultima_deteccion": "2026-12-29T15:41:31.261188-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99"

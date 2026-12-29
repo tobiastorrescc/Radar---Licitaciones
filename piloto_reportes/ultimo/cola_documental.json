@@ -1,36 +1,6 @@
 {
-  "fecha": "2026-12-28T18:33:59.770720-03:00",
+  "fecha": "2026-12-29T15:41:31.261188-03:00",
   "pendientes": [
-    {
-      "id": "fff8b90ae9ecd95cc930087a2e3065cd613aea4dde21e1c151302c35e3d39611",
-      "organismo": "Municipalidad de Colón",
-      "numero_procedimiento": "12/2026",
-      "objeto": "“ADQUISICIÓN DE MOBILIARIO URBANO” SEGUNDO LLAMADO",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": [
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/04-12-26.pdf"
-        },
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf"
-        },
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/10-12-26.pdf"
-        },
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf"
-        },
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/14-12-26.pdf"
-        }
-      ]
-    },
     {
       "id": "dbb5bc79050bf960171519c844881475898cb3090d01c6d1604e573b4eb69968",
       "organismo": "Poder Judicial de Entre Ríos",
@@ -123,8 +93,8 @@
       "id": "fc28924a2351a0b54c956ca406a53b25a279ac6a1404aa225c2960c3d1bb509a",
       "organismo": "Municipalidad de Colón",
       "numero_procedimiento": "15/2026",
-      "objeto": "-- -- --\n                                          MUNICIPALIDAD DE COLON\n                                    Llam ado a Licitación Pública Nº 15/2026\n                                             Decreto Nº 1100/2026\n OBJETO: “CONTRATACIÓN del SERVICIO DE ESCENARIO; SONIDO; ILUMINACIÓN Y PANTALLA LED,\nPARA LA 42º EDICIÓN DE LA FIESTA NACIONAL DE LA ARTESANÍA, A REALIZARSE ENTRE LOS DÍAS\nCOMPRENDIDOS DEL 04 AL 08 DE FEBRERO DE 2027”\n FECHA DE APERTURA: 19 de ENERO de 2027.- HORA: 11:00.-\n VALOR DEL PLIEGO: Sin Cargo.-\n - PRESUPUESTO OFICIAL: $ 125.000.000.-\n - MUNICIPALIDAD DE COLON - ENTRE RÍOS - 12 DE ABRIL 500- (3280) CEL: 3447640146 - E-MAIL:\noficinacomprasmun@gmail.com\n Autoridad del Área: Pablo Daniel Covato – Sub-Secretario de Recursos Municipales.",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/28-12-26.pdf",
+      "objeto": "MUNICIPALIDAD DE COLON\n                                    Llam ado a Licitación Pública Nº 15/2026\n                                             Decreto Nº 1100/2026\n OBJETO: “CONTRATACIÓN del SERVICIO DE ESCENARIO; SONIDO; ILUMINACIÓN Y PANTALLA LED,\nPARA LA 42º EDICIÓN DE LA FIESTA NACIONAL DE LA ARTESANÍA, A REALIZARSE ENTRE LOS DÍAS\nCOMPRENDIDOS DEL 04 AL 08 DE FEBRERO DE 2027”\n FECHA DE APERTURA: 19 de ENERO de 2027.\n - HORA: 11:00.-\n VALOR DEL PLIEGO: Sin Cargo.-\n - PRESUPUESTO OFICIAL: $ 125.000.000.-\n - MUNICIPALIDAD DE COLON - ENTRE RÍOS - 12 DE ABRIL 500- (3280) CEL: 3447640146\n – E-MAIL: oficinacomprasmun@gmail.com\n Autoridad del Área: Pablo Daniel Covato – Sub-Secretario de Recursos Municipales.",
+      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/29-12-26.pdf",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": [
         {
@@ -134,6 +104,10 @@
         {
           "titulo": "Boletín complementario",
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/28-12-26.pdf"
+        },
+        {
+          "titulo": "Boletín complementario",
+          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/29-12-26.pdf"
         }
       ]
     },
@@ -239,20 +213,6 @@
         {
           "titulo": "RESCONJ-2026-00000402-APPSF-ODAeroRosMEyD-AIR-ROS.pdf",
           "url": "https://aeropuertorosario.com/wp-content/uploads/2026/12/RESCONJ-2026-00000402-APPSF-ODAeroRosMEyD-AIR-ROS.pdf"
-        }
-      ]
-    },
-    {
-      "id": "74e84ad78b1aff708a51b45e8aa88e76f39be81c5ac19276e3cf92ee2968394d",
-      "organismo": "Municipalidad de Roldán",
-      "numero_procedimiento": "2",
-      "objeto": "“ADQUISICIÓN DE UN TRACTOR” Presupuesto Oficial: $19.300.000 (pesos diecinueve millones trescientos mil) Lugar: Municipalidad de Roldán – Sargento Cabral N° 048 Consultas: Secretaría Legal y Técnica – lyt@roldan.gov.ar Fecha y hora de apertura: 29/12/2026a las 10 horas Recepción de Ofertas: 9 horas del día 29/12/2026 Garantía de la Oferta: 1% del presupuesto Oficial Archivos adjuntos Concurso de Precios N⁰002.2026 _Adquisición de un Tractor_ File extension: pdf File size: 7 MB",
-      "url": "https://www.roldan.gov.ar/wp/wp-content/uploads/2026/12/Concurso-de-Precios-N%E2%81%B0002.2026-_Adquisicion-de-un-Tractor_.pdf",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": [
-        {
-          "titulo": "Concurso de Precios N⁰002.2026 _Adquisición de un Tractor_",
-          "url": "https://www.roldan.gov.ar/wp/wp-content/uploads/2026/12/Concurso-de-Precios-N%E2%81%B0002.2026-_Adquisicion-de-un-Tractor_.pdf"
         }
       ]
     },
@@ -445,305 +405,6 @@
       ]
     },
     {
-      "id": "6bcab50e22e7c6dba6e1b69b6ecfcf4247ee02edd0fd6d5a2e8622ad1cf1b262",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "81841/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39216",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "abccd92a636c2e7e46cd72b908446d75b84a2c080f737dd1f42c825012308efb",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "34033/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/38836",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "4f7c37a43f0263281ef85a7a5608b5e0c1017e9d9613dbb621a8d052c74d932b",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "38047/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39185",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "f77cd30d63bc958ff0caa5ac2d14100f9106a51764b34f768c0e31969c38599b",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "85749/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39246",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "1e6ea933cf482c8b3d8a45826abfa050f1133200a41f653ed38bc0cd3b79f864",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "32862/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39173",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "413d048384875397f97dcec97f2cdbbb814f4c1eda0c6249bb53bd2890b71fae",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "111061/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39230",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "d7cb33cfe8d4e21f4cb70bd903ac4253d319b558cb8e868c313d2eb2870d740a",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "11341/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39238",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "f58ecaada28cb9190de886891b332fce618f41bdf33d756412245738550e614b",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "25495/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39249",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "f4b1c1173c07da4e69b7bbc09317cf6880f21987fded502161b0d290c0cae02c",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "3244/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39242",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "08fe9c83d0acfd8c1bc45a097958ea125690de1df27df8eb1cb21302a200d512",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "38783/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39199",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "1042af15b212916f93f616bdf209d7f006d2d0eddd7dd0636ce3eb0db98f767d",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "54/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39240",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "ab5bad9647f1b778e0eef5ddab61e01261a54ba212961cf06ae5cf272dc065f0",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "71371/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39222",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "21feca05bd383b2a21c40520b07b2895c93af0cd6d316b45b1a212d553ce3f9c",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "81861/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39256",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "8ad03510f7e61f52868bb30e80a5045c1334b6710e8cb6535de33989080d5564",
-      "organismo": "CAFESG",
-      "numero_procedimiento": "17/2026",
-      "objeto": "REFACCION Y AMPLIACION “HOSPITAL SAN ROQUE”– MARIA A. DE FRANCOU - CIUDAD DE VILLA ELISA - DEPARTAMENTO COLON – PROVINCIA DE ENTRE RIOS",
-      "url": "https://cafesg.gob.ar/cafesg2/licitacion/licitacion-publica-17-2026/",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "54503e310125d865053b1860259a3a230c2b73be6080c53f17d8fdfbc0aed6ec",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "10340/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39201",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "5d5ccfad0306fdb6335990222a132def5cf5f13111af31f76c6acc6bcb8927b8",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "40631/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39127",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "d014db93230c56f3060f107841d4fd988519ca553821563eddcff0c830a0fdfc",
-      "organismo": "ASSA",
-      "numero_procedimiento": "1736",
-      "objeto": "PROVISION DE CAL HIDRATADA EN BIG BAG",
-      "url": "https://www.aguassantafesinas.com.ar/api/v1/publico/pliego/783ca2b102a54cde9408e5f8b0d33b4d",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": [
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/d46fa2b4-9eca-44a3-a4c2-50042b460bd2.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/2cd88a19-6f3c-4b40-aec5-a9b8998904a5.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/4d1faff1-aad8-4729-9315-457a727bd6b9.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/aa55e768-7e9e-4213-a519-f7a71cd9c0ac.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/955cc420-9bd0-4cfc-864d-3dbbbaaed83c.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/0c12df7a-a195-441d-9240-cda210b85a30.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/2339de25-7826-4855-a013-79d1f9bdfd22.pdf"
-        },
-        {
-          "titulo": "Adjunto oficial",
-          "url": "https://archivos.aguassantafesinas.com.ar/uploads/public/compras/pliegos/temp/764e3ab9-4e6e-4fd9-add9-63af11119baa.pdf"
-        }
-      ]
-    },
-    {
-      "id": "1f604958a68fdb9a7ed8db843b038e243940d0b62fb3eee38bbbbe3c17e73f14",
-      "organismo": "Vialidad Entre Ríos",
-      "numero_procedimiento": "93/2026",
-      "objeto": "ADQUISICIÓN DE FORMULARIOS PARA TRÁMITES DEL ÁREA AUTOMOTOR",
-      "url": "https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "1520e878c14ceb657c40dd1325a6ead000d4f8c48e1229076bc1dad0a83d296b",
-      "organismo": "Vialidad Entre Ríos",
-      "numero_procedimiento": "93",
-      "objeto": "ADQUISICIÓN DE FORMULARIOS PARA TRÁMITES DEL ÁREA AUTOMOTOR",
-      "url": "https://aplicaciones.vialidadentrerios.gob.ar/api/contrataciones-licitaciones/540/adjunto",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": [
-        {
-          "titulo": "Pliego oficial",
-          "url": "https://aplicaciones.vialidadentrerios.gob.ar/api/contrataciones-licitaciones/540/adjunto"
-        }
-      ]
-    },
-    {
-      "id": "32cf07faecfdd5aca9af3c25d11a2d310e22138a08324af6278ca621646ec17d",
-      "organismo": "ENERSA (Energía de Entre Ríos S.A.)",
-      "numero_procedimiento": "2026-1829",
-      "objeto": "                                              Licitación N.º 2026-1829\n                         \"Adquisición de transformadores de potencia 132/34,5/13,86 kV”\n  ENERSA convoca a la Licitación N.º 2026-1829 con el objeto de la adquisición de dos transformadores de\n132/34,5/13,86 kV y potencia de 40/40/40 MVA con conmutador bajo carga en el arrollamiento de 132 kV y\nconmutador sin tensión en el arrollamiento de 34,5 kV, que deberán cumplir con la Especificación Técnica Gl-200-\nC)01 de ENERSA, Planilla de Datos Técnicos adjunta y demás documentación complementaria.\n  Los interesados en participar podrán acceder y descargar gratuitamente el Pliego de Bases y Condiciones y la\ndocumentación complementaria desde la página web oficial de ENERSA. Todo el material estará disponible de\nmanera pública y permanente.\n  La presentación de ofertas podrá realizarse hasta el 29 de diciembre de 2026 a las 10:00 horas, en Buenos\nAires 87, ciudad de Paraná, Provincia de Entre Ríos, Mesa de Entradas.\n  Para consultar las condiciones completas y demás requisitos, dirigirse a: www.enersa.com.ar\n  licitaciones@enersa.com.ar\n  Energía de Entre Ríos S.A. - Sede Social: Buenos Aires 87 (E3100 BQA) Paraná - Entre Ríos Inscripción: Reg.\nPco. Com. - DIPJ E.R. Nro. 1858 Secc. Legajo Social\n  Rubén D. Clivio Coordinador de Compras ENERSA.-",
-      "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": [
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/09-12-26.pdf"
-        },
-        {
-          "titulo": "Boletín complementario",
-          "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/11-12-26.pdf"
-        }
-      ]
-    },
-    {
-      "id": "e77fd40e439cc0d1be8522e3090434eb79f31f6f5d73e25a1c3549b70a80eaf8",
-      "organismo": "Municipalidad De Esperanza",
-      "numero_procedimiento": "31898/2026",
-      "objeto": "LICITACIÓN PÚBLICA Nº 31898/26\nDECRETO Nº 20.444 - EXPEDIENTE Nº 283.069-C-2026\nPara la adquisición de materiales de PVC y Hierro Dúctil para Obra Cloacas, según especificaciones técnicas de la Secretaría de Obras e Infraestructura Pública.\nAPERTURA DE PROPUESTAS: En el Salón Blanco Municipal, el día 29-12-2026, a las 10:00.\nINFORMES Y ADQUISICIÓN DE PLIEGOS: Dirección de Contrataciones, días hábiles de 07:00 a 13.00 - Tel. 03496 – 436100 internos: 120, 225 y 227.\nESPERANZA, 17 de diciembre de 2026.\n$ 100 572490 Dic. 23 Dic. 28\n______________________________________",
-      "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "c5e321a2476d37bbbf91c92f4ff632b39bbf0b36cc8cd50c770711f877be826c",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "101461/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39203",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "69c692fd5b5d1a9a24b1b2601eb47fd76f091aa50246a0c34f5518f0109716ff",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "25505/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39250",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "9513f73b131fd553595d345acb5f9e86ff647bac7daaa1fb28c6951222ad71fc",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "41868/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39219",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "66cc3d0a03842d91ebf4f6757c9ec6bfb122d5a0c7fcd25d332567ebf6cf0856",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "85784/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39247",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "e5f674b463410eaa5e232deb24688867e067af56358f1abd4f2322ec3f90c8fb",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "40015/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39169",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "3e919aeecf8007dc44c75d19a340ed1e0a23231fbde467240e03a3ed7afec6eb",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "126/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39100",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
-      "id": "c02ce3d02b267d3618904abe6177eb076e97e6e3804bfb0c674c847d46e788fd",
-      "organismo": "Municipalidad de Rosario",
-      "numero_procedimiento": "101491/2026",
-      "objeto": null,
-      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39231",
-      "motivo": "SIN_CLAUSULA_COMPROBADA",
-      "documentos": []
-    },
-    {
       "id": "3d8877e27b94bcfdbeedc1bdd63289fbc4333a337169cd0c89591542f9f6dc75",
       "organismo": "Municipalidad de Rosario",
       "numero_procedimiento": "40696/2026",
@@ -902,6 +563,15 @@
       "documentos": []
     },
     {
+      "id": "c8fdade05f5b0127e4c5adaf5f93e16e83a46f86deae508641f3375a7cca1dc0",
+      "organismo": "Vialidad Entre Ríos",
+      "numero_procedimiento": "90/2026",
+      "objeto": "ADQUISICIÓN DE RESMA A4",
+      "url": "https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
       "id": "fde8d09a012d05e60dddf5016ad5d001b65f49c6860e2fbfbc202eae7c32c3c5",
       "organismo": "Vialidad Entre Ríos",
       "numero_procedimiento": "90",
@@ -921,6 +591,15 @@
       "numero_procedimiento": "LPU-2026-00000011-APPSF-PE",
       "objeto": "lpu-2026-00000011-appsf-pe#mgeip#scayf-lic objeto del llamado: venta del contenido existente como chatarra y rezagos de vehiculos alojados en predios y depositos policiales de distintas localidades de la provincia de santa fe, resultante del servicio de descontaminacion, compactacion y disposicion final de los mismos, con destino a la agencia provincial de registro, administracion y destino de bienes y derechos patrimoniales (aprad), dependiente del ministerio de gobierno e innovacion publica fecha limite y lugar de presentacion de las ofertas: las ofertas deberan realizarse ingresando al link https://gestionvirtual.santafe.gob.ar, antes del dia y hora fijado para la apertura de las ofertas. fecha de apertura de ofertas: se efectuara el dia 11 de enero de 2027 a las 10:00 horas. fecha limite para realizar consultas: podran realizarse hasta 30 de diciembre de 2026 a las 23:59 horas. importante: todas las instancias de la presente gestion pueden ser consultadas en el sitio de internet del gobierno de santa fe www.santafe.gov.ar o http://www.santafe.gov.ar/gestionesdecompras/site/ s/c 50840 dic. 28 dic. 29 _______________________________________",
       "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "b7755ff2c933b5d815edbacb043a3705838139419c44f20be6e848a65919d102",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "11644/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39282",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
@@ -961,6 +640,15 @@
       "documentos": []
     },
     {
+      "id": "10de6593f55b656b17124c1c16d8855b6dcfacbce6cda4c68dc71c30d4862dfa",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "80011/2027",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39294",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
       "id": "85558ff0d0e5cbebd3374913470cf554eaf76e5d6447788a2a142b33f9c8cbe8",
       "organismo": "Municipalidad de Rosario",
       "numero_procedimiento": "40635/2026",
@@ -975,6 +663,15 @@
       "numero_procedimiento": "20035/2027",
       "objeto": null,
       "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39274",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "e0446352128f0b3458a288fd72d44d2eb336f3146954f0701d593c36c1199924",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "11401/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39287",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
@@ -1020,6 +717,15 @@
       "numero_procedimiento": "10011/2026",
       "objeto": null,
       "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39266",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "5b0e9e591a0d4939dbf4fdc5d041f4a752a0884780ec2033a2004e6bed203363",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "101511/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39265",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
@@ -1072,6 +778,69 @@
       ]
     },
     {
+      "id": "18aadb2e465b8e6d6531c9ba70fe13b568de9c0c0d40df3eb21457dcfbaeccf1",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "130011/2027",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39280",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "2eaf277c6c851f3663443425087bf88b57d4cb840e9d3004c4b2e45f629771d4",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "130021/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39284",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "0d11cc8557256be313a051d2b404d90d7c3657255d1e7b3db73b1232c6145cb0",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "20015/2027",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39277",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "4a3feb430441dff337cfa36cd172de8073dd4161a795d909cede3135e1b3b2ac",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "14/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39292",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "2116bb4fa21907a7cc752c08aaa99f7ff5a03c43510f0c998358bfe1005c71a6",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "86221/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39285",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "1480ff7b4c85b88efdd45edc5c0ea3b5aed62bce6de2d7fd4e83084710311616",
+      "organismo": "Poder Judicial de Entre Ríos",
+      "numero_procedimiento": "1/2027",
+      "objeto": "Contrataciones Solicitud de Cotización Nº 01/27: “Adquisición de equipamiento de audio para ser destinados al DETVG dependencias del MPD” PODER JUDICIAL DE ENTRE RIOS SUPERIOR TRIBUNAL DE JUSTICIA SOLICITUD DE COTIZACIÓN Nº 01/27 De conformidad a lo dispuesto por el Ministerio Público de la Defensa de Entre Ríos, llámese a Solicitud de Cotización Nº 01/27: “Adquisición de equipamiento de audio para ser destinados al DETVG dependencias del MPD”. PROVISIÓN DE PLIEGOS : por consultas dirigirse a la Oficina de Compras y Asesoramiento del Poder Judicial sita en planta baja del Edificio Tribunales de Paraná calle Laprida Nº 251 en el horario de Lunes a Viernes de 7.00 hs a 13.00 hs. Tel: (0343) 4206100 int. 6306. VALOR DEL PLIEGO : sin costo. LUGAR DE PRESENTACIÓN DE LAS OFERTAS : en la Oficina de Compras y Asesoramiento del Poder Judicial – Planta baja – Edificio Tribunales – Paraná – Entre Ríos. APERTURA DE LAS PROPUESTAS : 06 de enero de 2027 a las 09:30 horas en el Superior Tribunal de Justicia – Oficina de Compras y Asesoramiento – Planta Baja – Paraná – Entre Ríos. DESCARGAS : SC 01-27 Descargar Imprmir",
+      "url": "https://www.jusentrerios.gov.ar/compras/solicitud-de-cotizacion-no-01-27-adquisicion-de-equipamiento-de-audio-para-ser-destinados-al-detvg-dependencias-del-mpd/",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "38027d03322b9e71dc2e9cf0ddb24fd3a7cc62af8a57da7007e6964499a61ffe",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "20055/2027",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39278",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
       "id": "663b21a7f3b060ea7bece93d7da1a1cab124272a5c51794616a6163581b7f564",
       "organismo": "Municipalidad de Gualeguaychú",
       "numero_procedimiento": "30/2026",
@@ -1117,11 +886,38 @@
       "documentos": []
     },
     {
+      "id": "e88069c63a3cef77680efe9dec35c27d2dafa4439401fcf02e48fb3424b6e554",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "40761/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39281",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "9a7f5f5d66993db9ccd8977786703182821d7c443843f6eb6e2df44fc2dde632",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "6/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39289",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
       "id": "e8bf9f19e692dcdfa2d57dcaacb1b88f10a3a0d6346eea5f781869be77dac6af",
       "organismo": "Municipalidad de Rosario",
       "numero_procedimiento": "40160/2026",
       "objeto": null,
       "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39208",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "0f2802e7412467ab42ff419cbc118da7fd9dbee82c95f0e8bb4936e1de2dc39a",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "7/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39290",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
@@ -1136,6 +932,10 @@
         {
           "titulo": "LIC PRIVADA 01-27",
           "url": "https://www.jusentrerios.gov.ar/wp-content/uploads/2026/12/LIC-PRIVADA-01-27-1.zip"
+        },
+        {
+          "titulo": "LIC PRIVADA 01-27",
+          "url": "https://www.jusentrerios.gov.ar/wp-content/uploads/2026/12/LIC-PRIVADA-01-27-2.zip"
         }
       ]
     },
@@ -1194,6 +994,15 @@
       "documentos": []
     },
     {
+      "id": "1dc6bba9918c8175b07b331b0c29812098ead4cd22700484e5e666fc9d1a8bef",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "44499/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39288",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
       "id": "d5cf000ca2685847833ec2d8b27c55cd22f146e28c1a3964496598ff87e18ae4",
       "organismo": "Hospital Central De Reconquista",
       "numero_procedimiento": "30/2026",
@@ -1203,11 +1012,47 @@
       "documentos": []
     },
     {
+      "id": "ee3ac1d47ab2621692c736cf0d851e6d411c6edff60e040ec60bc6f817137574",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "20020/2027",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39293",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "00c798641c28cdb55005b94033213382705790661cf894eb73aede1ed07023bc",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "20010/2027",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39279",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
       "id": "6c7165ee33977831c40770d8418dc63beff19040cbcb3e32dfc4ca18f4a3de76",
       "organismo": "Municipalidad de Rosario",
       "numero_procedimiento": "19/2026",
       "objeto": null,
       "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39228",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "fe65dbd332a9dfe551e56146e3bebe923f0a03d6e38de052adeeb079ebeff8d5",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "38690/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39286",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "a6ec16ec3253913b9a21a882cd20f51f9066fae54c43e342cd3a8b6cc5f6f0c7",
+      "organismo": "Municipalidad de Rosario",
+      "numero_procedimiento": "1/2026",
+      "objeto": null,
+      "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39291",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
     },
@@ -1243,6 +1088,20 @@
       ]
     },
     {
+      "id": "be6765ed820f23f70b54af30db0aa7d2619055282e12689b9e8669535690053f",
+      "organismo": "Gobierno de Santa Fe - Gestiones de Compras",
+      "numero_procedimiento": "4/2026",
+      "objeto": "13-01-2027 09:00       LICITACIÓN PÚBLICA     LICITACIÓN PUBLICA 04/26, ADQUISICIÓN DE MATERIAL        HOSPITAL SAN CARLOS - CASILDA    SIN CARGO        EE-2026-00143838-                        04-2026                DESCARTABLES PARA USO EN EL HOSPITAL PROVINCIAL SAN                                                        APPSF-PE                                               CARLOS CASILDA TENER EN CUENTA QUE LA GESTIÓN SE REALIZA                                               POR PLATAFORMA \"TIMBO\" 13-01-2027 10:00       LICITACIÓN ACELERADA   CONTRATACIÓN DE UN SERVICIO DE RECOLECCIÓN, TRANSPORTE, MINISTERIO DE SALUD - (DGA)                        EE-2026-00042825-                        02-2026                TRATAMIENTO Y DISPOSICIÓN FINAL DE LOS RESIDUOS                                                            APPSF-PE                                               PATOLÓGICOS GENERADOS POR ESTABLECIMIENTOS                                               ASISTENCIALES DE LAS REGIONALES DE SANTA FE Y ROSARIO. 13-01-2027 10:00       LICITACIÓN PÚBLICA     ADQUISICIÓN DE INSUMOS PARA EQUIPO DE                     HOSPITAL DE NIÑOS DR. ORLANDO   SIN VALOR        EE-2026-00165545-                        35-2026                TROMBOELASTOMETRÍA - 12 MESES                             ALASSIA                                          APPSF-PE 14-01-2027 10:00       LICITACIÓN PRIVADA     COMPRA DE MEDICAMENTOS.                                   HOSPITAL DR. ALEJANDRO          SIN CARGO                        104-2026                                                                         GUTIERREZ - VENADO TUERTO 15-01-2027 10:00       LICITACIÓN PRIVADA     SERVICIO DE LIMPIEZA CON DESTINO A LOS ESPACIOS           MINISTERIO DE CULTURA           NO CORRESPONDE   EE-2026-00069915-                        01-2026                CULTURALES ALERO LA ESPERANZA Y ALERO NAHUEL HUAPI, EN                                                     APPSF-PE                                               LA CIUDAD DE VILLA GOBERNADOR GÁLVEZ, DEPENDIENTE DEL                                               MINISTERIO DE CULTURA. 18-01-2027 10:00       LICITACIÓN PÚBLICA     ADQUISICIÓN DE INSUMOS Y REACTIVOS PARA LABORATORIO       HOSPITAL ESCUELA EVA PERÓN      LA ADQUISICIÓN   30730                        17-2026                CENTRAL PARA UN PERIODO DE CONSUMO ESTIMADO DE DOCE                                       DEL PLIEGO NO                                               (12) MESES – MARZO 2027 A FEBRERO 2028 - CON DESTINO AL                                   CORRESPONDE                                               SERVICIO DE LABORATORIO CENTRAL DEL HOSPITAL ESCUELA                                      POR APLICACIÓN                                                                                                                                         DEL DECRETO N°                                               “EVA PERÓN” DE GRANADERO BAIGORRIA DEPENDIENTE DEL                                                                                                                                         1605/2024                                               MINISTERIO DE SALUD.                                                                      (12/09/2024).     Fecha de impresión: 29/12/2026                                     Apertura               Gestión              Objeto                                                      Organismo Licitante           Valor Pliego Expediente                                    18-01-2027 10:00       LICITACIÓN PÚBLICA   SERVICIO DE MANTENIMIENTO DEL SISTEMA DE CLIMATIZACIÓN      MINISTERIO DE DESARROLLO                       EE-2026-00042448-                                                           06-2026              DEL C.C.T. Y E. \"ACUARIO DEL RÍO PARANÁ\"                    PRODUCTIVO                                     APPSF-PE                                    19-01-2027 10:00       LICITACIÓN PRIVADA   ADQUISICIÓN DE DOS (2) UNIDADES DE CALENTAMIENTO DE         MINISTERIO DE SALUD - (DGA)                    EE-2026-00067532-                                                           02-2026              PACIENTES POR AIRE FORZADO, CON PROVISIÓN DE MANTAS                                                        APPSF-OD                                                                                TÉRMICAS SOLICITADAS POR CUDAIO                                    20-01-2027 09:00       LICITACIÓN PÚBLICA   SERVICIO DE LIMPIEZA CON DESTINO A LA PLATAFORMA            MINISTERIO DE CULTURA         NO CORRESPONDE   EE-2026-00061663-                                                           08-2026              LAVARDEN EN LA CIUDAD DE ROSARIO, DE DEPENDIENTE DEL                                                       APPSF-PE                                                                                MINISTERIO DE CULTURA.                                    20-01-2027 11:00       LICITACIÓN PÚBLICA   ADQUISICIÓN DE GENERADOR DE ENERGÍA DE 400KVA PARA EL       AEROPUERTO INTERNACIONAL DE                    EE-2026-00081958-                                                           06-2026              AEROPUERTO INTERNACIONAL ROSARIO                            ROSARIO                                        APPSF-OD                                    21-01-2027 10:00       LICITACIÓN PRIVADA   ADQUISICIÓN DE ARTÍCULOS DEL HOGAR CON DESTINO A LA         MINISTERIO DE SALUD - (DGA)                    EE-2026-00027653-                                                           04-2026              SE.L.I.A.R.                                                                                                APPSF-PE                                    22-01-2027 10:00       LICITACIÓN PÚBLICA   ADQUISICION DE PRODUCTOS MEDICOS DESCARTABLES PARA EL       HOSPITAL J.B. ITURRASPE                        EE-2026-00163874-                                                           05-2026              HOSPITAL J.B. ITURRASPE                                                                                    APPSF-PE                                    22-01-2027 10:00       LICITACIÓN PÚBLICA   CONTRATACIÓN DE VIGILANCIA CON DESTINO A CASA DE LA         MINISTERIO DE CULTURA         NO CORRESPONDE   EE-2026-00061922-                                                           10-2026              CULTURA EN LA CIUDAD DE SANTA FE DEPENDIENTE DEL                                                           APPSF-PE                                                                                MINISTERIO DE CULTURA                                    27-01-2027 10:00       LICITACIÓN PÚBLICA   ADQUISICIÓN DE DOS (2) VEHÍCULOS 0KM CON DESTINO AL         MINISTERIO DE SALUD - (DGA)   NO CORRESPONDE   EE-2026-00090322-                                                           03-2026              CENTRO ÚNICO DE DONACIÓN, ABLACIÓN E IMPLANTE DE                                                           APPSF-OD                                                                                ÓRGANOS C.U.D.A.I.O                                    27-01-2027 11:00       LICITACIÓN PÚBLICA   INCORPORACIÓN DE PUERTAS BIOMÉTRICAS PARA SECTOR            AEROPUERTO INTERNACIONAL DE                    EE-2026-00068469-                                                           05-2026              MIGRACIONES DEL AEROPUERTO INTERNACIONAL ROSARIO            ROSARIO                                        APPSF-OD                                    28-01-2027 10:00       LICITACIÓN PÚBLICA   “CONTRATACIÓN DE UN SERVICIO DE LIMPIEZA CON DESTINO A EL   MINISTERIO DE CULTURA         NO CORRESPONDE   EE-2026-00024127-                                                           05-2026              MOLINO FÁBRICA CULTURAL EN LA CIUDAD DE SANTA FE                                                           APPSF-PE                                                                                DEPENDIENTE DEL MINISTERIO DE CULTURA                                    29-01-2027 10:00       LICITACIÓN PÚBLICA    SERVICIO DE LIMPIEZA CON DESTINO LOS GALPONES 15 Y 17 DE   MINISTERIO DE CULTURA         NO CORRESPONDE   EE-2026-00138668-                                                           07-2026              LA FRANJA DEL RÍO EN LA CIUDAD DE ROSARIO DEPENDIENTE DEL                                                  APPSF-PE                                                                                MINISTERIO DE CULTURA                                    15-02-2027 11:00       LICITACIÓN PÚBLICA   LICITACIÓN PÚBLICA N° 004/2026: CONCESIÓN DE USO PARA LA    ENTE ADMINISTRADOR PUERTO     0.01                                                           04-2026              CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO      ROSARIO                                                                                Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL                                                                                PUERTO DE ROSARIO.                                        Fecha de impresión: 29/12/2026  Powered by TCPDF (www.tcpdf.org) ",
+      "url": "https://www.santafe.gov.ar/gestionesdecompras/site/output.php?a=consultas.imprimir&anio=2026&estado=AP&limit=10000&start=0",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": [
+        {
+          "titulo": "Documento",
+          "url": "https://www.santafe.gov.ar/gestionesdecompras/site/output.php?a=consultas.imprimir&anio=2026&estado=AP&limit=10000&start=0"
+        }
+      ]
+    },
+    {
       "id": "70db63210a8d5d573f2258f6df1421ab03b8e6d626469d93dcac92e300d1bbed",
       "organismo": "Comuna de Las Moscas",
       "numero_procedimiento": "1/2026",
@@ -1270,6 +1129,24 @@
       "documentos": []
     },
     {
+      "id": "93cbe30116df467013c2749795492c25810234ed244c680d99686a24c4838c62",
+      "organismo": "Ministerio de Planeamiento e Infraestructura",
+      "numero_procedimiento": "1/2027",
+      "objeto": "Dirección General de Arquitectura y Construcciones Licitación Pública 01/2027 DGAyC Reestructuración general y Reparaciones varias Pabellón 3 -IPRODI- Hospital \"Dr. Enrique Fidanza\", Colonia Ensayo Apertura: miércoles, 20 de enero de 2027 - 10:00hs",
+      "url": "https://www.entrerios.gov.ar/minplan/contrataciones/lpn_dgayc_2027-01",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
+      "id": "a152617074fd9f0b7436412ff78d6468af4279501a63e9f2528cd36cc5bd2cb9",
+      "organismo": "Comuna De Maggiolo",
+      "numero_procedimiento": "8/2026",
+      "objeto": "LICITACIÓN PÚBLICA 08/2026\nOBJETO: la Comuna de Maggiolo convoca a licitación pública para la compra de sanitarios móviles.\nPLAZO DE PRESENTACION DE PROPUESTAS: en sobres cerrados y sin membrete de ningún tipo, hasta las 08:00 horas del día 21 de enero del año 2027, en sede comunal sita en calle Padre Badía 408 de la localidad de Maggiolo.\nAPERTURA DE OFERTAS: 21 de enero del año 2027, a las 08:30 horas en sede comunal.\nVALOR DEL PLIEGO: $100.000,00 (pesos cien mil C/00/100).\nGARANTÍA DE SERIEDAD DE LA OFERTA: deberá ser como mínimo 1% (uno por ciento) de la oferta.\nSOLICITUD DE PLIEGOS, INFORMES Y VERIFICACIÓN DE LA UNIDAD: en la Comuna de Maggiolo, Padre Badía 408, de la localidad de Maggiolo, Provincia de Santa Fe. Tel. (03462) 492021 / 492168 – comunademaggiolo@gmail.com, de lunes a viernes de 7 a 12 horas.\n$ 450 572840 Dic. 29 En. 13",
+      "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-29licitaciones.html",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
+    },
+    {
       "id": "16293c674da1c1afdc9ecb46c9f546aad1ba4945fbde34d3859b05961ef1374d",
       "organismo": "Municipalidad de Nogoyá",
       "numero_procedimiento": "6/2026",
@@ -1286,6 +1163,15 @@
           "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/16-12-26.pdf"
         }
       ]
+    },
+    {
+      "id": "800c3a5943611aa159f62e7efe19637334f764b4ee8320517d96f2cc1a5c0f5c",
+      "organismo": "Ministerio De Cultura",
+      "numero_procedimiento": "1/2027",
+      "objeto": "licitacion publica no 01/27 objeto del llamado: “refuncionalizacion y puesta en valor de la plaza italia.” fecha limite y lugar de presentacion de las ofertas: seran recepcionadas hasta el dia jueves 28 de enero de 2027 hasta las 18 horas, en la direccion general de administracion de la camara de senadores: gral. lopez 3055-primer piso- de la ciudad de santa fe. fecha y lugar de aperturas de ofertas: se efectuara el dia jueves 28 de enero del ano 2027 a las 19.00 horas, en el hall del palacio legislativo, avenida gral. lopez 3055- primer piso- de la ciudad de santa fe.- costo del pliego: sin costo. adquisicion del pliego: de acuerdo a las formas previstas en el pliego de bases y condiciones particulares para lo cual se consultara el mismo en los sitios web de la provincia bajo el titulo de “compras” y el de la camara de senadores de la provincia de santa fe en el apartado actividad administrativa/ licitaciones. informes de pliegos: direccion general de arquitectura. gral. lopez 3055 - p.1° - santa fe. tel.: (0342) 4844200- internos 1610 /1010 correo electronico: dga@senadosantafe.gov.ar - correo electronico: arguitectura@senadosantafe.gob.ar - sitio web: www.senadosantafe.gob.ar - sitio web: www.santafe.gov.ar $ 200 572702 dic. 29 dic. 30",
+      "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-29licitaciones.html",
+      "motivo": "SIN_CLAUSULA_COMPROBADA",
+      "documentos": []
     },
     {
       "id": "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99",
@@ -1314,7 +1200,7 @@
       "id": "168279dbbf8a5743960e2f33428cb3660026d96e00cc1cb3e0768fbbe20353c0",
       "organismo": "Ministerio de Planeamiento e Infraestructura",
       "numero_procedimiento": "6/2026",
-      "objeto": "Próximas Aperturas de Licitación Pública Instituto Autárquico de Planeamiento y Vivienda Licitación Pública 06/2026 IAPV Terminación Colón 60 Viviendas Apertura: martes, 16 de febrero de 2027 - 10:00hs",
+      "objeto": "Instituto Autárquico de Planeamiento y Vivienda Licitación Pública 06/2026 IAPV Terminación Colón 60 Viviendas Apertura: martes, 16 de febrero de 2027 - 10:00hs",
       "url": "https://www.entrerios.gov.ar/minplan/contrataciones/lpn_iapv_2026-06",
       "motivo": "SIN_CLAUSULA_COMPROBADA",
       "documentos": []
