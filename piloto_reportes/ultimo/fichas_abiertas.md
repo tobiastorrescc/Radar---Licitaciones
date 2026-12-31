@@ -1,6 +1,6 @@
 # Fichas completas de oportunidades abiertas
 
-Vigencia calculada a 2026-12-29T15:41:31.261188-03:00. Los datos pendientes no se completan por suposición.
+Vigencia calculada a 2026-12-31T15:36:23.531416-03:00. Los datos pendientes no se completan por suposición.
 
 ## Poder Judicial de Entre Ríos — 308/2026
 
@@ -71,6 +71,32 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
   Respaldo: https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/; página no identificada.
 - **Hora apertura**: Pendiente de verificar (PENDIENTE).
   Respaldo: https://unr.edu.ar/convocatoria-licitacion-publica-n-6-2026-plaza-de-la-memoria-facultad-de-psicologia/; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## MINISTERIO DE PLANEAMIENTO E INFRAESTRUCTURA — 1/2027
+
+[Publicación oficial](https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/30-12-26.pdf)
+
+- **Objeto**: Dirección General de Arquitectura y Construcciones Licitación Pública 01/2027 DGAyC Reestructuración general y Reparaciones varias Pabellón 3 -IPRODI- Hospital "Dr. Enrique Fidanza", Colonia Ensayo Apertura: miércoles, 20 de enero de 2027 - 10:00hs (VERIFICADO).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: {"importe": "316438243.36", "moneda": null} (VERIFICADO).
+  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/30-12-26.pdf; página no identificada.
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-20 (VERIFICADO).
+  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/30-12-26.pdf; página no identificada.
+- **Hora apertura**: 10:00 (VERIFICADO).
+  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/30-12-26.pdf; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -186,21 +212,47 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 
 Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
 
+## Municipalidad de Colón — 14/2026
+
+[Publicación oficial](https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/31-12-26.pdf)
+
+- **Objeto**: -- -- --                                            MUNICIPALIDAD DE COLON                                            Licitación Pública Nº 14/2026                                               Decreto Nº 1109/2026  OBJETO: “CONTRATACIÓN del SERVICIO DE REFRIGERACIÓN para la 42º EDICIÓN DE LA FIESTA NACIONAL DE LA ARTESANÍA, A REALIZARSE DESDE EL DÍA 04 AL 08 DE FEBRERO DE 2027” FECHA DE APERTURA: 18 de ENERO de 2027.-  HORA: 11:00.-  VALOR DEL PLIEGO: Sin Cargo.-  PRESUPUESTO OFICIAL: $ 149.500.000.-  MUNICIPALIDAD DE COLON - ENTRE RÍOS 12 DE ABRIL 500- (3280) TEL: 3447640146  E-MAIL: oficinacomprasmun@gmail.com  Oficina a Cargo del Sr. Pablo Daniel Covato – Sub-Secretario de Recursos Municipales. (VERIFICADO).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: {"importe": "149500000", "moneda": null} (VERIFICADO).
+  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/31-12-26.pdf; página no identificada.
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-18 (VERIFICADO).
+  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/31-12-26.pdf; página no identificada.
+- **Hora apertura**: 11:00 (VERIFICADO).
+  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/31-12-26.pdf; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
 ## Municipalidad de Colón — 15/2026
 
-[Publicación oficial](https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/29-12-26.pdf)
+[Publicación oficial](https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/31-12-26.pdf)
 
-- **Objeto**: MUNICIPALIDAD DE COLON                                     Llam ado a Licitación Pública Nº 15/2026                                              Decreto Nº 1100/2026  OBJETO: “CONTRATACIÓN del SERVICIO DE ESCENARIO; SONIDO; ILUMINACIÓN Y PANTALLA LED, PARA LA 42º EDICIÓN DE LA FIESTA NACIONAL DE LA ARTESANÍA, A REALIZARSE ENTRE LOS DÍAS COMPRENDIDOS DEL 04 AL 08 DE FEBRERO DE 2027”  FECHA DE APERTURA: 19 de ENERO de 2027.  - HORA: 11:00.-  VALOR DEL PLIEGO: Sin Cargo.-  - PRESUPUESTO OFICIAL: $ 125.000.000.-  - MUNICIPALIDAD DE COLON - ENTRE RÍOS - 12 DE ABRIL 500- (3280) CEL: 3447640146  – E-MAIL: oficinacomprasmun@gmail.com  Autoridad del Área: Pablo Daniel Covato – Sub-Secretario de Recursos Municipales. (VERIFICADO).
+- **Objeto**: -- -- --                                           MUNICIPALIDAD DE COLON                                      Llamado a Licitación Pública Nº 15/2026                                              Decreto Nº 1100/2026  OBJETO: “CONTRATACIÓN del SERVICIO DE ESCENARIO; SONIDO; ILUMINACIÓN Y PANTALLA LED, PARA LA 42º EDICIÓN DE LA FIESTA NACIONAL DE LA ARTESANÍA, A REALIZARSE ENTRE LOS DÍAS COMPRENDIDOS DEL 04 AL 08 DE FEBRERO DE 2027”  FECHA DE APERTURA: 19 de ENERO de 2027.- HORA: 11:00.-  VALOR DEL PLIEGO: Sin Cargo.-  - PRESUPUESTO OFICIAL: $ 125.000.000.-  - MUNICIPALIDAD DE COLON - ENTRE RÍOS - 12 DE ABRIL 500- (3280) CEL: 3447640146 - E-MAIL: oficinacomprasmun@gmail.com  Autoridad del Área: Pablo Daniel Covato – Sub-Secretario de Recursos Municipales. (VERIFICADO).
 - **Productos alternativos**: Pendiente de verificar (PENDIENTE).
 - **Presupuesto**: {"importe": "125000000", "moneda": null} (VERIFICADO).
-  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/29-12-26.pdf; página no identificada.
+  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/31-12-26.pdf; página no identificada.
 - **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2027-01-19 (VERIFICADO).
-  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/29-12-26.pdf; página no identificada.
+  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/31-12-26.pdf; página no identificada.
 - **Hora apertura**: 11:00 (VERIFICADO).
-  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/29-12-26.pdf; página no identificada.
+  Respaldo: https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/31-12-26.pdf; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -229,6 +281,32 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
   Respaldo: https://www.hasenkamp.gob.ar/licitaciones/; página no identificada.
 - **Hora apertura**: 11:00 (VERIFICADO).
   Respaldo: https://www.hasenkamp.gob.ar/licitaciones/; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Aeropuerto Internacional Rosario — CD-2026-00000003-APPSF-OD-OF-LEGALES-AIR
+
+[Publicación oficial](https://aeropuertorosario.com/licitaciones/cd-2026-00000003-appsf-od-of-legales-air/)
+
+- **Objeto**: Adquisición e instalación de nuevos mostradores para el Check in. (VERIFICADO).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: {"importe": "57596000", "moneda": null} (VERIFICADO).
+  Respaldo: https://aeropuertorosario.com/licitaciones/cd-2026-00000003-appsf-od-of-legales-air/; página no identificada.
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-08 (VERIFICADO).
+  Respaldo: https://aeropuertorosario.com/licitaciones/cd-2026-00000003-appsf-od-of-legales-air/; página no identificada.
+- **Hora apertura**: 11:00 (VERIFICADO).
+  Respaldo: https://aeropuertorosario.com/licitaciones/cd-2026-00000003-appsf-od-of-legales-air/; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -294,6 +372,34 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 
 Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
 
+## Comuna De General Lagos — 1/2027
+
+[Publicación oficial](https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-30licitaciones.html)
+
+- **Objeto**: COMPRA DE HORMIGÓN ELABORADO H30 (VERIFICADO).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: {"importe": "38000000", "moneda": null} (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-30licitaciones.html; página no identificada.
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: 2027-01-14 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-30licitaciones.html; página no identificada.
+- **Hora limite presentacion**: 09:30 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-30licitaciones.html; página no identificada.
+- **Fecha apertura**: 2027-01-14 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-30licitaciones.html; página no identificada.
+- **Hora apertura**: 10:00 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-30licitaciones.html; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
 ## Comuna De Lucio V. López — 8/2026
 
 [Publicación oficial](https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-23licitaciones.html)
@@ -337,58 +443,6 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
   Respaldo: https://aeropuertorosario.com/licitaciones/lpr-2026-00000006-appsf-odaeroroscom-con-air-ros/; página no identificada.
 - **Hora apertura**: 11:00 (VERIFICADO).
   Respaldo: https://aeropuertorosario.com/licitaciones/lpr-2026-00000006-appsf-odaeroroscom-con-air-ros/; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de La Paz — 50/2026
-
-[Publicación oficial](https://haciendalapaz.gob.ar/archivos/20261223074904-f_pliego.pdf)
-
-- **Objeto**: ADQUISICIÓN DE MATERIALES PARA REALIZAR UN PLAYÓN MULTIUSO EN EL POLIDEPORTIVO MUNICIPAL. (VERIFICADO).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: {"importe": "18395000.00", "moneda": null} (VERIFICADO).
-  Respaldo: https://haciendalapaz.gob.ar/concursos-de-precios/2026/; página no identificada.
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-30 (VERIFICADO).
-  Respaldo: https://haciendalapaz.gob.ar/concursos-de-precios/2026/; página no identificada.
-- **Hora apertura**: 09:00 (VERIFICADO).
-  Respaldo: https://haciendalapaz.gob.ar/concursos-de-precios/2026/; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de La Paz — 47/2026
-
-[Publicación oficial](https://haciendalapaz.gob.ar/archivos/20261223074402-f_pliego.pdf)
-
-- **Objeto**: PERFORACIÓN PARA POZO DE AGUA POTABLE A REALIZAR EN Bº MILAGROSA NORTE (INTERSECCIÓN DE CALLE CHAÑAR Y LEGUIZAMÓN). (VERIFICADO).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: {"importe": "10000000.00", "moneda": null} (VERIFICADO).
-  Respaldo: https://haciendalapaz.gob.ar/concursos-de-precios/2026/; página no identificada.
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-30 (VERIFICADO).
-  Respaldo: https://haciendalapaz.gob.ar/concursos-de-precios/2026/; página no identificada.
-- **Hora apertura**: 08:30 (VERIFICADO).
-  Respaldo: https://haciendalapaz.gob.ar/concursos-de-precios/2026/; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -564,533 +618,6 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 
 Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
 
-## Municipalidad de Rosario — 40696/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39164)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Hora apertura**: 09:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 11634/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39276)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Hora apertura**: 09:30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 86019/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39252)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Hora apertura**: 09:30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 111051/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39244)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5; página no identificada.
-- **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 25515/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39251)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 43562/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39254)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 57/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39260)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## CAFESG — 18/2026
-
-[Publicación oficial](https://cafesg.gob.ar/cafesg2/licitacion/licitacion-publica-18-2026/)
-
-- **Objeto**: Obra: COMPLETAMIENTO DE RED DE CLOACAS, REFUNCIONALIZACION DE ESTACIONES DE BOMBEO Y LAGUNAS DE ESTABILIZACION - BARRIO GOLF CLUB – CIUDAD DE CONCORDIA - DEPARTAMENTO CONCORDIA – PROVINCIA DE ENTRE RIOS (VERIFICADO).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-30 (VERIFICADO).
-  Respaldo: https://cafesg.gob.ar/cafesg2/licitaciones/; página no identificada.
-- **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://cafesg.gob.ar/cafesg2/licitaciones/; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 18/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39122)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 41860/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39196)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Vialidad Entre Ríos — 89/2026
-
-[Publicación oficial](https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones)
-
-- **Objeto**: ADQUISICIÓN DE REPUESTOS PARA PICK UP FORD RANGER (VERIFICADO).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-30 (VERIFICADO).
-  Respaldo: https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones; página no identificada.
-- **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Vialidad Entre Ríos — 89
-
-[Publicación oficial](https://aplicaciones.vialidadentrerios.gob.ar/api/contrataciones-licitaciones/539/adjunto)
-
-- **Objeto**: ADQUISICIÓN DE REPUESTOS PARA PICK UP FORD RANGER (VERIFICADO).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-30 (VERIFICADO).
-  Respaldo: https://aplicaciones.vialidadentrerios.gob.ar/contrataciones-licitaciones; página no identificada.
-- **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://aplicaciones.vialidadentrerios.gob.ar/contrataciones-licitaciones; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 11281/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39237)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=2; página no identificada.
-- **Hora apertura**: 10:30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=2; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 131711/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39257)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5; página no identificada.
-- **Hora apertura**: 10:30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 111041/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39241)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=2; página no identificada.
-- **Hora apertura**: 11:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=2; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 25525/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39253)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5; página no identificada.
-- **Hora apertura**: 11:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 34385/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39153)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Hora apertura**: 11:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Vialidad Entre Ríos — 90/2026
-
-[Publicación oficial](https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones)
-
-- **Objeto**: ADQUISICIÓN DE RESMA A4 (VERIFICADO).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-30 (VERIFICADO).
-  Respaldo: https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones; página no identificada.
-- **Hora apertura**: 11:00 (VERIFICADO).
-  Respaldo: https://portal.entrerios.gov.ar/api/public/consulta/contrataciones/licitaciones; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Vialidad Entre Ríos — 90
-
-[Publicación oficial](https://aplicaciones.vialidadentrerios.gob.ar/api/contrataciones-licitaciones/541/adjunto)
-
-- **Objeto**: ADQUISICIÓN DE RESMAS A4 (VERIFICADO).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-30 (VERIFICADO).
-  Respaldo: https://aplicaciones.vialidadentrerios.gob.ar/contrataciones-licitaciones; página no identificada.
-- **Hora apertura**: 11:00 (VERIFICADO).
-  Respaldo: https://aplicaciones.vialidadentrerios.gob.ar/contrataciones-licitaciones; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Ministerio De Gobierno E Innovación Pública — LPU-2026-00000011-APPSF-PE
-
-[Publicación oficial](https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html)
-
-- **Objeto**: lpu-2026-00000011-appsf-pe#mgeip#scayf-lic objeto del llamado: venta del contenido existente como chatarra y rezagos de vehiculos alojados en predios y depositos policiales de distintas localidades de la provincia de santa fe, resultante del servicio de descontaminacion, compactacion y disposicion final de los mismos, con destino a la agencia provincial de registro, administracion y destino de bienes y derechos patrimoniales (aprad), dependiente del ministerio de gobierno e innovacion publica fecha limite y lugar de presentacion de las ofertas: las ofertas deberan realizarse ingresando al link https://gestionvirtual.santafe.gob.ar, antes del dia y hora fijado para la apertura de las ofertas. fecha de apertura de ofertas: se efectuara el dia 11 de enero de 2027 a las 10:00 horas. fecha limite para realizar consultas: podran realizarse hasta 30 de diciembre de 2026 a las 23:59 horas. importante: todas las instancias de la presente gestion pueden ser consultadas en el sitio de internet del gobierno de santa fe www.santafe.gov.ar o http://www.santafe.gov.ar/gestionesdecompras/site/ s/c 50840 dic. 28 dic. 29 _______________________________________ (VERIFICADO).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: 2026-12-30 (VERIFICADO).
-  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html; página no identificada.
-- **Hora limite presentacion**: 23:59 (VERIFICADO).
-  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html; página no identificada.
-- **Fecha apertura**: 2027-01-11 (VERIFICADO).
-  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html; página no identificada.
-- **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
-## Municipalidad de Rosario — 11644/2026
-
-[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39282)
-
-- **Objeto**: Pendiente de verificar (PENDIENTE).
-- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
-- **Presupuesto**: Pendiente de verificar (PENDIENTE).
-- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha apertura**: 2026-12-31 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5; página no identificada.
-- **Hora apertura**: 09:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5; página no identificada.
-- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
-- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
-- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
-- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
-- **Garantias**: Pendiente de verificar (PENDIENTE).
-- **Requisitos**: Pendiente de verificar (PENDIENTE).
-- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
-- **Moneda literal**: Pendiente de verificar (PENDIENTE).
-
-Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
-
 ## Municipalidad de Rosario — 11380/2026
 
 [Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39264)
@@ -1102,9 +629,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2027-01-04 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Hora apertura**: 09:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1127,9 +654,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2027-01-04 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1152,9 +679,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2027-01-04 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1177,9 +704,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2027-01-04 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1202,9 +729,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2027-01-04 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1835,9 +1362,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2027-01-06 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Hora apertura**: 11:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1910,9 +1437,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2027-01-07 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1963,6 +1490,33 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
   Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Hora apertura**: 09:00 (VERIFICADO).
   Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Municipalidad de Gualeguaychú — 32/2026
+
+[Publicación oficial](https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-32-2026)
+
+- **Objeto**: LICITACIÓN PÚBLICA Nº 32/2026 Secretaría de Desarrollo Territorial e Infraestructura Licitación Pública 32/2026 para adquirir un camión chasis 0 km, modelo 2027, con tanque regador para el mantenimiento vial municipal en Gualeguaychú. pdf (VERIFICADO).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: 2027-01-08 (VERIFICADO).
+  Respaldo: https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones; página no identificada.
+- **Hora limite presentacion**: 10:00 (VERIFICADO).
+  Respaldo: https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones; página no identificada.
+- **Fecha apertura**: 2027-01-08 (VERIFICADO).
+  Respaldo: https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones; página no identificada.
+- **Hora apertura**: 11:00 (VERIFICADO).
+  Respaldo: https://datosabiertos.gualeguaychu.gov.ar/dataset?groups=licitaciones; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -2124,6 +1678,31 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 
 Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
 
+## Municipalidad de Rosario — 41723/2026
+
+[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39301)
+
+- **Objeto**: Pendiente de verificar (PENDIENTE).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-12 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
+- **Hora apertura**: 09:00 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
 ## Municipalidad de Rosario — 20010/2027
 
 [Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39279)
@@ -2138,6 +1717,31 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
   Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
 - **Hora apertura**: 11:00 (VERIFICADO).
   Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Gobierno de Santa Fe - Gestiones de Compras — 4/2026
+
+[Publicación oficial](https://www.santafe.gov.ar/gestionesdecompras/site/output.php?a=consultas.imprimir&anio=2026&estado=AP&limit=10000&start=0)
+
+- **Objeto**: 13-01-2027 09:00       LICITACIÓN PÚBLICA     LICITACIÓN PUBLICA 04/26, ADQUISICIÓN DE MATERIAL        HOSPITAL SAN CARLOS - CASILDA      SIN CARGO         EE-2026-00143838-                        04-2026                DESCARTABLES PARA USO EN EL HOSPITAL PROVINCIAL SAN                                                           APPSF-PE                                               CARLOS CASILDA TENER EN CUENTA QUE LA GESTIÓN SE REALIZA                                               POR PLATAFORMA "TIMBO" 13-01-2027 10:00       LICITACIÓN PÚBLICA     ADQUISICIÓN DE INSUMOS PARA EQUIPO DE                     HOSPITAL DE NIÑOS DR. ORLANDO     SIN VALOR         EE-2026-00165545-                        35-2026                TROMBOELASTOMETRÍA - 12 MESES                             ALASSIA                                             APPSF-PE     Fecha de impresión: 31/12/2026  Apertura               Gestión                Objeto                                                    Organismo Licitante            Valor Pliego Expediente 13-01-2027 10:00       LICITACIÓN ACELERADA   CONTRATACIÓN DE UN SERVICIO DE RECOLECCIÓN, TRANSPORTE, MINISTERIO DE SALUD - (DGA)                       EE-2026-00042825-                        02-2026                TRATAMIENTO Y DISPOSICIÓN FINAL DE LOS RESIDUOS                                                           APPSF-PE                                               PATOLÓGICOS GENERADOS POR ESTABLECIMIENTOS                                               ASISTENCIALES DE LAS REGIONALES DE SANTA FE Y ROSARIO. 14-01-2027 10:00       LICITACIÓN PRIVADA     COMPRA DE MEDICAMENTOS.                                   HOSPITAL DR. ALEJANDRO         SIN CARGO                        104-2026                                                                         GUTIERREZ - VENADO TUERTO 15-01-2027 10:00       LICITACIÓN PRIVADA     SERVICIO DE LIMPIEZA CON DESTINO A LOS ESPACIOS           MINISTERIO DE CULTURA          NO CORRESPONDE   EE-2026-00069915-                        01-2026                CULTURALES ALERO LA ESPERANZA Y ALERO NAHUEL HUAPI, EN                                                    APPSF-PE                                               LA CIUDAD DE VILLA GOBERNADOR GÁLVEZ, DEPENDIENTE DEL                                               MINISTERIO DE CULTURA. 18-01-2027 10:00       LICITACIÓN PÚBLICA     SERVICIO DE MANTENIMIENTO DEL SISTEMA DE CLIMATIZACIÓN    MINISTERIO DE DESARROLLO                        EE-2026-00042448-                        06-2026                DEL C.C.T. Y E. "ACUARIO DEL RÍO PARANÁ"                  PRODUCTIVO                                      APPSF-PE 18-01-2027 10:00       LICITACIÓN PÚBLICA     ADQUISICIÓN DE INSUMOS Y REACTIVOS PARA LABORATORIO       HOSPITAL ESCUELA EVA PERÓN     LA ADQUISICIÓN   30730                        17-2026                CENTRAL PARA UN PERIODO DE CONSUMO ESTIMADO DE DOCE                                      DEL PLIEGO NO                                               (12) MESES – MARZO 2027 A FEBRERO 2028 - CON DESTINO AL                                  CORRESPONDE                                               SERVICIO DE LABORATORIO CENTRAL DEL HOSPITAL ESCUELA                                     POR APLICACIÓN                                                                                                                                        DEL DECRETO N°                                               “EVA PERÓN” DE GRANADERO BAIGORRIA DEPENDIENTE DEL                                                                                                                                        1605/2024                                               MINISTERIO DE SALUD.                                                                     (12/09/2024). 19-01-2027 10:00       LICITACIÓN PRIVADA     ADQUISICIÓN DE DOS (2) UNIDADES DE CALENTAMIENTO DE       MINISTERIO DE SALUD - (DGA)                     EE-2026-00067532-                        02-2026                PACIENTES POR AIRE FORZADO, CON PROVISIÓN DE MANTAS                                                       APPSF-OD                                               TÉRMICAS SOLICITADAS POR CUDAIO 19-01-2027 11:00       LICITACIÓN PÚBLICA     CONTRATACIÓN DE LOS SERVICIOS DE AUDITORÍA EXTERNA DEL    UNIDAD DE GESTIÓN - PROGRAMA   GRATUITO         EE-2026-00165608-                        04-2026                PROGRAMA DE INCLUSIÓN DIGITAL Y TRANSFORMACIÓN            SANTA FE + CONECTADA                            APPSF-PE                                               EDUCATIVA “SANTA FE + CONECTADA" 19-01-2027 11:30       LICITACIÓN PÚBLICA     CONTRATACIÓN DE LOS SERVICIOS DE CONSULTORÍA DE GESTIÓN UNIDAD DE GESTIÓN - PROGRAMA     GRATUITO         EE-2026-00169947-                        05-2026                DE PROYECTOS DEL PROGRAMA DE INCLUSIÓN DIGITAL Y        SANTA FE + CONECTADA                              APPSF-PE                                               TRANSFORMACIÓN EDUCATIVA “SANTA FE + CONECTADA” 20-01-2027 09:00       LICITACIÓN PÚBLICA     SERVICIO DE LIMPIEZA CON DESTINO A LA PLATAFORMA          MINISTERIO DE CULTURA          NO CORRESPONDE   EE-2026-00061663-                        08-2026                LAVARDEN EN LA CIUDAD DE ROSARIO, DE DEPENDIENTE DEL                                                      APPSF-PE                                               MINISTERIO DE CULTURA. 20-01-2027 11:00       LICITACIÓN PÚBLICA     ADQUISICIÓN DE GENERADOR DE ENERGÍA DE 400KVA PARA EL     AEROPUERTO INTERNACIONAL DE                     EE-2026-00081958-                        06-2026                AEROPUERTO INTERNACIONAL ROSARIO                          ROSARIO                                         APPSF-OD 21-01-2027 10:00       LICITACIÓN PRIVADA     ADQUISICIÓN DE ARTÍCULOS DEL HOGAR CON DESTINO A LA       MINISTERIO DE SALUD - (DGA)                     EE-2026-00027653-                        04-2026                SE.L.I.A.R.                                                                                               APPSF-PE 22-01-2027 10:00       LICITACIÓN PÚBLICA     CONTRATACIÓN DE VIGILANCIA CON DESTINO A CASA DE LA       MINISTERIO DE CULTURA          NO CORRESPONDE   EE-2026-00061922-                        10-2026                CULTURA EN LA CIUDAD DE SANTA FE DEPENDIENTE DEL                                                          APPSF-PE                                               MINISTERIO DE CULTURA     Fecha de impresión: 31/12/2026                                     Apertura               Gestión              Objeto                                                      Organismo Licitante           Valor Pliego Expediente                                    22-01-2027 10:00       LICITACIÓN PÚBLICA   ADQUISICION DE PRODUCTOS MEDICOS DESCARTABLES PARA EL       HOSPITAL J.B. ITURRASPE                        EE-2026-00163874-                                                           05-2026              HOSPITAL J.B. ITURRASPE                                                                                    APPSF-PE                                    27-01-2027 10:00       LICITACIÓN PÚBLICA   ADQUISICIÓN DE DOS (2) VEHÍCULOS 0KM CON DESTINO AL         MINISTERIO DE SALUD - (DGA)   NO CORRESPONDE   EE-2026-00090322-                                                           03-2026              CENTRO ÚNICO DE DONACIÓN, ABLACIÓN E IMPLANTE DE                                                           APPSF-OD                                                                                ÓRGANOS C.U.D.A.I.O                                    27-01-2027 11:00       LICITACIÓN PÚBLICA   INCORPORACIÓN DE PUERTAS BIOMÉTRICAS PARA SECTOR            AEROPUERTO INTERNACIONAL DE                    EE-2026-00068469-                                                           05-2026              MIGRACIONES DEL AEROPUERTO INTERNACIONAL ROSARIO            ROSARIO                                        APPSF-OD                                    28-01-2027 10:00       LICITACIÓN PÚBLICA   “CONTRATACIÓN DE UN SERVICIO DE LIMPIEZA CON DESTINO A EL   MINISTERIO DE CULTURA         NO CORRESPONDE   EE-2026-00024127-                                                           05-2026              MOLINO FÁBRICA CULTURAL EN LA CIUDAD DE SANTA FE                                                           APPSF-PE                                                                                DEPENDIENTE DEL MINISTERIO DE CULTURA                                    29-01-2027 10:00       LICITACIÓN PÚBLICA    SERVICIO DE LIMPIEZA CON DESTINO LOS GALPONES 15 Y 17 DE   MINISTERIO DE CULTURA         NO CORRESPONDE   EE-2026-00138668-                                                           07-2026              LA FRANJA DEL RÍO EN LA CIUDAD DE ROSARIO DEPENDIENTE DEL                                                  APPSF-PE                                                                                MINISTERIO DE CULTURA (VERIFICADO).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-13 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/gestionesdecompras/site/output.php?a=consultas.imprimir&anio=2026&estado=AP&limit=10000&start=0; página no identificada.
+- **Hora apertura**: 10:00 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/gestionesdecompras/site/output.php?a=consultas.imprimir&anio=2026&estado=AP&limit=10000&start=0; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -2277,20 +1881,22 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 
 Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
 
-## Gobierno de Santa Fe - Gestiones de Compras — 4/2026
+## Municipalidad De Ceres — 55/2026
 
-[Publicación oficial](https://www.santafe.gov.ar/gestionesdecompras/site/output.php?a=consultas.imprimir&anio=2026&estado=AP&limit=10000&start=0)
+[Publicación oficial](https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-30licitaciones.html)
 
-- **Objeto**: 13-01-2027 09:00       LICITACIÓN PÚBLICA     LICITACIÓN PUBLICA 04/26, ADQUISICIÓN DE MATERIAL        HOSPITAL SAN CARLOS - CASILDA    SIN CARGO        EE-2026-00143838-                        04-2026                DESCARTABLES PARA USO EN EL HOSPITAL PROVINCIAL SAN                                                        APPSF-PE                                               CARLOS CASILDA TENER EN CUENTA QUE LA GESTIÓN SE REALIZA                                               POR PLATAFORMA "TIMBO" 13-01-2027 10:00       LICITACIÓN ACELERADA   CONTRATACIÓN DE UN SERVICIO DE RECOLECCIÓN, TRANSPORTE, MINISTERIO DE SALUD - (DGA)                        EE-2026-00042825-                        02-2026                TRATAMIENTO Y DISPOSICIÓN FINAL DE LOS RESIDUOS                                                            APPSF-PE                                               PATOLÓGICOS GENERADOS POR ESTABLECIMIENTOS                                               ASISTENCIALES DE LAS REGIONALES DE SANTA FE Y ROSARIO. 13-01-2027 10:00       LICITACIÓN PÚBLICA     ADQUISICIÓN DE INSUMOS PARA EQUIPO DE                     HOSPITAL DE NIÑOS DR. ORLANDO   SIN VALOR        EE-2026-00165545-                        35-2026                TROMBOELASTOMETRÍA - 12 MESES                             ALASSIA                                          APPSF-PE 14-01-2027 10:00       LICITACIÓN PRIVADA     COMPRA DE MEDICAMENTOS.                                   HOSPITAL DR. ALEJANDRO          SIN CARGO                        104-2026                                                                         GUTIERREZ - VENADO TUERTO 15-01-2027 10:00       LICITACIÓN PRIVADA     SERVICIO DE LIMPIEZA CON DESTINO A LOS ESPACIOS           MINISTERIO DE CULTURA           NO CORRESPONDE   EE-2026-00069915-                        01-2026                CULTURALES ALERO LA ESPERANZA Y ALERO NAHUEL HUAPI, EN                                                     APPSF-PE                                               LA CIUDAD DE VILLA GOBERNADOR GÁLVEZ, DEPENDIENTE DEL                                               MINISTERIO DE CULTURA. 18-01-2027 10:00       LICITACIÓN PÚBLICA     ADQUISICIÓN DE INSUMOS Y REACTIVOS PARA LABORATORIO       HOSPITAL ESCUELA EVA PERÓN      LA ADQUISICIÓN   30730                        17-2026                CENTRAL PARA UN PERIODO DE CONSUMO ESTIMADO DE DOCE                                       DEL PLIEGO NO                                               (12) MESES – MARZO 2027 A FEBRERO 2028 - CON DESTINO AL                                   CORRESPONDE                                               SERVICIO DE LABORATORIO CENTRAL DEL HOSPITAL ESCUELA                                      POR APLICACIÓN                                                                                                                                         DEL DECRETO N°                                               “EVA PERÓN” DE GRANADERO BAIGORRIA DEPENDIENTE DEL                                                                                                                                         1605/2024                                               MINISTERIO DE SALUD.                                                                      (12/09/2024).     Fecha de impresión: 29/12/2026                                     Apertura               Gestión              Objeto                                                      Organismo Licitante           Valor Pliego Expediente                                    18-01-2027 10:00       LICITACIÓN PÚBLICA   SERVICIO DE MANTENIMIENTO DEL SISTEMA DE CLIMATIZACIÓN      MINISTERIO DE DESARROLLO                       EE-2026-00042448-                                                           06-2026              DEL C.C.T. Y E. "ACUARIO DEL RÍO PARANÁ"                    PRODUCTIVO                                     APPSF-PE                                    19-01-2027 10:00       LICITACIÓN PRIVADA   ADQUISICIÓN DE DOS (2) UNIDADES DE CALENTAMIENTO DE         MINISTERIO DE SALUD - (DGA)                    EE-2026-00067532-                                                           02-2026              PACIENTES POR AIRE FORZADO, CON PROVISIÓN DE MANTAS                                                        APPSF-OD                                                                                TÉRMICAS SOLICITADAS POR CUDAIO                                    20-01-2027 09:00       LICITACIÓN PÚBLICA   SERVICIO DE LIMPIEZA CON DESTINO A LA PLATAFORMA            MINISTERIO DE CULTURA         NO CORRESPONDE   EE-2026-00061663-                                                           08-2026              LAVARDEN EN LA CIUDAD DE ROSARIO, DE DEPENDIENTE DEL                                                       APPSF-PE                                                                                MINISTERIO DE CULTURA.                                    20-01-2027 11:00       LICITACIÓN PÚBLICA   ADQUISICIÓN DE GENERADOR DE ENERGÍA DE 400KVA PARA EL       AEROPUERTO INTERNACIONAL DE                    EE-2026-00081958-                                                           06-2026              AEROPUERTO INTERNACIONAL ROSARIO                            ROSARIO                                        APPSF-OD                                    21-01-2027 10:00       LICITACIÓN PRIVADA   ADQUISICIÓN DE ARTÍCULOS DEL HOGAR CON DESTINO A LA         MINISTERIO DE SALUD - (DGA)                    EE-2026-00027653-                                                           04-2026              SE.L.I.A.R.                                                                                                APPSF-PE                                    22-01-2027 10:00       LICITACIÓN PÚBLICA   ADQUISICION DE PRODUCTOS MEDICOS DESCARTABLES PARA EL       HOSPITAL J.B. ITURRASPE                        EE-2026-00163874-                                                           05-2026              HOSPITAL J.B. ITURRASPE                                                                                    APPSF-PE                                    22-01-2027 10:00       LICITACIÓN PÚBLICA   CONTRATACIÓN DE VIGILANCIA CON DESTINO A CASA DE LA         MINISTERIO DE CULTURA         NO CORRESPONDE   EE-2026-00061922-                                                           10-2026              CULTURA EN LA CIUDAD DE SANTA FE DEPENDIENTE DEL                                                           APPSF-PE                                                                                MINISTERIO DE CULTURA                                    27-01-2027 10:00       LICITACIÓN PÚBLICA   ADQUISICIÓN DE DOS (2) VEHÍCULOS 0KM CON DESTINO AL         MINISTERIO DE SALUD - (DGA)   NO CORRESPONDE   EE-2026-00090322-                                                           03-2026              CENTRO ÚNICO DE DONACIÓN, ABLACIÓN E IMPLANTE DE                                                           APPSF-OD                                                                                ÓRGANOS C.U.D.A.I.O                                    27-01-2027 11:00       LICITACIÓN PÚBLICA   INCORPORACIÓN DE PUERTAS BIOMÉTRICAS PARA SECTOR            AEROPUERTO INTERNACIONAL DE                    EE-2026-00068469-                                                           05-2026              MIGRACIONES DEL AEROPUERTO INTERNACIONAL ROSARIO            ROSARIO                                        APPSF-OD                                    28-01-2027 10:00       LICITACIÓN PÚBLICA   “CONTRATACIÓN DE UN SERVICIO DE LIMPIEZA CON DESTINO A EL   MINISTERIO DE CULTURA         NO CORRESPONDE   EE-2026-00024127-                                                           05-2026              MOLINO FÁBRICA CULTURAL EN LA CIUDAD DE SANTA FE                                                           APPSF-PE                                                                                DEPENDIENTE DEL MINISTERIO DE CULTURA                                    29-01-2027 10:00       LICITACIÓN PÚBLICA    SERVICIO DE LIMPIEZA CON DESTINO LOS GALPONES 15 Y 17 DE   MINISTERIO DE CULTURA         NO CORRESPONDE   EE-2026-00138668-                                                           07-2026              LA FRANJA DEL RÍO EN LA CIUDAD DE ROSARIO DEPENDIENTE DEL                                                  APPSF-PE                                                                                MINISTERIO DE CULTURA                                    15-02-2027 11:00       LICITACIÓN PÚBLICA   LICITACIÓN PÚBLICA N° 004/2026: CONCESIÓN DE USO PARA LA    ENTE ADMINISTRADOR PUERTO     0.01                                                           04-2026              CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO      ROSARIO                                                                                Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL                                                                                PUERTO DE ROSARIO.                                        Fecha de impresión: 29/12/2026  Powered by TCPDF (www.tcpdf.org)  (VERIFICADO).
+- **Objeto**: LICITACIÓN PÚBLICA N° 055/2026 Decreto N° 0968/2026 La Municipalidad de Ceres llama a Licitación Pública N° 055/2026 para la adquisición de Hormigón para la ejecución de Pavimento y Veredas OBRA: 2 Cuadras de pavimento en calles Independencia y Vera Mújica (Jardín de Infantes Nucleado Nº 192 “Olga Gallotto de Saba”) y Veredas sobre Escuela 6124 “Pedro de Vega” Lote 1: 500 m3 de Hormigón H25 Presupuesto Parcial $ 120.500.000,00.- Lote 2: 80 m3 de Hormigón H17 Presupuesto Parcial $ 18.100.000,00.- PRESUPUESTO OFICIAL TOTAL: $ 138.600.000,00.- FINANCIAMIENTO: Fondo de Financiamiento Educativo. Art. 4 Decreto 3287/2013. VALOR DEL PLIEGO: sin costo. RECEPCIÓN DE OFERTAS: hasta el 18 de enero de 2027 a las 10:30 h. Los Pliegos estarán a disposición en la página oficial del Gobierno de la Ciudad de Ceres - https://ceres.gob.ar/. APERTURA DE SOBRES: 18 de enero de 2027 a las 11 h. Lugar: Municipalidad de Ceres - Hipólito Irigoyen 4 - Ceres - Santa Fe. $ 51,30 572890 Dic. 30 _______________________________________ (VERIFICADO).
 - **Productos alternativos**: Pendiente de verificar (PENDIENTE).
 - **Presupuesto**: Pendiente de verificar (PENDIENTE).
 - **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
-- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
-- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: 2027-01-18 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-30licitaciones.html; página no identificada.
+- **Hora limite presentacion**: 10:30 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-30licitaciones.html; página no identificada.
 - **Fecha apertura**: 2027-01-18 (VERIFICADO).
-  Respaldo: https://www.santafe.gov.ar/gestionesdecompras/site/output.php?a=consultas.imprimir&anio=2026&estado=AP&limit=10000&start=0; página no identificada.
-- **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.santafe.gov.ar/gestionesdecompras/site/output.php?a=consultas.imprimir&anio=2026&estado=AP&limit=10000&start=0; página no identificada.
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-30licitaciones.html; página no identificada.
+- **Hora apertura**: Pendiente de verificar (PENDIENTE).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-30licitaciones.html; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -2328,6 +1934,31 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 
 Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
 
+## Municipalidad de Rosario — 12/2026
+
+[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39298)
+
+- **Objeto**: Pendiente de verificar (PENDIENTE).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-19 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
+- **Hora apertura**: 11:00 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
 ## Ministerio De Cultura — 8/2026
 
 [Publicación oficial](https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-28licitaciones.html)
@@ -2353,20 +1984,20 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 
 Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
 
-## Ministerio de Planeamiento e Infraestructura — 1/2027
+## Municipalidad de Rosario — 20/2026
 
-[Publicación oficial](https://www.entrerios.gov.ar/minplan/contrataciones/lpn_dgayc_2027-01)
+[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39300)
 
-- **Objeto**: Dirección General de Arquitectura y Construcciones Licitación Pública 01/2027 DGAyC Reestructuración general y Reparaciones varias Pabellón 3 -IPRODI- Hospital "Dr. Enrique Fidanza", Colonia Ensayo Apertura: miércoles, 20 de enero de 2027 - 10:00hs (VERIFICADO).
+- **Objeto**: Pendiente de verificar (PENDIENTE).
 - **Productos alternativos**: Pendiente de verificar (PENDIENTE).
 - **Presupuesto**: Pendiente de verificar (PENDIENTE).
 - **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2027-01-20 (VERIFICADO).
-  Respaldo: https://www.entrerios.gov.ar/minplan/contrataciones; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
 - **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.entrerios.gov.ar/minplan/contrataciones; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -2392,6 +2023,31 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
   Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-29licitaciones.html; página no identificada.
 - **Hora apertura**: 08:30 (VERIFICADO).
   Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-29licitaciones.html; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## EPE — 7060002973
+
+[Publicación oficial](https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-30licitaciones.html)
+
+- **Objeto**: AVISO DE CAMBIO LUGAR DE APERTURA LICITACIÓN PUBLICA N° 7060002973 Se comunica que la Empresa Provincial de la Energía de Santa Fe ha decidido modificar el lugar donde se realizará la apertura de sobres conteniendo las propuestas económicas de la Licitación Pública Nº 7060002973 “FER 266 – REMODELACION MT Y BT EN LA LOCALIDAD DE SUSANA – AGENCIA RAFAELA – SUCURSAL RAFAELA” La misma se llevará a cabo en la sede de la Comuna de Susana, sita en Av. 11 de Julio y Santa Fe, C.P. 2301, de la localidad homónima, el día 27 de enero de 2027 a las 10:00 horas .- Los sobres conteniendo las propuestas económicas se recibirán “SIN EXCEPCIÓN” hasta el día hábil anterior a la fecha de apertura: 26/01/2027 hasta las 14 hs, en las Oficinas de Compras SANTA FE de calle FRANCISCO MIGUENS 260 – 5º PISO – 3000 – SANTA FE. CONSULTAS E INFORMES: EMPRESA PROVINCIAL DE LA ENERGIA Unidad Trabajo Compras Francisco Miguens 260 – 5º Piso (3000) Santa Fe Tel 0342 – 4505856 – 4505874 www.epe.santafe.gov.ar email comprassfe@epe.santfe.gov.ar S/C 50860 Dic. 30 En. 5 _______________________________________ (VERIFICADO).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-26 (VERIFICADO).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-30licitaciones.html; página no identificada.
+- **Hora apertura**: Pendiente de verificar (PENDIENTE).
+  Respaldo: https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-30licitaciones.html; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -2542,9 +2198,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2027-02-26 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=2; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Hora apertura**: 12:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=2; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
