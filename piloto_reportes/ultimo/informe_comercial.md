@@ -1,6 +1,6 @@
 # Convocatorias con recepción vigente comprobada
 
-Fecha: 2026-12-31T15:36:23.531416-03:00. Total: 14. Sin recortes por rubro, monto ni pago.
+Fecha: 2027-01-01T15:54:29.653384-03:00. Total: 14. Sin recortes por rubro, monto ni pago.
 
 | organismo | provincia | localidad | numero | objeto | fecha_publicacion_comprobada | apertura | limite_presentacion | estado_vigencia | presupuesto | pago | modalidad_presentacion | url | pliego |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -21,7 +21,7 @@ Fecha: 2026-12-31T15:36:23.531416-03:00. Total: 14. Sin recortes por rubro, mont
 
 ## Fuentes que requieren revisión manual
 
-- [Municipalidad de Rosario](https://www.rosario.gob.ar/inicio/compras-y-licitaciones): TIEMPO_FUENTE
+- [Municipalidad de Rosario](https://www.rosario.gob.ar/inicio/compras-y-licitaciones): PARCIAL
 - [Gobierno de Santa Fe](https://compras.santafe.gob.ar/): BLOQUEADA
 - [EPE](https://www.epe.santafe.gov.ar/app2/aperturas): BLOQUEADA
 - [UNR](https://compras.unr.edu.ar/): BLOQUEADA
@@ -33,7 +33,7 @@ Fecha: 2026-12-31T15:36:23.531416-03:00. Total: 14. Sin recortes por rubro, mont
 - [Municipalidad de Las Parejas](https://lasparejas.gov.ar/): PENDIENTE
 - [Municipalidad de Funes](https://funes.gob.ar/): PARCIAL
 - [Municipalidad de Roldán](https://www.roldan.gov.ar/wp/documents/licitaciones-y-contrataciones/): TIEMPO_FUENTE
-- [Municipalidad de Pérez](https://perez.opendata.junar.com/home/): TIEMPO_FUENTE
+- [Municipalidad de Pérez](https://perez.opendata.junar.com/home/): PENDIENTE
 - [Municipalidad de Santo Tomé](https://www.santotome.gob.ar/ciudadania/Informacion_Publica_y_Transparencia): PENDIENTE
 - [Municipalidad de Santa Fe](https://transparencia.santafeciudad.gov.ar/compras-y-contrataciones/): BLOQUEADA
 - [Municipalidad de Santa Fe](https://transparencia.santafeciudad.gov.ar/contrataciones-obra/): BLOQUEADA
@@ -42,7 +42,8 @@ Fecha: 2026-12-31T15:36:23.531416-03:00. Total: 14. Sin recortes por rubro, mont
 - [Municipalidad de Victoria](https://victoria.gob.ar/web-compras/Invitaciones-Compras/concurso-de-precios/): PARCIAL
 - [Municipalidad de Colón](https://colon.gov.ar/compras-contratos-suministros/licitaciones/): PENDIENTE
 - [Municipalidad de Gualeguaychú](https://w3.gualeguaychu.gov.ar/tramites/compras-y-licitaciones/acceso-a-licitaciones-p%C3%BAblicas): BLOQUEADA
-- [Municipalidad de Crespo](https://www.crespo.gob.ar/category/licitacion-publica/): PARCIAL
+- [Municipalidad de Crespo](https://www.crespo.gob.ar/licitaciones-privadas-2026/): BLOQUEADA
+- [Municipalidad de Crespo](https://www.crespo.gob.ar/category/licitacion-publica/): BLOQUEADA
 - [Municipalidad de Federación](https://www.federacion.gob.ar/licitaciones): BLOQUEADA
 - [Municipalidad de Villaguay](https://villaguay.gob.ar/boletindigital/): PENDIENTE
 - [Municipalidad de Rosario del Tala](https://www.rosariodeltala.gob.ar/?q=licitaciones-publicas): PARCIAL
@@ -50,7 +51,7 @@ Fecha: 2026-12-31T15:36:23.531416-03:00. Total: 14. Sin recortes por rubro, mont
 - [Municipalidad de San Pedro](https://sanpedro.net.ar/portal.php): PENDIENTE
 - [Municipalidad de Ramallo](https://ramallo.gob.ar/boletines): TIEMPO_FUENTE
 - [Municipalidad de Pergamino](https://compras.pergamino.gob.ar/): PENDIENTE
-- [Municipalidad de Alvear](https://alvear.gob.ar/index.php?anio=2025&pagina=licitaciones): TIEMPO_FUENTE
+- [Municipalidad de Alvear](https://alvear.gob.ar/index.php?anio=2025&pagina=licitaciones): PARCIAL
 - [Municipalidad de San Lorenzo](https://sanlorenzo.gob.ar/licitaciones/): PENDIENTE
 - [IAFAS](https://www.iafas.gov.ar/proveedores/licitaciones/): PARCIAL
 - [Universidad Nacional de Entre Ríos (UNER)](https://compras.uner.edu.ar/): BLOQUEADA
@@ -59,7 +60,6 @@ Fecha: 2026-12-31T15:36:23.531416-03:00. Total: 14. Sin recortes por rubro, mont
 - [Comuna de General Lagos](https://cglagos.gob.ar/comuna/compras-y-licitaciones): PENDIENTE
 - [Gobierno de Timbúes](https://www.timbues.gob.ar/index.php?pagina=lista&sec=210): TIEMPO_FUENTE
 - [Municipalidad de Villa Elisa](https://villaelisa.gov.ar/transparencia/): PARCIAL
-- [Municipalidad de General Ramírez](https://www.generalramirez.gob.ar/licitaciones-y-concursos/): TIEMPO_FUENTE
 - [Municipalidad de Junín](https://www.junin.gob.ar/servicio/licitaciones-y-concursos): TIEMPO_FUENTE
 - [Universidad Nacional de Rosario](https://unr.edu.ar/obras-publicas/): TIEMPO_FUENTE
 - [Municipalidad de Viale](https://viale.gob.ar/pliegos/): TIEMPO_FUENTE
@@ -76,5 +76,4 @@ Fecha: 2026-12-31T15:36:23.531416-03:00. Total: 14. Sin recortes por rubro, mont
 - [Municipalidad de Ceres](https://ceres.gob.ar/compras/): PARCIAL
 - [Municipalidad de Funes](https://funes.gob.ar/boletin_oficial): PARCIAL
 - [Municipalidad de Arrecifes](https://arrecifes.gob.ar/informacion-publica/boletin-oficial/): PENDIENTE
-- [Municipalidad de Sastre y Ortiz](https://sastreciudad.gob.ar/intendencia/): TIEMPO_FUENTE
 - [Municipalidad de General Galarza](https://galarza.gov.ar/autoridades/): PENDIENTE

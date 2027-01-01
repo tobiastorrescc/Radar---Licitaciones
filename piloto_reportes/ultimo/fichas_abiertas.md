@@ -1,6 +1,6 @@
 # Fichas completas de oportunidades abiertas
 
-Vigencia calculada a 2026-12-31T15:36:23.531416-03:00. Los datos pendientes no se completan por suposición.
+Vigencia calculada a 2027-01-01T15:54:29.653384-03:00. Los datos pendientes no se completan por suposición.
 
 ## Poder Judicial de Entre Ríos — 308/2026
 
@@ -804,9 +804,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2027-01-04 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
 - **Hora apertura**: 11:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -868,6 +868,31 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 
 Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
 
+## Municipalidad de Rosario — 4/2026
+
+[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39297)
+
+- **Objeto**: Pendiente de verificar (PENDIENTE).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-05 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
+- **Hora apertura**: 09:00 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
 ## Municipalidad de Rosario — 85994/2026
 
 [Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39258)
@@ -879,9 +904,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2027-01-05 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5&page=2; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
 - **Hora apertura**: 09:30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5&page=2; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -929,9 +954,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2027-01-05 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
 - **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -954,9 +979,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2027-01-05 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
 - **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -979,9 +1004,59 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2027-01-05 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
 - **Hora apertura**: 10:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Municipalidad de Rosario — 20065/2027
+
+[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39299)
+
+- **Objeto**: Pendiente de verificar (PENDIENTE).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-05 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
+- **Hora apertura**: 10:00 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Municipalidad de Rosario — 80021/2027
+
+[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39296)
+
+- **Objeto**: Pendiente de verificar (PENDIENTE).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-05 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
+- **Hora apertura**: 10:00 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1056,9 +1131,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2027-01-05 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
 - **Hora apertura**: 10:15 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1081,9 +1156,34 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2027-01-05 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
 - **Hora apertura**: 10:30 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Municipalidad de Rosario — 20075/2027
+
+[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39295)
+
+- **Objeto**: Pendiente de verificar (PENDIENTE).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-05 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
+- **Hora apertura**: 10:30 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1106,9 +1206,9 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 - **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
 - **Fecha apertura**: 2027-01-05 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
 - **Hora apertura**: 11:00 (VERIFICADO).
-  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=5; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).
@@ -1732,7 +1832,7 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
 
 [Publicación oficial](https://www.santafe.gov.ar/gestionesdecompras/site/output.php?a=consultas.imprimir&anio=2026&estado=AP&limit=10000&start=0)
 
-- **Objeto**: 13-01-2027 09:00       LICITACIÓN PÚBLICA     LICITACIÓN PUBLICA 04/26, ADQUISICIÓN DE MATERIAL        HOSPITAL SAN CARLOS - CASILDA      SIN CARGO         EE-2026-00143838-                        04-2026                DESCARTABLES PARA USO EN EL HOSPITAL PROVINCIAL SAN                                                           APPSF-PE                                               CARLOS CASILDA TENER EN CUENTA QUE LA GESTIÓN SE REALIZA                                               POR PLATAFORMA "TIMBO" 13-01-2027 10:00       LICITACIÓN PÚBLICA     ADQUISICIÓN DE INSUMOS PARA EQUIPO DE                     HOSPITAL DE NIÑOS DR. ORLANDO     SIN VALOR         EE-2026-00165545-                        35-2026                TROMBOELASTOMETRÍA - 12 MESES                             ALASSIA                                             APPSF-PE     Fecha de impresión: 31/12/2026  Apertura               Gestión                Objeto                                                    Organismo Licitante            Valor Pliego Expediente 13-01-2027 10:00       LICITACIÓN ACELERADA   CONTRATACIÓN DE UN SERVICIO DE RECOLECCIÓN, TRANSPORTE, MINISTERIO DE SALUD - (DGA)                       EE-2026-00042825-                        02-2026                TRATAMIENTO Y DISPOSICIÓN FINAL DE LOS RESIDUOS                                                           APPSF-PE                                               PATOLÓGICOS GENERADOS POR ESTABLECIMIENTOS                                               ASISTENCIALES DE LAS REGIONALES DE SANTA FE Y ROSARIO. 14-01-2027 10:00       LICITACIÓN PRIVADA     COMPRA DE MEDICAMENTOS.                                   HOSPITAL DR. ALEJANDRO         SIN CARGO                        104-2026                                                                         GUTIERREZ - VENADO TUERTO 15-01-2027 10:00       LICITACIÓN PRIVADA     SERVICIO DE LIMPIEZA CON DESTINO A LOS ESPACIOS           MINISTERIO DE CULTURA          NO CORRESPONDE   EE-2026-00069915-                        01-2026                CULTURALES ALERO LA ESPERANZA Y ALERO NAHUEL HUAPI, EN                                                    APPSF-PE                                               LA CIUDAD DE VILLA GOBERNADOR GÁLVEZ, DEPENDIENTE DEL                                               MINISTERIO DE CULTURA. 18-01-2027 10:00       LICITACIÓN PÚBLICA     SERVICIO DE MANTENIMIENTO DEL SISTEMA DE CLIMATIZACIÓN    MINISTERIO DE DESARROLLO                        EE-2026-00042448-                        06-2026                DEL C.C.T. Y E. "ACUARIO DEL RÍO PARANÁ"                  PRODUCTIVO                                      APPSF-PE 18-01-2027 10:00       LICITACIÓN PÚBLICA     ADQUISICIÓN DE INSUMOS Y REACTIVOS PARA LABORATORIO       HOSPITAL ESCUELA EVA PERÓN     LA ADQUISICIÓN   30730                        17-2026                CENTRAL PARA UN PERIODO DE CONSUMO ESTIMADO DE DOCE                                      DEL PLIEGO NO                                               (12) MESES – MARZO 2027 A FEBRERO 2028 - CON DESTINO AL                                  CORRESPONDE                                               SERVICIO DE LABORATORIO CENTRAL DEL HOSPITAL ESCUELA                                     POR APLICACIÓN                                                                                                                                        DEL DECRETO N°                                               “EVA PERÓN” DE GRANADERO BAIGORRIA DEPENDIENTE DEL                                                                                                                                        1605/2024                                               MINISTERIO DE SALUD.                                                                     (12/09/2024). 19-01-2027 10:00       LICITACIÓN PRIVADA     ADQUISICIÓN DE DOS (2) UNIDADES DE CALENTAMIENTO DE       MINISTERIO DE SALUD - (DGA)                     EE-2026-00067532-                        02-2026                PACIENTES POR AIRE FORZADO, CON PROVISIÓN DE MANTAS                                                       APPSF-OD                                               TÉRMICAS SOLICITADAS POR CUDAIO 19-01-2027 11:00       LICITACIÓN PÚBLICA     CONTRATACIÓN DE LOS SERVICIOS DE AUDITORÍA EXTERNA DEL    UNIDAD DE GESTIÓN - PROGRAMA   GRATUITO         EE-2026-00165608-                        04-2026                PROGRAMA DE INCLUSIÓN DIGITAL Y TRANSFORMACIÓN            SANTA FE + CONECTADA                            APPSF-PE                                               EDUCATIVA “SANTA FE + CONECTADA" 19-01-2027 11:30       LICITACIÓN PÚBLICA     CONTRATACIÓN DE LOS SERVICIOS DE CONSULTORÍA DE GESTIÓN UNIDAD DE GESTIÓN - PROGRAMA     GRATUITO         EE-2026-00169947-                        05-2026                DE PROYECTOS DEL PROGRAMA DE INCLUSIÓN DIGITAL Y        SANTA FE + CONECTADA                              APPSF-PE                                               TRANSFORMACIÓN EDUCATIVA “SANTA FE + CONECTADA” 20-01-2027 09:00       LICITACIÓN PÚBLICA     SERVICIO DE LIMPIEZA CON DESTINO A LA PLATAFORMA          MINISTERIO DE CULTURA          NO CORRESPONDE   EE-2026-00061663-                        08-2026                LAVARDEN EN LA CIUDAD DE ROSARIO, DE DEPENDIENTE DEL                                                      APPSF-PE                                               MINISTERIO DE CULTURA. 20-01-2027 11:00       LICITACIÓN PÚBLICA     ADQUISICIÓN DE GENERADOR DE ENERGÍA DE 400KVA PARA EL     AEROPUERTO INTERNACIONAL DE                     EE-2026-00081958-                        06-2026                AEROPUERTO INTERNACIONAL ROSARIO                          ROSARIO                                         APPSF-OD 21-01-2027 10:00       LICITACIÓN PRIVADA     ADQUISICIÓN DE ARTÍCULOS DEL HOGAR CON DESTINO A LA       MINISTERIO DE SALUD - (DGA)                     EE-2026-00027653-                        04-2026                SE.L.I.A.R.                                                                                               APPSF-PE 22-01-2027 10:00       LICITACIÓN PÚBLICA     CONTRATACIÓN DE VIGILANCIA CON DESTINO A CASA DE LA       MINISTERIO DE CULTURA          NO CORRESPONDE   EE-2026-00061922-                        10-2026                CULTURA EN LA CIUDAD DE SANTA FE DEPENDIENTE DEL                                                          APPSF-PE                                               MINISTERIO DE CULTURA     Fecha de impresión: 31/12/2026                                     Apertura               Gestión              Objeto                                                      Organismo Licitante           Valor Pliego Expediente                                    22-01-2027 10:00       LICITACIÓN PÚBLICA   ADQUISICION DE PRODUCTOS MEDICOS DESCARTABLES PARA EL       HOSPITAL J.B. ITURRASPE                        EE-2026-00163874-                                                           05-2026              HOSPITAL J.B. ITURRASPE                                                                                    APPSF-PE                                    27-01-2027 10:00       LICITACIÓN PÚBLICA   ADQUISICIÓN DE DOS (2) VEHÍCULOS 0KM CON DESTINO AL         MINISTERIO DE SALUD - (DGA)   NO CORRESPONDE   EE-2026-00090322-                                                           03-2026              CENTRO ÚNICO DE DONACIÓN, ABLACIÓN E IMPLANTE DE                                                           APPSF-OD                                                                                ÓRGANOS C.U.D.A.I.O                                    27-01-2027 11:00       LICITACIÓN PÚBLICA   INCORPORACIÓN DE PUERTAS BIOMÉTRICAS PARA SECTOR            AEROPUERTO INTERNACIONAL DE                    EE-2026-00068469-                                                           05-2026              MIGRACIONES DEL AEROPUERTO INTERNACIONAL ROSARIO            ROSARIO                                        APPSF-OD                                    28-01-2027 10:00       LICITACIÓN PÚBLICA   “CONTRATACIÓN DE UN SERVICIO DE LIMPIEZA CON DESTINO A EL   MINISTERIO DE CULTURA         NO CORRESPONDE   EE-2026-00024127-                                                           05-2026              MOLINO FÁBRICA CULTURAL EN LA CIUDAD DE SANTA FE                                                           APPSF-PE                                                                                DEPENDIENTE DEL MINISTERIO DE CULTURA                                    29-01-2027 10:00       LICITACIÓN PÚBLICA    SERVICIO DE LIMPIEZA CON DESTINO LOS GALPONES 15 Y 17 DE   MINISTERIO DE CULTURA         NO CORRESPONDE   EE-2026-00138668-                                                           07-2026              LA FRANJA DEL RÍO EN LA CIUDAD DE ROSARIO DEPENDIENTE DEL                                                  APPSF-PE                                                                                MINISTERIO DE CULTURA (VERIFICADO).
+- **Objeto**: 13-01-2027 09:00       LICITACIÓN PÚBLICA     LICITACIÓN PUBLICA 04/26, ADQUISICIÓN DE MATERIAL        HOSPITAL SAN CARLOS - CASILDA      SIN CARGO         EE-2026-00143838-                        04-2026                DESCARTABLES PARA USO EN EL HOSPITAL PROVINCIAL SAN                                                           APPSF-PE                                               CARLOS CASILDA TENER EN CUENTA QUE LA GESTIÓN SE REALIZA                                               POR PLATAFORMA "TIMBO" 13-01-2027 10:00       LICITACIÓN PÚBLICA     ADQUISICIÓN DE INSUMOS PARA EQUIPO DE                     HOSPITAL DE NIÑOS DR. ORLANDO     SIN VALOR         EE-2026-00165545-                        35-2026                TROMBOELASTOMETRÍA - 12 MESES                             ALASSIA                                             APPSF-PE     Fecha de impresión: 01/01/2027  Apertura               Gestión                Objeto                                                    Organismo Licitante            Valor Pliego Expediente 13-01-2027 10:00       LICITACIÓN ACELERADA   CONTRATACIÓN DE UN SERVICIO DE RECOLECCIÓN, TRANSPORTE, MINISTERIO DE SALUD - (DGA)                       EE-2026-00042825-                        02-2026                TRATAMIENTO Y DISPOSICIÓN FINAL DE LOS RESIDUOS                                                           APPSF-PE                                               PATOLÓGICOS GENERADOS POR ESTABLECIMIENTOS                                               ASISTENCIALES DE LAS REGIONALES DE SANTA FE Y ROSARIO. 14-01-2027 10:00       LICITACIÓN PRIVADA     COMPRA DE MEDICAMENTOS.                                   HOSPITAL DR. ALEJANDRO         SIN CARGO                        104-2026                                                                         GUTIERREZ - VENADO TUERTO 15-01-2027 10:00       LICITACIÓN PRIVADA     SERVICIO DE LIMPIEZA CON DESTINO A LOS ESPACIOS           MINISTERIO DE CULTURA          NO CORRESPONDE   EE-2026-00069915-                        01-2026                CULTURALES ALERO LA ESPERANZA Y ALERO NAHUEL HUAPI, EN                                                    APPSF-PE                                               LA CIUDAD DE VILLA GOBERNADOR GÁLVEZ, DEPENDIENTE DEL                                               MINISTERIO DE CULTURA. 18-01-2027 10:00       LICITACIÓN PÚBLICA     SERVICIO DE MANTENIMIENTO DEL SISTEMA DE CLIMATIZACIÓN    MINISTERIO DE DESARROLLO                        EE-2026-00042448-                        06-2026                DEL C.C.T. Y E. "ACUARIO DEL RÍO PARANÁ"                  PRODUCTIVO                                      APPSF-PE 18-01-2027 10:00       LICITACIÓN PÚBLICA     ADQUISICIÓN DE INSUMOS Y REACTIVOS PARA LABORATORIO       HOSPITAL ESCUELA EVA PERÓN     LA ADQUISICIÓN   30730                        17-2026                CENTRAL PARA UN PERIODO DE CONSUMO ESTIMADO DE DOCE                                      DEL PLIEGO NO                                               (12) MESES – MARZO 2027 A FEBRERO 2028 - CON DESTINO AL                                  CORRESPONDE                                               SERVICIO DE LABORATORIO CENTRAL DEL HOSPITAL ESCUELA                                     POR APLICACIÓN                                                                                                                                        DEL DECRETO N°                                               “EVA PERÓN” DE GRANADERO BAIGORRIA DEPENDIENTE DEL                                                                                                                                        1605/2024                                               MINISTERIO DE SALUD.                                                                     (12/09/2024). 19-01-2027 10:00       LICITACIÓN PRIVADA     ADQUISICIÓN DE DOS (2) UNIDADES DE CALENTAMIENTO DE       MINISTERIO DE SALUD - (DGA)                     EE-2026-00067532-                        02-2026                PACIENTES POR AIRE FORZADO, CON PROVISIÓN DE MANTAS                                                       APPSF-OD                                               TÉRMICAS SOLICITADAS POR CUDAIO 19-01-2027 11:00       LICITACIÓN PÚBLICA     CONTRATACIÓN DE LOS SERVICIOS DE AUDITORÍA EXTERNA DEL    UNIDAD DE GESTIÓN - PROGRAMA   GRATUITO         EE-2026-00165608-                        04-2026                PROGRAMA DE INCLUSIÓN DIGITAL Y TRANSFORMACIÓN            SANTA FE + CONECTADA                            APPSF-PE                                               EDUCATIVA “SANTA FE + CONECTADA" 19-01-2027 11:30       LICITACIÓN PÚBLICA     CONTRATACIÓN DE LOS SERVICIOS DE CONSULTORÍA DE GESTIÓN UNIDAD DE GESTIÓN - PROGRAMA     GRATUITO         EE-2026-00169947-                        05-2026                DE PROYECTOS DEL PROGRAMA DE INCLUSIÓN DIGITAL Y        SANTA FE + CONECTADA                              APPSF-PE                                               TRANSFORMACIÓN EDUCATIVA “SANTA FE + CONECTADA” 20-01-2027 09:00       LICITACIÓN PÚBLICA     SERVICIO DE LIMPIEZA CON DESTINO A LA PLATAFORMA          MINISTERIO DE CULTURA          NO CORRESPONDE   EE-2026-00061663-                        08-2026                LAVARDEN EN LA CIUDAD DE ROSARIO, DE DEPENDIENTE DEL                                                      APPSF-PE                                               MINISTERIO DE CULTURA. 20-01-2027 11:00       LICITACIÓN PÚBLICA     ADQUISICIÓN DE GENERADOR DE ENERGÍA DE 400KVA PARA EL     AEROPUERTO INTERNACIONAL DE                     EE-2026-00081958-                        06-2026                AEROPUERTO INTERNACIONAL ROSARIO                          ROSARIO                                         APPSF-OD 21-01-2027 10:00       LICITACIÓN PRIVADA     ADQUISICIÓN DE ARTÍCULOS DEL HOGAR CON DESTINO A LA       MINISTERIO DE SALUD - (DGA)                     EE-2026-00027653-                        04-2026                SE.L.I.A.R.                                                                                               APPSF-PE 22-01-2027 10:00       LICITACIÓN PÚBLICA     CONTRATACIÓN DE VIGILANCIA CON DESTINO A CASA DE LA       MINISTERIO DE CULTURA          NO CORRESPONDE   EE-2026-00061922-                        10-2026                CULTURA EN LA CIUDAD DE SANTA FE DEPENDIENTE DEL                                                          APPSF-PE                                               MINISTERIO DE CULTURA     Fecha de impresión: 01/01/2027                                     Apertura               Gestión              Objeto                                                      Organismo Licitante           Valor Pliego Expediente                                    22-01-2027 10:00       LICITACIÓN PÚBLICA   ADQUISICION DE PRODUCTOS MEDICOS DESCARTABLES PARA EL       HOSPITAL J.B. ITURRASPE                        EE-2026-00163874-                                                           05-2026              HOSPITAL J.B. ITURRASPE                                                                                    APPSF-PE                                    27-01-2027 10:00       LICITACIÓN PÚBLICA   ADQUISICIÓN DE DOS (2) VEHÍCULOS 0KM CON DESTINO AL         MINISTERIO DE SALUD - (DGA)   NO CORRESPONDE   EE-2026-00090322-                                                           03-2026              CENTRO ÚNICO DE DONACIÓN, ABLACIÓN E IMPLANTE DE                                                           APPSF-OD                                                                                ÓRGANOS C.U.D.A.I.O                                    27-01-2027 11:00       LICITACIÓN PÚBLICA   INCORPORACIÓN DE PUERTAS BIOMÉTRICAS PARA SECTOR            AEROPUERTO INTERNACIONAL DE                    EE-2026-00068469-                                                           05-2026              MIGRACIONES DEL AEROPUERTO INTERNACIONAL ROSARIO            ROSARIO                                        APPSF-OD                                    28-01-2027 10:00       LICITACIÓN PÚBLICA   “CONTRATACIÓN DE UN SERVICIO DE LIMPIEZA CON DESTINO A EL   MINISTERIO DE CULTURA         NO CORRESPONDE   EE-2026-00024127-                                                           05-2026              MOLINO FÁBRICA CULTURAL EN LA CIUDAD DE SANTA FE                                                           APPSF-PE                                                                                DEPENDIENTE DEL MINISTERIO DE CULTURA                                    29-01-2027 10:00       LICITACIÓN PÚBLICA    SERVICIO DE LIMPIEZA CON DESTINO LOS GALPONES 15 Y 17 DE   MINISTERIO DE CULTURA         NO CORRESPONDE   EE-2026-00138668-                                                           07-2026              LA FRANJA DEL RÍO EN LA CIUDAD DE ROSARIO DEPENDIENTE DEL                                                  APPSF-PE                                                                                MINISTERIO DE CULTURA (VERIFICADO).
 - **Productos alternativos**: Pendiente de verificar (PENDIENTE).
 - **Presupuesto**: Pendiente de verificar (PENDIENTE).
 - **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
@@ -1817,6 +1917,31 @@ Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El pla
   Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
 - **Hora apertura**: 10:00 (VERIFICADO).
   Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1; página no identificada.
+- **Condiciones pago**: Pendiente de verificar (PENDIENTE).
+- **Plazo entrega**: Pendiente de verificar (PENDIENTE).
+- **Lugar entrega**: Pendiente de verificar (PENDIENTE).
+- **Modalidad presentacion**: Pendiente de verificar (PENDIENTE).
+- **Garantias**: Pendiente de verificar (PENDIENTE).
+- **Requisitos**: Pendiente de verificar (PENDIENTE).
+- **Limite nota contrasena**: Pendiente de verificar (PENDIENTE).
+- **Moneda literal**: Pendiente de verificar (PENDIENTE).
+
+Tiempo efectivo hasta acreditación bancaria: **pendiente de verificar**. El plazo contractual no equivale a recuperación efectiva del capital.
+
+## Municipalidad de Rosario — 2/2026
+
+[Publicación oficial](https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39283)
+
+- **Objeto**: Pendiente de verificar (PENDIENTE).
+- **Productos alternativos**: Pendiente de verificar (PENDIENTE).
+- **Presupuesto**: Pendiente de verificar (PENDIENTE).
+- **Fecha publicacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Hora limite presentacion**: Pendiente de verificar (PENDIENTE).
+- **Fecha apertura**: 2027-01-15 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
+- **Hora apertura**: 11:00 (VERIFICADO).
+  Respaldo: https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5; página no identificada.
 - **Condiciones pago**: Pendiente de verificar (PENDIENTE).
 - **Plazo entrega**: Pendiente de verificar (PENDIENTE).
 - **Lugar entrega**: Pendiente de verificar (PENDIENTE).

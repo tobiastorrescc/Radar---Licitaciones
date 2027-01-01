@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-31T15:36:23.531416-03:00",
+  "fecha": "2027-01-01T15:54:29.653384-03:00",
   "total": 14,
   "oportunidades": [
     {
@@ -106,7 +106,7 @@
       ],
       "id": "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a",
       "primera_deteccion": "2026-12-02T05:42:56.711983-03:00",
-      "ultima_deteccion": "2026-12-31T15:36:23.531416-03:00",
+      "ultima_deteccion": "2027-01-01T15:54:29.653384-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "6031e20d2b9b34f4fbc1e79bdb6697172d2d9e68ed52ed2e89430c752904610a"
@@ -248,7 +248,7 @@
       ],
       "id": "60f623fe8bb5451919878c058266e92ddc2ffda12efdbf6c487a75d25a2e0751",
       "primera_deteccion": "2026-12-22T15:03:26.801151-03:00",
-      "ultima_deteccion": "2026-12-31T15:36:23.531416-03:00",
+      "ultima_deteccion": "2027-01-01T15:54:29.653384-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "60f623fe8bb5451919878c058266e92ddc2ffda12efdbf6c487a75d25a2e0751"
@@ -391,7 +391,7 @@
       ],
       "id": "031257c14339cc5b4949d4865aff6ac597bf5647bb6eba0b38dea299134ca495",
       "primera_deteccion": "2026-12-09T22:27:13.731780-03:00",
-      "ultima_deteccion": "2026-12-31T15:36:23.531416-03:00",
+      "ultima_deteccion": "2027-01-01T15:54:29.653384-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "031257c14339cc5b4949d4865aff6ac597bf5647bb6eba0b38dea299134ca495"
@@ -519,7 +519,7 @@
       ],
       "id": "e16f3df3bc8d6bd3353428b62aa93894ebd1fe1830f66931ac87d9e82f3e9291",
       "primera_deteccion": "2026-12-31T15:36:23.531416-03:00",
-      "ultima_deteccion": "2026-12-31T15:36:23.531416-03:00",
+      "ultima_deteccion": "2027-01-01T15:54:29.653384-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "e16f3df3bc8d6bd3353428b62aa93894ebd1fe1830f66931ac87d9e82f3e9291"
@@ -538,7 +538,6 @@
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -660,7 +659,7 @@
       ],
       "id": "e54a631375bb6be76b343f61fddc7f3028a8ec7b15b29c3ad4d4cb263f06baab",
       "primera_deteccion": "2026-12-16T02:08:30.882351-03:00",
-      "ultima_deteccion": "2026-12-31T15:36:23.531416-03:00",
+      "ultima_deteccion": "2027-01-01T15:54:29.653384-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "e54a631375bb6be76b343f61fddc7f3028a8ec7b15b29c3ad4d4cb263f06baab"
@@ -809,7 +808,7 @@
       ],
       "id": "7abda955118888aaab83a41bc3c751d195f14c0fa5eade3ba1d5f52ca81b5d8b",
       "primera_deteccion": "2026-12-24T14:42:55.892529-03:00",
-      "ultima_deteccion": "2026-12-31T15:36:23.531416-03:00",
+      "ultima_deteccion": "2027-01-01T15:54:29.653384-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "7abda955118888aaab83a41bc3c751d195f14c0fa5eade3ba1d5f52ca81b5d8b"
@@ -951,7 +950,7 @@
       ],
       "id": "21cab8eabb1f2f74c0af20a898d568ad0a0a23fcd45b77b89731e4b4db9e951b",
       "primera_deteccion": "2026-12-16T02:08:30.882351-03:00",
-      "ultima_deteccion": "2026-12-31T15:36:23.531416-03:00",
+      "ultima_deteccion": "2027-01-01T15:54:29.653384-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "21cab8eabb1f2f74c0af20a898d568ad0a0a23fcd45b77b89731e4b4db9e951b"
@@ -1265,7 +1264,7 @@
       ],
       "id": "6a3a0a33cf7f7acad14b994b303019ca63f505fd445272b4f46dc8623981f3e5",
       "primera_deteccion": "2026-12-17T14:15:49.128509-03:00",
-      "ultima_deteccion": "2026-12-31T15:36:23.531416-03:00",
+      "ultima_deteccion": "2027-01-01T15:54:29.653384-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "6a3a0a33cf7f7acad14b994b303019ca63f505fd445272b4f46dc8623981f3e5"
@@ -1420,7 +1419,7 @@
       ],
       "id": "663b21a7f3b060ea7bece93d7da1a1cab124272a5c51794616a6163581b7f564",
       "primera_deteccion": "2026-12-18T13:49:02.171506-03:00",
-      "ultima_deteccion": "2026-12-31T15:36:23.531416-03:00",
+      "ultima_deteccion": "2027-01-01T15:54:29.653384-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "663b21a7f3b060ea7bece93d7da1a1cab124272a5c51794616a6163581b7f564"
@@ -1563,7 +1562,7 @@
       ],
       "id": "31308b1adbac12cc957364dd66ef2ed4088387accc5d4e959c6a43d55c198bae",
       "primera_deteccion": "2026-12-18T13:49:02.171506-03:00",
-      "ultima_deteccion": "2026-12-31T15:36:23.531416-03:00",
+      "ultima_deteccion": "2027-01-01T15:54:29.653384-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "31308b1adbac12cc957364dd66ef2ed4088387accc5d4e959c6a43d55c198bae"
@@ -1644,6 +1643,7 @@
       "hora_limite_presentacion": "10:00",
       "localidad": "Gualeguaychú",
       "modalidad_presentacion": [],
+      "numero_convocatoria": "1",
       "numero_oficial_sin_interpretar": "32/2026",
       "numero_procedimiento": "32/2026",
       "objeto": "LICITACIÓN PÚBLICA Nº 32/2026 Secretaría de Desarrollo Territorial e Infraestructura Licitación Pública 32/2026 para adquirir un camión chasis 0 km, modelo 2027, con tanque regador para el mantenimiento vial municipal en Gualeguaychú. pdf",
@@ -1705,7 +1705,7 @@
       ],
       "id": "146be6fe64c3b8f37355785972a95c1abe9ca91f123ea098e9fecec35cdd0a5f",
       "primera_deteccion": "2026-12-28T18:33:59.770720-03:00",
-      "ultima_deteccion": "2026-12-31T15:36:23.531416-03:00",
+      "ultima_deteccion": "2027-01-01T15:54:29.653384-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "146be6fe64c3b8f37355785972a95c1abe9ca91f123ea098e9fecec35cdd0a5f"
@@ -1718,7 +1718,7 @@
           "fecha_apertura": "2027-01-08",
           "fecha_limite_presentacion": "2027-01-08",
           "evento_publicado": null,
-          "numero_convocatoria": null,
+          "numero_convocatoria": "1",
           "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-32-2026",
           "documentos": [
             {
@@ -1733,7 +1733,6 @@
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "DATOS_COMPLETADOS",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -1854,7 +1853,7 @@
       ],
       "id": "d2f8157eed6df269891f8753e1af6d0feefb42e0f2a768824e714191a2ade6c6",
       "primera_deteccion": "2026-12-22T15:03:26.801151-03:00",
-      "ultima_deteccion": "2026-12-31T15:36:23.531416-03:00",
+      "ultima_deteccion": "2027-01-01T15:54:29.653384-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "d2f8157eed6df269891f8753e1af6d0feefb42e0f2a768824e714191a2ade6c6"
@@ -1927,6 +1926,7 @@
       "hora_limite_presentacion": "10:30",
       "localidad": "Ceres",
       "modalidad_presentacion": [],
+      "numero_convocatoria": "1",
       "numero_procedimiento": "55/2026",
       "objeto": "LICITACIÓN PÚBLICA N° 055/2026\nDecreto N° 0968/2026\nLa Municipalidad de Ceres llama a Licitación Pública N° 055/2026 para la adquisición de Hormigón para la ejecución de Pavimento y Veredas\nOBRA: 2 Cuadras de pavimento en calles Independencia y Vera Mújica (Jardín de Infantes Nucleado Nº 192 “Olga Gallotto de Saba”) y Veredas sobre Escuela 6124 “Pedro de Vega”\nLote 1: 500 m3 de Hormigón H25 Presupuesto Parcial $ 120.500.000,00.-\nLote 2: 80 m3 de Hormigón H17 Presupuesto Parcial $ 18.100.000,00.-\nPRESUPUESTO OFICIAL TOTAL: $ 138.600.000,00.-\nFINANCIAMIENTO: Fondo de Financiamiento Educativo. Art. 4 Decreto 3287/2013.\nVALOR DEL PLIEGO: sin costo.\nRECEPCIÓN DE OFERTAS: hasta el 18 de enero de 2027 a las 10:30 h. Los Pliegos estarán a disposición en la página oficial del Gobierno de la Ciudad de Ceres - https://ceres.gob.ar/.\nAPERTURA DE SOBRES: 18 de enero de 2027 a las 11 h. Lugar: Municipalidad de Ceres - Hipólito Irigoyen 4 - Ceres - Santa Fe.\n$ 51,30 572890 Dic. 30\n_______________________________________",
       "organismo": "Municipalidad De Ceres",
@@ -1984,7 +1984,7 @@
       ],
       "id": "709796c0eeb79a7865d9e5dba661468c082f0210194fda7651864255def0f363",
       "primera_deteccion": "2026-12-31T15:36:23.531416-03:00",
-      "ultima_deteccion": "2026-12-31T15:36:23.531416-03:00",
+      "ultima_deteccion": "2027-01-01T15:54:29.653384-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "709796c0eeb79a7865d9e5dba661468c082f0210194fda7651864255def0f363"
@@ -1997,13 +1997,12 @@
           "fecha_apertura": "2027-01-18",
           "fecha_limite_presentacion": "2027-01-18",
           "evento_publicado": null,
-          "numero_convocatoria": null,
+          "numero_convocatoria": "1",
           "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-30licitaciones.html",
           "documentos": []
         }
       ],
       "estado_vigencia": "ABIERTA_OBSERVADA_EN_CORRIDA",
-      "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
       "estado_comercial": "VIGENTE_VERIFICADA",
       "presentacion_verificada": true,
       "motivo_comercial": "Plazo de presentación explícito y no vencido",
@@ -2066,7 +2065,7 @@
       "requiere_revalidacion": false,
       "situacion_publicada": null,
       "tipo_procedimiento": "licitacion publica",
-      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Galería del predio Acceso por calle Gutiérrez Conexión con Circunvalación Hacé clic en las imágenes para ampliarlas. Descargas Pliego de concesión Mangrullo • 523 kB • 516 click 19 octubre, 2026 ANEXO I • 2 MB • 315 click 19 octubre, 2026 Anexo II • 112 kB • 253 click 19 octubre, 2026 Anexo III • 174 kB • 307 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 264 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 267 click 19 octubre, 2026",
+      "titulo": "Inicio / Licitaciones LICITACIÓN PÚBLICA N°004/2026 Estado Activa Número LICITACIÓN PÚBLICA N°004/2026 Fecha de publicación 19/10/2026 13:00 hs. Fecha de apertura 15/02/2027 11:00 hs. Asunto LICITACIÓN PÚBLICA 04/2026 : CONCESIÓN DE USO PARA LA CONSTRUCCIÓN, ADMINISTRACIÓN, OPERACIÓN, MANTENIMIENTO Y EXPLOTACIÓN COMERCIAL DEL PREDIO MANGRULLO DEL PUERTO DE ROSARIO Cierre de presentación de ofertas: 15 de Febrero de 2027 a las 10:00hs en Sede del ENAPRO – Av. Belgrano 341 – Rosario. Apertura de sobres: 15 de Febrero de 2027 a las 11:00hs en TERMINAL FLUVIAL – Av de los Inmigrantes 410 – Rosario Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Galería del predio Acceso por calle Gutiérrez Conexión con Circunvalación Hacé clic en las imágenes para ampliarlas. Descargas Pliego de concesión Mangrullo • 523 kB • 529 click 19 octubre, 2026 ANEXO I • 2 MB • 322 click 19 octubre, 2026 Anexo II • 112 kB • 258 click 19 octubre, 2026 Anexo III • 174 kB • 315 click 19 octubre, 2026 ANEXO IV - Planialtimetría del sector • 3 MB • 271 click 19 octubre, 2026 ANEXO V - Planimetría del sector • 521 kB • 274 click 19 octubre, 2026",
       "url": "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
       "urls_publicacion": [
         "https://enapro.com.ar/2026/10/19/licitacion-publica-n004-2026/",
@@ -2111,7 +2110,7 @@
       ],
       "id": "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99",
       "primera_deteccion": "2026-10-28T09:35:53.101913-03:00",
-      "ultima_deteccion": "2026-12-31T15:36:23.531416-03:00",
+      "ultima_deteccion": "2027-01-01T15:54:29.653384-03:00",
       "observada_esta_corrida": true,
       "ids_historial": [
         "ac49ed60d73c8d4d585af726d7bf938121a877cdd4b65b0268c6d147d6074a99"

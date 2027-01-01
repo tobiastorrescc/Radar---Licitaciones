@@ -1,141 +1,96 @@
 {
-  "corrida_anterior": "20261229T183240-adc5f6a7",
-  "corrida_actual": "20261231T182641-ac53be18",
-  "fecha": "2026-12-31T15:36:23.531416-03:00",
+  "corrida_anterior": "20261231T182641-ac53be18",
+  "corrida_actual": "20270101T184619-cb42f1a3",
+  "fecha": "2027-01-01T15:54:29.653384-03:00",
   "consulta_nueva_realizada": true,
   "estado": "AUDITADA",
-  "ids_anteriores": 8740,
-  "ids_actuales": 8754,
+  "ids_anteriores": 8754,
+  "ids_actuales": 8764,
   "ids_perdidos": [],
   "versiones_perdidas": [],
   "conteos": {
-    "nuevas_confirmadas": 1,
-    "detecciones_sin_fecha_suficiente": 9,
-    "recuperaciones_historicas": 4,
-    "modificaciones": 43,
-    "datos_completados": 13
+    "nuevas_confirmadas": 0,
+    "detecciones_sin_fecha_suficiente": 5,
+    "recuperaciones_historicas": 5,
+    "modificaciones": 130,
+    "datos_completados": 0
   },
   "eventos": {
-    "nuevas_confirmadas": [
-      {
-        "id": "f1755d5650432bf6dadf3fb3243ad55703b98a7ce1fc91c0cbca43b214ae5779",
-        "organismo": "Municipalidad de Viale",
-        "numero_procedimiento": "2557",
-        "objeto": "                   Municipio de Viale                                                                          COTEJO DE PRECIOS Nro.2557\n                              9 de Julio y Estrada\n                        C.P. : (3109) - Viale - E.Ríos\n                      Tel. : (0343) - 4920011-4920135\n                                                                                                                               Para El :     22/12/2026 A Las 09.00 HS.\n                    IVA : Exento - CUIT : 30-99903611-9\n                     eMail : municipalidad@viale.gob.ar                       Objeto : MANO DE OBRA VIVIENDA Nº12 (CIRCULO CERRADO) S/PLANOS\n                          WEB : www.viale.gob.ar\n                                                                                                         ADJUNTOS\n\n                                                                                                                                           Viale 21 de diciembre de 2026\n                                Señor/es : - - (0)\n                               Domicilio : -\n                               Localidad : (0000) - -\n\n                              Sírvase/n cotizar la provisión ó servicio que se detalla a continuación y de acuerdo a las condiciones insertas al pie\n    Observaciones : SE PREVE ADELANTO FINANCIERO\nDecreto Nº 242/26: Las ofertas presentadas por comerciantes locales y\ncontribuyentes de Viale gozan de un beneficio del 3% a su favor sobre la cotización\nfinal al momento de ser evaluadas y comparadas frente a oferentes de otras\nlocalidades.\n                                                                                                                                  Jefe de Compras\n Orden      Cantidad          Unidad          Descripción                                                                                                 P.Unitario       Precio Total\n\n   0\n\n                                                                                                                                                       TOTAL $\n\n       Duración de la Oferta :\n            CONDICIONES DE PAGO : - CONTADO :\n                                    - FINANCIADO :\n             PLAZO DE ENTREGA DE MATERIALES :\n                       IMPORTA LA SUMA DE PESOS :\n\n                                                    OBSERVACIONES :\n\n                                        LUGAR, FECHA Y HORA :\nRogamos cotizar marca y especificaciones técnicas.\nPresentar antes de la hora fijada, por Mesa de Entradas, en sobre cerrado, sin leyendas, con unica referencia a este cotejo.\n\n\n\n Hoja : 1 de 1\n\narielm_130093_pc-168-093\n                                                                                                                                                           Firma y Sello\n\f",
-        "fecha_publicacion": "2026-12-30",
-        "fecha_apertura": null,
-        "url": "https://viale.gob.ar/wp-content/uploads/2026/12/2557.pdf",
-        "clasificacion_novedad": "NUEVO_CONFIRMADO",
-        "campos_modificados": []
-      }
-    ],
+    "nuevas_confirmadas": [],
     "detecciones_sin_fecha_suficiente": [
       {
-        "id": "68ea7b74947aeb8c20c3ee59a6c4dd5fc43bf3f67be170cb0eeed81c7c432df1",
-        "organismo": "Municipalidad de Colón",
-        "numero_procedimiento": "14/2026",
-        "objeto": "-- -- --\n                                           MUNICIPALIDAD DE COLON\n                                           Licitación Pública Nº 14/2026\n                                              Decreto Nº 1109/2026\n OBJETO: “CONTRATACIÓN del SERVICIO DE REFRIGERACIÓN para la 42º EDICIÓN DE LA FIESTA\nNACIONAL DE LA ARTESANÍA, A REALIZARSE DESDE EL DÍA 04 AL 08 DE FEBRERO DE 2027” FECHA DE\nAPERTURA: 18 de ENERO de 2027.-\n HORA: 11:00.-\n VALOR DEL PLIEGO: Sin Cargo.-\n PRESUPUESTO OFICIAL: $ 149.500.000.-\n MUNICIPALIDAD DE COLON - ENTRE RÍOS 12 DE ABRIL 500- (3280) TEL: 3447640146\n E-MAIL: oficinacomprasmun@gmail.com\n Oficina a Cargo del Sr. Pablo Daniel Covato – Sub-Secretario de Recursos Municipales.",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2027-01-18",
-        "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/31-12-26.pdf",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "3685835ba4e85b548d569edc059b106330668c27f64126eaa434445b7e54fff6",
-        "organismo": "Aeropuerto Internacional Rosario",
-        "numero_procedimiento": "CD-2026-00000003-APPSF-OD-OF-LEGALES-AIR",
-        "objeto": "Adquisición e instalación de nuevos mostradores para el Check in.",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2027-01-08",
-        "url": "https://aeropuertorosario.com/licitaciones/cd-2026-00000003-appsf-od-of-legales-air/",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "e16f3df3bc8d6bd3353428b62aa93894ebd1fe1830f66931ac87d9e82f3e9291",
-        "organismo": "Comuna De General Lagos",
-        "numero_procedimiento": "1/2027",
-        "objeto": "COMPRA DE HORMIGÓN ELABORADO H30",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2027-01-14",
-        "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-30licitaciones.html",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "8cae1a7bde50bbbe1fd5e1f1f8f6cc61afc9c52872e937e11b3a34dc8b0a1dc1",
+        "id": "aa8b7f7bc900ed91994146311f69d99653f226aad0b200c57dd0ba753b44c912",
         "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "41723/2026",
+        "numero_procedimiento": "4/2026",
         "objeto": null,
         "fecha_publicacion": null,
-        "fecha_apertura": "2027-01-12",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39301",
+        "fecha_apertura": "2027-01-05",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39297",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "709796c0eeb79a7865d9e5dba661468c082f0210194fda7651864255def0f363",
-        "organismo": "Municipalidad De Ceres",
-        "numero_procedimiento": "55/2026",
-        "objeto": "LICITACIÓN PÚBLICA N° 055/2026\nDecreto N° 0968/2026\nLa Municipalidad de Ceres llama a Licitación Pública N° 055/2026 para la adquisición de Hormigón para la ejecución de Pavimento y Veredas\nOBRA: 2 Cuadras de pavimento en calles Independencia y Vera Mújica (Jardín de Infantes Nucleado Nº 192 “Olga Gallotto de Saba”) y Veredas sobre Escuela 6124 “Pedro de Vega”\nLote 1: 500 m3 de Hormigón H25 Presupuesto Parcial $ 120.500.000,00.-\nLote 2: 80 m3 de Hormigón H17 Presupuesto Parcial $ 18.100.000,00.-\nPRESUPUESTO OFICIAL TOTAL: $ 138.600.000,00.-\nFINANCIAMIENTO: Fondo de Financiamiento Educativo. Art. 4 Decreto 3287/2013.\nVALOR DEL PLIEGO: sin costo.\nRECEPCIÓN DE OFERTAS: hasta el 18 de enero de 2027 a las 10:30 h. Los Pliegos estarán a disposición en la página oficial del Gobierno de la Ciudad de Ceres - https://ceres.gob.ar/.\nAPERTURA DE SOBRES: 18 de enero de 2027 a las 11 h. Lugar: Municipalidad de Ceres - Hipólito Irigoyen 4 - Ceres - Santa Fe.\n$ 51,30 572890 Dic. 30\n_______________________________________",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2027-01-18",
-        "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-30licitaciones.html",
-        "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
-        "campos_modificados": []
-      },
-      {
-        "id": "c68526baa00b6976248d15ba05f013d401fc54d9225bd14c106b3c4aadb5d93e",
+        "id": "692f295ee0fd1b2d947849c79d2023ecb816e02ac9a3fd1407e3270d0ee12eb6",
         "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "12/2026",
+        "numero_procedimiento": "20065/2027",
         "objeto": null,
         "fecha_publicacion": null,
-        "fecha_apertura": "2027-01-19",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39298",
+        "fecha_apertura": "2027-01-05",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39299",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "76c478455e2a0dc41388054bbf37ca34a7d5d516d51b5e261731bb713dd76fca",
+        "id": "d1fea291b83956fd9a1a032a8993b6a8c72c78cd00cb1072d35a80ad47ec79bc",
         "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "20/2026",
+        "numero_procedimiento": "80021/2027",
         "objeto": null,
         "fecha_publicacion": null,
-        "fecha_apertura": "2027-01-20",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39300",
+        "fecha_apertura": "2027-01-05",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39296",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "55a5ed4a49e9d49770f2faae305a97db221cde249779cea933ae9be2eb9fb47a",
-        "organismo": "EPE",
-        "numero_procedimiento": "7060002973",
-        "objeto": "AVISO DE CAMBIO LUGAR DE APERTURA\nLICITACIÓN PUBLICA N° 7060002973\nSe comunica que la Empresa Provincial de la Energía de Santa Fe ha decidido modificar el lugar donde se realizará la apertura de sobres conteniendo las propuestas económicas de la Licitación Pública Nº 7060002973 “FER 266 – REMODELACION MT Y BT EN LA LOCALIDAD DE SUSANA – AGENCIA RAFAELA – SUCURSAL RAFAELA”\nLa misma se llevará a cabo en la sede de la Comuna de Susana, sita en Av. 11 de Julio y Santa Fe, C.P. 2301, de la localidad homónima, el día 27 de enero de 2027 a las 10:00 horas .-\nLos sobres conteniendo las propuestas económicas se recibirán “SIN EXCEPCIÓN” hasta el día hábil anterior a la fecha de apertura: 26/01/2027 hasta las 14 hs, en las Oficinas de Compras SANTA FE de calle FRANCISCO MIGUENS 260 – 5º PISO – 3000 – SANTA FE.\nCONSULTAS E INFORMES: EMPRESA PROVINCIAL DE LA ENERGIA Unidad Trabajo Compras Francisco Miguens 260 – 5º Piso (3000) Santa Fe Tel 0342 – 4505856 – 4505874 www.epe.santafe.gov.ar email comprassfe@epe.santfe.gov.ar\nS/C 50860 Dic. 30 En. 5\n_______________________________________",
+        "id": "780ebbe9fd4eebeb06b5d0ab74685d760f5bc30090f6043895889c7374a17b0e",
+        "organismo": "Municipalidad de Rosario",
+        "numero_procedimiento": "20075/2027",
+        "objeto": null,
         "fecha_publicacion": null,
-        "fecha_apertura": "2027-01-26",
-        "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-30licitaciones.html",
+        "fecha_apertura": "2027-01-05",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39295",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       },
       {
-        "id": "e6797b854291321ebac3e3d68264aac745d396a05a5a6a8116e1c2efc1409ade",
-        "organismo": "EPE",
-        "numero_procedimiento": "7060002974",
-        "objeto": "AVISO DE PRORROGA\nLICITACIÓN PUBLICA N° 7060002974\nSe comunica que la Empresa Provincial de la Energía de Santa Fe ha decidido prorrogar la fecha de apertura de la LICITACIÓN PÚBLICA Nº 7060002974 “REMODELACIÓN LABT Y LAMT (RURAL) EN EL DISTRITO MARINI” para el día 10/02/2027 a la hora 1000.\nLUGAR: Unidad Trabajo Compras – Francisco Miguens 260 – 5º Piso – (3000) Santa Fe\nLEGAJO: Todo interesado en participar de la presente Licitación deberá descargar gratuitamente el Pliego publicado a tal efecto en el Portal Web Oficial de la EPE.-\nCONSULTAS E INFORMES: EMPRESA PROVINCIAL DE LA ENERGIA Unidad Trabajo Compras Francisco Miguens 260 – 5º Piso (3000) Santa Fe Tel 0342 – 4505856 - 4505874 www.epe.santafe.gov.ar email comprassfe@epe.santfe.gov.ar\nS/C 50861 Dic. 30 En. 5\n_______________________________________",
+        "id": "ab03db73b62226b30ca87f6b88913b67be9e5d8a7f7b64161a19e00078209b10",
+        "organismo": "Municipalidad de Rosario",
+        "numero_procedimiento": "2/2026",
+        "objeto": null,
         "fecha_publicacion": null,
-        "fecha_apertura": null,
-        "url": "https://www.santafe.gov.ar/boletinoficial/ver.php?seccion=2026%2F2026-12-30licitaciones.html",
+        "fecha_apertura": "2027-01-15",
+        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39283",
         "clasificacion_novedad": "NUEVA_DETECCION_FECHA_DESCONOCIDA",
         "campos_modificados": []
       }
     ],
     "recuperaciones_historicas": [
       {
-        "id": "b60f03e4bd326cd8b4e5f362192b5796d6fe1f3cb75fc36c0e96ad1ed22748a3",
+        "id": "e72feb3ebcb96f1c279620c8bd2738cb024bd4d8454ba0747494346495547154",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "107/2026",
+        "objeto": "Decreto 2026-12-29 28/12/2026 1330 2026 Decreto-1330-2026-Concurso-107-2026-contratacion-de-mano-de-obra-con-herramientas-y-maquinarias-para-realizar-el-tendido-electrico-en-loteo-social.pdf Llamado a Concurso de Precios Nº 107/2026 contratación de mano de obra con herramientas y maquinarias para realizar el tendido eléctrico en loteo social",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1330-2026-Concurso-107-2026-contratacion-de-mano-de-obra-con-herramientas-y-maquinarias-para-realizar-el-tendido-electrico-en-loteo-social.pdf",
+        "clasificacion_novedad": "RECUPERACION_LINEA_BASE",
+        "campos_modificados": []
+      },
+      {
+        "id": "cd4b8fd984a89ff4c0b66ea613f9a0c3389857df81b31c6f2acd2a17e4554569",
         "organismo": "Gobierno de Timbúes",
         "numero_procedimiento": "15",
-        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 494 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
+        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 502 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
         "fecha_publicacion": "2026-10-19",
         "fecha_apertura": null,
         "url": "https://www.timbues.gob.ar/archivos/1440_1796037119_Ordenanza1152026Licitacion152026PisosyZocalos.pdf",
@@ -143,10 +98,10 @@
         "campos_modificados": []
       },
       {
-        "id": "c39fd25828a8d4db5f79f1e54ae296931541d899d30299c03af2f386d9231589",
+        "id": "d811bb9e9344d533eaf6dafbf33c9b5339c9113fbfd803b5c042bc78c9c332e7",
         "organismo": "Gobierno de Timbúes",
         "numero_procedimiento": "15",
-        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 494 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
+        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 502 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
         "fecha_publicacion": "2026-10-19",
         "fecha_apertura": null,
         "url": "https://www.timbues.gob.ar/archivos/1440_1796037119_Ordenanza1152026Licitacion152026PisosyZocalos.pdf",
@@ -154,10 +109,10 @@
         "campos_modificados": []
       },
       {
-        "id": "1b8ae63773123fab03c0f494afc77b748846a83a943e208609d436456546d0c8",
+        "id": "22dedc4d096e02d8dc737bb1a70b58439edc3247595ca9d51a4f7b88a1e20ff8",
         "organismo": "Gobierno de Timbúes",
         "numero_procedimiento": "15",
-        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 495 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
+        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 503 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
         "fecha_publicacion": "2026-10-19",
         "fecha_apertura": null,
         "url": "https://timbues.gob.ar/archivos/1440_1796037119_Ordenanza1152026Licitacion152026PisosyZocalos.pdf",
@@ -165,10 +120,10 @@
         "campos_modificados": []
       },
       {
-        "id": "caacbf17ff37ca40d0a1058254cd0428c8e8acc35f9647dee73afe4c5b8dddee",
+        "id": "31c4deb7861c81c8cfb1b879861e6dc757cb8c4556fdfcaacf0b4f7ee6ee199e",
         "organismo": "Gobierno de Timbúes",
         "numero_procedimiento": "15",
-        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 495 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
+        "objeto": "LICITACIÓN PÚBLICA N° 15 2026 PISOS, ZOCALOS Y REVESTIMIENTOS Publicado, lunes, 19 de octubre de 2026 -- 503 vistas Ordenanza 115 2026 Licitacion 15 2026 Pisos y Zocalos.pdf 03-COMPUTO PISOS ,ZOCALOS Y REVESTIMIENTOSEET 712 .pdf 02-ANEXOI PISOS, ZOCALOS Y REVESTIMIENTOS EET 712.pdf 01-LIC.PUB. 015 PISOS, ZOCALOS Y REVESTIMIENTOS ESCUELA TECNICA 712.pdf",
         "fecha_publicacion": "2026-10-19",
         "fecha_apertura": null,
         "url": "https://timbues.gob.ar/archivos/1440_1796037119_Ordenanza1152026Licitacion152026PisosyZocalos.pdf",
@@ -177,6 +132,100 @@
       }
     ],
     "modificaciones": [
+      {
+        "id": "4076d7b179e03db3256526fbd14a775232a145ed4330b01936b3c3087db77659",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "1/2026",
+        "objeto": "Decreto 2026-03-19 19/03/2026 252 2026 Decreto-252-2026-convocatoria-publica-001-2026-concesion-espacio-publico-para-carribar-DESIERTA.pdf Convocatoria Pública Nº 001/2026 concesión de un espacio público ubicado en el Predio Ferial de la Avicultura – Sectores “C” y “D”- carribar- Desierta",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2026-02-19",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-252-2026-convocatoria-publica-001-2026-concesion-espacio-publico-para-carribar-DESIERTA.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "c7f35ce35d98f6d88c77b13725f646c6e6e3223eada261c58efb83c4d4c51c08",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "16/2023",
+        "objeto": "Decreto 2023-08-08 04/08/2023 813 2023 Decreto-813-23-llamado-Licita-Publica-16-23-mezcla-asfaltica-y-riego-para-pavimentacion-acceso-Sur.pdf Llamado a Licitación Pública Nº 16/2023 adquisición de mezcla asfáltica y riego de liga para pavimentación y bacheo en acceso Sur de la ciudad",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2023-08-23",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-813-23-llamado-Licita-Publica-16-23-mezcla-asfaltica-y-riego-para-pavimentacion-acceso-Sur.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "84452d81a25886b91d36e5b987f49cd955dbf3ce07651d76009bb05e0b23b740",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "5/2023",
+        "objeto": "Decreto 2023-03-27 22/03/2023 228 2023 Decreto-228-23-licit-publica-05-23-acoplado-nuevo-desierta.pdf Desierta Licitación Pública Nº 05/2023 adquisición de un acoplado nuevo (0 Km)",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2023-03-21",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-228-23-licit-publica-05-23-acoplado-nuevo-desierta.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "cfb150fe76af67e24db7e5bee1533bf104c9bb962ad90d8d14e7e59aa752c390",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "17/2022",
+        "objeto": "Decreto 2022-07-07 25/05/2022 434 2022 Decreto-434-22-Licitacion-Pub-17-22-camion-chasis-usado-DESIERTO.pdf Licitación Pública Nº 17/2022 adquisición de un camión chasis usado DESIERTO",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2022-05-26",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-434-22-Licitacion-Pub-17-22-camion-chasis-usado-DESIERTO.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "4df374dc58f9578d2e12816ad057e42d4f6579c9b91f1c7cd9ccf1f05e39d7ae",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "15/2021",
+        "objeto": "Decreto 2022-02-21 24/11/2021 325 2021 Decreto-325-2021-DESIERTA-Pub-15-21-adquisicion-de-camion-usado.pdf Desierto el llamado a Licitación Pública Nº 15/2021para la adquisición de un camión usado.",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2021-11-24",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-325-2021-DESIERTA-Pub-15-21-adquisicion-de-camion-usado.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "d8defa030b0aa25034a980e919e72edc887f5d1396608e31580e4a4d1e51613b",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "9/2024",
+        "objeto": "Decreto 2024-11-07 01/11/2024 2459 2024 Decreto-2459-24-licitacion-publica-009-24-venta-de-bienes-desafectados-servicio-publico-municipal-DESIERTO.pdf Desierta la Licitación Pública Nº 009/2024 venta de bienes desafectados del servicio público municipal.",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2024-10-31",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-2459-24-licitacion-publica-009-24-venta-de-bienes-desafectados-servicio-publico-municipal-DESIERTO.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "76bff99dad2d045e3639ceae39a01bf80e21b411d9ce990fad710d3ff9f47f4a",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "106/2026",
+        "objeto": "Decreto 2026-12-30 30/12/2026 1344 2026 Decreto-1344-2026-concurso-de-precios-106-2026-DESIERTO-Juegos-infantiles-piso-antigolpe-y-pegamento-para-instalar-en-plaza-de-Loma-Hermosa.pdf Desierto el Concurso de Precios Nº 106/2026 adquisición de juegos infantiles, piso antigolpe y pegamento.",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1344-2026-concurso-de-precios-106-2026-DESIERTO-Juegos-infantiles-piso-antigolpe-y-pegamento-para-instalar-en-plaza-de-Loma-Hermosa.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto",
+          "situacion_publicada",
+          "evento_publicado",
+          "documentos"
+        ]
+      },
       {
         "id": "f3b8b48e9fd135db87807a06e2e78a547479ea7eafca08b28ce0bb9473fa966c",
         "organismo": "Concejo Municipal de Rosario",
@@ -230,52 +279,857 @@
         ]
       },
       {
-        "id": "93cbe30116df467013c2749795492c25810234ed244c680d99686a24c4838c62",
-        "organismo": "MINISTERIO DE PLANEAMIENTO E INFRAESTRUCTURA",
-        "numero_procedimiento": "1/2027",
-        "objeto": "Dirección General de Arquitectura y Construcciones Licitación Pública 01/2027 DGAyC Reestructuración general y Reparaciones varias Pabellón 3 -IPRODI- Hospital \"Dr. Enrique Fidanza\", Colonia Ensayo Apertura: miércoles, 20 de enero de 2027 - 10:00hs",
+        "id": "e60270bbdbe473048d5e308a08e12f5559e3dd548ad69be724eb0db5de3a3154",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "2/2026",
+        "objeto": "Decreto 2026-03-31 31/03/2026 320 2026 Decreto-320-2026-llamado-Licitacion-Privada-002-2026-materiales-Hormigon-H-21-malla-sima-y-brosa-para-pavimentacion-calle-Carrillo.pdf Llamado a Licitación Privada Nº 002/2026 adquisición de materiales de construcción para pavimentación de calle Carrillo",
         "fecha_publicacion": null,
-        "fecha_apertura": "2027-01-20",
-        "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/30-12-26.pdf",
+        "fecha_apertura": "2026-04-09",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-320-2026-llamado-Licitacion-Privada-002-2026-materiales-Hormigon-H-21-malla-sima-y-brosa-para-pavimentacion-calle-Carrillo.pdf",
         "clasificacion_novedad": "MODIFICADO",
         "campos_modificados": [
-          "organismo",
-          "presupuesto",
-          "documentos"
+          "objeto"
         ]
       },
       {
-        "id": "fc28924a2351a0b54c956ca406a53b25a279ac6a1404aa225c2960c3d1bb509a",
-        "organismo": "Municipalidad de Colón",
-        "numero_procedimiento": "15/2026",
-        "objeto": "-- -- --\n                                          MUNICIPALIDAD DE COLON\n                                     Llamado a Licitación Pública Nº 15/2026\n                                             Decreto Nº 1100/2026\n OBJETO: “CONTRATACIÓN del SERVICIO DE ESCENARIO; SONIDO; ILUMINACIÓN Y PANTALLA LED,\nPARA LA 42º EDICIÓN DE LA FIESTA NACIONAL DE LA ARTESANÍA, A REALIZARSE ENTRE LOS DÍAS\nCOMPRENDIDOS DEL 04 AL 08 DE FEBRERO DE 2027”\n FECHA DE APERTURA: 19 de ENERO de 2027.- HORA: 11:00.-\n VALOR DEL PLIEGO: Sin Cargo.-\n - PRESUPUESTO OFICIAL: $ 125.000.000.-\n - MUNICIPALIDAD DE COLON - ENTRE RÍOS - 12 DE ABRIL 500- (3280) CEL: 3447640146 - E-MAIL:\noficinacomprasmun@gmail.com\n Autoridad del Área: Pablo Daniel Covato – Sub-Secretario de Recursos Municipales.",
+        "id": "7e46d8acacbab77ad519141c5ad35531e80691989ce585fc753ce2bc64111a49",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "1/2026",
+        "objeto": "Decreto 2026-03-19 19/03/2026 256 2026 Decreto-256-2026-adjudicacion-licitacion-privada-001-2026-materiales-para-pavimentacion-calle-Corrientes-hormigon-h-21-mallas-sima-brosa-cemento.pdf Adjudicación Licitación Privada N° 001/2026 adquisición de materiales de construcción para pavimentación de calle Corrientes",
         "fecha_publicacion": null,
-        "fecha_apertura": "2027-01-19",
-        "url": "https://www.entrerios.gov.ar/boletin/calendario/Boletin/2026/Diciembre/31-12-26.pdf",
+        "fecha_apertura": "2026-03-17",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-256-2026-adjudicacion-licitacion-privada-001-2026-materiales-para-pavimentacion-calle-Corrientes-hormigon-h-21-mallas-sima-brosa-cemento.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "14d154064e54873ea6b3de839df222a177030eba7718510ffbb605b467c1dbc3",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "6/2026",
+        "objeto": "La Licitación Pública N° 006/2026, referida a la adquisición de materiales caños pvc cloacal para el tendido de cañería de red colectora cloacal en zona de Ruta Nº 12 y Camino del Medio, y,     CONSIDERANDO:  Que la apertura de la Licitación se efectuó el 17 de noviembre de 2026, habiéndose presentado las firmas “PLASTIFERRO TUBOS SA – CUIT Nº 33-69126594-9”; “SERVITUBOS S.A – CUIT Nº 30- 71321920-3”; “ANSBOR SRL – CUIT Nº 30-71102531-2”; “KRAFF Daniel Fabian – CUIT Nº 20- 27003873-6” y “FILLASTRE EDUARDO SRL – CUIT Nº 30-71572026-0”.  Que por Decreto N° 1058/2026 de fecha 28 de octubre 2026, correspondiente a la Licitación Pública N° 006/2026, se designó para integrar la Comisión de Estudio a la Secretaria de Economía, Hacienda y Producción, al Jefe de Suministros, a la Secretaria de Infraestructura y Ambiente y al Jefe de Contaduría.  Que según informe de la Dirección de Obras Públicas de acuerdo con el análisis de la documentación técnica presentada y en función a las propuestas económicas, la oferta más conveniente es la de la empresa SERVITUBOS S.A – CUIT Nº 30-71321920-3 ($79.177.920,00), quien propone tubos de pvc de la marca TUBOFORTE, con las medidas solicitadas por pliego, con la unión espiga enchufe con aro de goma con inserto metálico (aro de goma marca Hultec tipo Rieber modelo platinum pressure) y presenta copia de IRAM 13326 e IRAM 113035. Además de cumplir con las condiciones técnicas solicitadas en el Pliego de Condiciones Particulares, es la más conveniente económicamente.  Que la Comisión de Estudio se expide luego de examinar la documentación respectiva, y teniendo en cuenta el informe de la Dirección de Obras Públicas, recomendando adjudicar el ítem 1) a la firma “SERVITUBOS S.A – CUIT Nº 30-71321920-3” por la suma total de Setenta y nueve Millones Ciento Setenta y siete Mil Novecientos Veinte Pesos ($ 79.177.920,00) en virtud de que la oferta resulta la más conveniente a los intereses generales del Municipio.  Que este Departamento Ejecutivo comparte en un todo el criterio de la Comisión de Estudio, haciéndolo suyo.  Que el presente se dicta en uso de las facultades que la Constitución de Entre Ríos, y la Ley 10.027 y sus modificatorias, otorgan al Departamento Ejecutivo Municipal.                                             Por ello y en uso de sus facultades                             EL PRESIDENTE MUNICIPAL                                            D E C R E T A:    ",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2026-11-17",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1266-2026-adjudicacion-licitacion-publica-006-2026-canos-de-pvc-cloacal.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "presupuesto"
+        ]
+      },
+      {
+        "id": "34d26681ad456a5fbc328167ae45a4a469358bd52e563ab114b14c5c4c2ee736",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "3/2025",
+        "objeto": "Decreto 2025-06-26 26/06/2025 629 2025 Decreto-629-25-adjudidacion-licitacion-publica-003-25-contratacion-mano-de-obra-badenes-veredas-Florentina-Gomez-Miranda.pdf Adjudicación Licitación Pública N° 003/2025 contratación de mano de obra, para la ejecución de la obra “Cordón cuneta, badenes y veredas peatonales en calle Florentina Gómez Miranda”",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2025-06-06",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-629-25-adjudidacion-licitacion-publica-003-25-contratacion-mano-de-obra-badenes-veredas-Florentina-Gomez-Miranda.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "21f16a750755508845288aa189d6566b3086e8be3fb9984dddf56d4d20ad2f76",
+        "organismo": "Gobierno de Timbúes",
+        "numero_procedimiento": "4/2022",
+        "objeto": "LLAMADO A LICITACIÓN PÚBLICA N° 4/2022 PARA CONSTRUCCIÓN DE CUARENTA VIVIENDAS DE DOS DORMITORIOS Publicado, viernes, 11 de marzo de 2022 -- 1104 vistas PRESUPUESTO OFICIAL: $ 239.036.000,00 ORDENANZA 052/2022 La Comuna de Timbúes llama a la licitación Pública N° 04/2022 a partir del día 11 Marzo de 2022 y hasta el día 22 de marzo a las 12:00 horas o el día inmediato posterior si éste fuera inhábil, para la Construcción de 40 Viviendas de 2 dormitorios, en la localidad de Timbúes - Departamento San Lorenzo, conforme a la base y condiciones establecidas en el pliego licitatorio. PRESUPUESTO OFICIAL: $ 239.036.000,00. ORDENANZA 052/2022 Venta y consulta de Pliegos de bases y condiciones a partir del 11 de Marzo en el horario de 8:00 a 12:00, en la sede comunal con domicilio Gaboto 553 Timbúes. Apertura de Ofertas día 23 de marzo de 2022 a las 14:30 hs. Costo del Pliego: Cuatrocientos setenta y Ocho mil setenta y dos pesos ($478.072). -",
+        "fecha_publicacion": "2022-03-11",
+        "fecha_apertura": "2022-03-23",
+        "url": "https://timbues.gob.ar/index.php?pagina=detalle&idp=256",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "c9fd495575f3cfd88234b11e512ac9ebf20f49d0b64975101dd5afe3ade52004",
+        "organismo": "Municipalidad de Casilda",
+        "numero_procedimiento": "32/2026",
+        "objeto": "DECRETO Nº 166-2026 – LLAMA LIC PUB Nº 32-26 – OBRA TERMINACION FARMACIA HOSPITAL Descarga",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "https://www.casilda.gob.ar/web/wp-content/uploads/2026/12/DECRETO-No-166-2026-LLAMA-LIC-PUB-No-32-26-OBRA-TERMINACION-FARMACIA-HOSPITAL.pdf",
         "clasificacion_novedad": "MODIFICADO",
         "campos_modificados": [
           "objeto",
-          "documentos"
+          "organismo"
         ]
       },
       {
-        "id": "ef339038c507c3cc867500eeb7a71254832b4b38cfc837b0a238d92952abb3d8",
-        "organismo": "Aeropuerto Internacional Rosario",
-        "numero_procedimiento": "57/2026",
-        "objeto": "Compra de insumos destinados al personal del Aeropuerto Internacional Rosario, correspondientes a los meses de noviembre y diciembre de 2026",
+        "id": "80e53ef8adfeb6a49878ada6acbf842dd082f542ca069641df0b5d276f8cc7f6",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "5/2025",
+        "objeto": "Decreto 2025-07-08 08/07/2025 675 2025 Decreto-675-25-adjudicacion-licitacion-publica-005-25-materiales-hormigon-H-21-y-mallas-sima-pavimentacion-por-consorcio-calles-Alem-Guemes-y-Salta.pdf Adjudicación Licitación Pública N° 005/2025 adquisición de materiales para la pavimentación por consorcio de las siguientes calles: Alem, Güemes y Salta",
         "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-11",
-        "url": "https://aeropuertorosario.com/licitaciones/contratacion-directa-no-57-2026/",
+        "fecha_apertura": "2025-06-30",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-675-25-adjudicacion-licitacion-publica-005-25-materiales-hormigon-H-21-y-mallas-sima-pavimentacion-por-consorcio-calles-Alem-Guemes-y-Salta.pdf",
         "clasificacion_novedad": "MODIFICADO",
         "campos_modificados": [
-          "documentos"
+          "objeto"
+        ]
+      },
+      {
+        "id": "9bf94e1253d6535f5f6d43d60d3dd0419a173390714d2d1b1d0c25fb8f1ddc11",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "4/2025",
+        "objeto": "Decreto 2025-06-09 05/06/2025 568 2025 Decreto-568-25-llamado-licitacion-publica-004-25-camion-chasis-nuevo.pdf Llamado a Licitación Pública Nº 004/2025 adquisición de un camión chasis nuevo",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2025-06-26",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-568-25-llamado-licitacion-publica-004-25-camion-chasis-nuevo.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "b5115a7795421765a5ca93bd9a0f9df2c1662cde5cd653fee892f724742e85de",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "8/2024",
+        "objeto": "Decreto 2024-04-19 18/04/2024 1766 2024 Decreto-1766-24-adjudicacion-lic-Publica-008-24-hormigon-h-21-y-mallas-sima-pavimentacion-Alberdi.pdf Adjudicación Licitación Pública N° 008/2024 adquisición de materiales para pavimentación de calles Alberdi, J.L. Cardozo (Bº San Miguel y Pringles (Bº Seco)",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2024-04-16",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1766-24-adjudicacion-lic-Publica-008-24-hormigon-h-21-y-mallas-sima-pavimentacion-Alberdi.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "f5bfea48d8bdf44cd1efbcdb191a8fc8d593fb13f214518600d7c3a137dca3c9",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "2/2025",
+        "objeto": "Decreto 2025-03-13 12/03/2025 251 2025 Decreto-251-25-adjudicacion-licitacion-publica-002-25-materiales-para-pavimentacion-hormigon-h-21-y-mallas-simas.pdf Adjudicación Licitación Pública N° 002/2025 adquisición de materiales para la pavimentación por consorcio, de las siguientes calles: 1º de Mayo, Mercedes Sosa y Jacinto Zaragoza",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2025-03-10",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-251-25-adjudicacion-licitacion-publica-002-25-materiales-para-pavimentacion-hormigon-h-21-y-mallas-simas.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "4b04b65cb21572e643974bb039fea0d003ed21c63f3b975c9933cdd4e53cc599",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "6/2024",
+        "objeto": "Decreto 2024-02-28 27/02/2024 1526 2024 Decreto-1526-24-llamado-licitacion-publica-06-24-materiales-hormigon-h-21-mallas-pavimentacion-calle-Maipu.pdf Llamado a Licitación Pública Nº 06/2024 adquisición de materiales para pavimentación de calle Maipú, en Barrio Azul",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2024-03-14",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1526-24-llamado-licitacion-publica-06-24-materiales-hormigon-h-21-mallas-pavimentacion-calle-Maipu.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "e29805a9a78142b280c1af3a58dbad2632a7ff2802fec681bd35be2d00da3bd8",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "2/2024",
+        "objeto": "Decreto 2024-02-29 29/02/2024 1541 2024 Decreto-1541-24-adjudicacion-Licit-Publica-02-24-hormigon-H-21-y-mallas-para-construccion-canal-desagues-pluviales-barrio-Azul.pdf Adjudicación Licitación Pública N° 002/2024 adquisición de materiales de construcción para canal de desagües pluviales en Bº Azul",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2024-02-26",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1541-24-adjudicacion-Licit-Publica-02-24-hormigon-H-21-y-mallas-para-construccion-canal-desagues-pluviales-barrio-Azul.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "88d713d3e92497fc015ecda812e739e6ee7bed439ecc320f8fc285e67533ea88",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "4/2024",
+        "objeto": "Decreto 2024-04-15 12/04/2024 1744 2024 Decreto-1744-24-anticipo-financiero-Lic-Publica-004-24-contratacion-ejecucion-de-obra-canal-Barrio-Azul-Gross-Julian.pdf Anticipo financiero Licitación Pública Nº 004/2024 contratación de mano de obra, herramientas y maquinarias para ejecución de obra “Canal en Barrio Azul” GROSS Julián Daniel",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2024-03-01",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1744-24-anticipo-financiero-Lic-Publica-004-24-contratacion-ejecucion-de-obra-canal-Barrio-Azul-Gross-Julian.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "115ad62ea7c560c6611a51f4668481d8fe78ee1de31ba0000eaef8317083299e",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "1/2025",
+        "objeto": "Decreto 2025-02-13 12/02/2025 126 2025 Decreto-126-25-llamado-Licitacion-Publica-001-25-Contratacion-del-servicio-PUNTO-A-PUNTO-DE-FIBRA-OPTICA-para-interconectar-dependencias-municipales.pdf Llamado a Licitación Pública Nº 001/2025 contratación de un servicio de enlace de datos e internet",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2025-03-05",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-126-25-llamado-Licitacion-Publica-001-25-Contratacion-del-servicio-PUNTO-A-PUNTO-DE-FIBRA-OPTICA-para-interconectar-dependencias-municipales.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "72c907387da5f21eed543c162cefef517d1a035eedec1dfaf23d378c24ee67f3",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "7/2024",
+        "objeto": "Decreto 2024-05-09 09/05/2024 1883 2024 Decreto-1883-24-baja-sin-efecto-cierre-licitacion-publica-07-24-modulo-canal-pluvial-premoldedado-para-desagues-Barrio-San-Cayetano.pdf Deja sin efecto y proceder al cierre de la Licitación Pública 07/2024 adquisición de módulo canal pluvial premoldeado para desagües pluviales en Bº San Cayetano",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2024-04-11",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1883-24-baja-sin-efecto-cierre-licitacion-publica-07-24-modulo-canal-pluvial-premoldedado-para-desagues-Barrio-San-Cayetano.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "ed24e2dcfdf926e2b260b59f143d5971e919326612c763c9502e9cf6ced40bda",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "1/2024",
+        "objeto": "Decreto 2024-02-06 02/02/2024 1442 2024 Decreto-1442-24-llamado-Licitacion-Publica-01-24-hormigon-H-21-y-mallas-sima-pavimentacion.pdf Llamado a Licitación Pública Nº 01/24 adquisición de materiales para la pavimentación por consorcio, de las calles:Bº San Lorenzo (calle Rodríguez Peña) y Bº del Lago (calle A. Jauretche)",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2024-02-22",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1442-24-llamado-Licitacion-Publica-01-24-hormigon-H-21-y-mallas-sima-pavimentacion.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "878c21595fe26cbf7a85e8f902a07a22352817f3eb78efcb9c334be84e7b9715",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "17/2023",
+        "objeto": "Decreto 2023-09-18 15/09/2023 964 2023 Decreto-964-23-llamado-Licitacion-Publica-017-23-materiales-hormigon-h-21-y-malla-sima-pavimentacion-acceso-calle-Libertad.pdf Llamado a Licitación Pública Nº 17/2023 adquisición de materiales para pavimentación del Aceso calle Libertad (finalización)",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2023-10-03",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-964-23-llamado-Licitacion-Publica-017-23-materiales-hormigon-h-21-y-malla-sima-pavimentacion-acceso-calle-Libertad.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "362d5cc36bcbed7bd62ca789de770fbe7cf30dd48bdb7cc04879b5474349d0d6",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "3/2024",
+        "objeto": "Decreto 2024-03-11 01/03/2024 1551 2024 Decreto-1551-24-adjudicacion-Licit-Publica-03-24-canos-negros-uso-mecanico-y-demas-materiales.pdf Adjudicación Licitación Pública N° 003/2024 adquisición de caños negros de uso mecánico y demás materiales",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2024-02-28",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1551-24-adjudicacion-Licit-Publica-03-24-canos-negros-uso-mecanico-y-demas-materiales.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "1ea6d55242a9b1b6cc4f8667caa7f318108a24aad89a41bdd70907e7f4cd4a97",
+        "organismo": "Municipalidad de Casilda",
+        "numero_procedimiento": "31/2026",
+        "objeto": "DECRETO Nº 167-2026 – LLAMA LIC PUB N° 031-26 – MINIBUS NUEVO O USADO Descarga",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "https://www.casilda.gob.ar/web/wp-content/uploads/2026/12/DECRETO-No-167-2026-LLAMA-LIC-PUB-N%C2%B0-031-26-MINIBUS-NUEVO-O-USADO.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto",
+          "organismo"
+        ]
+      },
+      {
+        "id": "1b2ac82ba804e38d088120c40c5b79f2ed91b39ded977a2e4b45e5cc25c74eed",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "11/2022",
+        "objeto": "Decreto 2022-06-07 03/05/2022 352 2022 Decreto-352-22-Lict-Publica-11-2022-otorga-anticipo-financiero-del-15-a-Paulina-Castro-pavimentacion-asfalto-en-caliente.pdf Licitación Pública Nº 11/2022 anticipo financiero del 15% a PAULINA CASTRO DE DEMARTÍN E HIJOS S.R.L adquisición de materiales y a la contratación para pavimentar calles con asfalto en caliente",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2022-04-11",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-352-22-Lict-Publica-11-2022-otorga-anticipo-financiero-del-15-a-Paulina-Castro-pavimentacion-asfalto-en-caliente.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "bc489aaa387c67fb273c81d37f65b47aa1b664663b4e498a32e535707dd9ae72",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "15/2023",
+        "objeto": "Decreto 2023-06-09 07/06/2023 602 2023 Decret-602-23-adjudicacion-licitacion-publica-015-23-materiales-hormigon-h-21-mallas-pavimentacion-acceso-sur-de-la-ciudad.pdf Adjudicación Licitación Pública N° 015/2023 adquisición de los materiales para la Pavimentación del Acceso Sur de la ciudad de Crespo – 1º Etapa \"Plan Argentina hace\"",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2023-05-31",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decret-602-23-adjudicacion-licitacion-publica-015-23-materiales-hormigon-h-21-mallas-pavimentacion-acceso-sur-de-la-ciudad.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "9d33710173fde97ddaff1ddd0688191e81e98294dc475ce2e62a2af6ac7eadad",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "14/2023",
+        "objeto": "Decreto 2023-06-09 07/06/2023 600 2023 Decreto-600-23-adjudicacion-licitacion-publica-014-23-materiales-hormigon-h-21-mallas-pavimentacion-calles-J-Cardozo-etc.pdf Adjudicación Licitación Pública N° 014/2023 adquisición de materiales para la pavimentación de calles J.L. Cardozo, Maipú, M. Santillán y Formosa",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2023-05-30",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-600-23-adjudicacion-licitacion-publica-014-23-materiales-hormigon-h-21-mallas-pavimentacion-calles-J-Cardozo-etc.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "8de7b439c2734389cc0c92f0d4e2862ece38eb13de7256b800a5e8f87a7441ff",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "7/2023",
+        "objeto": "Decreto 2023-03-10 09/03/2023 165 2023 Decreto-165-23-llamado-Licit-Pub-07-23-materiales-hormigon-H-21-y-mallas-sima-pavimentacion-calles.pdf Llamado a Licitación Pública Nº 07/2023 adquisición de materiales (hormigón H-21 y mallas electrosoldadas) para pavimentación de calles",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2023-03-29",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-165-23-llamado-Licit-Pub-07-23-materiales-hormigon-H-21-y-mallas-sima-pavimentacion-calles.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "286bd8ce0008c0eae7f4d43e0d0d055279d0f27cb36a82ccd755abca4d68a7a6",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "6/2023",
+        "objeto": "Decreto 2023-04-19 17/04/2023 340 2023 Decreto-340-23-adjudicacion-Lici-Publica-06-23-maquina-vial-nueva.pdf Adjudicación Licitación Pública N° 06/2023 adquisición de una Maquina vial nueva (pala cargadora 0 Km)",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2023-03-22",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-340-23-adjudicacion-Lici-Publica-06-23-maquina-vial-nueva.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "542e8af56f3818593a0164709626116491364075570d2749d41accac32be5ebd",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "13/2023",
+        "objeto": "Decreto 2023-06-05 01/06/2023 571 2023 Decreto-571-23-adjudicacion-licitacion-Publica-013-23-clasificacion-de-residuos-solidos-urbanos-instalada-y-funcionando-planta-reciclado.pdf Adjudicación Licitación Pública N° 013/2023 adquisición de una planta de clasificación de residuos sólidos urbanos (RSU) instalada y funcionando",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2023-05-12",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-571-23-adjudicacion-licitacion-Publica-013-23-clasificacion-de-residuos-solidos-urbanos-instalada-y-funcionando-planta-reciclado.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "4fc0ad4a091000ffc2193199a4021301864344b5f8d5055623c1d295534d8589",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "25/2022",
+        "objeto": "Decreto 2022-11-28 28/10/2022 898 2022 Decreto-898-2022-Adjudicacion-Pub-25-2022-hormigon-elaborado-H-21-y-mallas-electrosoldadas-para-pavimentacion-de-calles.pdf Adjudicación Licitación Pública N° 25/2022 adquisición de hormigón elaborado H-21 y mallas electrosoldadas para pavimentación de calles",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2022-10-27",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-898-2022-Adjudicacion-Pub-25-2022-hormigon-elaborado-H-21-y-mallas-electrosoldadas-para-pavimentacion-de-calles.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "1eca9c827a2d82a4d1b875889bf3ac09a47cf4627571086a9dd67e06f11c69c6",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "9/2023",
+        "objeto": "Decreto 2023-04-13 12/04/2023 318 2023 Decreto-318-23-llamado-publica-09-23-contratacion-mano-de-obra-para-ejecucion-alojamiento-deportivo-campo-deportes-Yapeyu.pdf Llamado a Licitación Pública Nº 09/2023 contratación de mano de obra, herramientas y maquinarias para ejecución de obra de Alojamiento Deportivo campo Yapeyu",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2023-04-12",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-318-23-llamado-publica-09-23-contratacion-mano-de-obra-para-ejecucion-alojamiento-deportivo-campo-deportes-Yapeyu.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "e86f152c2c1f6ba37d4ed78c84fb10207ef7caa7727364f0250c7b148dc3d483",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "1/2023",
+        "objeto": "Decreto 2023-02-16 15/02/2023 76 2023 Decreto-076-2023-llamado-Lic-Pub-01-23-materiales-de-construccion-para-trabajos-en-canal-calle-Libertad.pdf Llamado a Licitación Pública Nº 01/2023 materiales de construcción para estructura, mampostería y azotado impermeable de Canal calle Libertad, entre Córdoba y Carlos Gardel",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2022-03-02",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-076-2023-llamado-Lic-Pub-01-23-materiales-de-construccion-para-trabajos-en-canal-calle-Libertad.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "7f2992dad14669d63208e7eb474611825c6732e06a8f826fc0ea08726d9ceaea",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "16/2022",
+        "objeto": "Decreto 2022-06-02 02/05/2022 341 2022 Decreto-341-2022-Licitac-Pub-16-2022-adq-hormigon-elaborado-y-mallas-sima-pavim-calles-Tucuman-Rio-Negro-Catamarca-Mendoza-y-Carlos-Gardel.pdf Llamado a Licitación Pública Nº 16/2022 adquisición de hormigón elaborado H-21 y mallas electrosoldadas para pavimentación de calles Tucumán, Rio Negro, Catamarca/Mendoza",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2022-05-20",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-341-2022-Licitac-Pub-16-2022-adq-hormigon-elaborado-y-mallas-sima-pavim-calles-Tucuman-Rio-Negro-Catamarca-Mendoza-y-Carlos-Gardel.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "d418727a4be59a5add668d5ded2a31ae7f1d3cfef1e51a794648dbd828f8e057",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "2/2023",
+        "objeto": "Decreto 2023-03-15 14/03/2023 185 2023 Decreto-185-23-adjudicacion-Lic-Publica-02-23-contratacion-construccion-canal-desague-calle-Libertad.pdf Adjudicación Licitación Pública N° 02/2023 contratación de mano de obra, herramientas y maquinarias para la construcción de canal de desagüe de calle Libertad",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2023-03-03",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-185-23-adjudicacion-Lic-Publica-02-23-contratacion-construccion-canal-desague-calle-Libertad.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "73c75b8000ee29cb50f7a6b1ca745aa1d5f292e252911ea3a74a1643b43ccca4",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "8/2023",
+        "objeto": "Decreto 2023-04-24 21/04/2023 375 2023 Decreto-375-23-licit-Publica-08-2023-materiales-construccion-alojamiento-deportivo-campo-deportes-Yapeyu.pdf Adjudicación Licitación Pública N° 08/2023 adquisición de materiales de construcción para Obra civil en Alojamiento Deportivo - Campo de deportes Yapeyu",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2023-04-05",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-375-23-licit-Publica-08-2023-materiales-construccion-alojamiento-deportivo-campo-deportes-Yapeyu.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "d7c8cbdb39eb72294819269954a07c25b54deb6d28389c6b5abd9c0bb5eda22d",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "23/2022",
+        "objeto": "Decreto 2022-12-02 02/11/2022 920 2022 Decreto-920-22-Lict-Publica-23-2022-otorga-anticipo-financiero-del-15-a-Barmen-SRL-construccion-de-Residencia-de-Adultos-Mayores.pdf Licitación Pública Nº 23/2022 anticipo financiero del 15% a BARMEN S.R.L para la construcción de Residencia de Adultos Mayores",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2022-10-05",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-920-22-Lict-Publica-23-2022-otorga-anticipo-financiero-del-15-a-Barmen-SRL-construccion-de-Residencia-de-Adultos-Mayores.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "65712294ccaf28fa8220a695f5c51a749be0db44363a9fec019e5bc74be29696",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "10/2023",
+        "objeto": "Decreto 2023-12-19 19/12/2023 1291 2023 Decreto-1291-23-readecuacion-de-precio-Licitacion-Publica-10-23-Fernandez-gas-natural-parque-Industrial.pdf Readecuación de precios de la obra adjudicada mediante Licitación Pública Nº 10/2023 extensión de red de gas natural en el Parque Industrial",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2023-04-14",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1291-23-readecuacion-de-precio-Licitacion-Publica-10-23-Fernandez-gas-natural-parque-Industrial.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "33e1cc089c7c19458acb54bd5108ac4eecc89e1fd72a8ba2b9a3e94580b868c3",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "24/2022",
+        "objeto": "Decreto 2022-11-15 12/10/2022 816 2022 Decreto-816-2022-Adjudicacion-Pub-24-2022-materiales-de-construccion-hormigon-H-21-broza-malla-caño-para-Obra-desagües-pluviales-y-cordon-cuneta-Acceso-Illia.pdf Adjudicación Licitación Pública N° 24/2022 adquisición de materiales de construcción para Obra desagües pluviales y cordón cuneta Acceso Illia",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2022-10-06",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-816-2022-Adjudicacion-Pub-24-2022-materiales-de-construccion-hormigon-H-21-broza-malla-ca%C3%B1o-para-Obra-desag%C3%BCes-pluviales-y-cordon-cuneta-Acceso-Illia.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "61c19023483480172dfc8d1298e4fe827aec79d1777d348fc880772c113dd710",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "12/2023",
+        "objeto": "Decreto 2023-05-19 18/05/2023 503 2023 Decreto-503-23-adjudicacion-Licit-Publica-012-2023-broza-semento-para-ensanche-Ilia.pdf Adjudicación Licitación Pública N° 012/2023 adquisición de broza cemento para la obra de ensanche en Acceso Presidente Illia",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2023-05-11",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-503-23-adjudicacion-Licit-Publica-012-2023-broza-semento-para-ensanche-Ilia.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "798fc6da7651a9954364ce2f467ecd1a8c2c29bf667011c2fe6af588c130a19b",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "18/2022",
+        "objeto": "Decreto 2022-09-07 06/07/2022 564 2022 Decreto-564-2022-Licitac-Pub-18-2022-adq-hormigon-elaborado-y-mallas-sima-pavim-calles-De-Las-Fresias-J-Cafrune-y-R-S-Peña.pdf Llamado a Licitación Pública Nº 18/2022 adquisición de hormigón elaborado H-21 y mallas electrosoldadas para pavimentación de calles De Las Fresias - J. Cafrune - R.S. Peña",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2022-07-29",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-564-2022-Licitac-Pub-18-2022-adq-hormigon-elaborado-y-mallas-sima-pavim-calles-De-Las-Fresias-J-Cafrune-y-R-S-Pe%C3%B1a.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "a0bae34ad0d42ebe04c15a3d4d7450b44a5ed456cb882289702226974c3a84bf",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "3/2022",
+        "objeto": "Resolución 2022-03-29 08/03/2022 116 2022 Resolucion-116-2022-Comision-de-estudio-Lic-Publica-03-2022-materiales-para-construccion-canal-calle-Libertad.pdf Comisión de Estudio de las propuestas de la Licitación Pública N° 03/2022 adquisición de materiales de construcción para estructura, mampostería y azotado impermeable de Canal calle Libertad.",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2022-03-08",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Resolucion-116-2022-Comision-de-estudio-Lic-Publica-03-2022-materiales-para-construccion-canal-calle-Libertad.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "0c6f650534450f570954ad68689b166e25659e6695958f023e476465487c6b89",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "20/2022",
+        "objeto": "Decreto 2022-11-08 26/09/2022 789 2022 Decreto-789-2022-Adjudicacion-Pub-20-2022-hormigon-H-21-y-mallas-electrosoldadas-pavimentacion-Santiago-Besler-Parque-Industrial.pdf Adjudicación Licitación Pública N° 20/2022 adquisición de hormigón elaborado H-21 y mallas electrosoldadas para pavimentación de calle Santiago Besler en el Parque Industrial de Crespo",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2022-09-23",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-789-2022-Adjudicacion-Pub-20-2022-hormigon-H-21-y-mallas-electrosoldadas-pavimentacion-Santiago-Besler-Parque-Industrial.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "b0659c6c66b8cc51e63b7af0339cfbe9db66327d753f4dbf057479fe56ec7d6d",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "14/2022",
+        "objeto": "Decreto 2022-04-13 04/04/2022 244 2022 Decreto-244-2022-Licitac-Pub-14-2022-adq-materiales-de-electricidad-para-alumbrado-publico.pdf Llamado a Licitación Pública Nº 14/2022 adquisición de materiales eléctricos para alumbrado público",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2022-04-22",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-244-2022-Licitac-Pub-14-2022-adq-materiales-de-electricidad-para-alumbrado-publico.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "d209ce8df5630c3c814fdce08cd14495ef04d8dd0b7efb9dbf4cdf6c42bb1ea1",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "3/2023",
+        "objeto": "Decreto 2023-02-17 16/02/2023 83 2023 Decreto-083-2023-llamado-Licit-Pub-03-2023-caños-negros-y-demas-materiales.pdf Llamado a Licitación Pública Nº 03/2023 adquisición de caños negros de uso mecánico y demás materiales",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2023-03-07",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-083-2023-llamado-Licit-Pub-03-2023-ca%C3%B1os-negros-y-demas-materiales.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "5f4d5a5b8f2b7f8f520583ff5c66d9d415895b3f9832eca2d9900bfeeb261866",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "1/2022",
+        "objeto": "Resolución 2022-03-25 17/02/2022 90 2022 Resolucion-090-2022-Comision-de-estudio-Lic-Pub-01-2022-hormigon-H-21-y-mallas-electrosoldadas-para-pavimentacion-Teresa-Ratto-y-Santiago-del-Estero.pdf Comisión de Estudio de las propuestas de la Licitación Pública N° 01/2022 adquisición de hormigón elaborado H-21 y mallas electrosoldadas para pavimentación de calles Teresa Ratto.",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2022-02-17",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Resolucion-090-2022-Comision-de-estudio-Lic-Pub-01-2022-hormigon-H-21-y-mallas-electrosoldadas-para-pavimentacion-Teresa-Ratto-y-Santiago-del-Estero.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "42521bb5ffce7ec4cd3c6085b2876c2ca1884810bc30f865b38b4b6625ff4759",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "12/2022",
+        "objeto": "Resolución 2022-05-05 13/04/2022 148 2022 Resolucion-148-2022-Comision-de-estudio-Lic-Publica-12-2022-cubiertas-para-vehiculos-municipales.pdf Comisión de Estudio de las propuestas de la Licitación Pública N° 12/2022 adquisición de cubiertas para vehículos municipales",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2022-04-13",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Resolucion-148-2022-Comision-de-estudio-Lic-Publica-12-2022-cubiertas-para-vehiculos-municipales.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "c0892946c30dd8f02eebc07b13d28f3c68ea1690f81895ad7b01c74946549b97",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "22/2022",
+        "objeto": "Decreto 2023-06-26 23/06/2023 660 2023 Decreto-660-23-licitacion-publica-022-23-desadjudicacion-dado-baja-item-La-Agricola-Regional.pdf Cierre de la Licitación Pública N° 022/2022 y la baja del saldo del ítem 19, correspondiente a hormigón elaborado H-17, para la Obra Residencia de adultos mayores.",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2022-10-04",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-660-23-licitacion-publica-022-23-desadjudicacion-dado-baja-item-La-Agricola-Regional.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "2c35a841860245b1414c331b3146db5bf0925f74ccc137a27efe3db5f51e7086",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "8/2022",
+        "objeto": "Resolución 2022-03-29 21/03/2022 128 2022 Resolucion-128-2022-Comision-de-estudio-Lic-Publica-08-2022-materiales-electricos.pdf Comisión de Estudio de las propuestas de la Licitación Pública N° 08/2022 adquisición de materiales eléctricos.",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2022-03-21",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Resolucion-128-2022-Comision-de-estudio-Lic-Publica-08-2022-materiales-electricos.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "450ec1c4ec39be6ebee53918c9c1f7cf64334d493d121a153e3c708cca136d12",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "4/2023",
+        "objeto": "Decreto 2023-04-05 03/04/2023 286 2023 Decreto-286-23-adjudic-Licit-Publica-04-23-elementos-de-seguridad-para-personal-municipal.pdf Adjudicación Licitación Pública N° 04/2023 adquisición de elementos de seguridad para personal municipal",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2023-03-17",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-286-23-adjudic-Licit-Publica-04-23-elementos-de-seguridad-para-personal-municipal.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "7e91ffb2208efe510085a18c2732c0c6bf52c052641ae39f1c9696304b147688",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "12/2020",
+        "objeto": "Decreto 2026-10-27 27/11/2020 266 2020 Decreto-266-20-Licitac-Pub-12-20-adq-hormigon-H-21-fibrado-hierro-liso-y-nervado-pavimentacion-calles-Los-Reseros-y-Gabriela-Mistral.pdf Llamado a Licitación Pública Nº 12/20 adquisición de hormigón elaborado H-21 fibrado, hierro liso y nervado para pavimentación de calles Los Reseros y Gabriela Mistral",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2020-12-16",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-266-20-Licitac-Pub-12-20-adq-hormigon-H-21-fibrado-hierro-liso-y-nervado-pavimentacion-calles-Los-Reseros-y-Gabriela-Mistral.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "1a547e5b0aa820ca2b29cd13d0d30ed0e8fc2870736fc278be1569d581728ac8",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "6/2022",
+        "objeto": "Resolución 2022-03-29 17/03/2022 124 2022 Resolucion-124-2022-Comision-de-estudio-Licit-Publica-06-22-materiales-para-sistema-de-red-cloacal.pdf Comisión de Estudio de las propuestas de la Licitación Pública N° 06/2022 adquisición de materiales para sistema de red cloacal.",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2022-03-17",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Resolucion-124-2022-Comision-de-estudio-Licit-Publica-06-22-materiales-para-sistema-de-red-cloacal.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "79062542d49db9da78a699fac299e1435d7199571a743adec6de1d9197d9c670",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "4/2020",
+        "objeto": "Decreto 2026-10-02 17/03/2020 45 2020 Decreto-045-2020-Adjudicacion-Pub-04-2020-hormigon-elaborado-H-21-y-mallas-electrosoldadas-para-pavimentacion-de-calles-Dr-Minguillon-A-Troilo-y-P-Biondi.pdf Adjudicación Licitación Pública N° 04/2020 adquisición de hormigón elaborado H-21 y mallas electrosoldadas para pavimentación de calles Dr. Minguillón, A. Troilo y P. Biondi",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2020-03-17",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-045-2020-Adjudicacion-Pub-04-2020-hormigon-elaborado-H-21-y-mallas-electrosoldadas-para-pavimentacion-de-calles-Dr-Minguillon-A-Troilo-y-P-Biondi.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "ef36b01cc88153cc82c6dd88f0705910a27655daad50ffad983e7b57ceee5d03",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "21/2022",
+        "objeto": "Ley 2022-11-14 04/10/2022 801 2022 Decreto-801-2022-Adjudicacion-Pub-21-2022-contratacion-pavimentacion-calle-Santiago-Besler-Parque-Industrial-de-Crespo.pdf Adjudicación Licitación Pública N° 21/2022 contratación de mano de obra, herramientas y maquinarias para pavimentación de calle Santiago Besler en el Parque Industrial de Crespo",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2022-09-26",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-801-2022-Adjudicacion-Pub-21-2022-contratacion-pavimentacion-calle-Santiago-Besler-Parque-Industrial-de-Crespo.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "04b2034b975e9efa03c1d72e62adffd586b7f2653c92027378d5d91ddc2b7a8c",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "7/2020",
+        "objeto": "Decreto 2026-10-13 16/07/2020 130 2020 Decreto-130-2020-Adjudicacion-Pub-07-2020-adquisicion-de-hormigon-elaborado-H-21-mallas-electrosoldadas-y-broza-cemento-para-pavimentacion-de-calles.pdf Adjudicación Licitación Pública N° 07/2020 adquisición de hormigón elaborado H-21, mallas electrosoldadas y broza cemento para pavimentación de calles",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2020-07-16",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-130-2020-Adjudicacion-Pub-07-2020-adquisicion-de-hormigon-elaborado-H-21-mallas-electrosoldadas-y-broza-cemento-para-pavimentacion-de-calles.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "91e0f90056e973f292f3cf32db3425ae8d48207085a77d22eeb01c6045a0d30e",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "14/2021",
+        "objeto": "Resolución 2021-10-27 17/09/2021 602 2021 Resolucion-602-2021-Comision-de-estudio-Lic-Pub-14-hormigon-elaborado-H-21-y-mallas-electrosoldadas-pavimentacion-calles-Santiago-del-Estero-y-Cordoba.pdf Comisión de Estudio de las propuestas de la Licitación Pública N° 14/2021 para la adquisición de hormigón elaborado H-21 y mallas electrosoldadas para pavimentación",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2021-09-17",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Resolucion-602-2021-Comision-de-estudio-Lic-Pub-14-hormigon-elaborado-H-21-y-mallas-electrosoldadas-pavimentacion-calles-Santiago-del-Estero-y-Cordoba.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "7937801456876f28ff20269fc5e581ce3045fe9a6337f4b5415b46623ea91364",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "8/2021",
+        "objeto": "Decreto 2022-02-18 12/05/2021 135 2021 Decreto-135-2021-Adjudicacion-Pub-08-2021-contratacion-construccion-de-canal-de-desague-de-calle-Libertad.pdf Adjudícase la Licitación Pública N° 08/2021 contratación para construcción de canal de desagüe de calle Libertad.",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2021-05-04",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-135-2021-Adjudicacion-Pub-08-2021-contratacion-construccion-de-canal-de-desague-de-calle-Libertad.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "574ce2f973aaeace1bc6b997217b68edf57478bfe5c61b773a9044a10a0c7a2e",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "5/2022",
+        "objeto": "Resolución 2022-03-29 11/03/2022 122 2022 Resolucion-122-2022-Comision-de-estudio-Lic-Publica-05-2022-pick-up-usada-para-uso-Guardia-Urbana-Municipal.pdf Comisión de Estudio de las propuestas de la Licitación Pública N° 05/2022 adquisición de una camioneta Pick Up usada para uso de la Guardia Urbana Municipal.",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2022-03-11",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Resolucion-122-2022-Comision-de-estudio-Lic-Publica-05-2022-pick-up-usada-para-uso-Guardia-Urbana-Municipal.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "20069acbfa0d5622f8c14ad267403dfb0193d7b6288203c4730bbfff940cc2e7",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "16/2021",
+        "objeto": "Resolución 2022-03-08 14/12/2021 753 2021 Resolucion-753-2021-Comision-de-estudio-Lic-Pub-16-21-hormigon-elaborado-H-21-y-mallas-electrosoldadas-pavimentacion-calle-Cordoba.pdf Comisión de Estudio de las propuestas de la Licitación Pública N° 16/2021 adquisición de hormigón elaborado H-21 y mallas electrosoldadas para pavimentación de calle Córdoba.",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2021-12-14",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Resolucion-753-2021-Comision-de-estudio-Lic-Pub-16-21-hormigon-elaborado-H-21-y-mallas-electrosoldadas-pavimentacion-calle-Cordoba.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "57f292fc91daeec2dd7a683ba408a5f0f187a4386fe9d26281a5720135167e02",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "13/2022",
+        "objeto": "Resolución 2022-05-05 21/04/2022 156 2022 Resolucion-156-2022-Comision-de-estudio-Lic-Publica-13-2022-sopladores-para-uso-en-biodigestor-anaerobico.pdf Comisión de Estudio de las propuestas de la Licitación Pública N° 13/2022 adquisición de dos sopladores para uso en biodigestor anaeróbico",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2022-04-21",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Resolucion-156-2022-Comision-de-estudio-Lic-Publica-13-2022-sopladores-para-uso-en-biodigestor-anaerobico.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "851eeedf3809894ff532cc8c6f6426168e9c1fd8dfcb471048adf64decf85cda",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "5/2021",
+        "objeto": "Decreto 2021-12-14 14/09/2021 257 2021 Decreto-257-2021-Acuerdo-de-partes-Pub-05-2021-La-Agrícola-Regional-Coop-Ltda.pdf Acuerdo de Partes Licitación Pública Nº 05/2021 La Agrícola Regional Coop. Ltda",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2021-04-05",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-257-2021-Acuerdo-de-partes-Pub-05-2021-La-Agr%C3%ADcola-Regional-Coop-Ltda.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "69af461fa47cd4182da8d4bc05fff7e554ecd4a62407eddaf9e533398e73fd84",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "10/2020",
+        "objeto": "Decreto 2026-10-20 08/10/2020 198 2020 Decreto-198-20-Licitac-Pub-10-20-adq-hormigon-H-21-y-mallas-para-paviment-A-Troilo-Los-Reseros-M-Laferrara-y-Democracia.pdf Lamado a Licitación Pública Nº 10/20 adquisición de hormigón elaborado H-21 y mallas electrosoldadas para pavimentación de calles A. Troilo, e/Los Reseros y Ortiz y M. Laferrara e/Artigas y Democracia",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2020-10-26",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-198-20-Licitac-Pub-10-20-adq-hormigon-H-21-y-mallas-para-paviment-A-Troilo-Los-Reseros-M-Laferrara-y-Democracia.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "da52513a13ebbe2e854ad3ed68c90fd638f6b9f8db1a7054c409fbc12d0ec54d",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "11/2020",
+        "objeto": "Decreto 2026-10-21 11/11/2020 246 2020 Decreto-246-2020-Adjudicacion-Pub-11-2020-minicargador-con-accesorio-horquillas-porta-pallets..pdf Adjudicación Licitación Pública N° 11/2020 adquisición de un minicargador con accesorio (horquillas porta pallets)",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2020-11-10",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-246-2020-Adjudicacion-Pub-11-2020-minicargador-con-accesorio-horquillas-porta-pallets..pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "d478bb17baa3e39f6c4efcc2a5486b1e265219eb572f7cc47aeefab7aa9728be",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "1/2020",
+        "objeto": "Decreto 2026-10-01 11/02/2020 12 2020 Decreto-012-20-Licitac-Pub-01-20-adq-hormigon-elaborado-H-21-y-mallas-electrosoldadas-para-pavimentacion.pdf Llamado a Licitación Pública Nº 01/20 adquisición de hormigón elaborado H-21 y mallas electrosoldadas para pavimentación de calle M. Laferrara entre Democracia y Tita Merello",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2020-03-03",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-012-20-Licitac-Pub-01-20-adq-hormigon-elaborado-H-21-y-mallas-electrosoldadas-para-pavimentacion.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "a0e0d3ff17d611717b53a42bbca5e82c9547fc4bb2227e38b1f6659e8fbd726e",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "6/2020",
+        "objeto": "Decreto 2026-10-13 18/06/2020 118 2020 Decreto-118-20-Licitac-Pub-06-20-adq-hormigon-elaborado-H-21-y-mallas-electrosoldadas-pav-Minguillon.pdf Llamado a Licitación Pública Nº 06/20 adquisición de hormigón elaborado H-21 y mallas electrosoldadas para pavimentación de calle Minguillón",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2020-07-07",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-118-20-Licitac-Pub-06-20-adq-hormigon-elaborado-H-21-y-mallas-electrosoldadas-pav-Minguillon.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "76409a591f05b253788dab04f50e5d2bd4f3468b867b26027f7318e70d36fe49",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "3/2020",
+        "objeto": "Decreto 2026-10-02 18/02/2020 20 2020 Decreto-020-20-Licitac-Pub-03-20-adq-de-un-tractor-usado.pdf Llamado a Licitación Pública Nº 03/20 adquisición de un tractor usado doble tracción con cabina, modelo 2016 en adelante",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2020-03-10",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-020-20-Licitac-Pub-03-20-adq-de-un-tractor-usado.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "94ae208f8ae82d6721e6758eab9229f178cc6f82af4cd8d7f375a4652bb2bf6b",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "15/2022",
+        "objeto": "Resolución 2022-07-13 02/05/2022 163 2022 Resolucion-163-2022-Comision-de-estudio-Lic-Pub-15-2022-contratacion-servicio-enlace-datos-mas-servicio-de-internet.pdf Comisión de Estudio Licitación Pública N° 15/2022 contratación de servicio de enlace de datos para unión de dependencias municipales más servicio de internet",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2022-04-29",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Resolucion-163-2022-Comision-de-estudio-Lic-Pub-15-2022-contratacion-servicio-enlace-datos-mas-servicio-de-internet.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "45e99cc1c2d82e795c058a76e16d1da1326a0470df9b5ec0fd986c22e6dc5fac",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "9/2020",
+        "objeto": "Decreto 2026-10-14 05/08/2020 149 2020 Decreto-149-20-Licitac-Pub-09-20-adq-camion-usado-modelo-2010-en-adelante-para-montar-tanque-de-riego.pdf Llamado a Licitación Pública Nº 09/2020 adquisición de un camión usado modelo 2010 en adelante, para montar en tanque de riego",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2020-08-24",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-149-20-Licitac-Pub-09-20-adq-camion-usado-modelo-2010-en-adelante-para-montar-tanque-de-riego.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "39d4d61df0499fbdf61d4ca52aaeaf2f1b365815cbfedf5798bb725841717008",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "2/2020",
+        "objeto": "Decreto 2026-10-27 01/12/2020 268 2020 Decreto-268-2020-Adjudicacion-Convocatoria-02-2020-concesion-espacio-publico-para-instalar-carribares.pdf Adjudicación Convocatoria Pública N° 02/2020 concesión de un espacio público ubicado en el Predio Ferial de la Avicultura- Carribar",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2020-03-04",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-268-2020-Adjudicacion-Convocatoria-02-2020-concesion-espacio-publico-para-instalar-carribares.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "797923101decf3ca541c1639ad0a71aeb6c997c3305492834384736e56a14416",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "8/2020",
+        "objeto": "Decreto 2026-10-21 30/10/2020 233 2020 Decreto-233-2020-Licitacion-Publica-08-2020-reemplazo-de-item-malla-sima-adjudicado-LAR.pdf Licitación Pública Nº 08/2020 Reemplazo de las 35 unidades faltantes de entrega del ítem 2)",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2020-08-13",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-233-2020-Licitacion-Publica-08-2020-reemplazo-de-item-malla-sima-adjudicado-LAR.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
         ]
       },
       {
         "id": "7be9f266bce39f62ef5517df11432b38920fc3789dcc3ee9b5de201dc2036fbc",
         "organismo": "Municipalidad de El Trébol",
         "numero_procedimiento": "10/2015",
-        "objeto": "NewsPaper El Trébol NewsPaper the art of publishing 24.5 C El Trébol Estación Meteorológica Facebook Instagram X Licitaciones Reclamos La Ciudad Gobierno Gabinete Ejecutivo Informes de Gestión Reseña Histórica Ubicación Mapas de la Ciudad Organismos y Ámbitos Públicos Espacios Municipales Festejos Populares Concejo Municipal Banco de Ordenanzas Teléfonos Útiles El Trébol a Futuro Plan de Ordenamiento Urbano y Desarrollo Territorial 2009 Plan de ordenamiento urbano y desarrollo territorial 2019 Boletín Oficial Áreas Intendencia D. Humano y Acción Comunitaria Cultura y Comunicación Producción, Capac. y Empleo Hacienda y Finanzas Convivencia y Seguridad Gestión Urbana y Obras Públicas Servicios Públicos Desarrollo Educativo Ambiente Oficina Virtual Contacto Protección Civil LICITACIÓN PÚBLICA PARA LA GESTIÓN Y EL COBRO EXTRAJUDICIAL DE LAS DEUDAS DE PATENTE 23 de julio de 2015 Facebook X Pinterest WhatsApp El Gobierno de la ciudad comunica que a través de Licitación Nº 10/2015 se implementará la gestión y cobro extrajudicial de las deudas generadas por el impuesto provincial de patente única sobre vehículos. ADQUISICIÓN DEL PLIEGO: En la Administración de la Municipalidad de El Trébol, de 7.15 a 12.15, hasta el día 04/08/2015, a las 9.45 horas. VALOR DEL PLIEGO: $ 2000 (pesos dos mil) RECEPCIÓN DE OFERTAS: Hasta el 04/08/2015, a las 9.45 hs. Informes: Secretaría de Coordinación y Logística – Mail: produccion@eltrebol.gov.ar. Teléfonos: (03401) 422181 – 422271. DÍA DE APERTURA: 04/08/2015, a las 10 hs, en Salón Municipal, sito en Bv. América 1091 – El Trébol. Adjudicado Volver Francisco Díaz de Azevedo Corsaliniweb © Municipalidad de El Trébol - Todos los derechos reservados",
+        "objeto": "NewsPaper El Trébol NewsPaper the art of publishing 26.7 C El Trébol Estación Meteorológica Facebook Instagram X Licitaciones Reclamos La Ciudad Gobierno Gabinete Ejecutivo Informes de Gestión Reseña Histórica Ubicación Mapas de la Ciudad Organismos y Ámbitos Públicos Espacios Municipales Festejos Populares Concejo Municipal Banco de Ordenanzas Teléfonos Útiles El Trébol a Futuro Plan de Ordenamiento Urbano y Desarrollo Territorial 2009 Plan de ordenamiento urbano y desarrollo territorial 2019 Boletín Oficial Áreas Intendencia D. Humano y Acción Comunitaria Cultura y Comunicación Producción, Capac. y Empleo Hacienda y Finanzas Convivencia y Seguridad Gestión Urbana y Obras Públicas Servicios Públicos Desarrollo Educativo Ambiente Oficina Virtual Contacto Protección Civil LICITACIÓN PÚBLICA PARA LA GESTIÓN Y EL COBRO EXTRAJUDICIAL DE LAS DEUDAS DE PATENTE 23 de julio de 2015 Facebook X Pinterest WhatsApp El Gobierno de la ciudad comunica que a través de Licitación Nº 10/2015 se implementará la gestión y cobro extrajudicial de las deudas generadas por el impuesto provincial de patente única sobre vehículos. ADQUISICIÓN DEL PLIEGO: En la Administración de la Municipalidad de El Trébol, de 7.15 a 12.15, hasta el día 04/08/2015, a las 9.45 horas. VALOR DEL PLIEGO: $ 2000 (pesos dos mil) RECEPCIÓN DE OFERTAS: Hasta el 04/08/2015, a las 9.45 hs. Informes: Secretaría de Coordinación y Logística – Mail: produccion@eltrebol.gov.ar. Teléfonos: (03401) 422181 – 422271. DÍA DE APERTURA: 04/08/2015, a las 10 hs, en Salón Municipal, sito en Bv. América 1091 – El Trébol. Adjudicado Volver Francisco Díaz de Azevedo Corsaliniweb © Municipalidad de El Trébol - Todos los derechos reservados",
         "fecha_publicacion": null,
         "fecha_apertura": "2015-08-04",
         "url": "https://eltrebol.gov.ar/wp-content/uploads/2022/04/POUyDT-2009.pdf",
@@ -285,10 +1139,62 @@
         ]
       },
       {
+        "id": "6af10eb8f344a88b920fd76bcb799dca14ca580f919711f9066c8abbb512d134",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "7/2022",
+        "objeto": "Resolución 2022-03-29 18/03/2022 126 2022 Resolucion-126-2022-Comision-de-estudio-Lic-Publica-07-2022-utilitario-MINI-BUS-0-km.pdf Comisión de Estudio de las propuestas de la Licitación Pública N° 07/2022 adquisición de un utilitario MINI BUS 0 km.",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2022-03-18",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Resolucion-126-2022-Comision-de-estudio-Lic-Publica-07-2022-utilitario-MINI-BUS-0-km.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "bf4bd3a5e1bdc7df9e265d398fcc68f90d68a63f3824ae49ac361aecb8ff4d5d",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "9/2022",
+        "objeto": "Resolución 2022-05-05 29/03/2022 134 2022 Resolucion-134-2022-Comision-de-estudio-Lic-Publica-09-2022-retroexcavadora-cargadora-0-km.pdf Comisión de Estudio de las propuestas de la Licitación Pública N° 09/2022 adquisición de una retroexcavadora cargadora 0 km",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2022-03-23",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Resolucion-134-2022-Comision-de-estudio-Lic-Publica-09-2022-retroexcavadora-cargadora-0-km.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "6969920711f0eb15daa8957e90a6bcb01372ce980ec25e7aadd571ff0520d6cf",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "10/2022",
+        "objeto": "Decreto 2022-05-05 28/03/2022 133 2022 Resolucion-133-2022-Comision-de-estudio-Lic-Publica-10-2022-hormigon-elaborado-H-21-y-mallas-electrosoldadas-para-pavimentacion.pdf Comisión de Estudio de las propuestas de la Licitación Pública N° 10/2022 adquisición de hormigón elaborado H-21 y mallas electrosoldadas para pavimentación de calles",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2022-03-28",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Resolucion-133-2022-Comision-de-estudio-Lic-Publica-10-2022-hormigon-elaborado-H-21-y-mallas-electrosoldadas-para-pavimentacion.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "c0f1df05eed393eb2662ae6ec2741182f78eb6447ea370a9e51c8bf9bdbd1325",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "19/2022",
+        "objeto": "Decreto 2022-12-14 24/11/2022 976 2022 Decreto-976-22-Licitacion-Publica-19-22-DESADJUDICACION-DADO-DE-BAJA-item-2-Geist-camion-bien-municipal-desafectado.pdf Licitación Publica N° 19/2022 sin efecto la adjudicación al Sr. GEIST GASTÓN NICOLÁS Item 2 Camión Mercedes Benz",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2022-08-16",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-976-22-Licitacion-Publica-19-22-DESADJUDICACION-DADO-DE-BAJA-item-2-Geist-camion-bien-municipal-desafectado.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
         "id": "585360f40fa26bfe5a70b8f644eca1f1d72b1d697d548b7aebc73f16b122d839",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "2/2023",
-        "objeto": "Concurso de Precios N°002/23 concurso002 File extension: pdf File size: 13 MB decretollamadoconcurso002 File extension: pdf File size: 3 MB",
+        "objeto": "CONCURSO DE PRECIOS Nº 002/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE CONTENEDORES PARA MEJORAR EL SERVICIO DE RECOLECCIÓN DE RSU DOMICILIARIOS” Presupuesto oficial:hasta $ 1.600.000 Fecha y Hora de apertura ofertas: 15/5/2023 a las 11 horas Lugar: Municipalidad de Roldán Sargento – Cabral N° 48 – Roldán. Consultas:Subsecretaría de Medio Ambiente E-mail: medioambiente@roldan.gov.ar Archivos adjuntos concurso002 File extension: pdf File size: 13 MB decretollamadoconcurso002 File extension: pdf File size: 3 MB Concurso de Precios N°002/23",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-05-15",
         "url": "https://www.roldan.gov.ar/wp/document-category/concurso-de-precios-n002-23/",
@@ -301,7 +1207,7 @@
         "id": "cdbea01dda00f76bfa9e0c16852afc00b975b9e1c14687e206010b7f4e88eccb",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "5/2023",
-        "objeto": "Licitación Pública N°005/23 decretoLU00523 File extension: pdf File size: 2 MB licitacionpublica00523_2 File extension: pdf File size: 22 MB prorroga File extension: pdf File size: 276 kB",
+        "objeto": "LICITACION PÚBLICA N° 005/2023 Home / Formularios y Descargas / ADQUISICIÓN DE EQUIPOS: LOTE 1: UN MINIBUS 23+1 LOTE 2: UN MINIBUS 23+1 LOTE 3: UN MINIBUS 17+1 Financiados con recursos provenientes de Fondo Municipal de Inversiones – Operatoria en Pesos – PROMUDI” APERTURA DE OFERTAS: 9 hs. de 18/05/2023 FECHA Y HORA DE RECEPCIÓN DE OFERTAS: 18/05/2023 – 8.45 Horas VALOR DEL PLIEGO: $10.000 (pesos diez mil) MODIFICADO POR CIRCULAR ACLARATORIA SIN CONSULTA: FECHA APERTURA 24/5/23 Consultas al email: obraspublicas@roldan.gov.ar Archivos adjuntos decretoLU00523 File extension: pdf File size: 2 MB licitacionpublica00523_2 File extension: pdf File size: 22 MB prorroga File extension: pdf File size: 276 kB Licitación Pública N°005/23",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-05-18",
         "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-publica-n005-23/",
@@ -314,7 +1220,7 @@
         "id": "4bf11ba4c88b7fb0fdfda36e04e21f33a003cba7ad34c95a8a75962778ec29ef",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "5/2023",
-        "objeto": "Licitación Privada N°005/23 Licitación Privada N°005/23 File extension: pdf File size: 15 MB",
+        "objeto": "LICITACION PRIVADA N° 005/2023 Home / Formularios y Descargas / “CONTRATACIÓN DE MAQUINARIA PARA REALIZAR OBRAS PÚBLICAS EN EL EJIDO URBANO” PRESUPUESTO OFICIAL: Hasta $ 2.200.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Secretaría de Obras Públicas. Email: obraspublicas@roldan.gov.ar GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 29/06/2023 – 10 horas Archivos adjuntos Licitación Privada N°005/23 File extension: pdf File size: 15 MB Licitación Privada N°005/23",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-06-29",
         "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-privada-n005-23/",
@@ -327,7 +1233,7 @@
         "id": "0643ee5de5310fd6be41a2b9ab0b18785c7bc55b45dc2fe359fb74e4a553c9c7",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "6/2023",
-        "objeto": "Concurso de Precios N°006/23 ConcursoPrecios006 File extension: pdf File size: 3 MB",
+        "objeto": "CONCURSO DE PRECIOS Nº 006/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE EQUIPO PARA SERVICIO DE MONITOREO” Presupuesto oficial: hasta $ 1.300.000 Fecha y Hora de apertura ofertas: 25/07/2023 a las 10 horas Lugar: Municipalidad de Roldán Sargento – Cabral N° 48 – Roldán. Consultas: Secretaría de Seguridad y Control seguridadycontrol@roldan.gov.ar Archivos adjuntos ConcursoPrecios006 File extension: pdf File size: 3 MB Concurso de Precios N°006/23",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-07-25",
         "url": "https://www.roldan.gov.ar/wp/document-category/concurso-de-precios-n006-23/",
@@ -340,7 +1246,7 @@
         "id": "d566206f9a55b5d0b02aa561eba3a5239cb6fa30dda9be2e8717f896473454b6",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "7/2023",
-        "objeto": "Licitación Privada N°007/23 Licitación Privada N°007/23 File extension: pdf File size: 19 MB",
+        "objeto": "LICITACION PRIVADA N° 007/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE 2 MOTOCICLETAS DESTINADAS AL CONTROL DE LA SEGURIDAD PÚBLICA” PRESUPUESTO OFICIAL: Hasta $ 1.800.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Subsecretaría de Seguridad Pública y Control GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 04/10/2023 – 10 horas Archivos adjuntos Licitación Privada N°007/23 File extension: pdf File size: 19 MB Licitación Privada N°007/23",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-10-04",
         "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-privada-n007-23/",
@@ -353,7 +1259,7 @@
         "id": "7343121cd8962ce6474438cafe453fd52fad229190d68ca71a00e9812d37849a",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "9/2023",
-        "objeto": "Licitación privada N°009/23 Pliego Licitación Privada N °9_2023 File extension: pdf File size: 5 MB",
+        "objeto": "LICITACIÓN PRIVADA N° 009/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE 4 MOTOGUADAÑAS PARA EL DESMALEZAMIENTO DE ESPACIO PÚBLICO” PRESUPUESTO OFICIAL: hasta $ 2.050.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Secretaría de Servicios Públicos GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 16/11/2023 10 horas. Archivos adjuntos Pliego Licitación Privada N °9_2023 File extension: pdf File size: 5 MB Licitación privada N°009/23",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-11-16",
         "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-privada-n009-23/",
@@ -366,7 +1272,7 @@
         "id": "4a5e65d2decf0619128c783bd328dca1231ee4a99599133873b969cfd84e4cfe",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "8/2023",
-        "objeto": "Licitación Privada N°008/23 Licitación Privada N°008/23 File extension: pdf File size: 4 MB",
+        "objeto": "LICITACION PRIVADA N° 008/2023 Home / Formularios y Descargas / “ADQUISICIÓN DE 2 MOTOCICLETAS DESTINADAS AL CONTROL DE LA SEGURIDAD PÚBLICA” PRESUPUESTO OFICIAL: Hasta $ 1.800.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: Subsecretaría de Seguridad Pública y Control – lyt@roldan.gov.ar GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 17/11/2023 – 11 horas Archivos adjuntos Licitación Privada N°008/23 File extension: pdf File size: 4 MB Licitación Privada N°008/23",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-11-17",
         "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-privada-n008-23/",
@@ -379,7 +1285,7 @@
         "id": "f448c5fae70660e97bc9fc0d426df5205d3cabde3a2a87d0d9fceaf4e862c3f7",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "10/2023",
-        "objeto": "Licitación Privada N°010/23 licitacionPrivada010_23 File extension: pdf File size: 10 MB",
+        "objeto": "LICITACION PRIVADA N° 010/2023 Home / Formularios y Descargas / “CONTRATACIÓN DE MOTONIVELADORA CON CHOFER PARA REALIZAR REPARACIONES EN LOS CAMINOS RURALES” PRESUPUESTO OFICIAL: Hasta $ 2.200.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: obraspublicas@roldan.gov.ar lyt@roldan.gov.ar GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 11/12/2023 a las 10 horas Archivos adjuntos licitacionPrivada010_23 File extension: pdf File size: 10 MB Licitación Privada N°010/23",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-12-11",
         "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-privada-n010-23/",
@@ -392,7 +1298,7 @@
         "id": "893e25f47fe931c35bb67eea47249f8b4d352b5695a2d4c1a70d539cc5cc578b",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "11/2023",
-        "objeto": "Licitación Privada N°011/23 LicitacionPrivada011_23 File extension: pdf File size: 10 MB",
+        "objeto": "LICITACION PRIVADA N° 011/2023 Home / Formularios y Descargas / “CONTRATACIÓN DE RETROEXCAVADORA CON CHOFER PARA REALIZAR REPARACIONES EN LOS CAMINOS RURALES” PRESUPUESTO OFICIAL: Hasta $2.200.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: obraspublicas@roldan.gov.ar lyt@roldan.gov.ar GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 11/12/2023 A LAS 12 HORAS Archivos adjuntos LicitacionPrivada011_23 File extension: pdf File size: 10 MB Licitación Privada N°011/23",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-12-11",
         "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-privada-n011-23/",
@@ -405,7 +1311,7 @@
         "id": "f335d9be6b472df7d55c9e7555c9417ac5354de81c2649db760bb51a85f2a761",
         "organismo": "Municipalidad de Roldán",
         "numero_procedimiento": "12/2023",
-        "objeto": "Licitación Privada N°012/23 LicitaciónPrivada012_23 File extension: pdf File size: 10 MB",
+        "objeto": "LICITACION PRIVADA N° 012/2023 Home / Formularios y Descargas / “CONTRATACIÓN DE UN TRACTOR CON CHOFER PARA REALIZAR REPARACIONES EN LOS CAMINOS RURALES” PRESUPUESTO OFICIAL: Hasta $ 2.200.000 LUGAR: Municipalidad de Roldán Sargento Cabral N° 48 CONSULTAS: obraspublicas@roldan.gov.ar lyt@roldan.gov.ar GARANTÍA PROPUESTA: $1% del presupuesto oficial FECHA Y HORA DE APERTURA OFERTAS: 11/12/2023 A LAS 12.30 HORAS Archivos adjuntos LicitaciónPrivada012_23 File extension: pdf File size: 10 MB Licitación Privada N°012/23",
         "fecha_publicacion": null,
         "fecha_apertura": "2023-12-11",
         "url": "https://www.roldan.gov.ar/wp/document-category/licitacion-privada-n012-23/",
@@ -415,10 +1321,23 @@
         ]
       },
       {
+        "id": "1a7cbbd8187d7d5c1c7fcb506273ab988562ca53361efccdf0ef964bf36d01c7",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "5/2024",
+        "objeto": "Decreto 2024-03-18 15/03/2024 1624 2024 Decreto-1624-24-adjudicacion-licit-publica-005-24-contratacion-servicio-enlace-datos-e-internet.pdf Adjudicación Licitación Pública N° 005/2024 contratación anual de un servicio de enlace de datos e internet",
+        "fecha_publicacion": null,
+        "fecha_apertura": "2024-03-11",
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1624-24-adjudicacion-licit-publica-005-24-contratacion-servicio-enlace-datos-e-internet.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
         "id": "9d6cbaee8ed98c38821f1fb25416500e4f1aa379217b180fe593073da8fa65d3",
         "organismo": "Concejo Municipal de Rosario",
         "numero_procedimiento": "6/2026",
-        "objeto": "Lic. Priv. 06/2026 Adquisición de artículos e insumos informáticos Tipo: Licitación Privada Apertura: 03/11/2026 07:00:00 Adjudicada Ver detalle",
+        "objeto": "Lic. Priv. 06/2026 Adquisición de artículos e insumos informáticos Tipo: Licitación Privada Apertura: 03/11/2026 09:00:00 Adjudicada Ver detalle",
         "fecha_publicacion": null,
         "fecha_apertura": "2026-11-03",
         "url": "https://compras.concejorosario.gov.ar/compras/3209",
@@ -432,7 +1351,7 @@
         "id": "e7414e21b95f006aa752afd7d9d3a001fce1651bca564814f8f653a8f20feff3",
         "organismo": "Concejo Municipal de Rosario",
         "numero_procedimiento": "16/2026",
-        "objeto": "Compra ágil 16/2026 Contratación del servicio de \"Verificación anual de disyuntores, medición de puesta a tierra y continuidad de las masas\" en los edificios del Concejo Municipal de Rosario. Tipo: Compra Ágil Apertura: 25/11/2026 07:00:00 Adjudicada Ver detalle",
+        "objeto": "Compra ágil 16/2026 Contratación del servicio de \"Verificación anual de disyuntores, medición de puesta a tierra y continuidad de las masas\" en los edificios del Concejo Municipal de Rosario. Tipo: Compra Ágil Apertura: 25/11/2026 09:00:00 Adjudicada Ver detalle",
         "fecha_publicacion": null,
         "fecha_apertura": "2026-11-25",
         "url": "https://compras.concejorosario.gov.ar/compras/3281",
@@ -446,7 +1365,7 @@
         "id": "eab397143963fa5d8227f92fd35a4980b5a94f6fc017e4c6709f6e1f46008525",
         "organismo": "Ente Administrador Puerto Rosario (ENAPRO)",
         "numero_procedimiento": "3/2026",
-        "objeto": "Cierre de presentación de ofertas: 04 de diciembre de 2026 a las 10:00hs Apertura de ofertas: 04 de diciembre de 2026 a las 11 hs. en la Sala de Directorio de ENAPRO, Av. Belgrano 341 de Rosario. Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Circular sin consulta nro 3 - Licitación 03-2026 • 159 kB • 179 click 2 diciembre, 2026 Circular sin consulta nro 2 - Licitación 03-2026 • 117 kB • 168 click 25 noviembre, 2026 LP N3-2026. circular aclaratoria nº1 • 468 kB • 186 click 12 noviembre, 2026 PBCGyP Bar Terminal Fluvial Puerto Rosario • 587 kB • 434 click 9 octubre, 2026 PET Bar Terminal Fluvial Puerto Rosario • 367 kB • 349 click 9 octubre, 2026 PET - Anexo I – Plano de uso de superficies general • 962 kB • 188 click 9 octubre, 2026 PET - Anexo II – Plano de uso de superficies particular • 789 kB • 198 click 9 octubre, 2026 PET - Anexo III - Anteproyecto de referencia • 4 MB • 205 click 9 octubre, 2026 PET - Anexo IV - Instalaciones existentes • 5 MB • 194 click 9 octubre, 2026",
+        "objeto": "Cierre de presentación de ofertas: 04 de diciembre de 2026 a las 10:00hs Apertura de ofertas: 04 de diciembre de 2026 a las 11 hs. en la Sala de Directorio de ENAPRO, Av. Belgrano 341 de Rosario. Por consultas comunicarse al siguiente correo: licitaciones@enapro.com.ar Descargas Circular sin consulta nro 3 - Licitación 03-2026 • 159 kB • 183 click 2 diciembre, 2026 Circular sin consulta nro 2 - Licitación 03-2026 • 117 kB • 170 click 25 noviembre, 2026 LP N3-2026. circular aclaratoria nº1 • 468 kB • 188 click 12 noviembre, 2026 PBCGyP Bar Terminal Fluvial Puerto Rosario • 587 kB • 436 click 9 octubre, 2026 PET Bar Terminal Fluvial Puerto Rosario • 367 kB • 350 click 9 octubre, 2026 PET - Anexo I – Plano de uso de superficies general • 962 kB • 189 click 9 octubre, 2026 PET - Anexo II – Plano de uso de superficies particular • 789 kB • 200 click 9 octubre, 2026 PET - Anexo III - Anteproyecto de referencia • 4 MB • 208 click 9 octubre, 2026 PET - Anexo IV - Instalaciones existentes • 5 MB • 196 click 9 octubre, 2026",
         "fecha_publicacion": null,
         "fecha_apertura": "2026-12-04",
         "url": "https://enapro.com.ar/2026/10/09/licitacion-publica-n003-2026/?download=3162",
@@ -459,7 +1378,7 @@
         "id": "fd8ca304e8f73c5d2429bb69045d93d16e2e509f42bc830d9f8e18b67b972c1c",
         "organismo": "Concejo Municipal de Rosario",
         "numero_procedimiento": "21/2026",
-        "objeto": "Compra ágil 21/2026 Provisión de sillas rodantes y sillas de oficinas para el Concejo Municipal de Rosario y Anexo Alfredo Palacios Tipo: Compra Ágil Apertura: 21/12/2026 07:00:00 En evaluación Ver detalle",
+        "objeto": "Compra ágil 21/2026 Provisión de sillas rodantes y sillas de oficinas para el Concejo Municipal de Rosario y Anexo Alfredo Palacios Tipo: Compra Ágil Apertura: 21/12/2026 09:00:00 En evaluación Ver detalle",
         "fecha_publicacion": null,
         "fecha_apertura": "2026-12-21",
         "url": "https://compras.concejorosario.gov.ar/compras/3347",
@@ -473,21 +1392,137 @@
         "id": "be6765ed820f23f70b54af30db0aa7d2619055282e12689b9e8669535690053f",
         "organismo": "Gobierno de Santa Fe - Gestiones de Compras",
         "numero_procedimiento": "4/2026",
-        "objeto": "13-01-2027 09:00       LICITACIÓN PÚBLICA     LICITACIÓN PUBLICA 04/26, ADQUISICIÓN DE MATERIAL        HOSPITAL SAN CARLOS - CASILDA      SIN CARGO         EE-2026-00143838-                        04-2026                DESCARTABLES PARA USO EN EL HOSPITAL PROVINCIAL SAN                                                           APPSF-PE                                               CARLOS CASILDA TENER EN CUENTA QUE LA GESTIÓN SE REALIZA                                               POR PLATAFORMA \"TIMBO\" 13-01-2027 10:00       LICITACIÓN PÚBLICA     ADQUISICIÓN DE INSUMOS PARA EQUIPO DE                     HOSPITAL DE NIÑOS DR. ORLANDO     SIN VALOR         EE-2026-00165545-                        35-2026                TROMBOELASTOMETRÍA - 12 MESES                             ALASSIA                                             APPSF-PE     Fecha de impresión: 31/12/2026  Apertura               Gestión                Objeto                                                    Organismo Licitante            Valor Pliego Expediente 13-01-2027 10:00       LICITACIÓN ACELERADA   CONTRATACIÓN DE UN SERVICIO DE RECOLECCIÓN, TRANSPORTE, MINISTERIO DE SALUD - (DGA)                       EE-2026-00042825-                        02-2026                TRATAMIENTO Y DISPOSICIÓN FINAL DE LOS RESIDUOS                                                           APPSF-PE                                               PATOLÓGICOS GENERADOS POR ESTABLECIMIENTOS                                               ASISTENCIALES DE LAS REGIONALES DE SANTA FE Y ROSARIO. 14-01-2027 10:00       LICITACIÓN PRIVADA     COMPRA DE MEDICAMENTOS.                                   HOSPITAL DR. ALEJANDRO         SIN CARGO                        104-2026                                                                         GUTIERREZ - VENADO TUERTO 15-01-2027 10:00       LICITACIÓN PRIVADA     SERVICIO DE LIMPIEZA CON DESTINO A LOS ESPACIOS           MINISTERIO DE CULTURA          NO CORRESPONDE   EE-2026-00069915-                        01-2026                CULTURALES ALERO LA ESPERANZA Y ALERO NAHUEL HUAPI, EN                                                    APPSF-PE                                               LA CIUDAD DE VILLA GOBERNADOR GÁLVEZ, DEPENDIENTE DEL                                               MINISTERIO DE CULTURA. 18-01-2027 10:00       LICITACIÓN PÚBLICA     SERVICIO DE MANTENIMIENTO DEL SISTEMA DE CLIMATIZACIÓN    MINISTERIO DE DESARROLLO                        EE-2026-00042448-                        06-2026                DEL C.C.T. Y E. \"ACUARIO DEL RÍO PARANÁ\"                  PRODUCTIVO                                      APPSF-PE 18-01-2027 10:00       LICITACIÓN PÚBLICA     ADQUISICIÓN DE INSUMOS Y REACTIVOS PARA LABORATORIO       HOSPITAL ESCUELA EVA PERÓN     LA ADQUISICIÓN   30730                        17-2026                CENTRAL PARA UN PERIODO DE CONSUMO ESTIMADO DE DOCE                                      DEL PLIEGO NO                                               (12) MESES – MARZO 2027 A FEBRERO 2028 - CON DESTINO AL                                  CORRESPONDE                                               SERVICIO DE LABORATORIO CENTRAL DEL HOSPITAL ESCUELA                                     POR APLICACIÓN                                                                                                                                        DEL DECRETO N°                                               “EVA PERÓN” DE GRANADERO BAIGORRIA DEPENDIENTE DEL                                                                                                                                        1605/2024                                               MINISTERIO DE SALUD.                                                                     (12/09/2024). 19-01-2027 10:00       LICITACIÓN PRIVADA     ADQUISICIÓN DE DOS (2) UNIDADES DE CALENTAMIENTO DE       MINISTERIO DE SALUD - (DGA)                     EE-2026-00067532-                        02-2026                PACIENTES POR AIRE FORZADO, CON PROVISIÓN DE MANTAS                                                       APPSF-OD                                               TÉRMICAS SOLICITADAS POR CUDAIO 19-01-2027 11:00       LICITACIÓN PÚBLICA     CONTRATACIÓN DE LOS SERVICIOS DE AUDITORÍA EXTERNA DEL    UNIDAD DE GESTIÓN - PROGRAMA   GRATUITO         EE-2026-00165608-                        04-2026                PROGRAMA DE INCLUSIÓN DIGITAL Y TRANSFORMACIÓN            SANTA FE + CONECTADA                            APPSF-PE                                               EDUCATIVA “SANTA FE + CONECTADA\" 19-01-2027 11:30       LICITACIÓN PÚBLICA     CONTRATACIÓN DE LOS SERVICIOS DE CONSULTORÍA DE GESTIÓN UNIDAD DE GESTIÓN - PROGRAMA     GRATUITO         EE-2026-00169947-                        05-2026                DE PROYECTOS DEL PROGRAMA DE INCLUSIÓN DIGITAL Y        SANTA FE + CONECTADA                              APPSF-PE                                               TRANSFORMACIÓN EDUCATIVA “SANTA FE + CONECTADA” 20-01-2027 09:00       LICITACIÓN PÚBLICA     SERVICIO DE LIMPIEZA CON DESTINO A LA PLATAFORMA          MINISTERIO DE CULTURA          NO CORRESPONDE   EE-2026-00061663-                        08-2026                LAVARDEN EN LA CIUDAD DE ROSARIO, DE DEPENDIENTE DEL                                                      APPSF-PE                                               MINISTERIO DE CULTURA. 20-01-2027 11:00       LICITACIÓN PÚBLICA     ADQUISICIÓN DE GENERADOR DE ENERGÍA DE 400KVA PARA EL     AEROPUERTO INTERNACIONAL DE                     EE-2026-00081958-                        06-2026                AEROPUERTO INTERNACIONAL ROSARIO                          ROSARIO                                         APPSF-OD 21-01-2027 10:00       LICITACIÓN PRIVADA     ADQUISICIÓN DE ARTÍCULOS DEL HOGAR CON DESTINO A LA       MINISTERIO DE SALUD - (DGA)                     EE-2026-00027653-                        04-2026                SE.L.I.A.R.                                                                                               APPSF-PE 22-01-2027 10:00       LICITACIÓN PÚBLICA     CONTRATACIÓN DE VIGILANCIA CON DESTINO A CASA DE LA       MINISTERIO DE CULTURA          NO CORRESPONDE   EE-2026-00061922-                        10-2026                CULTURA EN LA CIUDAD DE SANTA FE DEPENDIENTE DEL                                                          APPSF-PE                                               MINISTERIO DE CULTURA     Fecha de impresión: 31/12/2026                                     Apertura               Gestión              Objeto                                                      Organismo Licitante           Valor Pliego Expediente                                    22-01-2027 10:00       LICITACIÓN PÚBLICA   ADQUISICION DE PRODUCTOS MEDICOS DESCARTABLES PARA EL       HOSPITAL J.B. ITURRASPE                        EE-2026-00163874-                                                           05-2026              HOSPITAL J.B. ITURRASPE                                                                                    APPSF-PE                                    27-01-2027 10:00       LICITACIÓN PÚBLICA   ADQUISICIÓN DE DOS (2) VEHÍCULOS 0KM CON DESTINO AL         MINISTERIO DE SALUD - (DGA)   NO CORRESPONDE   EE-2026-00090322-                                                           03-2026              CENTRO ÚNICO DE DONACIÓN, ABLACIÓN E IMPLANTE DE                                                           APPSF-OD                                                                                ÓRGANOS C.U.D.A.I.O                                    27-01-2027 11:00       LICITACIÓN PÚBLICA   INCORPORACIÓN DE PUERTAS BIOMÉTRICAS PARA SECTOR            AEROPUERTO INTERNACIONAL DE                    EE-2026-00068469-                                                           05-2026              MIGRACIONES DEL AEROPUERTO INTERNACIONAL ROSARIO            ROSARIO                                        APPSF-OD                                    28-01-2027 10:00       LICITACIÓN PÚBLICA   “CONTRATACIÓN DE UN SERVICIO DE LIMPIEZA CON DESTINO A EL   MINISTERIO DE CULTURA         NO CORRESPONDE   EE-2026-00024127-                                                           05-2026              MOLINO FÁBRICA CULTURAL EN LA CIUDAD DE SANTA FE                                                           APPSF-PE                                                                                DEPENDIENTE DEL MINISTERIO DE CULTURA                                    29-01-2027 10:00       LICITACIÓN PÚBLICA    SERVICIO DE LIMPIEZA CON DESTINO LOS GALPONES 15 Y 17 DE   MINISTERIO DE CULTURA         NO CORRESPONDE   EE-2026-00138668-                                                           07-2026              LA FRANJA DEL RÍO EN LA CIUDAD DE ROSARIO DEPENDIENTE DEL                                                  APPSF-PE                                                                                MINISTERIO DE CULTURA",
+        "objeto": "13-01-2027 09:00       LICITACIÓN PÚBLICA     LICITACIÓN PUBLICA 04/26, ADQUISICIÓN DE MATERIAL        HOSPITAL SAN CARLOS - CASILDA      SIN CARGO         EE-2026-00143838-                        04-2026                DESCARTABLES PARA USO EN EL HOSPITAL PROVINCIAL SAN                                                           APPSF-PE                                               CARLOS CASILDA TENER EN CUENTA QUE LA GESTIÓN SE REALIZA                                               POR PLATAFORMA \"TIMBO\" 13-01-2027 10:00       LICITACIÓN PÚBLICA     ADQUISICIÓN DE INSUMOS PARA EQUIPO DE                     HOSPITAL DE NIÑOS DR. ORLANDO     SIN VALOR         EE-2026-00165545-                        35-2026                TROMBOELASTOMETRÍA - 12 MESES                             ALASSIA                                             APPSF-PE     Fecha de impresión: 01/01/2027  Apertura               Gestión                Objeto                                                    Organismo Licitante            Valor Pliego Expediente 13-01-2027 10:00       LICITACIÓN ACELERADA   CONTRATACIÓN DE UN SERVICIO DE RECOLECCIÓN, TRANSPORTE, MINISTERIO DE SALUD - (DGA)                       EE-2026-00042825-                        02-2026                TRATAMIENTO Y DISPOSICIÓN FINAL DE LOS RESIDUOS                                                           APPSF-PE                                               PATOLÓGICOS GENERADOS POR ESTABLECIMIENTOS                                               ASISTENCIALES DE LAS REGIONALES DE SANTA FE Y ROSARIO. 14-01-2027 10:00       LICITACIÓN PRIVADA     COMPRA DE MEDICAMENTOS.                                   HOSPITAL DR. ALEJANDRO         SIN CARGO                        104-2026                                                                         GUTIERREZ - VENADO TUERTO 15-01-2027 10:00       LICITACIÓN PRIVADA     SERVICIO DE LIMPIEZA CON DESTINO A LOS ESPACIOS           MINISTERIO DE CULTURA          NO CORRESPONDE   EE-2026-00069915-                        01-2026                CULTURALES ALERO LA ESPERANZA Y ALERO NAHUEL HUAPI, EN                                                    APPSF-PE                                               LA CIUDAD DE VILLA GOBERNADOR GÁLVEZ, DEPENDIENTE DEL                                               MINISTERIO DE CULTURA. 18-01-2027 10:00       LICITACIÓN PÚBLICA     SERVICIO DE MANTENIMIENTO DEL SISTEMA DE CLIMATIZACIÓN    MINISTERIO DE DESARROLLO                        EE-2026-00042448-                        06-2026                DEL C.C.T. Y E. \"ACUARIO DEL RÍO PARANÁ\"                  PRODUCTIVO                                      APPSF-PE 18-01-2027 10:00       LICITACIÓN PÚBLICA     ADQUISICIÓN DE INSUMOS Y REACTIVOS PARA LABORATORIO       HOSPITAL ESCUELA EVA PERÓN     LA ADQUISICIÓN   30730                        17-2026                CENTRAL PARA UN PERIODO DE CONSUMO ESTIMADO DE DOCE                                      DEL PLIEGO NO                                               (12) MESES – MARZO 2027 A FEBRERO 2028 - CON DESTINO AL                                  CORRESPONDE                                               SERVICIO DE LABORATORIO CENTRAL DEL HOSPITAL ESCUELA                                     POR APLICACIÓN                                                                                                                                        DEL DECRETO N°                                               “EVA PERÓN” DE GRANADERO BAIGORRIA DEPENDIENTE DEL                                                                                                                                        1605/2024                                               MINISTERIO DE SALUD.                                                                     (12/09/2024). 19-01-2027 10:00       LICITACIÓN PRIVADA     ADQUISICIÓN DE DOS (2) UNIDADES DE CALENTAMIENTO DE       MINISTERIO DE SALUD - (DGA)                     EE-2026-00067532-                        02-2026                PACIENTES POR AIRE FORZADO, CON PROVISIÓN DE MANTAS                                                       APPSF-OD                                               TÉRMICAS SOLICITADAS POR CUDAIO 19-01-2027 11:00       LICITACIÓN PÚBLICA     CONTRATACIÓN DE LOS SERVICIOS DE AUDITORÍA EXTERNA DEL    UNIDAD DE GESTIÓN - PROGRAMA   GRATUITO         EE-2026-00165608-                        04-2026                PROGRAMA DE INCLUSIÓN DIGITAL Y TRANSFORMACIÓN            SANTA FE + CONECTADA                            APPSF-PE                                               EDUCATIVA “SANTA FE + CONECTADA\" 19-01-2027 11:30       LICITACIÓN PÚBLICA     CONTRATACIÓN DE LOS SERVICIOS DE CONSULTORÍA DE GESTIÓN UNIDAD DE GESTIÓN - PROGRAMA     GRATUITO         EE-2026-00169947-                        05-2026                DE PROYECTOS DEL PROGRAMA DE INCLUSIÓN DIGITAL Y        SANTA FE + CONECTADA                              APPSF-PE                                               TRANSFORMACIÓN EDUCATIVA “SANTA FE + CONECTADA” 20-01-2027 09:00       LICITACIÓN PÚBLICA     SERVICIO DE LIMPIEZA CON DESTINO A LA PLATAFORMA          MINISTERIO DE CULTURA          NO CORRESPONDE   EE-2026-00061663-                        08-2026                LAVARDEN EN LA CIUDAD DE ROSARIO, DE DEPENDIENTE DEL                                                      APPSF-PE                                               MINISTERIO DE CULTURA. 20-01-2027 11:00       LICITACIÓN PÚBLICA     ADQUISICIÓN DE GENERADOR DE ENERGÍA DE 400KVA PARA EL     AEROPUERTO INTERNACIONAL DE                     EE-2026-00081958-                        06-2026                AEROPUERTO INTERNACIONAL ROSARIO                          ROSARIO                                         APPSF-OD 21-01-2027 10:00       LICITACIÓN PRIVADA     ADQUISICIÓN DE ARTÍCULOS DEL HOGAR CON DESTINO A LA       MINISTERIO DE SALUD - (DGA)                     EE-2026-00027653-                        04-2026                SE.L.I.A.R.                                                                                               APPSF-PE 22-01-2027 10:00       LICITACIÓN PÚBLICA     CONTRATACIÓN DE VIGILANCIA CON DESTINO A CASA DE LA       MINISTERIO DE CULTURA          NO CORRESPONDE   EE-2026-00061922-                        10-2026                CULTURA EN LA CIUDAD DE SANTA FE DEPENDIENTE DEL                                                          APPSF-PE                                               MINISTERIO DE CULTURA     Fecha de impresión: 01/01/2027                                     Apertura               Gestión              Objeto                                                      Organismo Licitante           Valor Pliego Expediente                                    22-01-2027 10:00       LICITACIÓN PÚBLICA   ADQUISICION DE PRODUCTOS MEDICOS DESCARTABLES PARA EL       HOSPITAL J.B. ITURRASPE                        EE-2026-00163874-                                                           05-2026              HOSPITAL J.B. ITURRASPE                                                                                    APPSF-PE                                    27-01-2027 10:00       LICITACIÓN PÚBLICA   ADQUISICIÓN DE DOS (2) VEHÍCULOS 0KM CON DESTINO AL         MINISTERIO DE SALUD - (DGA)   NO CORRESPONDE   EE-2026-00090322-                                                           03-2026              CENTRO ÚNICO DE DONACIÓN, ABLACIÓN E IMPLANTE DE                                                           APPSF-OD                                                                                ÓRGANOS C.U.D.A.I.O                                    27-01-2027 11:00       LICITACIÓN PÚBLICA   INCORPORACIÓN DE PUERTAS BIOMÉTRICAS PARA SECTOR            AEROPUERTO INTERNACIONAL DE                    EE-2026-00068469-                                                           05-2026              MIGRACIONES DEL AEROPUERTO INTERNACIONAL ROSARIO            ROSARIO                                        APPSF-OD                                    28-01-2027 10:00       LICITACIÓN PÚBLICA   “CONTRATACIÓN DE UN SERVICIO DE LIMPIEZA CON DESTINO A EL   MINISTERIO DE CULTURA         NO CORRESPONDE   EE-2026-00024127-                                                           05-2026              MOLINO FÁBRICA CULTURAL EN LA CIUDAD DE SANTA FE                                                           APPSF-PE                                                                                DEPENDIENTE DEL MINISTERIO DE CULTURA                                    29-01-2027 10:00       LICITACIÓN PÚBLICA    SERVICIO DE LIMPIEZA CON DESTINO LOS GALPONES 15 Y 17 DE   MINISTERIO DE CULTURA         NO CORRESPONDE   EE-2026-00138668-                                                           07-2026              LA FRANJA DEL RÍO EN LA CIUDAD DE ROSARIO DEPENDIENTE DEL                                                  APPSF-PE                                                                                MINISTERIO DE CULTURA",
         "fecha_publicacion": null,
         "fecha_apertura": "2027-01-13",
         "url": "https://www.santafe.gov.ar/gestionesdecompras/site/output.php?a=consultas.imprimir&anio=2026&estado=AP&limit=10000&start=0",
         "clasificacion_novedad": "MODIFICADO",
         "campos_modificados": [
-          "objeto",
-          "fecha_apertura"
+          "objeto"
+        ]
+      },
+      {
+        "id": "4f407e30aab4f67ea6e56ed6fdc64e910882a9904309f8c91e2c45d5b3385a13",
+        "organismo": "Municipalidad de Armstrong",
+        "numero_procedimiento": "2/2023",
+        "objeto": "Categoría: 2023 Visitas: 128 Licitación 02/2023 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2023/Licitacion%2002-2023.pdf\">Descargar PDF</a>",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "https://armstrong.gov.ar/index.php/licitaciones/2023/licitacion-02-2023",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "f47655948c7070512e60a59369472f17b2c8936bb7cb156ceedb8763640df4d4",
+        "organismo": "Municipalidad de Armstrong",
+        "numero_procedimiento": "3/2023",
+        "objeto": "Categoría: 2023 Visitas: 155 Licitación 03/2023 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2023/Licitacion%2003-2023.pdf\">Descargar PDF</a>",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "https://armstrong.gov.ar/index.php/licitaciones/2023/licitacion-03-2023",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "85cfb3644a17e0ea223c3d9c626aa9d6c387f2e7154ec261d7822004d2ba5115",
+        "organismo": "Municipalidad de Armstrong",
+        "numero_procedimiento": "4/2023",
+        "objeto": "Categoría: 2023 Visitas: 158 Licitación 04/2023 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2023/Licitacion%2004-2023.pdf\">Descargar PDF</a>",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "https://armstrong.gov.ar/index.php/licitaciones/2023/licitacion-04-2023",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "9b30615179a056feeeb780329036eeb46a469c7a5fd358e2df8d3b413cf881ac",
+        "organismo": "Municipalidad de Armstrong",
+        "numero_procedimiento": "1/2023",
+        "objeto": "Categoría: 2023 Visitas: 183 Licitación 01/2023 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2023/Licitacion%2001-2023.pdf\">Descargar PDF</a>",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "https://armstrong.gov.ar/index.php/licitaciones/2023/licitacion-01-2023",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "ff350e43056acad03a85a2bef54c90c600a68d8b3d6db2d0fb2e43a6349568b4",
+        "organismo": "Municipalidad de Armstrong",
+        "numero_procedimiento": "6/2024",
+        "objeto": "Categoría: 2024 Visitas: 128 Licitación 06/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2006-2024.pdf\">Descargar PDF</a>",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-06-2024",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "fa9739df40e47a0149ba827bf78de11326ba0a4d47544d6a5a22d95ae8a23ae5",
+        "organismo": "Municipalidad de Armstrong",
+        "numero_procedimiento": "5/2024",
+        "objeto": "Categoría: 2024 Visitas: 130 Licitación 05/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2023/Licitacion%2005-2024.pdf\">Descargar PDF</a>",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-05-2024",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "42553197c53bb75f083ad27dc000f14e3f75e8509308760f9aa2ad233e5bb1dd",
+        "organismo": "Municipalidad de Armstrong",
+        "numero_procedimiento": "8/2024",
+        "objeto": "Categoría: 2024 Visitas: 131 Licitación 08/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2008-2024.pdf\">Descargar PDF</a>",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-08-2024",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "0f5d85c51eeeab1f3ad6494cc757aeb303d59e13b4c2495112c0c3e11c74bf79",
+        "organismo": "Municipalidad de Armstrong",
+        "numero_procedimiento": "9/2024",
+        "objeto": "Categoría: 2024 Visitas: 141 Licitación 09/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2009-2024.pdf\">Descargar PDF</a>",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-09-2024",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
+        ]
+      },
+      {
+        "id": "01dcf24790c72cc8ec127de9c83f7ec92552d9ee605e970788ef78447e4f9f6e",
+        "organismo": "Municipalidad de Armstrong",
+        "numero_procedimiento": "7/2024",
+        "objeto": "Categoría: 2024 Visitas: 161 Licitación 07/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2007-2024.pdf\">Descargar PDF</a>",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-07-2024",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto"
         ]
       },
       {
         "id": "fe0138b0f2f7cd0425e623d5cc3778225248e452c60cc3e942d373fcf56e2411",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "1/2025",
-        "objeto": "Categoría: 2025 Visitas: 157 Licitación 01/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2001-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 159 Licitación 01/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2001-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-01-2025",
@@ -500,7 +1535,7 @@
         "id": "fd50621fe4a0505b484ea95f665d0c8c3ab057d88d58bd0c220ec4f1eb2a77df",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "2/2025",
-        "objeto": "Categoría: 2025 Visitas: 177 Licitación 02/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2002-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 180 Licitación 02/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2002-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-02-2025",
@@ -513,7 +1548,7 @@
         "id": "9652bec25a013f8a4c36a6615762b66b167bc7a8e711b54dbf1f920bb8c2551c",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "1/2026",
-        "objeto": "Categoría: 2026 Visitas: 249 Licitación 01/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2001-2026.pdf\">Descargar PDF</a> 1 2 Página 2 de 2",
+        "objeto": "Categoría: 2026 Visitas: 254 Licitación 01/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2001-2026.pdf\">Descargar PDF</a> 1 2 Página 2 de 2",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2026/licitacion-01-2026",
@@ -523,10 +1558,66 @@
         ]
       },
       {
+        "id": "65bf4709f2350cbc6a2baa2346df5fcfa38768241c8f70a1a5af877be32d6d2d",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "103/2026",
+        "objeto": "Decreto 2026-12-29 29/12/2026 1331 2026 Decreto-1331-2026-Adjudicacion-Concurso-103-2026-nafta-grado-2-para-consumo-mes-de-enero-de-2027.pdf Adjudicación Concurso de Precios N° 103/2026 adquisición de nafta grado 2 para consumo mes de enero de 2027",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1331-2026-Adjudicacion-Concurso-103-2026-nafta-grado-2-para-consumo-mes-de-enero-de-2027.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto",
+          "documentos"
+        ]
+      },
+      {
+        "id": "17fec798f36b62a1f50a62dd6a304f760ba9a7dcd6d8d49e522c2419cf004931",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "104/2026",
+        "objeto": "Decreto 2026-12-29 29/12/2026 1332 2026 Decreto-1332-2026-Adjudicacion-Concurso-104-2026-gas-oil-grado-2-para-consumo-mes-de-enero-de-2027.pdf Adjudicación Concurso de Precios N° 104/2026 adquisición de gas oil grado 2 para consumo mes de enero de 2027",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1332-2026-Adjudicacion-Concurso-104-2026-gas-oil-grado-2-para-consumo-mes-de-enero-de-2027.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto",
+          "documentos"
+        ]
+      },
+      {
+        "id": "c998c1216ff3977d7e7f3fa8294d969dd4d96ffe2373fac158df5566ffedcf87",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "105/2026",
+        "objeto": "Decreto 2026-12-29 29/12/2026 1333 2026 Decreto-1333-2026-Adjudicacion-Concurso-105-2026-gas-oil-grado-3-para-consumo-primer-quincena-mes-de-enero-de-2027.pdf Adjudicación Concurso de Precios N° 105/2026 adquisición de gas oil grado 3 para consumo primer quincena mes de enero de 2027",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1333-2026-Adjudicacion-Concurso-105-2026-gas-oil-grado-3-para-consumo-primer-quincena-mes-de-enero-de-2027.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto",
+          "documentos"
+        ]
+      },
+      {
+        "id": "8a9d6b1f674132c6dfebea4c10319fccca6dd9d00999571a610c51a42d831a49",
+        "organismo": "Municipalidad de Crespo",
+        "numero_procedimiento": "100/2026",
+        "objeto": "Decreto 2026-12-29 29/12/2026 1334 2026 Decreto-1334-2026-Adjudicacion-Concurso-100-2026-Asfalto-en-Pan-para-sellados-de-juntas-y-grietas-en-pavimento-rigido-y-flexible.pdf Adjudicación Concurso de Precios N° 100/2026 adquisición de Asfalto en Pan para sellados de juntas y grietas en pavimento rígido y flexible",
+        "fecha_publicacion": null,
+        "fecha_apertura": null,
+        "url": "http://municrespo.gov.ar/digesto/mod/subidas/Decreto-1334-2026-Adjudicacion-Concurso-100-2026-Asfalto-en-Pan-para-sellados-de-juntas-y-grietas-en-pavimento-rigido-y-flexible.pdf",
+        "clasificacion_novedad": "MODIFICADO",
+        "campos_modificados": [
+          "objeto",
+          "documentos"
+        ]
+      },
+      {
         "id": "2061bf5c684b468b31ba685c8c3d63897d015cacbb3ff641ccc101ffe368ceb4",
         "organismo": "Municipalidad de Seguí",
         "numero_procedimiento": "1/2021",
-        "objeto": "Home Licitaciones Apertura de sobres de la Licitación Pública Nº 01/2021 Licitaciones Noticias Apertura de sobres de la Licitación Pública Nº 01/2021 by arcast 11 febrero, 2021 0 329 0 En la mañana de hoy, el Presidente Municipal Dr. Gerardo Heberlein junto a su equipo de Gestión y titulares de empresas llevaron a cabo la apertura de sobres de la Licitación Pública Nº 01/2021 aprobada por Decreto Nº 001/2021 DEM en el Salón Auditorio Municipal.El objetivo de este proceso es adquirir los materiales para la ejecución de la obra denominada “Pavimentación con Hormigón Armado, Cordones Cuneta y Alumbrado Público en el Parque Industrial Seguí”. Gerardo Heberlein Municipalidad de Segui segui entre rios 0 previous post No Habrá recolección de Residuos next post Torneo de Golf Croquet y de Tejo",
+        "objeto": "Home Licitaciones Apertura de sobres de la Licitación Pública Nº 01/2021 Licitaciones Noticias Apertura de sobres de la Licitación Pública Nº 01/2021 by arcast 11 febrero, 2021 0 331 0 En la mañana de hoy, el Presidente Municipal Dr. Gerardo Heberlein junto a su equipo de Gestión y titulares de empresas llevaron a cabo la apertura de sobres de la Licitación Pública Nº 01/2021 aprobada por Decreto Nº 001/2021 DEM en el Salón Auditorio Municipal.El objetivo de este proceso es adquirir los materiales para la ejecución de la obra denominada “Pavimentación con Hormigón Armado, Cordones Cuneta y Alumbrado Público en el Parque Industrial Seguí”. Gerardo Heberlein Municipalidad de Segui segui entre rios 0 previous post No Habrá recolección de Residuos next post Torneo de Golf Croquet y de Tejo",
         "fecha_publicacion": "2021-02-11",
         "fecha_apertura": null,
         "url": "https://www.segui.gob.ar/sitio/?p=3668",
@@ -539,7 +1630,7 @@
         "id": "a9ce14af685ba55e79c994bf6797bb9d977ef4db3ea6969a5a4926f0a6544088",
         "organismo": "Gobierno de Timbúes",
         "numero_procedimiento": "19/2026",
-        "objeto": "I LICITACIÓN PÚBLICA Nº 19/2026 JUEGOS... 16 de nov de 2026 286",
+        "objeto": "I LICITACIÓN PÚBLICA Nº 19/2026 JUEGOS... 16 de nov de 2026 298",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://www.timbues.gob.ar/index.php?pagina=detalle&idp=1482",
@@ -552,7 +1643,7 @@
         "id": "251cb4878ef2a5726b13f2be1fc6e492cb7b577af913909e50cc5291895ee7d6",
         "organismo": "Municipalidad de Seguí",
         "numero_procedimiento": "1/2024",
-        "objeto": "Licitaciones Noticias Apertura de sobres – Solicitud de cotización N° 01/2024 by arcast 9 marzo, 2024 9 marzo, 2024 0 339 0 Objeto de la cotización: Adquisición de materiales con destino a la obra y mejora de la traza vial en el Barrio «Nuestra Señora de la Merced» de la localidad de Seguí. 0",
+        "objeto": "Licitaciones Noticias Apertura de sobres – Solicitud de cotización N° 01/2024 by arcast 9 marzo, 2024 9 marzo, 2024 0 341 0 Objeto de la cotización: Adquisición de materiales con destino a la obra y mejora de la traza vial en el Barrio «Nuestra Señora de la Merced» de la localidad de Seguí. 0",
         "fecha_publicacion": "2024-03-09",
         "fecha_apertura": null,
         "url": "https://www.segui.gob.ar/sitio/?p=7537",
@@ -565,7 +1656,7 @@
         "id": "39aff9c4a272aaf527dded724f257a5844a3ccb0d652e64487f103dd7a99b79d",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "7/2026",
-        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 197 Licitación 07/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2007-2026.pdf\">Descargar PDF</a>",
+        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 201 Licitación 07/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2007-2026.pdf\">Descargar PDF</a>",
         "fecha_publicacion": "2026-09-18",
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2026/licitacion-07-2026",
@@ -578,7 +1669,7 @@
         "id": "7387eff03513bd9fa3afe8cafcc8755c5cfdce9f6b34847aba191b25ad6c8394",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "8/2025",
-        "objeto": "Categoría: 2025 Visitas: 211 Licitación 08/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2008-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 214 Licitación 08/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2008-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-08-2025",
@@ -591,7 +1682,7 @@
         "id": "d5051ec19f2759ccc49da0e0791fbe9cf4632a150c0906faa9a5f509953d2d17",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "8/2026",
-        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 214 Licitación 08/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2008-2026.pdf\">Descargar PDF</a>",
+        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 220 Licitación 08/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2008-2026.pdf\">Descargar PDF</a>",
         "fecha_publicacion": "2026-09-18",
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2026/licitacion-08-2026",
@@ -604,7 +1695,7 @@
         "id": "23f6dbc388e198f56fb0b34ca214a74647e7cb9ca867853434f3dfc49bf6d35d",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "9/2025",
-        "objeto": "Categoría: 2025 Visitas: 221 Licitación 09/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2009-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 224 Licitación 09/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2009-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-09-2025",
@@ -617,7 +1708,7 @@
         "id": "81097874d56937bc864c41d112b4b20f23744c678504d49634c55eb4681bfb05",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "9/2026",
-        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 257 Licitación 09/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2009-2026.pdf\">Descargar PDF</a>",
+        "objeto": "Carga Noticias Categoría: 2026 Publicado: 18 Septiembre 2026 Visitas: 263 Licitación 09/2026 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2026/Licitacion%2009-2026.pdf\">Descargar PDF</a>",
         "fecha_publicacion": "2026-09-18",
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2026/licitacion-09-2026",
@@ -630,7 +1721,7 @@
         "id": "cb8c41c08c9e95fe7f9769c6887b1fbda110280b6e247a6f8506f616d96a05eb",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "10/2025",
-        "objeto": "Categoría: 2025 Visitas: 220 Licitación 10/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2010-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 221 Licitación 10/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2010-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-10-2025",
@@ -643,7 +1734,7 @@
         "id": "dce25b6f40beea4a6744b1eb443316f97d503ee9555326aabd44c4f259dc6094",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "11/2025",
-        "objeto": "Categoría: 2025 Visitas: 212 Licitación 11/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2011-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 214 Licitación 11/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2011-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-11-2025",
@@ -656,7 +1747,7 @@
         "id": "dbcfba2063658ee1c370eee9efa36dd11a9ee6c79ce85b30fe439a92c2361745",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "12/2025",
-        "objeto": "Categoría: 2025 Visitas: 241 Licitación 12/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2012-2025.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2025 Visitas: 242 Licitación 12/2025 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2025/Licitacion%2012-2025.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2025/licitacion-12-2025",
@@ -669,7 +1760,7 @@
         "id": "3d22048c5737561acf91741e71c9427a8456e9dd5c8e2dfdfc1c39d854e48f5b",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "13/2023",
-        "objeto": "Categoría: 2023 Visitas: 214 Licitación 13/2023 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2023/Licitacion%2013-2023.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2023 Visitas: 216 Licitación 13/2023 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2023/Licitacion%2013-2023.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2023/licitacion-13-2023",
@@ -682,7 +1773,7 @@
         "id": "4dd5c8af943b52125e8a9939de3583370f54684c463918c64c3f6b1f9510dfa2",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "15/2024",
-        "objeto": "Categoría: 2024 Visitas: 227 Licitación 15/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2015-2024.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2024 Visitas: 229 Licitación 15/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2015-2024.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-15-2024",
@@ -695,7 +1786,7 @@
         "id": "70cc8f504c1117c4ad84b152794f61f13837f72d2f60f5f82c64b1a5d7970978",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "16/2024",
-        "objeto": "Categoría: 2024 Visitas: 202 Licitación 16/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2016-2024.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2024 Visitas: 204 Licitación 16/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2016-2024.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-16-2024",
@@ -708,7 +1799,7 @@
         "id": "f4bea3988861ef33db56983d68770c7361ab1b82b8b48ca6d09ed99a5744b158",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "17/2024",
-        "objeto": "Categoría: 2024 Visitas: 215 Licitación 17/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2017-2024.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2024 Visitas: 218 Licitación 17/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2017-2024.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-17-2024",
@@ -721,7 +1812,7 @@
         "id": "029b5818f67a34ada9b2ee7252c2a3c59618e08a850169652a0899cccc1978c7",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "18/2024",
-        "objeto": "Categoría: 2024 Visitas: 201 Licitación 18/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2018-2024.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2024 Visitas: 203 Licitación 18/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2018-2024.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-18-2024",
@@ -734,7 +1825,7 @@
         "id": "5d2a9feba100a0057e1ebbb0a5fa3c4464594e0a055b98140962da60ba6b1de7",
         "organismo": "Municipalidad de Armstrong",
         "numero_procedimiento": "19/2024",
-        "objeto": "Categoría: 2024 Visitas: 192 Licitación 19/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2019-2024.pdf\">Descargar PDF</a>",
+        "objeto": "Categoría: 2024 Visitas: 193 Licitación 19/2024 Este navegador no soporta PDFs. <a href=\"/images/Licitaciones/2024/Licitacion%2019-2024.pdf\">Descargar PDF</a>",
         "fecha_publicacion": null,
         "fecha_apertura": null,
         "url": "https://armstrong.gov.ar/index.php/licitaciones/2024/licitacion-19-2024",
@@ -744,181 +1835,7 @@
         ]
       }
     ],
-    "datos_completados": [
-      {
-        "id": "c42075c1dbb9fc13c625387e9b7b212d1411499066adca848fd60c5460f2793d",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "11634/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-30",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39276",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "0d9c76b6a8bfffc668452f6e9a96ac30220ec29dd387fff23b92724e44a4b5b9",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "86019/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-30",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39252",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "34e272d8ef108e803bd61e14a0ecfe1d1e61525105332665245f6c2c2f2a76c3",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "111051/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-30",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39244",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "15744373d6d0abab4f6b39847e77dff501c55e9e204044b253805a68e2d24f32",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "25515/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-30",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39251",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "705c2c5994e2f0de1fc4d8146a9135620d52df5e890e053ed1e2105964c7fc0c",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "43562/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-30",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39254",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "b156a0731cdb04eb661a13b02f90ded5e4011de4e9756c77f048c9bf00c06843",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "57/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-30",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39260",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "535f383717097c2704e59efa71d696101eb60f5b42fef75f8c6d676d333fd3a9",
-        "organismo": "CAFESG",
-        "numero_procedimiento": "18/2026",
-        "objeto": "Obra: COMPLETAMIENTO DE RED DE CLOACAS, REFUNCIONALIZACION DE ESTACIONES DE BOMBEO Y LAGUNAS DE ESTABILIZACION - BARRIO GOLF CLUB – CIUDAD DE CONCORDIA - DEPARTAMENTO CONCORDIA – PROVINCIA DE ENTRE RIOS",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-30",
-        "url": "https://cafesg.gob.ar/cafesg2/licitacion/licitacion-publica-18-2026/",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "03b6e5ed8284ac54ea6ce8010b6250f0adc12270f462638a7c5a7d097425a6f9",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "11281/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-30",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39237",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "f81bb938d187e1a18c8d53e772cd4ca8d9fb8b649caa0ce07ff55068a7618d42",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "131711/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-30",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39257",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "e295c589790e60aa9d5ff861920e8c0707121fbf2d99eebfdf16878c470e98fa",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "111041/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-30",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39241",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "4c90372a693e566efec68a9376e56e317c0d3e747d2733ba74581151ca406292",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "25525/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-30",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39253",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "b7755ff2c933b5d815edbacb043a3705838139419c44f20be6e848a65919d102",
-        "organismo": "Municipalidad de Rosario",
-        "numero_procedimiento": "11644/2026",
-        "objeto": null,
-        "fecha_publicacion": null,
-        "fecha_apertura": "2026-12-31",
-        "url": "https://www.rosario.gob.ar/inicio/compras-licitaciones/detalle/39282",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "situacion_publicada"
-        ]
-      },
-      {
-        "id": "146be6fe64c3b8f37355785972a95c1abe9ca91f123ea098e9fecec35cdd0a5f",
-        "organismo": "Municipalidad de Gualeguaychú",
-        "numero_procedimiento": "32/2026",
-        "objeto": "LICITACIÓN PÚBLICA Nº 32/2026 Secretaría de Desarrollo Territorial e Infraestructura Licitación Pública 32/2026 para adquirir un camión chasis 0 km, modelo 2027, con tanque regador para el mantenimiento vial municipal en Gualeguaychú. pdf",
-        "fecha_publicacion": null,
-        "fecha_apertura": "2027-01-08",
-        "url": "https://datosabiertos.gualeguaychu.gov.ar/dataset/licitacion-publica-n-32-2026",
-        "clasificacion_novedad": "DATOS_COMPLETADOS",
-        "campos_modificados": [
-          "fecha_apertura",
-          "hora_apertura",
-          "fecha_limite_presentacion",
-          "hora_limite_presentacion",
-          "documentos"
-        ]
-      }
-    ]
+    "datos_completados": []
   },
   "cobertura_por_organismo": [
     {
@@ -1010,69 +1927,22 @@
       "organismo": "Municipalidad de Crespo",
       "provincia": "Entre Ríos",
       "localidad": "Crespo",
-      "procedimientos": 175,
+      "procedimientos": 798,
       "abiertas": 0,
       "proximas_a_vencer": 0,
-      "pagos_verificados": 4,
+      "pagos_verificados": 11,
       "unificaciones_revision": 0,
-      "url": "https://www.crespo.gob.ar/category/licitacion-publica/",
-      "estado_anterior": "PARCIAL",
+      "url": "https://municrespo.gov.ar/digesto/consulta.php?s=consulta",
+      "estado_anterior": "PENDIENTE",
       "estado_actual": "PARCIAL",
       "errores": [
         {
-          "categoria": "RED",
-          "causa": "ERROR_RED_POR_CONFIRMAR",
-          "error": "HTTP Error 404: Not Found",
-          "http_status": 404,
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": false,
-          "tipo": "HTTPError",
-          "url": "https://www.crespo.gob.ar/licitaciones-publicas-2016/documentos/licitaciones%20publicas/ACTA%20DE%20LIC.%20PUBL%20Nro%2033-16%20KIOSKO%20SEGUNDO%20LLAMADO.pdf"
-        },
-        {
-          "categoria": "RED",
-          "causa": "ERROR_RED_POR_CONFIRMAR",
-          "error": "HTTP Error 404: Not Found",
-          "http_status": 404,
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": false,
-          "tipo": "HTTPError",
-          "url": "https://www.crespo.gob.ar/licitaciones-publicas-2016/documentos/licitaciones%20publicas/ACTA%20DE%20LIC.%20PUBL%20Nro%2032-16%20Segundo%20Llamado%20mejoramiento%20habitacional.pdf"
-        },
-        {
-          "categoria": "RED",
-          "causa": "ERROR_RED_POR_CONFIRMAR",
-          "error": "HTTP Error 404: Not Found",
-          "http_status": 404,
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": false,
-          "tipo": "HTTPError",
-          "url": "https://www.crespo.gob.ar/licitaciones-publicas-2016/documentos/licitaciones%20publicas/ACTA%20DE%20LIC.%20PUBL%20Nro%2031-16%20Segundo%20Llamado%20playon.pdf"
-        },
-        {
-          "categoria": "RED",
-          "causa": "ERROR_RED_POR_CONFIRMAR",
-          "error": "HTTP Error 404: Not Found",
-          "http_status": 404,
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": false,
-          "tipo": "HTTPError",
-          "url": "https://www.crespo.gob.ar/licitaciones-publicas-2016/documentos/licitaciones%20publicas/ACTA%20DE%20LIC.%20PUBL%20Nro%2030-16%20motoniveladora.pdf"
-        },
-        {
-          "categoria": "EXTRACCION",
-          "error": "Fichas o datos complementarios pendientes; se conservan los campos comprobados del aviso",
-          "publicaciones": [
-            "13abf1694ad1ab4440cd39af1b3a3e9641efd82a1c986609902d0197c3436dd7"
-          ],
-          "timeout": false,
-          "tipo": "DetalleIncompleto",
-          "url": "https://www.crespo.gob.ar/category/licitacion-publica/",
-          "causa": "ERROR_EXTRACCION",
+          "categoria": "PRESUPUESTO",
+          "error": "Plazo agotado; se conserva lo extraído",
+          "fase": "PAGINA_FINALIZADA",
+          "timeout": true,
+          "tipo": "TIEMPO_FUENTE",
+          "causa": "TIEMPO_ESPERA",
           "restriccion_acceso_comprobada": false,
           "permanencia": "NO_DETERMINADA"
         }
@@ -1170,7 +2040,7 @@
       "pagos_verificados": 2,
       "unificaciones_revision": 0,
       "url": "https://sunchales.gob.ar/gestion/sunchales-impulsa/municipio-transparente/licitaciones-y-contrataciones/",
-      "estado_anterior": "BLOQUEADA",
+      "estado_anterior": "OPERATIVA",
       "estado_actual": "OPERATIVA",
       "errores": [],
       "consultada_esta_corrida": true
@@ -1249,12 +2119,20 @@
       "estado_actual": "PARCIAL",
       "errores": [
         {
-          "categoria": "RED",
-          "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "DESCARGA",
-          "timeout": true,
-          "tipo": "TIEMPO_FUENTE",
-          "causa": "TIEMPO_ESPERA",
+          "categoria": "EXTRACCION",
+          "error": "Fichas o datos complementarios pendientes; se conservan los campos comprobados del aviso",
+          "publicaciones": [
+            "df9d31691a9f3885fb699c6ceab22e42b5cef7cec8c54a5e4c82f2b5ed1ad57a",
+            "887c41fe8a1ff44ba1d1f5a80a6b5e9da79f5e6afa0ce4d0794622e37c3b594a",
+            "e8e1f139f4235932f565f889a825fe76f0630c17d0d97923a823ae7548b8dabc",
+            "e278b589075da0bb4bd471040f7cb9ebb52749d8bd3ef4fa869b2191743c68dd",
+            "d9eb8c9b5c688f46882cabeb2384a706b803b8bf4a78fc451bc902f94112f4f5",
+            "6354c5c61bae9e69f509df791aabbec2c8a0d7ba84aa4d0d7a044ba1730fcb48"
+          ],
+          "timeout": false,
+          "tipo": "DetalleIncompleto",
+          "url": "https://alvear.gob.ar/index.php?anio=2025&pagina=licitaciones",
+          "causa": "ERROR_EXTRACCION",
           "restriccion_acceso_comprobada": false,
           "permanencia": "NO_DETERMINADA"
         }
@@ -1280,8 +2158,8 @@
       "organismo": "Municipalidad de Rosario",
       "provincia": "Santa Fe",
       "localidad": "Rosario",
-      "procedimientos": 679,
-      "abiertas": 43,
+      "procedimientos": 684,
+      "abiertas": 48,
       "proximas_a_vencer": 0,
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
@@ -1290,133 +2168,6 @@
       "estado_actual": "PARCIAL",
       "errores": [
         {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "reintento_diferido": true,
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?recomendada=apertura&tipoRecomendada=2"
-        },
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "reintento_diferido": true,
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?recomendada=apertura&tipoRecomendada=5"
-        },
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "reintento_diferido": true,
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=1"
-        },
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=1"
-        },
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "reintento_diferido": true,
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=2"
-        },
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=2"
-        },
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "reintento_diferido": true,
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5"
-        },
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5"
-        },
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "reintento_diferido": true,
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=1"
-        },
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=1"
-        },
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "reintento_diferido": true,
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=2"
-        },
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=2"
-        },
-        {
           "acceso_recuperado": true,
           "categoria": "RED",
           "causa": "TIEMPO_ESPERA",
@@ -1426,51 +2177,7 @@
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5"
-        },
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?recomendada=apertura&tipoRecomendada=2"
-        },
-        {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?recomendada=apertura&tipoRecomendada=5"
-        },
-        {
-          "acceso_recuperado": true,
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "reintento_diferido": true,
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=2"
-        },
-        {
-          "acceso_recuperado": true,
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "<urlopen error timed out>",
-          "permanencia": "NO_DETERMINADA",
-          "reintento_diferido": true,
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=1"
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=01&anioApertura%5B0%5D=2027&verTipo=5&page=2"
         },
         {
           "categoria": "RED",
@@ -1481,7 +2188,17 @@
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=1"
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=02&anioApertura%5B0%5D=2027&verTipo=2"
+        },
+        {
+          "categoria": "RED",
+          "causa": "TIEMPO_ESPERA",
+          "error": "<urlopen error timed out>",
+          "permanencia": "NO_DETERMINADA",
+          "restriccion_acceso_comprobada": false,
+          "timeout": true,
+          "tipo": "URLError",
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=02&anioApertura%5B0%5D=2027&verTipo=2"
         },
         {
           "categoria": "RED",
@@ -1492,28 +2209,17 @@
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?mesApertura%5B0%5D=12&anioApertura%5B0%5D=2026&verTipo=5&page=3"
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?page=2&verTipo=5&situacionApertura=apertura"
         },
         {
           "categoria": "RED",
           "causa": "TIEMPO_ESPERA",
           "error": "<urlopen error timed out>",
           "permanencia": "NO_DETERMINADA",
-          "reintento_diferido": true,
           "restriccion_acceso_comprobada": false,
           "timeout": true,
           "tipo": "URLError",
-          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?situacionApertura=apertura&verTipo=2"
-        },
-        {
-          "categoria": "RED",
-          "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "DESCARGA",
-          "timeout": true,
-          "tipo": "TIEMPO_FUENTE",
-          "causa": "TIEMPO_ESPERA",
-          "restriccion_acceso_comprobada": false,
-          "permanencia": "NO_DETERMINADA"
+          "url": "https://www.rosario.gob.ar/inicio/result-busq-compras-licitaciones?page=2&verTipo=5&situacionApertura=apertura"
         }
       ],
       "consultada_esta_corrida": true
@@ -1537,7 +2243,7 @@
       "organismo": "Gobierno de Timbúes",
       "provincia": "Santa Fe",
       "localidad": "Timbúes",
-      "procedimientos": 273,
+      "procedimientos": 277,
       "abiertas": 0,
       "proximas_a_vencer": 0,
       "pagos_verificados": 1,
@@ -1599,18 +2305,33 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://www.generalramirez.gob.ar/licitaciones-y-concursos/",
-      "estado_anterior": "OPERATIVA",
-      "estado_actual": "PARCIAL",
+      "estado_anterior": "PARCIAL",
+      "estado_actual": "OPERATIVA",
+      "errores": [],
+      "consultada_esta_corrida": true
+    },
+    {
+      "organismo": "Municipalidad de Crespo",
+      "provincia": "Entre Ríos",
+      "localidad": "Crespo",
+      "procedimientos": 96,
+      "abiertas": 0,
+      "proximas_a_vencer": 0,
+      "pagos_verificados": 0,
+      "unificaciones_revision": 0,
+      "url": "https://www.crespo.gob.ar/category/licitacion-publica/",
+      "estado_anterior": "PARCIAL",
+      "estado_actual": "BLOQUEADA",
       "errores": [
         {
           "categoria": "RED",
-          "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "DESCARGA",
-          "timeout": true,
-          "tipo": "TIEMPO_FUENTE",
-          "causa": "TIEMPO_ESPERA",
+          "causa": "ERROR_CERTIFICADO_TLS",
+          "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>",
+          "permanencia": "NO_DETERMINADA",
           "restriccion_acceso_comprobada": false,
-          "permanencia": "NO_DETERMINADA"
+          "timeout": false,
+          "tipo": "URLError",
+          "url": "https://www.crespo.gob.ar/category/licitacion-publica/"
         }
       ],
       "consultada_esta_corrida": true
@@ -1758,32 +2479,6 @@
       "estado_anterior": "OPERATIVA",
       "estado_actual": "OPERATIVA",
       "errores": [],
-      "consultada_esta_corrida": true
-    },
-    {
-      "organismo": "Municipalidad de Crespo",
-      "provincia": "Entre Ríos",
-      "localidad": "Crespo",
-      "procedimientos": 711,
-      "abiertas": 0,
-      "proximas_a_vencer": 0,
-      "pagos_verificados": 0,
-      "unificaciones_revision": 0,
-      "url": "https://municrespo.gov.ar/digesto/consulta.php?s=consulta",
-      "estado_anterior": "PENDIENTE",
-      "estado_actual": "PENDIENTE",
-      "errores": [
-        {
-          "categoria": "EXTRACCION",
-          "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "EXTRACCION",
-          "timeout": true,
-          "tipo": "TIEMPO_FUENTE",
-          "causa": "TIEMPO_ESPERA",
-          "restriccion_acceso_comprobada": false,
-          "permanencia": "NO_DETERMINADA"
-        }
-      ],
       "consultada_esta_corrida": true
     },
     {
@@ -2215,7 +2910,7 @@
       "organismo": "Municipalidad de Casilda",
       "provincia": "Santa Fe",
       "localidad": "Casilda",
-      "procedimientos": 80,
+      "procedimientos": 82,
       "abiertas": 0,
       "proximas_a_vencer": 0,
       "pagos_verificados": 0,
@@ -2321,7 +3016,7 @@
       "organismo": "Boletín Oficial de Santa Fe",
       "provincia": "Santa Fe",
       "localidad": null,
-      "procedimientos": 29,
+      "procedimientos": 27,
       "abiertas": 13,
       "proximas_a_vencer": 0,
       "pagos_verificados": 0,
@@ -2579,6 +3274,46 @@
           "url": "https://armstrong.gov.ar/index.php/licitaciones/2025?format=feed&type=rss"
         },
         {
+          "categoria": "EXTRACCION",
+          "causa": "ERROR_EXTRACCION",
+          "error": "Formato de documento no admitido: application/atom+xml; charset=utf-8",
+          "permanencia": "NO_DETERMINADA",
+          "restriccion_acceso_comprobada": false,
+          "timeout": false,
+          "tipo": "ValueError",
+          "url": "https://armstrong.gov.ar/index.php/licitaciones/2024?format=feed&type=atom"
+        },
+        {
+          "categoria": "EXTRACCION",
+          "causa": "ERROR_EXTRACCION",
+          "error": "Formato de documento no admitido: application/rss+xml; charset=utf-8",
+          "permanencia": "NO_DETERMINADA",
+          "restriccion_acceso_comprobada": false,
+          "timeout": false,
+          "tipo": "ValueError",
+          "url": "https://armstrong.gov.ar/index.php/licitaciones/2024?format=feed&type=rss"
+        },
+        {
+          "categoria": "EXTRACCION",
+          "causa": "ERROR_EXTRACCION",
+          "error": "Formato de documento no admitido: application/atom+xml; charset=utf-8",
+          "permanencia": "NO_DETERMINADA",
+          "restriccion_acceso_comprobada": false,
+          "timeout": false,
+          "tipo": "ValueError",
+          "url": "https://armstrong.gov.ar/index.php/licitaciones/2023?format=feed&type=atom"
+        },
+        {
+          "categoria": "EXTRACCION",
+          "causa": "ERROR_EXTRACCION",
+          "error": "Formato de documento no admitido: application/rss+xml; charset=utf-8",
+          "permanencia": "NO_DETERMINADA",
+          "restriccion_acceso_comprobada": false,
+          "timeout": false,
+          "tipo": "ValueError",
+          "url": "https://armstrong.gov.ar/index.php/licitaciones/2023?format=feed&type=rss"
+        },
+        {
           "categoria": "RED",
           "error": "Plazo agotado; se conserva lo extraído",
           "fase": "DESCARGA",
@@ -2618,21 +3353,6 @@
           "permanencia": "NO_DETERMINADA"
         }
       ],
-      "consultada_esta_corrida": true
-    },
-    {
-      "organismo": "Municipalidad de Crespo",
-      "provincia": "Entre Ríos",
-      "localidad": "Crespo",
-      "procedimientos": 7,
-      "abiertas": 0,
-      "proximas_a_vencer": 0,
-      "pagos_verificados": 7,
-      "unificaciones_revision": 0,
-      "url": "https://www.crespo.gob.ar/licitaciones-privadas-2026/",
-      "estado_anterior": "OPERATIVA",
-      "estado_actual": "OPERATIVA",
-      "errores": [],
       "consultada_esta_corrida": true
     },
     {
@@ -2686,8 +3406,8 @@
         },
         {
           "categoria": "RED",
-          "causa": "ERROR_CONEXION_TLS",
-          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)>",
+          "causa": "ERROR_RED_POR_CONFIRMAR",
+          "error": "<urlopen error [Errno 104] Connection reset by peer>",
           "permanencia": "NO_DETERMINADA",
           "restriccion_acceso_comprobada": false,
           "timeout": false,
@@ -2976,9 +3696,9 @@
       "estado_actual": "PARCIAL",
       "errores": [
         {
-          "categoria": "PRESUPUESTO",
+          "categoria": "RED",
           "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "PAGINA_FINALIZADA",
+          "fase": "DESCARGA",
           "timeout": true,
           "tipo": "TIEMPO_FUENTE",
           "causa": "TIEMPO_ESPERA",
@@ -2998,7 +3718,7 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://arrecifes.gob.ar/informacion-publica/boletin-oficial/",
-      "estado_anterior": "PARCIAL",
+      "estado_anterior": "PENDIENTE",
       "estado_actual": "PENDIENTE",
       "errores": [
         {
@@ -3010,7 +3730,7 @@
           "restriccion_acceso_comprobada": false,
           "timeout": false,
           "tipo": "HTTPError",
-          "url": "https://arrecifes.gob.ar/felicitaciones-titan/"
+          "url": "https://arrecifes.gob.ar/informacion-publica/licitaciones/"
         }
       ],
       "consultada_esta_corrida": true
@@ -3203,20 +3923,9 @@
       "pagos_verificados": 0,
       "unificaciones_revision": 0,
       "url": "https://sastreciudad.gob.ar/intendencia/",
-      "estado_anterior": "OPERATIVA",
-      "estado_actual": "PARCIAL",
-      "errores": [
-        {
-          "categoria": "RED",
-          "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "DESCARGA",
-          "timeout": true,
-          "tipo": "TIEMPO_FUENTE",
-          "causa": "TIEMPO_ESPERA",
-          "restriccion_acceso_comprobada": false,
-          "permanencia": "NO_DETERMINADA"
-        }
-      ],
+      "estado_anterior": "PARCIAL",
+      "estado_actual": "OPERATIVA",
+      "errores": [],
       "consultada_esta_corrida": true
     },
     {
@@ -3349,9 +4058,9 @@
       "estado_actual": "PARCIAL",
       "errores": [
         {
-          "categoria": "EXTRACCION",
+          "categoria": "RED",
           "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "EXTRACCION",
+          "fase": "DESCARGA",
           "timeout": true,
           "tipo": "TIEMPO_FUENTE",
           "causa": "TIEMPO_ESPERA",
@@ -3840,16 +4549,6 @@
       "estado_actual": "PENDIENTE",
       "errores": [
         {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "The read operation timed out",
-          "permanencia": "NO_DETERMINADA",
-          "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "TimeoutError",
-          "url": "http://perez.opendata.junar.com/dataviews/264105/listados-de-licitaciones-publicas-2024/"
-        },
-        {
           "categoria": "EXTRACCION",
           "causa": "ERROR_EXTRACCION",
           "error": "Redirección fuera de dominios oficiales declarados",
@@ -3860,24 +4559,14 @@
           "url": "https://perez.opendata.junar.com/datasets/199847-listados-de-licitaciones-publicas-2024.download/"
         },
         {
-          "categoria": "RED",
-          "causa": "TIEMPO_ESPERA",
-          "error": "The read operation timed out",
+          "categoria": "EXTRACCION",
+          "causa": "ERROR_EXTRACCION",
+          "error": "Redirección fuera de dominios oficiales declarados",
           "permanencia": "NO_DETERMINADA",
           "restriccion_acceso_comprobada": false,
-          "timeout": true,
-          "tipo": "TimeoutError",
-          "url": "https://perez.opendata.junar.com/dataviews/264105/LISTA-DE-LICIT-PUBLI-2024/"
-        },
-        {
-          "categoria": "RED",
-          "error": "Plazo agotado; se conserva lo extraído",
-          "fase": "DESCARGA",
-          "timeout": true,
-          "tipo": "TIEMPO_FUENTE",
-          "causa": "TIEMPO_ESPERA",
-          "restriccion_acceso_comprobada": false,
-          "permanencia": "NO_DETERMINADA"
+          "timeout": false,
+          "tipo": "ValueError",
+          "url": "https://perez.opendata.junar.com/datasets/199259-listados-de-licitaciones-publicas-2023.download/"
         }
       ],
       "consultada_esta_corrida": true
@@ -4018,6 +4707,30 @@
       "consultada_esta_corrida": true
     },
     {
+      "organismo": "Municipalidad de Crespo",
+      "procedimientos": 0,
+      "abiertas": 0,
+      "pagos_verificados": 0,
+      "localidad": "Crespo",
+      "provincia": "Entre Ríos",
+      "url": "https://www.crespo.gob.ar/licitaciones-privadas-2026/",
+      "estado_anterior": "OPERATIVA",
+      "estado_actual": "BLOQUEADA",
+      "errores": [
+        {
+          "categoria": "RED",
+          "causa": "ERROR_CERTIFICADO_TLS",
+          "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)>",
+          "permanencia": "NO_DETERMINADA",
+          "restriccion_acceso_comprobada": false,
+          "timeout": false,
+          "tipo": "URLError",
+          "url": "https://www.crespo.gob.ar/licitaciones-privadas-2026/"
+        }
+      ],
+      "consultada_esta_corrida": true
+    },
+    {
       "organismo": "ENERSA",
       "procedimientos": 0,
       "abiertas": 0,
@@ -4118,12 +4831,12 @@
   ],
   "estado_ejecucion": "COMPLETA_CON_INCIDENCIAS",
   "cobertura_estricta": {
-    "PARCIAL": 33,
-    "BLOQUEADA": 12,
-    "OPERATIVA": 48,
-    "PENDIENTE": 12,
+    "PARCIAL": 31,
+    "BLOQUEADA": 14,
+    "OPERATIVA": 49,
+    "PENDIENTE": 11,
     "SIN_PUBLICACIONES_CONFIRMADO": 2
   },
-  "abiertas": 86,
-  "proximas_a_vencer": 40
+  "abiertas": 91,
+  "proximas_a_vencer": 53
 }
