@@ -5308,12 +5308,12 @@
           "nombre_publicado": true,
           "jurisdiccion_publicada": true,
           "url": "https://www.muvc.gob.ar/",
-          "sha256": "cb4192a164ba32ee7b09095aedc5becfafd750087db320f4fb2620f37957e186",
+          "sha256": "be223b3da175970951e42b29d29233d578f6804d9b63264a2efb930476d0e379",
           "cabecera": "Municipalidad de Villa Cañas",
           "motivo": null
         },
         "procedimientos_con_objeto": 27,
-        "fecha": "2026-12-25T17:45:44.568456+00:00",
+        "fecha": "2027-01-01T18:59:05.492699+00:00",
         "motivo": null,
         "ejemplos": [
           {
